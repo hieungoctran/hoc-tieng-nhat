@@ -28,7 +28,14 @@ export default defineConfig({
       workbox: {
         // cache the app and every word's mp3 so the app works offline
         globPatterns: ['**/*.{js,css,html,svg,png,mp3,woff2}'],
+        // JLPT audio (~870 files) is cached on first play instead of downloaded up front
+        globIgnores: ['**/audio/n5-*.mp3', '**/audio/n4-*.mp3'],
         runtimeCaching: [
+          {
+            urlPattern: /\/audio\/n[45]-\d+\.mp3$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'jlpt-audio', expiration: { maxEntries: 1000 }, rangeRequests: true },
+          },
           {
             urlPattern: /^https:\/\/fonts\.(googleapis|gstatic)\.com\//,
             handler: 'CacheFirst',

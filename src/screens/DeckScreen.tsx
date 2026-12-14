@@ -9,7 +9,7 @@ export default function DeckScreen({ deck }: { deck: Deck }) {
   return (
     <div className="screen" style={{ ['--c' as string]: deck.color }}>
       <header className="topbar">
-        <button className="icon-btn" aria-label="Quay lại" onClick={() => go('/')}>←</button>
+        <button className="icon-btn" aria-label="Quay lại" onClick={() => go(deck.level ? `/exam/${deck.level}` : '/topics')}>←</button>
         <span className="topbar-title">{deck.title}</span>
         <span className="icon-btn placeholder" />
       </header>
@@ -30,10 +30,10 @@ export default function DeckScreen({ deck }: { deck: Deck }) {
       <ul className="word-list">
         {deck.words.map((w) => (
           <li key={w.id}>
-            <span className="wl-emoji">{w.emoji}</span>
+            {w.emoji && <span className="wl-emoji">{w.emoji}</span>}
             <span className="wl-main">
               <span className="jp">{w.jp}</span>
-              <small>{w.romaji} · {w.vi}</small>
+              <small>{w.romaji} · {w.vi}{w.hanviet && ` · ${w.hanviet}`}</small>
             </span>
             {p.known.includes(w.id) && <span className="wl-known" title="Đã nhớ">✓</span>}
             <button className="icon-btn small" aria-label={`Nghe ${w.jp}`} onClick={() => speak(w)}>🔊</button>

@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { DECKS } from '../data/decks';
+import DeckCard from '../components/DeckCard';
+import { DECKS, EXAM_LEVELS, examDecks } from '../data/decks';
 import { RankAvatar, rankFor, RankPath, StreakGrid, XpBar } from '../components/Gamify';
 import { actions, deckProgress, go, levelInfo, useStore } from '../lib/store';
 
@@ -46,21 +47,29 @@ export default function Home() {
         </div>
       </section>
 
-      <h2 className="section-title">Chủ đề</h2>
+      <div className="section-head">
+        <h2 className="section-title">Chủ đề</h2>
+        <button className="see-all" onClick={() => go('/topics')}>Xem tất cả ({DECKS.length}) →</button>
+      </div>
       <div className="deck-grid">
-        {DECKS.map((d) => {
-          const p = deckProgress(s, d.id);
-          const pct = p.known.length / d.words.length;
+        {DECKS.slice(0, 4).map((d) => <DeckCard key={d.id} deck={d} />)}
+      </div>
+
+      <div className="section-head">
+        <h2 className="section-title">Luyện thi</h2>
+      </div>
+      <div className="exam-row">
+        {EXAM_LEVELS.map((l) => {
+          const lessons = examDecks(l.id);
+          const total = lessons.reduce((n, d) => n + d.words.length, 0);
+          const known = lessons.reduce((n, d) => n + deckProgress(s, d.id).known.length, 0);
           return (
-            <button key={d.id} className="deck-card" style={{ ['--c' as string]: d.color }} onClick={() => go(`/deck/${d.id}`)}>
-              <span className="deck-emoji">{d.emoji}</span>
-              <span className="deck-title">{d.title}</span>
-              <span className="deck-jp">{d.titleJp}</span>
-              <span className="bar"><i style={{ width: `${pct * 100}%` }} /></span>
-              <span className="deck-meta">
-                {p.known.length}/{d.words.length} từ
-                {p.bestQuiz !== undefined && <em>⭐ {p.bestQuiz}%</em>}
-              </span>
+            <button key={l.id} className="exam-card" style={{ ['--c' as string]: l.color }} onClick={() => go(`/exam/${l.id}`)}>
+              <span className="exam-badge">{l.id.toUpperCase()}</span>
+              <span className="deck-title">{l.title}</span>
+              <span className="deck-jp">{lessons.length} bài · {total} từ</span>
+              <span className="bar"><i style={{ width: `${(known / total) * 100}%` }} /></span>
+              <span className="deck-meta">{known}/{total} từ</span>
             </button>
           );
         })}

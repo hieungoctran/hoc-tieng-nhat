@@ -128,14 +128,14 @@ export default function Study({ deck }: { deck: Deck }) {
           <div className="swipe-tag right" style={{ opacity: Math.max(0, dx / 90) }}>Đã nhớ</div>
           <div className="card-inner">
             <div className="face front">
-              <div className="card-emoji">{card.emoji}</div>
-              <div className="card-jp">{card.jp}</div>
+              {card.emoji && <div className="card-emoji">{card.emoji}</div>}
+              <div className={`card-jp ${card.emoji ? '' : 'solo'} ${card.jp.length > 6 ? 'long' : ''}`}>{card.jp}</div>
               <div className="card-romaji">{card.romaji}</div>
               <div className="hint">Chạm để lật thẻ</div>
             </div>
             <div className="face back">
               <div className="back-top">
-                <span className="card-emoji small">{card.emoji}</span>
+                {card.emoji && <span className="card-emoji small">{card.emoji}</span>}
                 <div>
                   <div className="card-vi">{card.vi}</div>
                   <div className="card-romaji">{card.romaji}</div>
@@ -146,8 +146,9 @@ export default function Study({ deck }: { deck: Deck }) {
                 <div><dt>Hiragana</dt><dd className="jp">{isKata ? <span className="muted">—</span> : card.kana}</dd></div>
                 <div><dt>Katakana</dt><dd className="jp">{isKata ? card.kana : <span className="muted">—</span>}</dd></div>
                 <div><dt>Romaji</dt><dd>{card.romaji}</dd></div>
+                {card.hanviet && <div><dt>Hán Việt</dt><dd>{card.hanviet}</dd></div>}
               </dl>
-              <div className="back-jp">{card.jp}</div>
+              <div className={`back-jp ${card.jp.length > 6 ? 'long' : ''}`}>{card.jp}</div>
             </div>
           </div>
         </div>

@@ -5,7 +5,7 @@ import { toHira } from '../lib/kana';
 import { checkRomaji, type RomajiResult } from '../lib/romaji';
 import { actions, deckProgress, go, shuffle, useStore, XP } from '../lib/store';
 
-type QType = 'pic-word' | 'word-pic' | 'listen' | 'kanji-kana' | 'vi-word' | 'type';
+type QType = 'pic-word' | 'word-pic' | 'listen' | 'kanji-kana' | 'vi-word' | 'word-vi' | 'type';
 
 interface Question { type: QType; word: Word; options: Word[] }
 
@@ -15,19 +15,25 @@ const TYPE_LABEL: Record<QType, string> = {
   listen: 'Nghe và chọn từ đúng',
   'kanji-kana': 'Chữ kanji này đọc là gì?',
   'vi-word': 'Chọn từ tiếng Nhật đúng nghĩa',
+  'word-vi': 'Từ này nghĩa là gì?',
   type: 'Gõ romaji của từ này',
 };
 
 function buildQuiz(words: Word[]): Question[] {
-  const types: QType[] = ['pic-word', 'word-pic', 'listen', 'kanji-kana', 'vi-word', 'type'];
+  // picture questions only for decks whose words have an emoji (JLPT lessons have none)
+  const hasPics = words.every((w) => w.emoji);
+  const types: QType[] = hasPics
+    ? ['pic-word', 'word-pic', 'listen', 'kanji-kana', 'vi-word', 'word-vi', 'type']
+    : ['listen', 'kanji-kana', 'vi-word', 'word-vi', 'type'];
+  const fallback: QType = hasPics ? 'pic-word' : 'word-vi';
   let bag: QType[] = [];
   return shuffle(words).map((word) => {
     if (!bag.length) bag = shuffle(types);
     let type = bag.pop()!;
     // kanji question only makes sense when the word has a kanji spelling different from its kana
-    if (type === 'kanji-kana' && (!word.kanji || word.kanji === word.kana)) type = 'pic-word';
+    if (type === 'kanji-kana' && (!word.kanji || word.kanji === word.kana || words.filter((x) => x.kanji).length < 4)) type = fallback;
     // for the kanji question, wrong options are readings of other kanji words (so no katakana gives it away)
-    const pool = words.filter((x) => x.id !== word.id && x.kana !== word.kana && (type !== 'kanji-kana' || x.kanji));
+    const pool = words.filter((x) => x.id !== word.id && x.kana !== word.kana && x.vi !== word.vi && (type !== 'kanji-kana' || x.kanji));
     const others = shuffle(pool).slice(0, 3);
     return { type, word, options: shuffle([word, ...others]) };
   });
@@ -142,7 +148,7 @@ export default function Quiz({ deck }: { deck: Deck }) {
             <ul className="word-list">
               {wrong.map((w) => (
                 <li key={w.id}>
-                  <span className="wl-emoji">{w.emoji}</span>
+                  {w.emoji && <span className="wl-emoji">{w.emoji}</span>}
                   <span className="wl-main"><span className="jp">{w.jp}</span><small>{w.romaji} · {w.vi}</small></span>
                   <button className="icon-btn small" aria-label={`Nghe ${w.jp}`} onClick={() => speak(w)}>🔊</button>
                 </li>
@@ -174,12 +180,15 @@ export default function Quiz({ deck }: { deck: Deck }) {
           <button className="prompt-jp tappable" onClick={() => speak(q.word)}>{q.word.jp} <span className="mini-speak">🔊</span></button>
         )}
         {q.type === 'listen' && <button className="listen-btn" onClick={() => speak(q.word)} aria-label="Nghe lại">🔊</button>}
-        {q.type === 'kanji-kana' && <div className="prompt-jp big">{q.word.kanji}</div>}
+        {q.type === 'kanji-kana' && <div className={`prompt-jp ${q.word.kanji!.length > 6 ? 'long' : q.word.kanji!.length > 3 ? '' : 'big'}`}>{q.word.kanji}</div>}
         {q.type === 'vi-word' && <div className="prompt-vi">“{q.word.vi}”</div>}
+        {q.type === 'word-vi' && (
+          <button className={`prompt-jp tappable ${q.word.jp.length > 6 ? 'long' : ''}`} onClick={() => speak(q.word)}>{q.word.jp} <span className="mini-speak">🔊</span></button>
+        )}
         {q.type === 'type' && (
           <>
-            <div className="prompt-emoji small">{q.word.emoji}</div>
-            <div className="prompt-jp">{q.word.jp}</div>
+            {q.word.emoji && <div className="prompt-emoji small">{q.word.emoji}</div>}
+            <div className={`prompt-jp ${q.word.jp.length > 6 ? 'long' : ''}`}>{q.word.jp}</div>
           </>
         )}
       </div>
@@ -199,11 +208,12 @@ export default function Quiz({ deck }: { deck: Deck }) {
           {!answered && <button className="btn primary" type="submit" disabled={!typed.trim()}>Kiểm tra</button>}
         </form>
       ) : (
-        <div className={`options ${q.type === 'word-pic' ? 'pics' : ''}`}>
+        <div className={`options ${q.type === 'word-pic' ? 'pics' : ''} ${q.type === 'word-vi' || q.options.some((o) => o.jp.length > 5) ? 'text' : ''}`}>
           {q.options.map((o) => (
             <button key={o.id} className={`opt ${optClass(o)}`} onClick={() => pick(o.id)}>
               {q.type === 'word-pic' ? <span className="opt-emoji">{o.emoji}</span>
                 : q.type === 'kanji-kana' ? <span className="jp">{toHira(o.kana)}</span>
+                : q.type === 'word-vi' ? <span>{o.vi}</span>
                 : <span className="jp">{o.jp}</span>}
             </button>
           ))}
@@ -217,7 +227,7 @@ export default function Quiz({ deck }: { deck: Deck }) {
             {correct && lastXp > 0 && <span className="fb-xp">+{lastXp} XP</span>}
           </div>
           <div className="fb-word">
-            <span className="fb-emoji">{q.word.emoji}</span>
+            {q.word.emoji && <span className="fb-emoji">{q.word.emoji}</span>}
             <span>
               <span className="jp">{q.word.jp}</span>{q.word.jp !== q.word.kana && <span className="jp muted"> ({q.word.kana})</span>}
               <small>{q.word.romaji} · {q.word.vi}</small>

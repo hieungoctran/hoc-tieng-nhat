@@ -1,0 +1,7976 @@
+[
+ {
+  "id": "n5-l01",
+  "level": "n5",
+  "group": "Chào hỏi & Câu thường dùng",
+  "title": "Chào hỏi & Câu thường dùng 1/2",
+  "emoji": "👋",
+  "words": [
+   {
+    "id": "n5-001",
+    "jp": "おはようございます",
+    "kana": "おはようございます",
+    "vi": "chào buổi sáng",
+    "romaji": "ohayougozaimasu"
+   },
+   {
+    "id": "n5-002",
+    "jp": "こんにちは",
+    "kana": "こんにちは",
+    "vi": "xin chào (ban ngày)",
+    "romaji": "konnichiha"
+   },
+   {
+    "id": "n5-003",
+    "jp": "こんばんは",
+    "kana": "こんばんは",
+    "vi": "chào buổi tối",
+    "romaji": "konbanha"
+   },
+   {
+    "id": "n5-004",
+    "jp": "おやすみなさい",
+    "kana": "おやすみなさい",
+    "vi": "chúc ngủ ngon",
+    "romaji": "oyasuminasai"
+   },
+   {
+    "id": "n5-005",
+    "jp": "さようなら",
+    "kana": "さようなら",
+    "vi": "tạm biệt",
+    "romaji": "sayounara"
+   },
+   {
+    "id": "n5-006",
+    "jp": "ありがとうございます",
+    "kana": "ありがとうございます",
+    "vi": "cảm ơn",
+    "romaji": "arigatougozaimasu"
+   },
+   {
+    "id": "n5-007",
+    "jp": "どういたしまして",
+    "kana": "どういたしまして",
+    "vi": "không có chi",
+    "romaji": "douitashimashite"
+   },
+   {
+    "id": "n5-008",
+    "jp": "すみません",
+    "kana": "すみません",
+    "vi": "xin lỗi / làm phiền một chút",
+    "romaji": "sumimasen"
+   },
+   {
+    "id": "n5-009",
+    "jp": "ごめんなさい",
+    "kana": "ごめんなさい",
+    "vi": "xin lỗi (thân mật)",
+    "romaji": "gomennasai"
+   },
+   {
+    "id": "n5-010",
+    "jp": "はじめまして",
+    "kana": "はじめまして",
+    "vi": "rất vui được gặp (lần đầu)",
+    "romaji": "hajimemashite"
+   },
+   {
+    "id": "n5-011",
+    "jp": "どうぞよろしく",
+    "kana": "どうぞよろしく",
+    "vi": "rất mong được giúp đỡ",
+    "romaji": "douzoyoroshiku"
+   }
+  ]
+ },
+ {
+  "id": "n5-l02",
+  "level": "n5",
+  "group": "Chào hỏi & Câu thường dùng",
+  "title": "Chào hỏi & Câu thường dùng 2/2",
+  "emoji": "👋",
+  "words": [
+   {
+    "id": "n5-012",
+    "jp": "いただきます",
+    "kana": "いただきます",
+    "vi": "xin mời (trước khi ăn)",
+    "romaji": "itadakimasu"
+   },
+   {
+    "id": "n5-013",
+    "jp": "ごちそうさまでした",
+    "kana": "ごちそうさまでした",
+    "vi": "cảm ơn bữa ăn (sau khi ăn)",
+    "romaji": "gochisousamadeshita"
+   },
+   {
+    "id": "n5-014",
+    "jp": "いってきます",
+    "kana": "いってきます",
+    "vi": "tôi đi đây",
+    "romaji": "ittekimasu"
+   },
+   {
+    "id": "n5-015",
+    "jp": "いってらっしゃい",
+    "kana": "いってらっしゃい",
+    "vi": "bạn đi nhé",
+    "romaji": "itterasshai"
+   },
+   {
+    "id": "n5-016",
+    "jp": "ただいま",
+    "kana": "ただいま",
+    "vi": "tôi về rồi",
+    "romaji": "tadaima"
+   },
+   {
+    "id": "n5-017",
+    "jp": "おかえりなさい",
+    "kana": "おかえりなさい",
+    "vi": "mừng bạn về",
+    "romaji": "okaerinasai"
+   },
+   {
+    "id": "n5-018",
+    "jp": "はい",
+    "kana": "はい",
+    "vi": "vâng, dạ",
+    "romaji": "hai"
+   },
+   {
+    "id": "n5-019",
+    "jp": "いいえ",
+    "kana": "いいえ",
+    "vi": "không",
+    "romaji": "iie"
+   },
+   {
+    "id": "n5-020",
+    "jp": "お願いします",
+    "kana": "おねがいします",
+    "vi": "làm ơn, nhờ bạn",
+    "romaji": "onegaishimasu",
+    "kanji": "お願いします",
+    "hanviet": "nguyện"
+   },
+   {
+    "id": "n5-021",
+    "jp": "大丈夫",
+    "kana": "だいじょうぶ",
+    "vi": "ổn, không sao",
+    "romaji": "daijoubu",
+    "kanji": "大丈夫",
+    "hanviet": "đại trượng phu"
+   },
+   {
+    "id": "n5-022",
+    "jp": "分かりました",
+    "kana": "わかりました",
+    "vi": "tôi hiểu rồi",
+    "romaji": "wakarimashita",
+    "kanji": "分かりました"
+   }
+  ]
+ },
+ {
+  "id": "n5-l03",
+  "level": "n5",
+  "group": "Số đếm",
+  "title": "Số đếm 1/2",
+  "emoji": "🔢",
+  "words": [
+   {
+    "id": "n5-023",
+    "jp": "零",
+    "kana": "ぜろ",
+    "vi": "số 0",
+    "romaji": "zero",
+    "kanji": "零",
+    "hanviet": "linh"
+   },
+   {
+    "id": "n5-024",
+    "jp": "一",
+    "kana": "いち",
+    "vi": "một",
+    "romaji": "ichi",
+    "kanji": "一",
+    "hanviet": "nhất"
+   },
+   {
+    "id": "n5-025",
+    "jp": "二",
+    "kana": "に",
+    "vi": "hai",
+    "romaji": "ni",
+    "kanji": "二",
+    "hanviet": "nhị"
+   },
+   {
+    "id": "n5-026",
+    "jp": "三",
+    "kana": "さん",
+    "vi": "ba",
+    "romaji": "san",
+    "kanji": "三",
+    "hanviet": "tam"
+   },
+   {
+    "id": "n5-027",
+    "jp": "四",
+    "kana": "よん",
+    "vi": "bốn",
+    "romaji": "yon",
+    "kanji": "四",
+    "hanviet": "tứ"
+   },
+   {
+    "id": "n5-028",
+    "jp": "五",
+    "kana": "ご",
+    "vi": "năm",
+    "romaji": "go",
+    "kanji": "五",
+    "hanviet": "ngũ"
+   },
+   {
+    "id": "n5-029",
+    "jp": "六",
+    "kana": "ろく",
+    "vi": "sáu",
+    "romaji": "roku",
+    "kanji": "六",
+    "hanviet": "lục"
+   },
+   {
+    "id": "n5-030",
+    "jp": "七",
+    "kana": "なな",
+    "vi": "bảy",
+    "romaji": "nana",
+    "kanji": "七",
+    "hanviet": "thất"
+   },
+   {
+    "id": "n5-031",
+    "jp": "八",
+    "kana": "はち",
+    "vi": "tám",
+    "romaji": "hachi",
+    "kanji": "八",
+    "hanviet": "bát"
+   },
+   {
+    "id": "n5-032",
+    "jp": "九",
+    "kana": "きゅう",
+    "vi": "chín",
+    "romaji": "kyuu",
+    "kanji": "九",
+    "hanviet": "cửu"
+   },
+   {
+    "id": "n5-033",
+    "jp": "十",
+    "kana": "じゅう",
+    "vi": "mười",
+    "romaji": "juu",
+    "kanji": "十",
+    "hanviet": "thập"
+   },
+   {
+    "id": "n5-034",
+    "jp": "百",
+    "kana": "ひゃく",
+    "vi": "trăm",
+    "romaji": "hyaku",
+    "kanji": "百",
+    "hanviet": "bách"
+   },
+   {
+    "id": "n5-035",
+    "jp": "千",
+    "kana": "せん",
+    "vi": "nghìn",
+    "romaji": "sen",
+    "kanji": "千",
+    "hanviet": "thiên"
+   },
+   {
+    "id": "n5-036",
+    "jp": "万",
+    "kana": "まん",
+    "vi": "mười nghìn",
+    "romaji": "man",
+    "kanji": "万",
+    "hanviet": "vạn"
+   },
+   {
+    "id": "n5-037",
+    "jp": "円",
+    "kana": "えん",
+    "vi": "yên (tiền Nhật)",
+    "romaji": "en",
+    "kanji": "円",
+    "hanviet": "viên"
+   }
+  ]
+ },
+ {
+  "id": "n5-l04",
+  "level": "n5",
+  "group": "Số đếm",
+  "title": "Số đếm 2/2",
+  "emoji": "🔢",
+  "words": [
+   {
+    "id": "n5-038",
+    "jp": "ひとつ",
+    "kana": "ひとつ",
+    "vi": "1 cái",
+    "romaji": "hitotsu"
+   },
+   {
+    "id": "n5-039",
+    "jp": "ふたつ",
+    "kana": "ふたつ",
+    "vi": "2 cái",
+    "romaji": "futatsu"
+   },
+   {
+    "id": "n5-040",
+    "jp": "みっつ",
+    "kana": "みっつ",
+    "vi": "3 cái",
+    "romaji": "mittsu"
+   },
+   {
+    "id": "n5-041",
+    "jp": "よっつ",
+    "kana": "よっつ",
+    "vi": "4 cái",
+    "romaji": "yottsu"
+   },
+   {
+    "id": "n5-042",
+    "jp": "いつつ",
+    "kana": "いつつ",
+    "vi": "5 cái",
+    "romaji": "itsutsu"
+   },
+   {
+    "id": "n5-043",
+    "jp": "むっつ",
+    "kana": "むっつ",
+    "vi": "6 cái",
+    "romaji": "muttsu"
+   },
+   {
+    "id": "n5-044",
+    "jp": "ななつ",
+    "kana": "ななつ",
+    "vi": "7 cái",
+    "romaji": "nanatsu"
+   },
+   {
+    "id": "n5-045",
+    "jp": "やっつ",
+    "kana": "やっつ",
+    "vi": "8 cái",
+    "romaji": "yattsu"
+   },
+   {
+    "id": "n5-046",
+    "jp": "ここのつ",
+    "kana": "ここのつ",
+    "vi": "9 cái",
+    "romaji": "kokonotsu"
+   },
+   {
+    "id": "n5-047",
+    "jp": "とお",
+    "kana": "とお",
+    "vi": "10 cái",
+    "romaji": "too"
+   },
+   {
+    "id": "n5-048",
+    "jp": "何",
+    "kana": "なん",
+    "vi": "cái gì, mấy",
+    "romaji": "nan",
+    "kanji": "何",
+    "hanviet": "hà"
+   },
+   {
+    "id": "n5-049",
+    "jp": "一人",
+    "kana": "ひとり",
+    "vi": "một người",
+    "romaji": "hitori",
+    "kanji": "一人",
+    "hanviet": "nhất nhân"
+   },
+   {
+    "id": "n5-050",
+    "jp": "二人",
+    "kana": "ふたり",
+    "vi": "hai người",
+    "romaji": "futari",
+    "kanji": "二人",
+    "hanviet": "nhị nhân"
+   },
+   {
+    "id": "n5-051",
+    "jp": "半分",
+    "kana": "はんぶん",
+    "vi": "một nửa",
+    "romaji": "hanbun",
+    "kanji": "半分",
+    "hanviet": "bán phân"
+   }
+  ]
+ },
+ {
+  "id": "n5-l05",
+  "level": "n5",
+  "group": "Thời gian",
+  "title": "Thời gian 1/2",
+  "emoji": "⏰",
+  "words": [
+   {
+    "id": "n5-052",
+    "jp": "今",
+    "kana": "いま",
+    "vi": "bây giờ",
+    "romaji": "ima",
+    "kanji": "今",
+    "hanviet": "kim"
+   },
+   {
+    "id": "n5-053",
+    "jp": "今日",
+    "kana": "きょう",
+    "vi": "hôm nay",
+    "romaji": "kyou",
+    "kanji": "今日",
+    "hanviet": "kim nhật"
+   },
+   {
+    "id": "n5-054",
+    "jp": "昨日",
+    "kana": "きのう",
+    "vi": "hôm qua",
+    "romaji": "kinou",
+    "kanji": "昨日",
+    "hanviet": "tạc nhật"
+   },
+   {
+    "id": "n5-055",
+    "jp": "明日",
+    "kana": "あした",
+    "vi": "ngày mai",
+    "romaji": "ashita",
+    "kanji": "明日",
+    "hanviet": "minh nhật"
+   },
+   {
+    "id": "n5-056",
+    "jp": "毎日",
+    "kana": "まいにち",
+    "vi": "mỗi ngày",
+    "romaji": "mainichi",
+    "kanji": "毎日",
+    "hanviet": "mỗi nhật"
+   },
+   {
+    "id": "n5-057",
+    "jp": "朝",
+    "kana": "あさ",
+    "vi": "buổi sáng",
+    "romaji": "asa",
+    "kanji": "朝",
+    "hanviet": "triêu"
+   },
+   {
+    "id": "n5-058",
+    "jp": "昼",
+    "kana": "ひる",
+    "vi": "buổi trưa",
+    "romaji": "hiru",
+    "kanji": "昼",
+    "hanviet": "trú"
+   },
+   {
+    "id": "n5-059",
+    "jp": "夜",
+    "kana": "よる",
+    "vi": "buổi tối",
+    "romaji": "yoru",
+    "kanji": "夜",
+    "hanviet": "dạ"
+   },
+   {
+    "id": "n5-060",
+    "jp": "今朝",
+    "kana": "けさ",
+    "vi": "sáng nay",
+    "romaji": "kesa",
+    "kanji": "今朝",
+    "hanviet": "kim triêu"
+   },
+   {
+    "id": "n5-061",
+    "jp": "今晩",
+    "kana": "こんばん",
+    "vi": "tối nay",
+    "romaji": "konban",
+    "kanji": "今晩",
+    "hanviet": "kim vãn"
+   },
+   {
+    "id": "n5-062",
+    "jp": "午前",
+    "kana": "ごぜん",
+    "vi": "buổi sáng (AM)",
+    "romaji": "gozen",
+    "kanji": "午前",
+    "hanviet": "ngọ tiền"
+   },
+   {
+    "id": "n5-063",
+    "jp": "午後",
+    "kana": "ごご",
+    "vi": "buổi chiều (PM)",
+    "romaji": "gogo",
+    "kanji": "午後",
+    "hanviet": "ngọ hậu"
+   },
+   {
+    "id": "n5-064",
+    "jp": "時",
+    "kana": "じ",
+    "vi": "giờ",
+    "romaji": "ji",
+    "kanji": "時",
+    "hanviet": "thời"
+   },
+   {
+    "id": "n5-065",
+    "jp": "分",
+    "kana": "ふん",
+    "vi": "phút",
+    "romaji": "fun",
+    "kanji": "分",
+    "hanviet": "phân"
+   },
+   {
+    "id": "n5-066",
+    "jp": "半",
+    "kana": "はん",
+    "vi": "rưỡi, một nửa",
+    "romaji": "han",
+    "kanji": "半",
+    "hanviet": "bán"
+   },
+   {
+    "id": "n5-067",
+    "jp": "時間",
+    "kana": "じかん",
+    "vi": "thời gian, tiếng đồng hồ",
+    "romaji": "jikan",
+    "kanji": "時間",
+    "hanviet": "thời gian"
+   },
+   {
+    "id": "n5-068",
+    "jp": "月曜日",
+    "kana": "げつようび",
+    "vi": "thứ Hai",
+    "romaji": "getsuyoubi",
+    "kanji": "月曜日",
+    "hanviet": "nguyệt diệu nhật"
+   },
+   {
+    "id": "n5-069",
+    "jp": "火曜日",
+    "kana": "かようび",
+    "vi": "thứ Ba",
+    "romaji": "kayoubi",
+    "kanji": "火曜日",
+    "hanviet": "hoả diệu nhật"
+   }
+  ]
+ },
+ {
+  "id": "n5-l06",
+  "level": "n5",
+  "group": "Thời gian",
+  "title": "Thời gian 2/2",
+  "emoji": "⏰",
+  "words": [
+   {
+    "id": "n5-070",
+    "jp": "水曜日",
+    "kana": "すいようび",
+    "vi": "thứ Tư",
+    "romaji": "suiyoubi",
+    "kanji": "水曜日",
+    "hanviet": "thuỷ diệu nhật"
+   },
+   {
+    "id": "n5-071",
+    "jp": "木曜日",
+    "kana": "もくようび",
+    "vi": "thứ Năm",
+    "romaji": "mokuyoubi",
+    "kanji": "木曜日",
+    "hanviet": "mộc diệu nhật"
+   },
+   {
+    "id": "n5-072",
+    "jp": "金曜日",
+    "kana": "きんようび",
+    "vi": "thứ Sáu",
+    "romaji": "kin'youbi",
+    "kanji": "金曜日",
+    "hanviet": "kim diệu nhật"
+   },
+   {
+    "id": "n5-073",
+    "jp": "土曜日",
+    "kana": "どようび",
+    "vi": "thứ Bảy",
+    "romaji": "doyoubi",
+    "kanji": "土曜日",
+    "hanviet": "thổ diệu nhật"
+   },
+   {
+    "id": "n5-074",
+    "jp": "日曜日",
+    "kana": "にちようび",
+    "vi": "Chủ nhật",
+    "romaji": "nichiyoubi",
+    "kanji": "日曜日",
+    "hanviet": "nhật diệu nhật"
+   },
+   {
+    "id": "n5-075",
+    "jp": "今週",
+    "kana": "こんしゅう",
+    "vi": "tuần này",
+    "romaji": "konshuu",
+    "kanji": "今週",
+    "hanviet": "kim chu"
+   },
+   {
+    "id": "n5-076",
+    "jp": "来週",
+    "kana": "らいしゅう",
+    "vi": "tuần sau",
+    "romaji": "raishuu",
+    "kanji": "来週",
+    "hanviet": "lai chu"
+   },
+   {
+    "id": "n5-077",
+    "jp": "先週",
+    "kana": "せんしゅう",
+    "vi": "tuần trước",
+    "romaji": "senshuu",
+    "kanji": "先週",
+    "hanviet": "tiên chu"
+   },
+   {
+    "id": "n5-078",
+    "jp": "今月",
+    "kana": "こんげつ",
+    "vi": "tháng này",
+    "romaji": "kongetsu",
+    "kanji": "今月",
+    "hanviet": "kim nguyệt"
+   },
+   {
+    "id": "n5-079",
+    "jp": "来月",
+    "kana": "らいげつ",
+    "vi": "tháng sau",
+    "romaji": "raigetsu",
+    "kanji": "来月",
+    "hanviet": "lai nguyệt"
+   },
+   {
+    "id": "n5-080",
+    "jp": "先月",
+    "kana": "せんげつ",
+    "vi": "tháng trước",
+    "romaji": "sengetsu",
+    "kanji": "先月",
+    "hanviet": "tiên nguyệt"
+   },
+   {
+    "id": "n5-081",
+    "jp": "今年",
+    "kana": "ことし",
+    "vi": "năm nay",
+    "romaji": "kotoshi",
+    "kanji": "今年",
+    "hanviet": "kim niên"
+   },
+   {
+    "id": "n5-082",
+    "jp": "来年",
+    "kana": "らいねん",
+    "vi": "năm sau",
+    "romaji": "rainen",
+    "kanji": "来年",
+    "hanviet": "lai niên"
+   },
+   {
+    "id": "n5-083",
+    "jp": "去年",
+    "kana": "きょねん",
+    "vi": "năm ngoái",
+    "romaji": "kyonen",
+    "kanji": "去年",
+    "hanviet": "khứ niên"
+   },
+   {
+    "id": "n5-084",
+    "jp": "毎朝",
+    "kana": "まいあさ",
+    "vi": "mỗi sáng",
+    "romaji": "maiasa",
+    "kanji": "毎朝",
+    "hanviet": "mỗi triêu"
+   },
+   {
+    "id": "n5-085",
+    "jp": "誕生日",
+    "kana": "たんじょうび",
+    "vi": "sinh nhật",
+    "romaji": "tanjoubi",
+    "kanji": "誕生日",
+    "hanviet": "đản sinh nhật"
+   },
+   {
+    "id": "n5-086",
+    "jp": "休み",
+    "kana": "やすみ",
+    "vi": "nghỉ, ngày nghỉ",
+    "romaji": "yasumi",
+    "kanji": "休み",
+    "hanviet": "hưu"
+   },
+   {
+    "id": "n5-087",
+    "jp": "いつ",
+    "kana": "いつ",
+    "vi": "khi nào",
+    "romaji": "itsu"
+   }
+  ]
+ },
+ {
+  "id": "n5-l07",
+  "level": "n5",
+  "group": "Gia đình & Con người",
+  "title": "Gia đình & Con người 1/2",
+  "emoji": "👨‍👩‍👧",
+  "words": [
+   {
+    "id": "n5-088",
+    "jp": "私",
+    "kana": "わたし",
+    "vi": "tôi",
+    "romaji": "watashi",
+    "kanji": "私",
+    "hanviet": "tư"
+   },
+   {
+    "id": "n5-089",
+    "jp": "あなた",
+    "kana": "あなた",
+    "vi": "bạn",
+    "romaji": "anata"
+   },
+   {
+    "id": "n5-090",
+    "jp": "彼",
+    "kana": "かれ",
+    "vi": "anh ấy",
+    "romaji": "kare",
+    "kanji": "彼",
+    "hanviet": "bỉ"
+   },
+   {
+    "id": "n5-091",
+    "jp": "彼女",
+    "kana": "かのじょ",
+    "vi": "cô ấy, bạn gái",
+    "romaji": "kanojo",
+    "kanji": "彼女",
+    "hanviet": "bỉ nữ"
+   },
+   {
+    "id": "n5-092",
+    "jp": "家族",
+    "kana": "かぞく",
+    "vi": "gia đình",
+    "romaji": "kazoku",
+    "kanji": "家族",
+    "hanviet": "gia tộc"
+   },
+   {
+    "id": "n5-093",
+    "jp": "両親",
+    "kana": "りょうしん",
+    "vi": "bố mẹ",
+    "romaji": "ryoushin",
+    "kanji": "両親",
+    "hanviet": "lưỡng thân"
+   },
+   {
+    "id": "n5-094",
+    "jp": "父",
+    "kana": "ちち",
+    "vi": "bố (của mình)",
+    "romaji": "chichi",
+    "kanji": "父",
+    "hanviet": "phụ"
+   },
+   {
+    "id": "n5-095",
+    "jp": "母",
+    "kana": "はは",
+    "vi": "mẹ (của mình)",
+    "romaji": "haha",
+    "kanji": "母",
+    "hanviet": "mẫu"
+   },
+   {
+    "id": "n5-096",
+    "jp": "お父さん",
+    "kana": "おとうさん",
+    "vi": "bố (của người khác)",
+    "romaji": "otousan",
+    "kanji": "お父さん",
+    "hanviet": "phụ"
+   },
+   {
+    "id": "n5-097",
+    "jp": "お母さん",
+    "kana": "おかあさん",
+    "vi": "mẹ (của người khác)",
+    "romaji": "okaasan",
+    "kanji": "お母さん",
+    "hanviet": "mẫu"
+   },
+   {
+    "id": "n5-098",
+    "jp": "兄",
+    "kana": "あに",
+    "vi": "anh trai (của mình)",
+    "romaji": "ani",
+    "kanji": "兄",
+    "hanviet": "huynh"
+   },
+   {
+    "id": "n5-099",
+    "jp": "姉",
+    "kana": "あね",
+    "vi": "chị gái (của mình)",
+    "romaji": "ane",
+    "kanji": "姉",
+    "hanviet": "tỷ"
+   },
+   {
+    "id": "n5-100",
+    "jp": "弟",
+    "kana": "おとうと",
+    "vi": "em trai",
+    "romaji": "otouto",
+    "kanji": "弟",
+    "hanviet": "đệ"
+   },
+   {
+    "id": "n5-101",
+    "jp": "妹",
+    "kana": "いもうと",
+    "vi": "em gái",
+    "romaji": "imouto",
+    "kanji": "妹",
+    "hanviet": "muội"
+   },
+   {
+    "id": "n5-102",
+    "jp": "お兄さん",
+    "kana": "おにいさん",
+    "vi": "anh trai (người khác)",
+    "romaji": "oniisan",
+    "kanji": "お兄さん",
+    "hanviet": "huynh"
+   },
+   {
+    "id": "n5-103",
+    "jp": "お姉さん",
+    "kana": "おねえさん",
+    "vi": "chị gái (người khác)",
+    "romaji": "oneesan",
+    "kanji": "お姉さん",
+    "hanviet": "tỷ"
+   },
+   {
+    "id": "n5-104",
+    "jp": "兄弟",
+    "kana": "きょうだい",
+    "vi": "anh chị em",
+    "romaji": "kyoudai",
+    "kanji": "兄弟",
+    "hanviet": "huynh đệ"
+   },
+   {
+    "id": "n5-105",
+    "jp": "祖父",
+    "kana": "そふ",
+    "vi": "ông",
+    "romaji": "sofu",
+    "kanji": "祖父",
+    "hanviet": "tổ phụ"
+   }
+  ]
+ },
+ {
+  "id": "n5-l08",
+  "level": "n5",
+  "group": "Gia đình & Con người",
+  "title": "Gia đình & Con người 2/2",
+  "emoji": "👨‍👩‍👧",
+  "words": [
+   {
+    "id": "n5-106",
+    "jp": "祖母",
+    "kana": "そぼ",
+    "vi": "bà",
+    "romaji": "sobo",
+    "kanji": "祖母",
+    "hanviet": "tổ mẫu"
+   },
+   {
+    "id": "n5-107",
+    "jp": "子供",
+    "kana": "こども",
+    "vi": "trẻ em, con cái",
+    "romaji": "kodomo",
+    "kanji": "子供",
+    "hanviet": "tử cung"
+   },
+   {
+    "id": "n5-108",
+    "jp": "男",
+    "kana": "おとこ",
+    "vi": "đàn ông",
+    "romaji": "otoko",
+    "kanji": "男",
+    "hanviet": "nam"
+   },
+   {
+    "id": "n5-109",
+    "jp": "女",
+    "kana": "おんな",
+    "vi": "phụ nữ",
+    "romaji": "onna",
+    "kanji": "女",
+    "hanviet": "nữ"
+   },
+   {
+    "id": "n5-110",
+    "jp": "男の子",
+    "kana": "おとこのこ",
+    "vi": "bé trai",
+    "romaji": "otokonoko",
+    "kanji": "男の子",
+    "hanviet": "nam"
+   },
+   {
+    "id": "n5-111",
+    "jp": "女の子",
+    "kana": "おんなのこ",
+    "vi": "bé gái",
+    "romaji": "onnanoko",
+    "kanji": "女の子",
+    "hanviet": "nữ"
+   },
+   {
+    "id": "n5-112",
+    "jp": "友達",
+    "kana": "ともだち",
+    "vi": "bạn bè",
+    "romaji": "tomodachi",
+    "kanji": "友達",
+    "hanviet": "hữu đạt"
+   },
+   {
+    "id": "n5-113",
+    "jp": "人",
+    "kana": "ひと",
+    "vi": "người",
+    "romaji": "hito",
+    "kanji": "人",
+    "hanviet": "nhân"
+   },
+   {
+    "id": "n5-114",
+    "jp": "先生",
+    "kana": "せんせい",
+    "vi": "giáo viên, thầy cô",
+    "romaji": "sensei",
+    "kanji": "先生",
+    "hanviet": "tiên sinh"
+   },
+   {
+    "id": "n5-115",
+    "jp": "学生",
+    "kana": "がくせい",
+    "vi": "học sinh, sinh viên",
+    "romaji": "gakusei",
+    "kanji": "学生",
+    "hanviet": "học sinh"
+   },
+   {
+    "id": "n5-116",
+    "jp": "留学生",
+    "kana": "りゅうがくせい",
+    "vi": "du học sinh",
+    "romaji": "ryuugakusei",
+    "kanji": "留学生",
+    "hanviet": "lưu học sinh"
+   },
+   {
+    "id": "n5-117",
+    "jp": "会社員",
+    "kana": "かいしゃいん",
+    "vi": "nhân viên công ty",
+    "romaji": "kaishain",
+    "kanji": "会社員",
+    "hanviet": "hội xã viên"
+   },
+   {
+    "id": "n5-118",
+    "jp": "医者",
+    "kana": "いしゃ",
+    "vi": "bác sĩ",
+    "romaji": "isha",
+    "kanji": "医者",
+    "hanviet": "y giả"
+   },
+   {
+    "id": "n5-119",
+    "jp": "警察官",
+    "kana": "けいさつかん",
+    "vi": "cảnh sát",
+    "romaji": "keisatsukan",
+    "kanji": "警察官",
+    "hanviet": "cảnh sát quan"
+   },
+   {
+    "id": "n5-120",
+    "jp": "店員",
+    "kana": "てんいん",
+    "vi": "nhân viên cửa hàng",
+    "romaji": "ten'in",
+    "kanji": "店員",
+    "hanviet": "điếm viên"
+   },
+   {
+    "id": "n5-121",
+    "jp": "外国人",
+    "kana": "がいこくじん",
+    "vi": "người nước ngoài",
+    "romaji": "gaikokujin",
+    "kanji": "外国人",
+    "hanviet": "ngoại quốc nhân"
+   },
+   {
+    "id": "n5-122",
+    "jp": "日本人",
+    "kana": "にほんじん",
+    "vi": "người Nhật",
+    "romaji": "nihonjin",
+    "kanji": "日本人",
+    "hanviet": "nhật bản nhân"
+   },
+   {
+    "id": "n5-123",
+    "jp": "ベトナム人",
+    "kana": "ベトナムじん",
+    "vi": "người Việt Nam",
+    "romaji": "betonamujin",
+    "kanji": "ベトナム人"
+   }
+  ]
+ },
+ {
+  "id": "n5-l09",
+  "level": "n5",
+  "group": "Đồ ăn & Thức uống",
+  "title": "Đồ ăn & Thức uống 1/2",
+  "emoji": "🍱",
+  "words": [
+   {
+    "id": "n5-124",
+    "jp": "ご飯",
+    "kana": "ごはん",
+    "vi": "cơm, bữa ăn",
+    "romaji": "gohan",
+    "kanji": "ご飯",
+    "hanviet": "phạn"
+   },
+   {
+    "id": "n5-125",
+    "jp": "朝ご飯",
+    "kana": "あさごはん",
+    "vi": "bữa sáng",
+    "romaji": "asagohan",
+    "kanji": "朝ご飯",
+    "hanviet": "triêu phạn"
+   },
+   {
+    "id": "n5-126",
+    "jp": "昼ご飯",
+    "kana": "ひるごはん",
+    "vi": "bữa trưa",
+    "romaji": "hirugohan",
+    "kanji": "昼ご飯",
+    "hanviet": "trú phạn"
+   },
+   {
+    "id": "n5-127",
+    "jp": "晩ご飯",
+    "kana": "ばんごはん",
+    "vi": "bữa tối",
+    "romaji": "bangohan",
+    "kanji": "晩ご飯",
+    "hanviet": "vãn phạn"
+   },
+   {
+    "id": "n5-128",
+    "jp": "パン",
+    "kana": "パン",
+    "vi": "bánh mì",
+    "romaji": "pan"
+   },
+   {
+    "id": "n5-129",
+    "jp": "卵",
+    "kana": "たまご",
+    "vi": "trứng",
+    "romaji": "tamago",
+    "kanji": "卵",
+    "hanviet": "noãn"
+   },
+   {
+    "id": "n5-130",
+    "jp": "肉",
+    "kana": "にく",
+    "vi": "thịt",
+    "romaji": "niku",
+    "kanji": "肉",
+    "hanviet": "nhục"
+   },
+   {
+    "id": "n5-131",
+    "jp": "牛肉",
+    "kana": "ぎゅうにく",
+    "vi": "thịt bò",
+    "romaji": "gyuuniku",
+    "kanji": "牛肉",
+    "hanviet": "ngưu nhục"
+   },
+   {
+    "id": "n5-132",
+    "jp": "豚肉",
+    "kana": "ぶたにく",
+    "vi": "thịt lợn",
+    "romaji": "butaniku",
+    "kanji": "豚肉",
+    "hanviet": "đồn nhục"
+   },
+   {
+    "id": "n5-133",
+    "jp": "鶏肉",
+    "kana": "とりにく",
+    "vi": "thịt gà",
+    "romaji": "toriniku",
+    "kanji": "鶏肉",
+    "hanviet": "kê nhục"
+   },
+   {
+    "id": "n5-134",
+    "jp": "魚",
+    "kana": "さかな",
+    "vi": "cá",
+    "romaji": "sakana",
+    "kanji": "魚",
+    "hanviet": "ngư"
+   },
+   {
+    "id": "n5-135",
+    "jp": "野菜",
+    "kana": "やさい",
+    "vi": "rau củ",
+    "romaji": "yasai",
+    "kanji": "野菜",
+    "hanviet": "dã thái"
+   },
+   {
+    "id": "n5-136",
+    "jp": "果物",
+    "kana": "くだもの",
+    "vi": "trái cây",
+    "romaji": "kudamono",
+    "kanji": "果物",
+    "hanviet": "quả vật"
+   },
+   {
+    "id": "n5-137",
+    "jp": "りんご",
+    "kana": "りんご",
+    "vi": "quả táo",
+    "romaji": "ringo"
+   },
+   {
+    "id": "n5-138",
+    "jp": "みかん",
+    "kana": "みかん",
+    "vi": "quả quýt",
+    "romaji": "mikan"
+   },
+   {
+    "id": "n5-139",
+    "jp": "バナナ",
+    "kana": "バナナ",
+    "vi": "chuối",
+    "romaji": "banana"
+   }
+  ]
+ },
+ {
+  "id": "n5-l10",
+  "level": "n5",
+  "group": "Đồ ăn & Thức uống",
+  "title": "Đồ ăn & Thức uống 2/2",
+  "emoji": "🍱",
+  "words": [
+   {
+    "id": "n5-140",
+    "jp": "飲み物",
+    "kana": "のみもの",
+    "vi": "đồ uống",
+    "romaji": "nomimono",
+    "kanji": "飲み物",
+    "hanviet": "ẩm vật"
+   },
+   {
+    "id": "n5-141",
+    "jp": "食べ物",
+    "kana": "たべもの",
+    "vi": "đồ ăn",
+    "romaji": "tabemono",
+    "kanji": "食べ物",
+    "hanviet": "thực vật"
+   },
+   {
+    "id": "n5-142",
+    "jp": "水",
+    "kana": "みず",
+    "vi": "nước",
+    "romaji": "mizu",
+    "kanji": "水",
+    "hanviet": "thuỷ"
+   },
+   {
+    "id": "n5-143",
+    "jp": "お茶",
+    "kana": "おちゃ",
+    "vi": "trà",
+    "romaji": "ocha",
+    "kanji": "お茶",
+    "hanviet": "trà"
+   },
+   {
+    "id": "n5-144",
+    "jp": "牛乳",
+    "kana": "ぎゅうにゅう",
+    "vi": "sữa bò",
+    "romaji": "gyuunyuu",
+    "kanji": "牛乳",
+    "hanviet": "ngưu nhũ"
+   },
+   {
+    "id": "n5-145",
+    "jp": "コーヒー",
+    "kana": "コーヒー",
+    "vi": "cà phê",
+    "romaji": "koohii"
+   },
+   {
+    "id": "n5-146",
+    "jp": "紅茶",
+    "kana": "こうちゃ",
+    "vi": "trà đen",
+    "romaji": "koucha",
+    "kanji": "紅茶",
+    "hanviet": "hồng trà"
+   },
+   {
+    "id": "n5-147",
+    "jp": "お酒",
+    "kana": "おさけ",
+    "vi": "rượu",
+    "romaji": "osake",
+    "kanji": "お酒",
+    "hanviet": "tửu"
+   },
+   {
+    "id": "n5-148",
+    "jp": "ジュース",
+    "kana": "ジュース",
+    "vi": "nước ép",
+    "romaji": "juusu"
+   },
+   {
+    "id": "n5-149",
+    "jp": "料理",
+    "kana": "りょうり",
+    "vi": "món ăn, nấu ăn",
+    "romaji": "ryouri",
+    "kanji": "料理",
+    "hanviet": "liệu lý"
+   },
+   {
+    "id": "n5-150",
+    "jp": "砂糖",
+    "kana": "さとう",
+    "vi": "đường",
+    "romaji": "satou",
+    "kanji": "砂糖",
+    "hanviet": "sa đường"
+   },
+   {
+    "id": "n5-151",
+    "jp": "塩",
+    "kana": "しお",
+    "vi": "muối",
+    "romaji": "shio",
+    "kanji": "塩",
+    "hanviet": "diêm"
+   },
+   {
+    "id": "n5-152",
+    "jp": "お菓子",
+    "kana": "おかし",
+    "vi": "bánh kẹo",
+    "romaji": "okashi",
+    "kanji": "お菓子",
+    "hanviet": "quả tử"
+   },
+   {
+    "id": "n5-153",
+    "jp": "レストラン",
+    "kana": "レストラン",
+    "vi": "nhà hàng",
+    "romaji": "resutoran"
+   },
+   {
+    "id": "n5-154",
+    "jp": "喫茶店",
+    "kana": "きっさてん",
+    "vi": "quán cà phê",
+    "romaji": "kissaten",
+    "kanji": "喫茶店",
+    "hanviet": "khiết trà điếm"
+   }
+  ]
+ },
+ {
+  "id": "n5-l11",
+  "level": "n5",
+  "group": "Động vật & Thiên nhiên",
+  "title": "Động vật & Thiên nhiên",
+  "emoji": "🌿",
+  "words": [
+   {
+    "id": "n5-155",
+    "jp": "犬",
+    "kana": "いぬ",
+    "vi": "con chó",
+    "romaji": "inu",
+    "kanji": "犬",
+    "hanviet": "khuyển"
+   },
+   {
+    "id": "n5-156",
+    "jp": "猫",
+    "kana": "ねこ",
+    "vi": "con mèo",
+    "romaji": "neko",
+    "kanji": "猫",
+    "hanviet": "miêu"
+   },
+   {
+    "id": "n5-157",
+    "jp": "鳥",
+    "kana": "とり",
+    "vi": "con chim",
+    "romaji": "tori",
+    "kanji": "鳥",
+    "hanviet": "điểu"
+   },
+   {
+    "id": "n5-158",
+    "jp": "馬",
+    "kana": "うま",
+    "vi": "con ngựa",
+    "romaji": "uma",
+    "kanji": "馬",
+    "hanviet": "mã"
+   },
+   {
+    "id": "n5-159",
+    "jp": "動物",
+    "kana": "どうぶつ",
+    "vi": "động vật",
+    "romaji": "doubutsu",
+    "kanji": "動物",
+    "hanviet": "động vật"
+   },
+   {
+    "id": "n5-160",
+    "jp": "木",
+    "kana": "き",
+    "vi": "cái cây",
+    "romaji": "ki",
+    "kanji": "木",
+    "hanviet": "mộc"
+   },
+   {
+    "id": "n5-161",
+    "jp": "花",
+    "kana": "はな",
+    "vi": "hoa",
+    "romaji": "hana",
+    "kanji": "花",
+    "hanviet": "hoa"
+   },
+   {
+    "id": "n5-162",
+    "jp": "山",
+    "kana": "やま",
+    "vi": "núi",
+    "romaji": "yama",
+    "kanji": "山",
+    "hanviet": "sơn"
+   },
+   {
+    "id": "n5-163",
+    "jp": "川",
+    "kana": "かわ",
+    "vi": "sông",
+    "romaji": "kawa",
+    "kanji": "川",
+    "hanviet": "xuyên"
+   },
+   {
+    "id": "n5-164",
+    "jp": "海",
+    "kana": "うみ",
+    "vi": "biển",
+    "romaji": "umi",
+    "kanji": "海",
+    "hanviet": "hải"
+   },
+   {
+    "id": "n5-165",
+    "jp": "空",
+    "kana": "そら",
+    "vi": "bầu trời",
+    "romaji": "sora",
+    "kanji": "空",
+    "hanviet": "không"
+   },
+   {
+    "id": "n5-166",
+    "jp": "雨",
+    "kana": "あめ",
+    "vi": "mưa",
+    "romaji": "ame",
+    "kanji": "雨",
+    "hanviet": "vũ"
+   },
+   {
+    "id": "n5-167",
+    "jp": "雪",
+    "kana": "ゆき",
+    "vi": "tuyết",
+    "romaji": "yuki",
+    "kanji": "雪",
+    "hanviet": "tuyết"
+   },
+   {
+    "id": "n5-168",
+    "jp": "風",
+    "kana": "かぜ",
+    "vi": "gió",
+    "romaji": "kaze",
+    "kanji": "風",
+    "hanviet": "phong"
+   },
+   {
+    "id": "n5-169",
+    "jp": "天気",
+    "kana": "てんき",
+    "vi": "thời tiết",
+    "romaji": "tenki",
+    "kanji": "天気",
+    "hanviet": "thiên khí"
+   },
+   {
+    "id": "n5-170",
+    "jp": "星",
+    "kana": "ほし",
+    "vi": "ngôi sao",
+    "romaji": "hoshi",
+    "kanji": "星",
+    "hanviet": "tinh"
+   },
+   {
+    "id": "n5-171",
+    "jp": "春",
+    "kana": "はる",
+    "vi": "mùa xuân",
+    "romaji": "haru",
+    "kanji": "春",
+    "hanviet": "xuân"
+   },
+   {
+    "id": "n5-172",
+    "jp": "夏",
+    "kana": "なつ",
+    "vi": "mùa hè",
+    "romaji": "natsu",
+    "kanji": "夏",
+    "hanviet": "hạ"
+   },
+   {
+    "id": "n5-173",
+    "jp": "秋",
+    "kana": "あき",
+    "vi": "mùa thu",
+    "romaji": "aki",
+    "kanji": "秋",
+    "hanviet": "thu"
+   },
+   {
+    "id": "n5-174",
+    "jp": "冬",
+    "kana": "ふゆ",
+    "vi": "mùa đông",
+    "romaji": "fuyu",
+    "kanji": "冬",
+    "hanviet": "đông"
+   }
+  ]
+ },
+ {
+  "id": "n5-l12",
+  "level": "n5",
+  "group": "Địa điểm",
+  "title": "Địa điểm 1/2",
+  "emoji": "📍",
+  "words": [
+   {
+    "id": "n5-175",
+    "jp": "家",
+    "kana": "いえ",
+    "vi": "nhà",
+    "romaji": "ie",
+    "kanji": "家",
+    "hanviet": "gia"
+   },
+   {
+    "id": "n5-176",
+    "jp": "うち",
+    "kana": "うち",
+    "vi": "nhà (của mình)",
+    "romaji": "uchi"
+   },
+   {
+    "id": "n5-177",
+    "jp": "部屋",
+    "kana": "へや",
+    "vi": "căn phòng",
+    "romaji": "heya",
+    "kanji": "部屋",
+    "hanviet": "bộ ốc"
+   },
+   {
+    "id": "n5-178",
+    "jp": "学校",
+    "kana": "がっこう",
+    "vi": "trường học",
+    "romaji": "gakkou",
+    "kanji": "学校",
+    "hanviet": "học hiệu"
+   },
+   {
+    "id": "n5-179",
+    "jp": "大学",
+    "kana": "だいがく",
+    "vi": "đại học",
+    "romaji": "daigaku",
+    "kanji": "大学",
+    "hanviet": "đại học"
+   },
+   {
+    "id": "n5-180",
+    "jp": "会社",
+    "kana": "かいしゃ",
+    "vi": "công ty",
+    "romaji": "kaisha",
+    "kanji": "会社",
+    "hanviet": "hội xã"
+   },
+   {
+    "id": "n5-181",
+    "jp": "病院",
+    "kana": "びょういん",
+    "vi": "bệnh viện",
+    "romaji": "byouin",
+    "kanji": "病院",
+    "hanviet": "bệnh viện"
+   },
+   {
+    "id": "n5-182",
+    "jp": "銀行",
+    "kana": "ぎんこう",
+    "vi": "ngân hàng",
+    "romaji": "ginkou",
+    "kanji": "銀行",
+    "hanviet": "ngân hàng"
+   },
+   {
+    "id": "n5-183",
+    "jp": "郵便局",
+    "kana": "ゆうびんきょく",
+    "vi": "bưu điện",
+    "romaji": "yuubinkyoku",
+    "kanji": "郵便局",
+    "hanviet": "bưu tiện cục"
+   },
+   {
+    "id": "n5-184",
+    "jp": "図書館",
+    "kana": "としょかん",
+    "vi": "thư viện",
+    "romaji": "toshokan",
+    "kanji": "図書館",
+    "hanviet": "đồ thư quán"
+   },
+   {
+    "id": "n5-185",
+    "jp": "駅",
+    "kana": "えき",
+    "vi": "ga tàu",
+    "romaji": "eki",
+    "kanji": "駅",
+    "hanviet": "dịch"
+   },
+   {
+    "id": "n5-186",
+    "jp": "空港",
+    "kana": "くうこう",
+    "vi": "sân bay",
+    "romaji": "kuukou",
+    "kanji": "空港",
+    "hanviet": "không cảng"
+   },
+   {
+    "id": "n5-187",
+    "jp": "店",
+    "kana": "みせ",
+    "vi": "cửa hàng",
+    "romaji": "mise",
+    "kanji": "店",
+    "hanviet": "điếm"
+   },
+   {
+    "id": "n5-188",
+    "jp": "スーパー",
+    "kana": "スーパー",
+    "vi": "siêu thị",
+    "romaji": "suupaa"
+   },
+   {
+    "id": "n5-189",
+    "jp": "デパート",
+    "kana": "デパート",
+    "vi": "trung tâm thương mại",
+    "romaji": "depaato"
+   },
+   {
+    "id": "n5-190",
+    "jp": "公園",
+    "kana": "こうえん",
+    "vi": "công viên",
+    "romaji": "kouen",
+    "kanji": "公園",
+    "hanviet": "công viên"
+   }
+  ]
+ },
+ {
+  "id": "n5-l13",
+  "level": "n5",
+  "group": "Địa điểm",
+  "title": "Địa điểm 2/2",
+  "emoji": "📍",
+  "words": [
+   {
+    "id": "n5-191",
+    "jp": "映画館",
+    "kana": "えいがかん",
+    "vi": "rạp chiếu phim",
+    "romaji": "eigakan",
+    "kanji": "映画館",
+    "hanviet": "ánh hoạ quán"
+   },
+   {
+    "id": "n5-192",
+    "jp": "ホテル",
+    "kana": "ホテル",
+    "vi": "khách sạn",
+    "romaji": "hoteru"
+   },
+   {
+    "id": "n5-193",
+    "jp": "トイレ",
+    "kana": "トイレ",
+    "vi": "nhà vệ sinh",
+    "romaji": "toire"
+   },
+   {
+    "id": "n5-194",
+    "jp": "台所",
+    "kana": "だいどころ",
+    "vi": "nhà bếp",
+    "romaji": "daidokoro",
+    "kanji": "台所",
+    "hanviet": "đài sở"
+   },
+   {
+    "id": "n5-195",
+    "jp": "玄関",
+    "kana": "げんかん",
+    "vi": "cửa chính, tiền sảnh",
+    "romaji": "genkan",
+    "kanji": "玄関",
+    "hanviet": "huyền quan"
+   },
+   {
+    "id": "n5-196",
+    "jp": "庭",
+    "kana": "にわ",
+    "vi": "khu vườn",
+    "romaji": "niwa",
+    "kanji": "庭",
+    "hanviet": "đình"
+   },
+   {
+    "id": "n5-197",
+    "jp": "道",
+    "kana": "みち",
+    "vi": "con đường",
+    "romaji": "michi",
+    "kanji": "道",
+    "hanviet": "đạo"
+   },
+   {
+    "id": "n5-198",
+    "jp": "町",
+    "kana": "まち",
+    "vi": "thị trấn, phố",
+    "romaji": "machi",
+    "kanji": "町",
+    "hanviet": "đinh"
+   },
+   {
+    "id": "n5-199",
+    "jp": "国",
+    "kana": "くに",
+    "vi": "đất nước",
+    "romaji": "kuni",
+    "kanji": "国",
+    "hanviet": "quốc"
+   },
+   {
+    "id": "n5-200",
+    "jp": "日本",
+    "kana": "にほん",
+    "vi": "Nhật Bản",
+    "romaji": "nihon",
+    "kanji": "日本",
+    "hanviet": "nhật bản"
+   },
+   {
+    "id": "n5-201",
+    "jp": "外国",
+    "kana": "がいこく",
+    "vi": "nước ngoài",
+    "romaji": "gaikoku",
+    "kanji": "外国",
+    "hanviet": "ngoại quốc"
+   },
+   {
+    "id": "n5-202",
+    "jp": "東京",
+    "kana": "とうきょう",
+    "vi": "Tokyo",
+    "romaji": "toukyou",
+    "kanji": "東京",
+    "hanviet": "đông kinh"
+   },
+   {
+    "id": "n5-203",
+    "jp": "ここ",
+    "kana": "ここ",
+    "vi": "ở đây",
+    "romaji": "koko"
+   },
+   {
+    "id": "n5-204",
+    "jp": "そこ",
+    "kana": "そこ",
+    "vi": "ở đó",
+    "romaji": "soko"
+   },
+   {
+    "id": "n5-205",
+    "jp": "あそこ",
+    "kana": "あそこ",
+    "vi": "ở kia",
+    "romaji": "asoko"
+   },
+   {
+    "id": "n5-206",
+    "jp": "どこ",
+    "kana": "どこ",
+    "vi": "ở đâu",
+    "romaji": "doko"
+   }
+  ]
+ },
+ {
+  "id": "n5-l14",
+  "level": "n5",
+  "group": "Phương hướng & Vị trí",
+  "title": "Phương hướng & Vị trí",
+  "emoji": "🧭",
+  "words": [
+   {
+    "id": "n5-207",
+    "jp": "上",
+    "kana": "うえ",
+    "vi": "trên",
+    "romaji": "ue",
+    "kanji": "上",
+    "hanviet": "thượng"
+   },
+   {
+    "id": "n5-208",
+    "jp": "下",
+    "kana": "した",
+    "vi": "dưới",
+    "romaji": "shita",
+    "kanji": "下",
+    "hanviet": "hạ"
+   },
+   {
+    "id": "n5-209",
+    "jp": "中",
+    "kana": "なか",
+    "vi": "trong",
+    "romaji": "naka",
+    "kanji": "中",
+    "hanviet": "trung"
+   },
+   {
+    "id": "n5-210",
+    "jp": "外",
+    "kana": "そと",
+    "vi": "ngoài",
+    "romaji": "soto",
+    "kanji": "外",
+    "hanviet": "ngoại"
+   },
+   {
+    "id": "n5-211",
+    "jp": "前",
+    "kana": "まえ",
+    "vi": "trước",
+    "romaji": "mae",
+    "kanji": "前",
+    "hanviet": "tiền"
+   },
+   {
+    "id": "n5-212",
+    "jp": "後ろ",
+    "kana": "うしろ",
+    "vi": "sau",
+    "romaji": "ushiro",
+    "kanji": "後ろ",
+    "hanviet": "hậu"
+   },
+   {
+    "id": "n5-213",
+    "jp": "右",
+    "kana": "みぎ",
+    "vi": "phải",
+    "romaji": "migi",
+    "kanji": "右",
+    "hanviet": "hữu"
+   },
+   {
+    "id": "n5-214",
+    "jp": "左",
+    "kana": "ひだり",
+    "vi": "trái",
+    "romaji": "hidari",
+    "kanji": "左",
+    "hanviet": "tả"
+   },
+   {
+    "id": "n5-215",
+    "jp": "隣",
+    "kana": "となり",
+    "vi": "bên cạnh",
+    "romaji": "tonari",
+    "kanji": "隣",
+    "hanviet": "lân"
+   },
+   {
+    "id": "n5-216",
+    "jp": "横",
+    "kana": "よこ",
+    "vi": "bên cạnh, chiều ngang",
+    "romaji": "yoko",
+    "kanji": "横",
+    "hanviet": "hoành"
+   },
+   {
+    "id": "n5-217",
+    "jp": "東",
+    "kana": "ひがし",
+    "vi": "phía đông",
+    "romaji": "higashi",
+    "kanji": "東",
+    "hanviet": "đông"
+   },
+   {
+    "id": "n5-218",
+    "jp": "西",
+    "kana": "にし",
+    "vi": "phía tây",
+    "romaji": "nishi",
+    "kanji": "西",
+    "hanviet": "tây"
+   },
+   {
+    "id": "n5-219",
+    "jp": "南",
+    "kana": "みなみ",
+    "vi": "phía nam",
+    "romaji": "minami",
+    "kanji": "南",
+    "hanviet": "nam"
+   },
+   {
+    "id": "n5-220",
+    "jp": "北",
+    "kana": "きた",
+    "vi": "phía bắc",
+    "romaji": "kita",
+    "kanji": "北",
+    "hanviet": "bắc"
+   },
+   {
+    "id": "n5-221",
+    "jp": "近く",
+    "kana": "ちかく",
+    "vi": "gần đây",
+    "romaji": "chikaku",
+    "kanji": "近く",
+    "hanviet": "cận"
+   },
+   {
+    "id": "n5-222",
+    "jp": "間",
+    "kana": "あいだ",
+    "vi": "giữa, khoảng",
+    "romaji": "aida",
+    "kanji": "間",
+    "hanviet": "gian"
+   }
+  ]
+ },
+ {
+  "id": "n5-l15",
+  "level": "n5",
+  "group": "Đồ vật",
+  "title": "Đồ vật 1/3",
+  "emoji": "🎒",
+  "words": [
+   {
+    "id": "n5-223",
+    "jp": "本",
+    "kana": "ほん",
+    "vi": "quyển sách",
+    "romaji": "hon",
+    "kanji": "本",
+    "hanviet": "bản"
+   },
+   {
+    "id": "n5-224",
+    "jp": "辞書",
+    "kana": "じしょ",
+    "vi": "từ điển",
+    "romaji": "jisho",
+    "kanji": "辞書",
+    "hanviet": "từ thư"
+   },
+   {
+    "id": "n5-225",
+    "jp": "雑誌",
+    "kana": "ざっし",
+    "vi": "tạp chí",
+    "romaji": "zasshi",
+    "kanji": "雑誌",
+    "hanviet": "tạp chí"
+   },
+   {
+    "id": "n5-226",
+    "jp": "新聞",
+    "kana": "しんぶん",
+    "vi": "báo",
+    "romaji": "shinbun",
+    "kanji": "新聞",
+    "hanviet": "tân văn"
+   },
+   {
+    "id": "n5-227",
+    "jp": "手紙",
+    "kana": "てがみ",
+    "vi": "lá thư",
+    "romaji": "tegami",
+    "kanji": "手紙",
+    "hanviet": "thủ chỉ"
+   },
+   {
+    "id": "n5-228",
+    "jp": "切手",
+    "kana": "きって",
+    "vi": "con tem",
+    "romaji": "kitte",
+    "kanji": "切手",
+    "hanviet": "thiết thủ"
+   },
+   {
+    "id": "n5-229",
+    "jp": "写真",
+    "kana": "しゃしん",
+    "vi": "bức ảnh",
+    "romaji": "shashin",
+    "kanji": "写真",
+    "hanviet": "tả chân"
+   },
+   {
+    "id": "n5-230",
+    "jp": "鉛筆",
+    "kana": "えんぴつ",
+    "vi": "bút chì",
+    "romaji": "enpitsu",
+    "kanji": "鉛筆",
+    "hanviet": "duyên bút"
+   },
+   {
+    "id": "n5-231",
+    "jp": "ペン",
+    "kana": "ペン",
+    "vi": "bút mực",
+    "romaji": "pen"
+   },
+   {
+    "id": "n5-232",
+    "jp": "ノート",
+    "kana": "ノート",
+    "vi": "quyển vở",
+    "romaji": "nooto"
+   },
+   {
+    "id": "n5-233",
+    "jp": "かばん",
+    "kana": "かばん",
+    "vi": "cặp, túi xách",
+    "romaji": "kaban"
+   },
+   {
+    "id": "n5-234",
+    "jp": "傘",
+    "kana": "かさ",
+    "vi": "cái ô",
+    "romaji": "kasa",
+    "kanji": "傘",
+    "hanviet": "tản"
+   },
+   {
+    "id": "n5-235",
+    "jp": "靴",
+    "kana": "くつ",
+    "vi": "giày",
+    "romaji": "kutsu",
+    "kanji": "靴",
+    "hanviet": "ngoa"
+   },
+   {
+    "id": "n5-236",
+    "jp": "靴下",
+    "kana": "くつした",
+    "vi": "tất, vớ",
+    "romaji": "kutsushita",
+    "kanji": "靴下",
+    "hanviet": "ngoa hạ"
+   }
+  ]
+ },
+ {
+  "id": "n5-l16",
+  "level": "n5",
+  "group": "Đồ vật",
+  "title": "Đồ vật 2/3",
+  "emoji": "🎒",
+  "words": [
+   {
+    "id": "n5-237",
+    "jp": "服",
+    "kana": "ふく",
+    "vi": "quần áo",
+    "romaji": "fuku",
+    "kanji": "服",
+    "hanviet": "phục"
+   },
+   {
+    "id": "n5-238",
+    "jp": "シャツ",
+    "kana": "シャツ",
+    "vi": "áo sơ mi",
+    "romaji": "shatsu"
+   },
+   {
+    "id": "n5-239",
+    "jp": "帽子",
+    "kana": "ぼうし",
+    "vi": "cái mũ",
+    "romaji": "boushi",
+    "kanji": "帽子",
+    "hanviet": "mạo tử"
+   },
+   {
+    "id": "n5-240",
+    "jp": "眼鏡",
+    "kana": "めがね",
+    "vi": "kính mắt",
+    "romaji": "megane",
+    "kanji": "眼鏡",
+    "hanviet": "nhãn kính"
+   },
+   {
+    "id": "n5-241",
+    "jp": "時計",
+    "kana": "とけい",
+    "vi": "đồng hồ",
+    "romaji": "tokei",
+    "kanji": "時計",
+    "hanviet": "thời kế"
+   },
+   {
+    "id": "n5-242",
+    "jp": "財布",
+    "kana": "さいふ",
+    "vi": "ví tiền",
+    "romaji": "saifu",
+    "kanji": "財布",
+    "hanviet": "tài bố"
+   },
+   {
+    "id": "n5-243",
+    "jp": "鍵",
+    "kana": "かぎ",
+    "vi": "chìa khoá",
+    "romaji": "kagi",
+    "kanji": "鍵",
+    "hanviet": "kiện"
+   },
+   {
+    "id": "n5-244",
+    "jp": "お金",
+    "kana": "おかね",
+    "vi": "tiền",
+    "romaji": "okane",
+    "kanji": "お金",
+    "hanviet": "kim"
+   },
+   {
+    "id": "n5-245",
+    "jp": "切符",
+    "kana": "きっぷ",
+    "vi": "vé",
+    "romaji": "kippu",
+    "kanji": "切符",
+    "hanviet": "thiết phù"
+   },
+   {
+    "id": "n5-246",
+    "jp": "電話",
+    "kana": "でんわ",
+    "vi": "điện thoại",
+    "romaji": "denwa",
+    "kanji": "電話",
+    "hanviet": "điện thoại"
+   },
+   {
+    "id": "n5-247",
+    "jp": "テレビ",
+    "kana": "テレビ",
+    "vi": "tivi",
+    "romaji": "terebi"
+   },
+   {
+    "id": "n5-248",
+    "jp": "カメラ",
+    "kana": "カメラ",
+    "vi": "máy ảnh",
+    "romaji": "kamera"
+   },
+   {
+    "id": "n5-249",
+    "jp": "パソコン",
+    "kana": "パソコン",
+    "vi": "máy tính cá nhân",
+    "romaji": "pasokon"
+   },
+   {
+    "id": "n5-250",
+    "jp": "冷蔵庫",
+    "kana": "れいぞうこ",
+    "vi": "tủ lạnh",
+    "romaji": "reizouko",
+    "kanji": "冷蔵庫",
+    "hanviet": "lãnh tàng khố"
+   }
+  ]
+ },
+ {
+  "id": "n5-l17",
+  "level": "n5",
+  "group": "Đồ vật",
+  "title": "Đồ vật 3/3",
+  "emoji": "🎒",
+  "words": [
+   {
+    "id": "n5-251",
+    "jp": "机",
+    "kana": "つくえ",
+    "vi": "cái bàn học",
+    "romaji": "tsukue",
+    "kanji": "机",
+    "hanviet": "kỷ"
+   },
+   {
+    "id": "n5-252",
+    "jp": "椅子",
+    "kana": "いす",
+    "vi": "cái ghế",
+    "romaji": "isu",
+    "kanji": "椅子",
+    "hanviet": "ỷ tử"
+   },
+   {
+    "id": "n5-253",
+    "jp": "ドア",
+    "kana": "ドア",
+    "vi": "cánh cửa",
+    "romaji": "doa"
+   },
+   {
+    "id": "n5-254",
+    "jp": "窓",
+    "kana": "まど",
+    "vi": "cửa sổ",
+    "romaji": "mado",
+    "kanji": "窓",
+    "hanviet": "song"
+   },
+   {
+    "id": "n5-255",
+    "jp": "テーブル",
+    "kana": "テーブル",
+    "vi": "cái bàn",
+    "romaji": "teeburu"
+   },
+   {
+    "id": "n5-256",
+    "jp": "ベッド",
+    "kana": "ベッド",
+    "vi": "cái giường",
+    "romaji": "beddo"
+   },
+   {
+    "id": "n5-257",
+    "jp": "電気",
+    "kana": "でんき",
+    "vi": "điện, đèn điện",
+    "romaji": "denki",
+    "kanji": "電気",
+    "hanviet": "điện khí"
+   },
+   {
+    "id": "n5-258",
+    "jp": "薬",
+    "kana": "くすり",
+    "vi": "thuốc",
+    "romaji": "kusuri",
+    "kanji": "薬",
+    "hanviet": "dược"
+   },
+   {
+    "id": "n5-259",
+    "jp": "物",
+    "kana": "もの",
+    "vi": "đồ vật",
+    "romaji": "mono",
+    "kanji": "物",
+    "hanviet": "vật"
+   },
+   {
+    "id": "n5-260",
+    "jp": "これ",
+    "kana": "これ",
+    "vi": "cái này",
+    "romaji": "kore"
+   },
+   {
+    "id": "n5-261",
+    "jp": "それ",
+    "kana": "それ",
+    "vi": "cái đó",
+    "romaji": "sore"
+   },
+   {
+    "id": "n5-262",
+    "jp": "あれ",
+    "kana": "あれ",
+    "vi": "cái kia",
+    "romaji": "are"
+   },
+   {
+    "id": "n5-263",
+    "jp": "どれ",
+    "kana": "どれ",
+    "vi": "cái nào",
+    "romaji": "dore"
+   }
+  ]
+ },
+ {
+  "id": "n5-l18",
+  "level": "n5",
+  "group": "Phương tiện & Giao thông",
+  "title": "Phương tiện & Giao thông",
+  "emoji": "🚃",
+  "words": [
+   {
+    "id": "n5-264",
+    "jp": "車",
+    "kana": "くるま",
+    "vi": "ô tô",
+    "romaji": "kuruma",
+    "kanji": "車",
+    "hanviet": "xa"
+   },
+   {
+    "id": "n5-265",
+    "jp": "自転車",
+    "kana": "じてんしゃ",
+    "vi": "xe đạp",
+    "romaji": "jitensha",
+    "kanji": "自転車",
+    "hanviet": "tự chuyển xa"
+   },
+   {
+    "id": "n5-266",
+    "jp": "電車",
+    "kana": "でんしゃ",
+    "vi": "tàu điện",
+    "romaji": "densha",
+    "kanji": "電車",
+    "hanviet": "điện xa"
+   },
+   {
+    "id": "n5-267",
+    "jp": "地下鉄",
+    "kana": "ちかてつ",
+    "vi": "tàu điện ngầm",
+    "romaji": "chikatetsu",
+    "kanji": "地下鉄",
+    "hanviet": "địa hạ thiết"
+   },
+   {
+    "id": "n5-268",
+    "jp": "バス",
+    "kana": "バス",
+    "vi": "xe buýt",
+    "romaji": "basu"
+   },
+   {
+    "id": "n5-269",
+    "jp": "タクシー",
+    "kana": "タクシー",
+    "vi": "taxi",
+    "romaji": "takushii"
+   },
+   {
+    "id": "n5-270",
+    "jp": "飛行機",
+    "kana": "ひこうき",
+    "vi": "máy bay",
+    "romaji": "hikouki",
+    "kanji": "飛行機",
+    "hanviet": "phi hành cơ"
+   },
+   {
+    "id": "n5-271",
+    "jp": "船",
+    "kana": "ふね",
+    "vi": "con tàu, thuyền",
+    "romaji": "fune",
+    "kanji": "船",
+    "hanviet": "thuyền"
+   },
+   {
+    "id": "n5-272",
+    "jp": "新幹線",
+    "kana": "しんかんせん",
+    "vi": "tàu cao tốc Shinkansen",
+    "romaji": "shinkansen",
+    "kanji": "新幹線",
+    "hanviet": "tân cán tuyến"
+   }
+  ]
+ },
+ {
+  "id": "n5-l19",
+  "level": "n5",
+  "group": "Cơ thể",
+  "title": "Cơ thể",
+  "emoji": "🖐️",
+  "words": [
+   {
+    "id": "n5-273",
+    "jp": "体",
+    "kana": "からだ",
+    "vi": "cơ thể",
+    "romaji": "karada",
+    "kanji": "体",
+    "hanviet": "thể"
+   },
+   {
+    "id": "n5-274",
+    "jp": "頭",
+    "kana": "あたま",
+    "vi": "đầu",
+    "romaji": "atama",
+    "kanji": "頭",
+    "hanviet": "đầu"
+   },
+   {
+    "id": "n5-275",
+    "jp": "顔",
+    "kana": "かお",
+    "vi": "khuôn mặt",
+    "romaji": "kao",
+    "kanji": "顔",
+    "hanviet": "nhan"
+   },
+   {
+    "id": "n5-276",
+    "jp": "目",
+    "kana": "め",
+    "vi": "mắt",
+    "romaji": "me",
+    "kanji": "目",
+    "hanviet": "mục"
+   },
+   {
+    "id": "n5-277",
+    "jp": "耳",
+    "kana": "みみ",
+    "vi": "tai",
+    "romaji": "mimi",
+    "kanji": "耳",
+    "hanviet": "nhĩ"
+   },
+   {
+    "id": "n5-278",
+    "jp": "鼻",
+    "kana": "はな",
+    "vi": "mũi",
+    "romaji": "hana",
+    "kanji": "鼻",
+    "hanviet": "tị"
+   },
+   {
+    "id": "n5-279",
+    "jp": "口",
+    "kana": "くち",
+    "vi": "miệng",
+    "romaji": "kuchi",
+    "kanji": "口",
+    "hanviet": "khẩu"
+   },
+   {
+    "id": "n5-280",
+    "jp": "歯",
+    "kana": "は",
+    "vi": "răng",
+    "romaji": "ha",
+    "kanji": "歯",
+    "hanviet": "xỉ"
+   },
+   {
+    "id": "n5-281",
+    "jp": "手",
+    "kana": "て",
+    "vi": "bàn tay",
+    "romaji": "te",
+    "kanji": "手",
+    "hanviet": "thủ"
+   },
+   {
+    "id": "n5-282",
+    "jp": "足",
+    "kana": "あし",
+    "vi": "chân",
+    "romaji": "ashi",
+    "kanji": "足",
+    "hanviet": "túc"
+   },
+   {
+    "id": "n5-283",
+    "jp": "お腹",
+    "kana": "おなか",
+    "vi": "bụng",
+    "romaji": "onaka",
+    "kanji": "お腹"
+   },
+   {
+    "id": "n5-284",
+    "jp": "声",
+    "kana": "こえ",
+    "vi": "giọng nói",
+    "romaji": "koe",
+    "kanji": "声",
+    "hanviet": "thanh"
+   }
+  ]
+ },
+ {
+  "id": "n5-l20",
+  "level": "n5",
+  "group": "Động từ",
+  "title": "Động từ 1/4",
+  "emoji": "🏃",
+  "words": [
+   {
+    "id": "n5-285",
+    "jp": "行く",
+    "kana": "いく",
+    "vi": "đi",
+    "romaji": "iku",
+    "kanji": "行く",
+    "hanviet": "hành"
+   },
+   {
+    "id": "n5-286",
+    "jp": "来る",
+    "kana": "くる",
+    "vi": "đến",
+    "romaji": "kuru",
+    "kanji": "来る",
+    "hanviet": "lai"
+   },
+   {
+    "id": "n5-287",
+    "jp": "帰る",
+    "kana": "かえる",
+    "vi": "về",
+    "romaji": "kaeru",
+    "kanji": "帰る",
+    "hanviet": "quy"
+   },
+   {
+    "id": "n5-288",
+    "jp": "食べる",
+    "kana": "たべる",
+    "vi": "ăn",
+    "romaji": "taberu",
+    "kanji": "食べる",
+    "hanviet": "thực"
+   },
+   {
+    "id": "n5-289",
+    "jp": "飲む",
+    "kana": "のむ",
+    "vi": "uống",
+    "romaji": "nomu",
+    "kanji": "飲む",
+    "hanviet": "ẩm"
+   },
+   {
+    "id": "n5-290",
+    "jp": "見る",
+    "kana": "みる",
+    "vi": "nhìn, xem",
+    "romaji": "miru",
+    "kanji": "見る",
+    "hanviet": "kiến"
+   },
+   {
+    "id": "n5-291",
+    "jp": "聞く",
+    "kana": "きく",
+    "vi": "nghe, hỏi",
+    "romaji": "kiku",
+    "kanji": "聞く",
+    "hanviet": "văn"
+   },
+   {
+    "id": "n5-292",
+    "jp": "読む",
+    "kana": "よむ",
+    "vi": "đọc",
+    "romaji": "yomu",
+    "kanji": "読む",
+    "hanviet": "độc"
+   },
+   {
+    "id": "n5-293",
+    "jp": "書く",
+    "kana": "かく",
+    "vi": "viết",
+    "romaji": "kaku",
+    "kanji": "書く",
+    "hanviet": "thư"
+   },
+   {
+    "id": "n5-294",
+    "jp": "話す",
+    "kana": "はなす",
+    "vi": "nói chuyện",
+    "romaji": "hanasu",
+    "kanji": "話す",
+    "hanviet": "thoại"
+   },
+   {
+    "id": "n5-295",
+    "jp": "言う",
+    "kana": "いう",
+    "vi": "nói",
+    "romaji": "iu",
+    "kanji": "言う",
+    "hanviet": "ngôn"
+   },
+   {
+    "id": "n5-296",
+    "jp": "買う",
+    "kana": "かう",
+    "vi": "mua",
+    "romaji": "kau",
+    "kanji": "買う",
+    "hanviet": "mãi"
+   },
+   {
+    "id": "n5-297",
+    "jp": "売る",
+    "kana": "うる",
+    "vi": "bán",
+    "romaji": "uru",
+    "kanji": "売る",
+    "hanviet": "mại"
+   },
+   {
+    "id": "n5-298",
+    "jp": "会う",
+    "kana": "あう",
+    "vi": "gặp",
+    "romaji": "au",
+    "kanji": "会う",
+    "hanviet": "hội"
+   },
+   {
+    "id": "n5-299",
+    "jp": "待つ",
+    "kana": "まつ",
+    "vi": "đợi",
+    "romaji": "matsu",
+    "kanji": "待つ",
+    "hanviet": "đãi"
+   },
+   {
+    "id": "n5-300",
+    "jp": "持つ",
+    "kana": "もつ",
+    "vi": "cầm, mang",
+    "romaji": "motsu",
+    "kanji": "持つ",
+    "hanviet": "trì"
+   },
+   {
+    "id": "n5-301",
+    "jp": "取る",
+    "kana": "とる",
+    "vi": "lấy",
+    "romaji": "toru",
+    "kanji": "取る",
+    "hanviet": "thủ"
+   }
+  ]
+ },
+ {
+  "id": "n5-l21",
+  "level": "n5",
+  "group": "Động từ",
+  "title": "Động từ 2/4",
+  "emoji": "🏃",
+  "words": [
+   {
+    "id": "n5-302",
+    "jp": "使う",
+    "kana": "つかう",
+    "vi": "sử dụng",
+    "romaji": "tsukau",
+    "kanji": "使う",
+    "hanviet": "sử"
+   },
+   {
+    "id": "n5-303",
+    "jp": "作る",
+    "kana": "つくる",
+    "vi": "làm, chế tạo",
+    "romaji": "tsukuru",
+    "kanji": "作る",
+    "hanviet": "tác"
+   },
+   {
+    "id": "n5-304",
+    "jp": "教える",
+    "kana": "おしえる",
+    "vi": "dạy, chỉ bảo",
+    "romaji": "oshieru",
+    "kanji": "教える",
+    "hanviet": "giáo"
+   },
+   {
+    "id": "n5-305",
+    "jp": "習う",
+    "kana": "ならう",
+    "vi": "học (từ ai đó)",
+    "romaji": "narau",
+    "kanji": "習う",
+    "hanviet": "tập"
+   },
+   {
+    "id": "n5-306",
+    "jp": "勉強する",
+    "kana": "べんきょうする",
+    "vi": "học bài",
+    "romaji": "benkyousuru",
+    "kanji": "勉強する",
+    "hanviet": "miễn cưỡng"
+   },
+   {
+    "id": "n5-307",
+    "jp": "分かる",
+    "kana": "わかる",
+    "vi": "hiểu",
+    "romaji": "wakaru",
+    "kanji": "分かる",
+    "hanviet": "phân"
+   },
+   {
+    "id": "n5-308",
+    "jp": "知る",
+    "kana": "しる",
+    "vi": "biết",
+    "romaji": "shiru",
+    "kanji": "知る",
+    "hanviet": "tri"
+   },
+   {
+    "id": "n5-309",
+    "jp": "思う",
+    "kana": "おもう",
+    "vi": "nghĩ",
+    "romaji": "omou",
+    "kanji": "思う",
+    "hanviet": "tư"
+   },
+   {
+    "id": "n5-310",
+    "jp": "起きる",
+    "kana": "おきる",
+    "vi": "thức dậy",
+    "romaji": "okiru",
+    "kanji": "起きる",
+    "hanviet": "khởi"
+   },
+   {
+    "id": "n5-311",
+    "jp": "寝る",
+    "kana": "ねる",
+    "vi": "ngủ",
+    "romaji": "neru",
+    "kanji": "寝る",
+    "hanviet": "tẩm"
+   },
+   {
+    "id": "n5-312",
+    "jp": "働く",
+    "kana": "はたらく",
+    "vi": "làm việc",
+    "romaji": "hataraku",
+    "kanji": "働く",
+    "hanviet": "động"
+   },
+   {
+    "id": "n5-313",
+    "jp": "休む",
+    "kana": "やすむ",
+    "vi": "nghỉ ngơi",
+    "romaji": "yasumu",
+    "kanji": "休む",
+    "hanviet": "hưu"
+   },
+   {
+    "id": "n5-314",
+    "jp": "始まる",
+    "kana": "はじまる",
+    "vi": "bắt đầu (tự động)",
+    "romaji": "hajimaru",
+    "kanji": "始まる",
+    "hanviet": "thuỷ"
+   },
+   {
+    "id": "n5-315",
+    "jp": "終わる",
+    "kana": "おわる",
+    "vi": "kết thúc",
+    "romaji": "owaru",
+    "kanji": "終わる",
+    "hanviet": "chung"
+   },
+   {
+    "id": "n5-316",
+    "jp": "開ける",
+    "kana": "あける",
+    "vi": "mở (cái gì đó)",
+    "romaji": "akeru",
+    "kanji": "開ける",
+    "hanviet": "khai"
+   },
+   {
+    "id": "n5-317",
+    "jp": "閉める",
+    "kana": "しめる",
+    "vi": "đóng (cái gì đó)",
+    "romaji": "shimeru",
+    "kanji": "閉める",
+    "hanviet": "bế"
+   },
+   {
+    "id": "n5-318",
+    "jp": "つける",
+    "kana": "つける",
+    "vi": "bật (đèn, máy)",
+    "romaji": "tsukeru"
+   }
+  ]
+ },
+ {
+  "id": "n5-l22",
+  "level": "n5",
+  "group": "Động từ",
+  "title": "Động từ 3/4",
+  "emoji": "🏃",
+  "words": [
+   {
+    "id": "n5-319",
+    "jp": "消す",
+    "kana": "けす",
+    "vi": "tắt, xoá",
+    "romaji": "kesu",
+    "kanji": "消す",
+    "hanviet": "tiêu"
+   },
+   {
+    "id": "n5-320",
+    "jp": "入る",
+    "kana": "はいる",
+    "vi": "đi vào",
+    "romaji": "hairu",
+    "kanji": "入る",
+    "hanviet": "nhập"
+   },
+   {
+    "id": "n5-321",
+    "jp": "出る",
+    "kana": "でる",
+    "vi": "đi ra",
+    "romaji": "deru",
+    "kanji": "出る",
+    "hanviet": "xuất"
+   },
+   {
+    "id": "n5-322",
+    "jp": "出かける",
+    "kana": "でかける",
+    "vi": "đi ra ngoài",
+    "romaji": "dekakeru",
+    "kanji": "出かける",
+    "hanviet": "xuất"
+   },
+   {
+    "id": "n5-323",
+    "jp": "乗る",
+    "kana": "のる",
+    "vi": "lên (xe, tàu)",
+    "romaji": "noru",
+    "kanji": "乗る",
+    "hanviet": "thừa"
+   },
+   {
+    "id": "n5-324",
+    "jp": "降りる",
+    "kana": "おりる",
+    "vi": "xuống (xe, tàu)",
+    "romaji": "oriru",
+    "kanji": "降りる",
+    "hanviet": "giáng"
+   },
+   {
+    "id": "n5-325",
+    "jp": "立つ",
+    "kana": "たつ",
+    "vi": "đứng",
+    "romaji": "tatsu",
+    "kanji": "立つ",
+    "hanviet": "lập"
+   },
+   {
+    "id": "n5-326",
+    "jp": "座る",
+    "kana": "すわる",
+    "vi": "ngồi",
+    "romaji": "suwaru",
+    "kanji": "座る",
+    "hanviet": "toạ"
+   },
+   {
+    "id": "n5-327",
+    "jp": "歩く",
+    "kana": "あるく",
+    "vi": "đi bộ",
+    "romaji": "aruku",
+    "kanji": "歩く",
+    "hanviet": "bộ"
+   },
+   {
+    "id": "n5-328",
+    "jp": "走る",
+    "kana": "はしる",
+    "vi": "chạy",
+    "romaji": "hashiru",
+    "kanji": "走る",
+    "hanviet": "tẩu"
+   },
+   {
+    "id": "n5-329",
+    "jp": "泳ぐ",
+    "kana": "およぐ",
+    "vi": "bơi",
+    "romaji": "oyogu",
+    "kanji": "泳ぐ",
+    "hanviet": "vịnh"
+   },
+   {
+    "id": "n5-330",
+    "jp": "遊ぶ",
+    "kana": "あそぶ",
+    "vi": "chơi",
+    "romaji": "asobu",
+    "kanji": "遊ぶ",
+    "hanviet": "du"
+   },
+   {
+    "id": "n5-331",
+    "jp": "歌う",
+    "kana": "うたう",
+    "vi": "hát",
+    "romaji": "utau",
+    "kanji": "歌う",
+    "hanviet": "ca"
+   },
+   {
+    "id": "n5-332",
+    "jp": "住む",
+    "kana": "すむ",
+    "vi": "sống, cư trú",
+    "romaji": "sumu",
+    "kanji": "住む",
+    "hanviet": "trú"
+   },
+   {
+    "id": "n5-333",
+    "jp": "着る",
+    "kana": "きる",
+    "vi": "mặc (áo)",
+    "romaji": "kiru",
+    "kanji": "着る",
+    "hanviet": "trước"
+   },
+   {
+    "id": "n5-334",
+    "jp": "脱ぐ",
+    "kana": "ぬぐ",
+    "vi": "cởi (áo, giày)",
+    "romaji": "nugu",
+    "kanji": "脱ぐ",
+    "hanviet": "thoát"
+   },
+   {
+    "id": "n5-335",
+    "jp": "履く",
+    "kana": "はく",
+    "vi": "đi (giày), mặc (quần)",
+    "romaji": "haku",
+    "kanji": "履く",
+    "hanviet": "lý"
+   }
+  ]
+ },
+ {
+  "id": "n5-l23",
+  "level": "n5",
+  "group": "Động từ",
+  "title": "Động từ 4/4",
+  "emoji": "🏃",
+  "words": [
+   {
+    "id": "n5-336",
+    "jp": "かける",
+    "kana": "かける",
+    "vi": "đeo (kính), gọi (điện thoại)",
+    "romaji": "kakeru"
+   },
+   {
+    "id": "n5-337",
+    "jp": "洗う",
+    "kana": "あらう",
+    "vi": "rửa, giặt",
+    "romaji": "arau",
+    "kanji": "洗う",
+    "hanviet": "tẩy"
+   },
+   {
+    "id": "n5-338",
+    "jp": "借りる",
+    "kana": "かりる",
+    "vi": "mượn",
+    "romaji": "kariru",
+    "kanji": "借りる",
+    "hanviet": "tá"
+   },
+   {
+    "id": "n5-339",
+    "jp": "貸す",
+    "kana": "かす",
+    "vi": "cho mượn",
+    "romaji": "kasu",
+    "kanji": "貸す",
+    "hanviet": "thải"
+   },
+   {
+    "id": "n5-340",
+    "jp": "あげる",
+    "kana": "あげる",
+    "vi": "cho, tặng",
+    "romaji": "ageru"
+   },
+   {
+    "id": "n5-341",
+    "jp": "もらう",
+    "kana": "もらう",
+    "vi": "nhận",
+    "romaji": "morau"
+   },
+   {
+    "id": "n5-342",
+    "jp": "撮る",
+    "kana": "とる",
+    "vi": "chụp (ảnh)",
+    "romaji": "toru",
+    "kanji": "撮る",
+    "hanviet": "toát"
+   },
+   {
+    "id": "n5-343",
+    "jp": "吸う",
+    "kana": "すう",
+    "vi": "hút (thuốc)",
+    "romaji": "suu",
+    "kanji": "吸う",
+    "hanviet": "hấp"
+   },
+   {
+    "id": "n5-344",
+    "jp": "切る",
+    "kana": "きる",
+    "vi": "cắt",
+    "romaji": "kiru",
+    "kanji": "切る",
+    "hanviet": "thiết"
+   },
+   {
+    "id": "n5-345",
+    "jp": "貼る",
+    "kana": "はる",
+    "vi": "dán",
+    "romaji": "haru",
+    "kanji": "貼る",
+    "hanviet": "thiếp"
+   },
+   {
+    "id": "n5-346",
+    "jp": "ある",
+    "kana": "ある",
+    "vi": "có (đồ vật)",
+    "romaji": "aru"
+   },
+   {
+    "id": "n5-347",
+    "jp": "いる",
+    "kana": "いる",
+    "vi": "có, ở (người, động vật)",
+    "romaji": "iru"
+   },
+   {
+    "id": "n5-348",
+    "jp": "する",
+    "kana": "する",
+    "vi": "làm",
+    "romaji": "suru"
+   },
+   {
+    "id": "n5-349",
+    "jp": "掛かる",
+    "kana": "かかる",
+    "vi": "tốn (thời gian, tiền)",
+    "romaji": "kakaru",
+    "kanji": "掛かる",
+    "hanviet": "quải"
+   },
+   {
+    "id": "n5-350",
+    "jp": "要る",
+    "kana": "いる",
+    "vi": "cần",
+    "romaji": "iru",
+    "kanji": "要る",
+    "hanviet": "yếu"
+   },
+   {
+    "id": "n5-351",
+    "jp": "疲れる",
+    "kana": "つかれる",
+    "vi": "mệt",
+    "romaji": "tsukareru",
+    "kanji": "疲れる",
+    "hanviet": "bì"
+   },
+   {
+    "id": "n5-352",
+    "jp": "降る",
+    "kana": "ふる",
+    "vi": "rơi (mưa, tuyết)",
+    "romaji": "furu",
+    "kanji": "降る",
+    "hanviet": "giáng"
+   }
+  ]
+ },
+ {
+  "id": "n5-l24",
+  "level": "n5",
+  "group": "Tính từ -い",
+  "title": "Tính từ -い 1/3",
+  "emoji": "🎨",
+  "words": [
+   {
+    "id": "n5-353",
+    "jp": "大きい",
+    "kana": "おおきい",
+    "vi": "to, lớn",
+    "romaji": "ookii",
+    "kanji": "大きい",
+    "hanviet": "đại"
+   },
+   {
+    "id": "n5-354",
+    "jp": "小さい",
+    "kana": "ちいさい",
+    "vi": "nhỏ",
+    "romaji": "chiisai",
+    "kanji": "小さい",
+    "hanviet": "tiểu"
+   },
+   {
+    "id": "n5-355",
+    "jp": "高い",
+    "kana": "たかい",
+    "vi": "cao, đắt",
+    "romaji": "takai",
+    "kanji": "高い",
+    "hanviet": "cao"
+   },
+   {
+    "id": "n5-356",
+    "jp": "安い",
+    "kana": "やすい",
+    "vi": "rẻ",
+    "romaji": "yasui",
+    "kanji": "安い",
+    "hanviet": "an"
+   },
+   {
+    "id": "n5-357",
+    "jp": "低い",
+    "kana": "ひくい",
+    "vi": "thấp",
+    "romaji": "hikui",
+    "kanji": "低い",
+    "hanviet": "đê"
+   },
+   {
+    "id": "n5-358",
+    "jp": "長い",
+    "kana": "ながい",
+    "vi": "dài",
+    "romaji": "nagai",
+    "kanji": "長い",
+    "hanviet": "trường"
+   },
+   {
+    "id": "n5-359",
+    "jp": "短い",
+    "kana": "みじかい",
+    "vi": "ngắn",
+    "romaji": "mijikai",
+    "kanji": "短い",
+    "hanviet": "đoản"
+   },
+   {
+    "id": "n5-360",
+    "jp": "新しい",
+    "kana": "あたらしい",
+    "vi": "mới",
+    "romaji": "atarashii",
+    "kanji": "新しい",
+    "hanviet": "tân"
+   },
+   {
+    "id": "n5-361",
+    "jp": "古い",
+    "kana": "ふるい",
+    "vi": "cũ",
+    "romaji": "furui",
+    "kanji": "古い",
+    "hanviet": "cổ"
+   },
+   {
+    "id": "n5-362",
+    "jp": "良い",
+    "kana": "いい",
+    "vi": "tốt",
+    "romaji": "ii",
+    "kanji": "良い",
+    "hanviet": "lương"
+   },
+   {
+    "id": "n5-363",
+    "jp": "悪い",
+    "kana": "わるい",
+    "vi": "xấu, tệ",
+    "romaji": "warui",
+    "kanji": "悪い",
+    "hanviet": "ác"
+   },
+   {
+    "id": "n5-364",
+    "jp": "多い",
+    "kana": "おおい",
+    "vi": "nhiều",
+    "romaji": "ooi",
+    "kanji": "多い",
+    "hanviet": "đa"
+   },
+   {
+    "id": "n5-365",
+    "jp": "少ない",
+    "kana": "すくない",
+    "vi": "ít",
+    "romaji": "sukunai",
+    "kanji": "少ない",
+    "hanviet": "thiểu"
+   },
+   {
+    "id": "n5-366",
+    "jp": "早い",
+    "kana": "はやい",
+    "vi": "sớm",
+    "romaji": "hayai",
+    "kanji": "早い",
+    "hanviet": "tảo"
+   },
+   {
+    "id": "n5-367",
+    "jp": "速い",
+    "kana": "はやい",
+    "vi": "nhanh",
+    "romaji": "hayai",
+    "kanji": "速い",
+    "hanviet": "tốc"
+   },
+   {
+    "id": "n5-368",
+    "jp": "遅い",
+    "kana": "おそい",
+    "vi": "chậm, muộn",
+    "romaji": "osoi",
+    "kanji": "遅い",
+    "hanviet": "trì"
+   },
+   {
+    "id": "n5-369",
+    "jp": "重い",
+    "kana": "おもい",
+    "vi": "nặng",
+    "romaji": "omoi",
+    "kanji": "重い",
+    "hanviet": "trọng"
+   },
+   {
+    "id": "n5-370",
+    "jp": "軽い",
+    "kana": "かるい",
+    "vi": "nhẹ",
+    "romaji": "karui",
+    "kanji": "軽い",
+    "hanviet": "khinh"
+   }
+  ]
+ },
+ {
+  "id": "n5-l25",
+  "level": "n5",
+  "group": "Tính từ -い",
+  "title": "Tính từ -い 2/3",
+  "emoji": "🎨",
+  "words": [
+   {
+    "id": "n5-371",
+    "jp": "強い",
+    "kana": "つよい",
+    "vi": "mạnh",
+    "romaji": "tsuyoi",
+    "kanji": "強い",
+    "hanviet": "cường"
+   },
+   {
+    "id": "n5-372",
+    "jp": "弱い",
+    "kana": "よわい",
+    "vi": "yếu",
+    "romaji": "yowai",
+    "kanji": "弱い",
+    "hanviet": "nhược"
+   },
+   {
+    "id": "n5-373",
+    "jp": "広い",
+    "kana": "ひろい",
+    "vi": "rộng",
+    "romaji": "hiroi",
+    "kanji": "広い",
+    "hanviet": "quảng"
+   },
+   {
+    "id": "n5-374",
+    "jp": "狭い",
+    "kana": "せまい",
+    "vi": "hẹp",
+    "romaji": "semai",
+    "kanji": "狭い",
+    "hanviet": "hiệp"
+   },
+   {
+    "id": "n5-375",
+    "jp": "暑い",
+    "kana": "あつい",
+    "vi": "nóng (thời tiết)",
+    "romaji": "atsui",
+    "kanji": "暑い",
+    "hanviet": "thử"
+   },
+   {
+    "id": "n5-376",
+    "jp": "寒い",
+    "kana": "さむい",
+    "vi": "lạnh (thời tiết)",
+    "romaji": "samui",
+    "kanji": "寒い",
+    "hanviet": "hàn"
+   },
+   {
+    "id": "n5-377",
+    "jp": "熱い",
+    "kana": "あつい",
+    "vi": "nóng (vật thể)",
+    "romaji": "atsui",
+    "kanji": "熱い",
+    "hanviet": "nhiệt"
+   },
+   {
+    "id": "n5-378",
+    "jp": "冷たい",
+    "kana": "つめたい",
+    "vi": "lạnh (vật thể)",
+    "romaji": "tsumetai",
+    "kanji": "冷たい",
+    "hanviet": "lãnh"
+   },
+   {
+    "id": "n5-379",
+    "jp": "暖かい",
+    "kana": "あたたかい",
+    "vi": "ấm áp",
+    "romaji": "atatakai",
+    "kanji": "暖かい",
+    "hanviet": "noãn"
+   },
+   {
+    "id": "n5-380",
+    "jp": "涼しい",
+    "kana": "すずしい",
+    "vi": "mát mẻ",
+    "romaji": "suzushii",
+    "kanji": "涼しい",
+    "hanviet": "lương"
+   },
+   {
+    "id": "n5-381",
+    "jp": "明るい",
+    "kana": "あかるい",
+    "vi": "sáng sủa",
+    "romaji": "akarui",
+    "kanji": "明るい",
+    "hanviet": "minh"
+   },
+   {
+    "id": "n5-382",
+    "jp": "暗い",
+    "kana": "くらい",
+    "vi": "tối",
+    "romaji": "kurai",
+    "kanji": "暗い",
+    "hanviet": "ám"
+   },
+   {
+    "id": "n5-383",
+    "jp": "おいしい",
+    "kana": "おいしい",
+    "vi": "ngon",
+    "romaji": "oishii"
+   },
+   {
+    "id": "n5-384",
+    "jp": "まずい",
+    "kana": "まずい",
+    "vi": "dở",
+    "romaji": "mazui"
+   },
+   {
+    "id": "n5-385",
+    "jp": "甘い",
+    "kana": "あまい",
+    "vi": "ngọt",
+    "romaji": "amai",
+    "kanji": "甘い",
+    "hanviet": "cam"
+   },
+   {
+    "id": "n5-386",
+    "jp": "辛い",
+    "kana": "からい",
+    "vi": "cay",
+    "romaji": "karai",
+    "kanji": "辛い",
+    "hanviet": "tân"
+   },
+   {
+    "id": "n5-387",
+    "jp": "面白い",
+    "kana": "おもしろい",
+    "vi": "thú vị",
+    "romaji": "omoshiroi",
+    "kanji": "面白い",
+    "hanviet": "diện bạch"
+   },
+   {
+    "id": "n5-388",
+    "jp": "つまらない",
+    "kana": "つまらない",
+    "vi": "chán, nhàm",
+    "romaji": "tsumaranai"
+   }
+  ]
+ },
+ {
+  "id": "n5-l26",
+  "level": "n5",
+  "group": "Tính từ -い",
+  "title": "Tính từ -い 3/3",
+  "emoji": "🎨",
+  "words": [
+   {
+    "id": "n5-389",
+    "jp": "楽しい",
+    "kana": "たのしい",
+    "vi": "vui",
+    "romaji": "tanoshii",
+    "kanji": "楽しい",
+    "hanviet": "lạc"
+   },
+   {
+    "id": "n5-390",
+    "jp": "忙しい",
+    "kana": "いそがしい",
+    "vi": "bận rộn",
+    "romaji": "isogashii",
+    "kanji": "忙しい",
+    "hanviet": "mang"
+   },
+   {
+    "id": "n5-391",
+    "jp": "難しい",
+    "kana": "むずかしい",
+    "vi": "khó",
+    "romaji": "muzukashii",
+    "kanji": "難しい",
+    "hanviet": "nan"
+   },
+   {
+    "id": "n5-392",
+    "jp": "易しい",
+    "kana": "やさしい",
+    "vi": "dễ",
+    "romaji": "yasashii",
+    "kanji": "易しい",
+    "hanviet": "dị"
+   },
+   {
+    "id": "n5-393",
+    "jp": "優しい",
+    "kana": "やさしい",
+    "vi": "hiền, tốt bụng",
+    "romaji": "yasashii",
+    "kanji": "優しい",
+    "hanviet": "ưu"
+   },
+   {
+    "id": "n5-394",
+    "jp": "可愛い",
+    "kana": "かわいい",
+    "vi": "dễ thương",
+    "romaji": "kawaii",
+    "kanji": "可愛い",
+    "hanviet": "khả ái"
+   },
+   {
+    "id": "n5-395",
+    "jp": "うるさい",
+    "kana": "うるさい",
+    "vi": "ồn ào",
+    "romaji": "urusai"
+   },
+   {
+    "id": "n5-396",
+    "jp": "若い",
+    "kana": "わかい",
+    "vi": "trẻ",
+    "romaji": "wakai",
+    "kanji": "若い",
+    "hanviet": "nhược"
+   },
+   {
+    "id": "n5-397",
+    "jp": "太い",
+    "kana": "ふとい",
+    "vi": "to, dày",
+    "romaji": "futoi",
+    "kanji": "太い",
+    "hanviet": "thái"
+   },
+   {
+    "id": "n5-398",
+    "jp": "細い",
+    "kana": "ほそい",
+    "vi": "mảnh, gầy",
+    "romaji": "hosoi",
+    "kanji": "細い",
+    "hanviet": "tế"
+   },
+   {
+    "id": "n5-399",
+    "jp": "丸い",
+    "kana": "まるい",
+    "vi": "tròn",
+    "romaji": "marui",
+    "kanji": "丸い",
+    "hanviet": "hoàn"
+   },
+   {
+    "id": "n5-400",
+    "jp": "白い",
+    "kana": "しろい",
+    "vi": "màu trắng",
+    "romaji": "shiroi",
+    "kanji": "白い",
+    "hanviet": "bạch"
+   },
+   {
+    "id": "n5-401",
+    "jp": "黒い",
+    "kana": "くろい",
+    "vi": "màu đen",
+    "romaji": "kuroi",
+    "kanji": "黒い",
+    "hanviet": "hắc"
+   },
+   {
+    "id": "n5-402",
+    "jp": "赤い",
+    "kana": "あかい",
+    "vi": "màu đỏ",
+    "romaji": "akai",
+    "kanji": "赤い",
+    "hanviet": "xích"
+   },
+   {
+    "id": "n5-403",
+    "jp": "青い",
+    "kana": "あおい",
+    "vi": "màu xanh dương",
+    "romaji": "aoi",
+    "kanji": "青い",
+    "hanviet": "thanh"
+   },
+   {
+    "id": "n5-404",
+    "jp": "黄色い",
+    "kana": "きいろい",
+    "vi": "màu vàng",
+    "romaji": "kiiroi",
+    "kanji": "黄色い",
+    "hanviet": "hoàng sắc"
+   },
+   {
+    "id": "n5-405",
+    "jp": "茶色",
+    "kana": "ちゃいろ",
+    "vi": "màu nâu",
+    "romaji": "chairo",
+    "kanji": "茶色",
+    "hanviet": "trà sắc"
+   }
+  ]
+ },
+ {
+  "id": "n5-l27",
+  "level": "n5",
+  "group": "Tính từ -な",
+  "title": "Tính từ -な",
+  "emoji": "✨",
+  "words": [
+   {
+    "id": "n5-406",
+    "jp": "好き",
+    "kana": "すき",
+    "vi": "thích",
+    "romaji": "suki",
+    "kanji": "好き",
+    "hanviet": "hiếu"
+   },
+   {
+    "id": "n5-407",
+    "jp": "嫌い",
+    "kana": "きらい",
+    "vi": "ghét",
+    "romaji": "kirai",
+    "kanji": "嫌い",
+    "hanviet": "hiềm"
+   },
+   {
+    "id": "n5-408",
+    "jp": "上手",
+    "kana": "じょうず",
+    "vi": "giỏi",
+    "romaji": "jouzu",
+    "kanji": "上手",
+    "hanviet": "thượng thủ"
+   },
+   {
+    "id": "n5-409",
+    "jp": "下手",
+    "kana": "へた",
+    "vi": "kém",
+    "romaji": "heta",
+    "kanji": "下手",
+    "hanviet": "hạ thủ"
+   },
+   {
+    "id": "n5-410",
+    "jp": "きれい",
+    "kana": "きれい",
+    "vi": "đẹp, sạch sẽ",
+    "romaji": "kirei"
+   },
+   {
+    "id": "n5-411",
+    "jp": "静か",
+    "kana": "しずか",
+    "vi": "yên tĩnh",
+    "romaji": "shizuka",
+    "kanji": "静か",
+    "hanviet": "tĩnh"
+   },
+   {
+    "id": "n5-412",
+    "jp": "賑やか",
+    "kana": "にぎやか",
+    "vi": "náo nhiệt",
+    "romaji": "nigiyaka",
+    "kanji": "賑やか",
+    "hanviet": "chẩn"
+   },
+   {
+    "id": "n5-413",
+    "jp": "元気",
+    "kana": "げんき",
+    "vi": "khoẻ mạnh",
+    "romaji": "genki",
+    "kanji": "元気",
+    "hanviet": "nguyên khí"
+   },
+   {
+    "id": "n5-414",
+    "jp": "有名",
+    "kana": "ゆうめい",
+    "vi": "nổi tiếng",
+    "romaji": "yuumei",
+    "kanji": "有名",
+    "hanviet": "hữu danh"
+   },
+   {
+    "id": "n5-415",
+    "jp": "親切",
+    "kana": "しんせつ",
+    "vi": "tử tế, thân thiện",
+    "romaji": "shinsetsu",
+    "kanji": "親切",
+    "hanviet": "thân thiết"
+   },
+   {
+    "id": "n5-416",
+    "jp": "便利",
+    "kana": "べんり",
+    "vi": "tiện lợi",
+    "romaji": "benri",
+    "kanji": "便利",
+    "hanviet": "tiện lợi"
+   },
+   {
+    "id": "n5-417",
+    "jp": "暇",
+    "kana": "ひま",
+    "vi": "rảnh rỗi",
+    "romaji": "hima",
+    "kanji": "暇",
+    "hanviet": "hạ"
+   },
+   {
+    "id": "n5-418",
+    "jp": "大変",
+    "kana": "たいへん",
+    "vi": "vất vả, nghiêm trọng",
+    "romaji": "taihen",
+    "kanji": "大変",
+    "hanviet": "đại biến"
+   },
+   {
+    "id": "n5-419",
+    "jp": "大切",
+    "kana": "たいせつ",
+    "vi": "quan trọng",
+    "romaji": "taisetsu",
+    "kanji": "大切",
+    "hanviet": "đại thiết"
+   },
+   {
+    "id": "n5-420",
+    "jp": "丈夫",
+    "kana": "じょうぶ",
+    "vi": "bền chắc",
+    "romaji": "joubu",
+    "kanji": "丈夫",
+    "hanviet": "trượng phu"
+   },
+   {
+    "id": "n5-421",
+    "jp": "同じ",
+    "kana": "おなじ",
+    "vi": "giống nhau",
+    "romaji": "onaji",
+    "kanji": "同じ",
+    "hanviet": "đồng"
+   },
+   {
+    "id": "n5-422",
+    "jp": "いろいろ",
+    "kana": "いろいろ",
+    "vi": "nhiều loại",
+    "romaji": "iroiro"
+   }
+  ]
+ },
+ {
+  "id": "n5-l28",
+  "level": "n5",
+  "group": "Trạng từ & Từ nối",
+  "title": "Trạng từ & Từ nối 1/2",
+  "emoji": "🔗",
+  "words": [
+   {
+    "id": "n5-423",
+    "jp": "とても",
+    "kana": "とても",
+    "vi": "rất",
+    "romaji": "totemo"
+   },
+   {
+    "id": "n5-424",
+    "jp": "あまり",
+    "kana": "あまり",
+    "vi": "không...lắm",
+    "romaji": "amari"
+   },
+   {
+    "id": "n5-425",
+    "jp": "全然",
+    "kana": "ぜんぜん",
+    "vi": "hoàn toàn không",
+    "romaji": "zenzen",
+    "kanji": "全然",
+    "hanviet": "toàn nhiên"
+   },
+   {
+    "id": "n5-426",
+    "jp": "たくさん",
+    "kana": "たくさん",
+    "vi": "nhiều",
+    "romaji": "takusan"
+   },
+   {
+    "id": "n5-427",
+    "jp": "少し",
+    "kana": "すこし",
+    "vi": "một chút",
+    "romaji": "sukoshi",
+    "kanji": "少し",
+    "hanviet": "thiểu"
+   },
+   {
+    "id": "n5-428",
+    "jp": "ちょっと",
+    "kana": "ちょっと",
+    "vi": "một chút, hơi",
+    "romaji": "chotto"
+   },
+   {
+    "id": "n5-429",
+    "jp": "もう",
+    "kana": "もう",
+    "vi": "đã, nữa",
+    "romaji": "mou"
+   },
+   {
+    "id": "n5-430",
+    "jp": "まだ",
+    "kana": "まだ",
+    "vi": "vẫn chưa",
+    "romaji": "mada"
+   },
+   {
+    "id": "n5-431",
+    "jp": "また",
+    "kana": "また",
+    "vi": "lại, lần nữa",
+    "romaji": "mata"
+   },
+   {
+    "id": "n5-432",
+    "jp": "もっと",
+    "kana": "もっと",
+    "vi": "hơn nữa",
+    "romaji": "motto"
+   },
+   {
+    "id": "n5-433",
+    "jp": "いつも",
+    "kana": "いつも",
+    "vi": "luôn luôn",
+    "romaji": "itsumo"
+   },
+   {
+    "id": "n5-434",
+    "jp": "よく",
+    "kana": "よく",
+    "vi": "thường, rõ",
+    "romaji": "yoku"
+   },
+   {
+    "id": "n5-435",
+    "jp": "時々",
+    "kana": "ときどき",
+    "vi": "thỉnh thoảng",
+    "romaji": "tokidoki",
+    "kanji": "時々",
+    "hanviet": "thời thời"
+   },
+   {
+    "id": "n5-436",
+    "jp": "ゆっくり",
+    "kana": "ゆっくり",
+    "vi": "chậm rãi",
+    "romaji": "yukkuri"
+   },
+   {
+    "id": "n5-437",
+    "jp": "すぐ",
+    "kana": "すぐ",
+    "vi": "ngay lập tức",
+    "romaji": "sugu"
+   },
+   {
+    "id": "n5-438",
+    "jp": "一緒に",
+    "kana": "いっしょに",
+    "vi": "cùng nhau",
+    "romaji": "isshoni",
+    "kanji": "一緒に",
+    "hanviet": "nhất tự"
+   },
+   {
+    "id": "n5-439",
+    "jp": "一番",
+    "kana": "いちばん",
+    "vi": "nhất, số một",
+    "romaji": "ichiban",
+    "kanji": "一番",
+    "hanviet": "nhất phiên"
+   },
+   {
+    "id": "n5-440",
+    "jp": "全部",
+    "kana": "ぜんぶ",
+    "vi": "toàn bộ",
+    "romaji": "zenbu",
+    "kanji": "全部",
+    "hanviet": "toàn bộ"
+   }
+  ]
+ },
+ {
+  "id": "n5-l29",
+  "level": "n5",
+  "group": "Trạng từ & Từ nối",
+  "title": "Trạng từ & Từ nối 2/2",
+  "emoji": "🔗",
+  "words": [
+   {
+    "id": "n5-441",
+    "jp": "みんな",
+    "kana": "みんな",
+    "vi": "mọi người",
+    "romaji": "minna"
+   },
+   {
+    "id": "n5-442",
+    "jp": "だけ",
+    "kana": "だけ",
+    "vi": "chỉ",
+    "romaji": "dake"
+   },
+   {
+    "id": "n5-443",
+    "jp": "でも",
+    "kana": "でも",
+    "vi": "nhưng",
+    "romaji": "demo"
+   },
+   {
+    "id": "n5-444",
+    "jp": "そして",
+    "kana": "そして",
+    "vi": "và rồi",
+    "romaji": "soshite"
+   },
+   {
+    "id": "n5-445",
+    "jp": "それから",
+    "kana": "それから",
+    "vi": "sau đó",
+    "romaji": "sorekara"
+   },
+   {
+    "id": "n5-446",
+    "jp": "しかし",
+    "kana": "しかし",
+    "vi": "tuy nhiên",
+    "romaji": "shikashi"
+   },
+   {
+    "id": "n5-447",
+    "jp": "だから",
+    "kana": "だから",
+    "vi": "vì vậy",
+    "romaji": "dakara"
+   },
+   {
+    "id": "n5-448",
+    "jp": "では",
+    "kana": "では",
+    "vi": "vậy thì",
+    "romaji": "deha"
+   },
+   {
+    "id": "n5-449",
+    "jp": "どうして",
+    "kana": "どうして",
+    "vi": "tại sao",
+    "romaji": "doushite"
+   },
+   {
+    "id": "n5-450",
+    "jp": "どう",
+    "kana": "どう",
+    "vi": "thế nào",
+    "romaji": "dou"
+   },
+   {
+    "id": "n5-451",
+    "jp": "いくら",
+    "kana": "いくら",
+    "vi": "bao nhiêu (tiền)",
+    "romaji": "ikura"
+   },
+   {
+    "id": "n5-452",
+    "jp": "だれ",
+    "kana": "だれ",
+    "vi": "ai",
+    "romaji": "dare"
+   },
+   {
+    "id": "n5-453",
+    "jp": "なに",
+    "kana": "なに",
+    "vi": "cái gì",
+    "romaji": "nani"
+   },
+   {
+    "id": "n5-454",
+    "jp": "どの",
+    "kana": "どの",
+    "vi": "nào",
+    "romaji": "dono"
+   },
+   {
+    "id": "n5-455",
+    "jp": "この",
+    "kana": "この",
+    "vi": "... này",
+    "romaji": "kono"
+   },
+   {
+    "id": "n5-456",
+    "jp": "その",
+    "kana": "その",
+    "vi": "... đó",
+    "romaji": "sono"
+   },
+   {
+    "id": "n5-457",
+    "jp": "あの",
+    "kana": "あの",
+    "vi": "... kia",
+    "romaji": "ano"
+   }
+  ]
+ },
+ {
+  "id": "n4-l01",
+  "level": "n4",
+  "group": "Động từ nhóm 1 & 2",
+  "title": "Động từ nhóm 1 & 2 1/6",
+  "emoji": "🏃",
+  "words": [
+   {
+    "id": "n4-001",
+    "jp": "集める",
+    "kana": "あつめる",
+    "vi": "thu thập, tập hợp",
+    "romaji": "atsumeru",
+    "kanji": "集める",
+    "hanviet": "tập"
+   },
+   {
+    "id": "n4-002",
+    "jp": "集まる",
+    "kana": "あつまる",
+    "vi": "tụ họp",
+    "romaji": "atsumaru",
+    "kanji": "集まる",
+    "hanviet": "tập"
+   },
+   {
+    "id": "n4-003",
+    "jp": "続ける",
+    "kana": "つづける",
+    "vi": "tiếp tục (làm gì)",
+    "romaji": "tsuzukeru",
+    "kanji": "続ける",
+    "hanviet": "tục"
+   },
+   {
+    "id": "n4-004",
+    "jp": "続く",
+    "kana": "つづく",
+    "vi": "tiếp diễn",
+    "romaji": "tsuzuku",
+    "kanji": "続く",
+    "hanviet": "tục"
+   },
+   {
+    "id": "n4-005",
+    "jp": "決める",
+    "kana": "きめる",
+    "vi": "quyết định",
+    "romaji": "kimeru",
+    "kanji": "決める",
+    "hanviet": "quyết"
+   },
+   {
+    "id": "n4-006",
+    "jp": "決まる",
+    "kana": "きまる",
+    "vi": "được quyết định",
+    "romaji": "kimaru",
+    "kanji": "決まる",
+    "hanviet": "quyết"
+   },
+   {
+    "id": "n4-007",
+    "jp": "変える",
+    "kana": "かえる",
+    "vi": "thay đổi (cái gì)",
+    "romaji": "kaeru",
+    "kanji": "変える",
+    "hanviet": "biến"
+   },
+   {
+    "id": "n4-008",
+    "jp": "変わる",
+    "kana": "かわる",
+    "vi": "thay đổi (tự thân)",
+    "romaji": "kawaru",
+    "kanji": "変わる",
+    "hanviet": "biến"
+   },
+   {
+    "id": "n4-009",
+    "jp": "探す",
+    "kana": "さがす",
+    "vi": "tìm kiếm",
+    "romaji": "sagasu",
+    "kanji": "探す",
+    "hanviet": "thám"
+   },
+   {
+    "id": "n4-010",
+    "jp": "見つける",
+    "kana": "みつける",
+    "vi": "tìm thấy",
+    "romaji": "mitsukeru",
+    "kanji": "見つける",
+    "hanviet": "kiến"
+   },
+   {
+    "id": "n4-011",
+    "jp": "見つかる",
+    "kana": "みつかる",
+    "vi": "được tìm thấy",
+    "romaji": "mitsukaru",
+    "kanji": "見つかる",
+    "hanviet": "kiến"
+   },
+   {
+    "id": "n4-012",
+    "jp": "忘れる",
+    "kana": "わすれる",
+    "vi": "quên",
+    "romaji": "wasureru",
+    "kanji": "忘れる",
+    "hanviet": "vong"
+   },
+   {
+    "id": "n4-013",
+    "jp": "覚える",
+    "kana": "おぼえる",
+    "vi": "nhớ, ghi nhớ",
+    "romaji": "oboeru",
+    "kanji": "覚える",
+    "hanviet": "giác"
+   },
+   {
+    "id": "n4-014",
+    "jp": "考える",
+    "kana": "かんがえる",
+    "vi": "suy nghĩ",
+    "romaji": "kangaeru",
+    "kanji": "考える",
+    "hanviet": "khảo"
+   },
+   {
+    "id": "n4-015",
+    "jp": "答える",
+    "kana": "こたえる",
+    "vi": "trả lời",
+    "romaji": "kotaeru",
+    "kanji": "答える",
+    "hanviet": "đáp"
+   },
+   {
+    "id": "n4-016",
+    "jp": "質問する",
+    "kana": "しつもんする",
+    "vi": "đặt câu hỏi",
+    "romaji": "shitsumonsuru",
+    "kanji": "質問する",
+    "hanviet": "chất vấn"
+   },
+   {
+    "id": "n4-017",
+    "jp": "説明する",
+    "kana": "せつめいする",
+    "vi": "giải thích",
+    "romaji": "setsumeisuru",
+    "kanji": "説明する",
+    "hanviet": "thuyết minh"
+   },
+   {
+    "id": "n4-018",
+    "jp": "紹介する",
+    "kana": "しょうかいする",
+    "vi": "giới thiệu",
+    "romaji": "shoukaisuru",
+    "kanji": "紹介する",
+    "hanviet": "thiệu giới"
+   },
+   {
+    "id": "n4-019",
+    "jp": "案内する",
+    "kana": "あんないする",
+    "vi": "hướng dẫn, dẫn đường",
+    "romaji": "annaisuru",
+    "kanji": "案内する",
+    "hanviet": "án nội"
+   },
+   {
+    "id": "n4-020",
+    "jp": "連絡する",
+    "kana": "れんらくする",
+    "vi": "liên lạc",
+    "romaji": "renrakusuru",
+    "kanji": "連絡する",
+    "hanviet": "liên lạc"
+   }
+  ]
+ },
+ {
+  "id": "n4-l02",
+  "level": "n4",
+  "group": "Động từ nhóm 1 & 2",
+  "title": "Động từ nhóm 1 & 2 2/6",
+  "emoji": "🏃",
+  "words": [
+   {
+    "id": "n4-021",
+    "jp": "準備する",
+    "kana": "じゅんびする",
+    "vi": "chuẩn bị",
+    "romaji": "junbisuru",
+    "kanji": "準備する",
+    "hanviet": "chuẩn bị"
+   },
+   {
+    "id": "n4-022",
+    "jp": "予約する",
+    "kana": "よやくする",
+    "vi": "đặt trước",
+    "romaji": "yoyakusuru",
+    "kanji": "予約する",
+    "hanviet": "dự ước"
+   },
+   {
+    "id": "n4-023",
+    "jp": "掃除する",
+    "kana": "そうじする",
+    "vi": "dọn dẹp",
+    "romaji": "soujisuru",
+    "kanji": "掃除する",
+    "hanviet": "tảo trừ"
+   },
+   {
+    "id": "n4-024",
+    "jp": "洗濯する",
+    "kana": "せんたくする",
+    "vi": "giặt giũ",
+    "romaji": "sentakusuru",
+    "kanji": "洗濯する",
+    "hanviet": "tẩy trạc"
+   },
+   {
+    "id": "n4-025",
+    "jp": "運転する",
+    "kana": "うんてんする",
+    "vi": "lái xe",
+    "romaji": "untensuru",
+    "kanji": "運転する",
+    "hanviet": "vận chuyển"
+   },
+   {
+    "id": "n4-026",
+    "jp": "散歩する",
+    "kana": "さんぽする",
+    "vi": "đi dạo",
+    "romaji": "sanposuru",
+    "kanji": "散歩する",
+    "hanviet": "tản bộ"
+   },
+   {
+    "id": "n4-027",
+    "jp": "旅行する",
+    "kana": "りょこうする",
+    "vi": "đi du lịch",
+    "romaji": "ryokousuru",
+    "kanji": "旅行する",
+    "hanviet": "lữ hành"
+   },
+   {
+    "id": "n4-028",
+    "jp": "運動する",
+    "kana": "うんどうする",
+    "vi": "vận động, tập thể thao",
+    "romaji": "undousuru",
+    "kanji": "運動する",
+    "hanviet": "vận động"
+   },
+   {
+    "id": "n4-029",
+    "jp": "入院する",
+    "kana": "にゅういんする",
+    "vi": "nhập viện",
+    "romaji": "nyuuinsuru",
+    "kanji": "入院する",
+    "hanviet": "nhập viện"
+   },
+   {
+    "id": "n4-030",
+    "jp": "退院する",
+    "kana": "たいいんする",
+    "vi": "xuất viện",
+    "romaji": "taiinsuru",
+    "kanji": "退院する",
+    "hanviet": "thoái viện"
+   },
+   {
+    "id": "n4-031",
+    "jp": "卒業する",
+    "kana": "そつぎょうする",
+    "vi": "tốt nghiệp",
+    "romaji": "sotsugyousuru",
+    "kanji": "卒業する",
+    "hanviet": "tốt nghiệp"
+   },
+   {
+    "id": "n4-032",
+    "jp": "入学する",
+    "kana": "にゅうがくする",
+    "vi": "nhập học",
+    "romaji": "nyuugakusuru",
+    "kanji": "入学する",
+    "hanviet": "nhập học"
+   },
+   {
+    "id": "n4-033",
+    "jp": "結婚する",
+    "kana": "けっこんする",
+    "vi": "kết hôn",
+    "romaji": "kekkonsuru",
+    "kanji": "結婚する",
+    "hanviet": "kết hôn"
+   },
+   {
+    "id": "n4-034",
+    "jp": "生まれる",
+    "kana": "うまれる",
+    "vi": "được sinh ra",
+    "romaji": "umareru",
+    "kanji": "生まれる",
+    "hanviet": "sinh"
+   },
+   {
+    "id": "n4-035",
+    "jp": "亡くなる",
+    "kana": "なくなる",
+    "vi": "qua đời",
+    "romaji": "nakunaru",
+    "kanji": "亡くなる",
+    "hanviet": "vong"
+   },
+   {
+    "id": "n4-036",
+    "jp": "育てる",
+    "kana": "そだてる",
+    "vi": "nuôi dưỡng",
+    "romaji": "sodateru",
+    "kanji": "育てる",
+    "hanviet": "dục"
+   },
+   {
+    "id": "n4-037",
+    "jp": "助ける",
+    "kana": "たすける",
+    "vi": "giúp đỡ, cứu",
+    "romaji": "tasukeru",
+    "kanji": "助ける",
+    "hanviet": "trợ"
+   },
+   {
+    "id": "n4-038",
+    "jp": "手伝う",
+    "kana": "てつだう",
+    "vi": "giúp đỡ, phụ giúp",
+    "romaji": "tetsudau",
+    "kanji": "手伝う",
+    "hanviet": "thủ truyền"
+   },
+   {
+    "id": "n4-039",
+    "jp": "送る",
+    "kana": "おくる",
+    "vi": "gửi, tiễn",
+    "romaji": "okuru",
+    "kanji": "送る",
+    "hanviet": "tống"
+   },
+   {
+    "id": "n4-040",
+    "jp": "届ける",
+    "kana": "とどける",
+    "vi": "chuyển đến, giao",
+    "romaji": "todokeru",
+    "kanji": "届ける",
+    "hanviet": "giới"
+   }
+  ]
+ },
+ {
+  "id": "n4-l03",
+  "level": "n4",
+  "group": "Động từ nhóm 1 & 2",
+  "title": "Động từ nhóm 1 & 2 3/6",
+  "emoji": "🏃",
+  "words": [
+   {
+    "id": "n4-041",
+    "jp": "届く",
+    "kana": "とどく",
+    "vi": "được chuyển đến",
+    "romaji": "todoku",
+    "kanji": "届く",
+    "hanviet": "giới"
+   },
+   {
+    "id": "n4-042",
+    "jp": "返す",
+    "kana": "かえす",
+    "vi": "trả lại",
+    "romaji": "kaesu",
+    "kanji": "返す",
+    "hanviet": "phản"
+   },
+   {
+    "id": "n4-043",
+    "jp": "直す",
+    "kana": "なおす",
+    "vi": "sửa chữa",
+    "romaji": "naosu",
+    "kanji": "直す",
+    "hanviet": "trực"
+   },
+   {
+    "id": "n4-044",
+    "jp": "直る",
+    "kana": "なおる",
+    "vi": "được sửa, khỏi bệnh",
+    "romaji": "naoru",
+    "kanji": "直る",
+    "hanviet": "trực"
+   },
+   {
+    "id": "n4-045",
+    "jp": "壊す",
+    "kana": "こわす",
+    "vi": "làm hỏng",
+    "romaji": "kowasu",
+    "kanji": "壊す",
+    "hanviet": "hoại"
+   },
+   {
+    "id": "n4-046",
+    "jp": "壊れる",
+    "kana": "こわれる",
+    "vi": "bị hỏng",
+    "romaji": "kowareru",
+    "kanji": "壊れる",
+    "hanviet": "hoại"
+   },
+   {
+    "id": "n4-047",
+    "jp": "割る",
+    "kana": "わる",
+    "vi": "làm vỡ, chia",
+    "romaji": "waru",
+    "kanji": "割る",
+    "hanviet": "cát"
+   },
+   {
+    "id": "n4-048",
+    "jp": "割れる",
+    "kana": "われる",
+    "vi": "bị vỡ",
+    "romaji": "wareru",
+    "kanji": "割れる",
+    "hanviet": "cát"
+   },
+   {
+    "id": "n4-049",
+    "jp": "落とす",
+    "kana": "おとす",
+    "vi": "làm rơi",
+    "romaji": "otosu",
+    "kanji": "落とす",
+    "hanviet": "lạc"
+   },
+   {
+    "id": "n4-050",
+    "jp": "落ちる",
+    "kana": "おちる",
+    "vi": "rơi, trượt (thi)",
+    "romaji": "ochiru",
+    "kanji": "落ちる",
+    "hanviet": "lạc"
+   },
+   {
+    "id": "n4-051",
+    "jp": "止める",
+    "kana": "とめる",
+    "vi": "dừng (cái gì), đỗ",
+    "romaji": "tomeru",
+    "kanji": "止める",
+    "hanviet": "chỉ"
+   },
+   {
+    "id": "n4-052",
+    "jp": "止まる",
+    "kana": "とまる",
+    "vi": "dừng lại",
+    "romaji": "tomaru",
+    "kanji": "止まる",
+    "hanviet": "chỉ"
+   },
+   {
+    "id": "n4-053",
+    "jp": "動く",
+    "kana": "うごく",
+    "vi": "chuyển động, chạy",
+    "romaji": "ugoku",
+    "kanji": "動く",
+    "hanviet": "động"
+   },
+   {
+    "id": "n4-054",
+    "jp": "動かす",
+    "kana": "うごかす",
+    "vi": "làm chuyển động",
+    "romaji": "ugokasu",
+    "kanji": "動かす",
+    "hanviet": "động"
+   },
+   {
+    "id": "n4-055",
+    "jp": "並ぶ",
+    "kana": "ならぶ",
+    "vi": "xếp hàng",
+    "romaji": "narabu",
+    "kanji": "並ぶ",
+    "hanviet": "tịnh"
+   },
+   {
+    "id": "n4-056",
+    "jp": "並べる",
+    "kana": "ならべる",
+    "vi": "sắp xếp",
+    "romaji": "naraberu",
+    "kanji": "並べる",
+    "hanviet": "tịnh"
+   },
+   {
+    "id": "n4-057",
+    "jp": "入れる",
+    "kana": "いれる",
+    "vi": "cho vào",
+    "romaji": "ireru",
+    "kanji": "入れる",
+    "hanviet": "nhập"
+   },
+   {
+    "id": "n4-058",
+    "jp": "出す",
+    "kana": "だす",
+    "vi": "lấy ra, nộp, gửi",
+    "romaji": "dasu",
+    "kanji": "出す",
+    "hanviet": "xuất"
+   },
+   {
+    "id": "n4-059",
+    "jp": "乗り換える",
+    "kana": "のりかえる",
+    "vi": "đổi tàu, xe",
+    "romaji": "norikaeru",
+    "kanji": "乗り換える",
+    "hanviet": "thừa hoán"
+   },
+   {
+    "id": "n4-060",
+    "jp": "着く",
+    "kana": "つく",
+    "vi": "đến nơi",
+    "romaji": "tsuku",
+    "kanji": "着く",
+    "hanviet": "trước"
+   }
+  ]
+ },
+ {
+  "id": "n4-l04",
+  "level": "n4",
+  "group": "Động từ nhóm 1 & 2",
+  "title": "Động từ nhóm 1 & 2 4/6",
+  "emoji": "🏃",
+  "words": [
+   {
+    "id": "n4-061",
+    "jp": "間に合う",
+    "kana": "まにあう",
+    "vi": "kịp giờ",
+    "romaji": "maniau",
+    "kanji": "間に合う",
+    "hanviet": "gian hợp"
+   },
+   {
+    "id": "n4-062",
+    "jp": "遅れる",
+    "kana": "おくれる",
+    "vi": "bị muộn",
+    "romaji": "okureru",
+    "kanji": "遅れる",
+    "hanviet": "trì"
+   },
+   {
+    "id": "n4-063",
+    "jp": "急ぐ",
+    "kana": "いそぐ",
+    "vi": "vội, gấp",
+    "romaji": "isogu",
+    "kanji": "急ぐ",
+    "hanviet": "cấp"
+   },
+   {
+    "id": "n4-064",
+    "jp": "迎える",
+    "kana": "むかえる",
+    "vi": "đón",
+    "romaji": "mukaeru",
+    "kanji": "迎える",
+    "hanviet": "nghênh"
+   },
+   {
+    "id": "n4-065",
+    "jp": "参加する",
+    "kana": "さんかする",
+    "vi": "tham gia",
+    "romaji": "sankasuru",
+    "kanji": "参加する",
+    "hanviet": "tham gia"
+   },
+   {
+    "id": "n4-066",
+    "jp": "出席する",
+    "kana": "しゅっせきする",
+    "vi": "có mặt, tham dự",
+    "romaji": "shussekisuru",
+    "kanji": "出席する",
+    "hanviet": "xuất tịch"
+   },
+   {
+    "id": "n4-067",
+    "jp": "笑う",
+    "kana": "わらう",
+    "vi": "cười",
+    "romaji": "warau",
+    "kanji": "笑う",
+    "hanviet": "tiếu"
+   },
+   {
+    "id": "n4-068",
+    "jp": "泣く",
+    "kana": "なく",
+    "vi": "khóc",
+    "romaji": "naku",
+    "kanji": "泣く",
+    "hanviet": "khấp"
+   },
+   {
+    "id": "n4-069",
+    "jp": "怒る",
+    "kana": "おこる",
+    "vi": "tức giận",
+    "romaji": "okoru",
+    "kanji": "怒る",
+    "hanviet": "nộ"
+   },
+   {
+    "id": "n4-070",
+    "jp": "驚く",
+    "kana": "おどろく",
+    "vi": "ngạc nhiên",
+    "romaji": "odoroku",
+    "kanji": "驚く",
+    "hanviet": "kinh"
+   },
+   {
+    "id": "n4-071",
+    "jp": "困る",
+    "kana": "こまる",
+    "vi": "gặp khó khăn",
+    "romaji": "komaru",
+    "kanji": "困る",
+    "hanviet": "khốn"
+   },
+   {
+    "id": "n4-072",
+    "jp": "心配する",
+    "kana": "しんぱいする",
+    "vi": "lo lắng",
+    "romaji": "shinpaisuru",
+    "kanji": "心配する",
+    "hanviet": "tâm phối"
+   },
+   {
+    "id": "n4-073",
+    "jp": "安心する",
+    "kana": "あんしんする",
+    "vi": "yên tâm",
+    "romaji": "anshinsuru",
+    "kanji": "安心する",
+    "hanviet": "an tâm"
+   },
+   {
+    "id": "n4-074",
+    "jp": "喜ぶ",
+    "kana": "よろこぶ",
+    "vi": "vui mừng",
+    "romaji": "yorokobu",
+    "kanji": "喜ぶ",
+    "hanviet": "hỉ"
+   },
+   {
+    "id": "n4-075",
+    "jp": "選ぶ",
+    "kana": "えらぶ",
+    "vi": "chọn",
+    "romaji": "erabu",
+    "kanji": "選ぶ",
+    "hanviet": "tuyển"
+   },
+   {
+    "id": "n4-076",
+    "jp": "比べる",
+    "kana": "くらべる",
+    "vi": "so sánh",
+    "romaji": "kuraberu",
+    "kanji": "比べる",
+    "hanviet": "tỉ"
+   },
+   {
+    "id": "n4-077",
+    "jp": "調べる",
+    "kana": "しらべる",
+    "vi": "tìm hiểu, kiểm tra",
+    "romaji": "shiraberu",
+    "kanji": "調べる",
+    "hanviet": "điều"
+   },
+   {
+    "id": "n4-078",
+    "jp": "確かめる",
+    "kana": "たしかめる",
+    "vi": "xác nhận",
+    "romaji": "tashikameru",
+    "kanji": "確かめる",
+    "hanviet": "xác"
+   },
+   {
+    "id": "n4-079",
+    "jp": "触る",
+    "kana": "さわる",
+    "vi": "chạm, sờ",
+    "romaji": "sawaru",
+    "kanji": "触る",
+    "hanviet": "xúc"
+   },
+   {
+    "id": "n4-080",
+    "jp": "押す",
+    "kana": "おす",
+    "vi": "đẩy, ấn",
+    "romaji": "osu",
+    "kanji": "押す",
+    "hanviet": "áp"
+   }
+  ]
+ },
+ {
+  "id": "n4-l05",
+  "level": "n4",
+  "group": "Động từ nhóm 1 & 2",
+  "title": "Động từ nhóm 1 & 2 5/6",
+  "emoji": "🏃",
+  "words": [
+   {
+    "id": "n4-081",
+    "jp": "引く",
+    "kana": "ひく",
+    "vi": "kéo",
+    "romaji": "hiku",
+    "kanji": "引く",
+    "hanviet": "dẫn"
+   },
+   {
+    "id": "n4-082",
+    "jp": "回す",
+    "kana": "まわす",
+    "vi": "xoay",
+    "romaji": "mawasu",
+    "kanji": "回す",
+    "hanviet": "hồi"
+   },
+   {
+    "id": "n4-083",
+    "jp": "曲がる",
+    "kana": "まがる",
+    "vi": "rẽ, cong",
+    "romaji": "magaru",
+    "kanji": "曲がる",
+    "hanviet": "khúc"
+   },
+   {
+    "id": "n4-084",
+    "jp": "渡る",
+    "kana": "わたる",
+    "vi": "băng qua",
+    "romaji": "wataru",
+    "kanji": "渡る",
+    "hanviet": "độ"
+   },
+   {
+    "id": "n4-085",
+    "jp": "通る",
+    "kana": "とおる",
+    "vi": "đi qua",
+    "romaji": "tooru",
+    "kanji": "通る",
+    "hanviet": "thông"
+   },
+   {
+    "id": "n4-086",
+    "jp": "通う",
+    "kana": "かよう",
+    "vi": "đi đi về về (đến trường, công ty)",
+    "romaji": "kayou",
+    "kanji": "通う",
+    "hanviet": "thông"
+   },
+   {
+    "id": "n4-087",
+    "jp": "泊まる",
+    "kana": "とまる",
+    "vi": "trọ lại, ở qua đêm",
+    "romaji": "tomaru",
+    "kanji": "泊まる",
+    "hanviet": "bạc"
+   },
+   {
+    "id": "n4-088",
+    "jp": "登る",
+    "kana": "のぼる",
+    "vi": "leo",
+    "romaji": "noboru",
+    "kanji": "登る",
+    "hanviet": "đăng"
+   },
+   {
+    "id": "n4-089",
+    "jp": "飛ぶ",
+    "kana": "とぶ",
+    "vi": "bay",
+    "romaji": "tobu",
+    "kanji": "飛ぶ",
+    "hanviet": "phi"
+   },
+   {
+    "id": "n4-090",
+    "jp": "踊る",
+    "kana": "おどる",
+    "vi": "nhảy múa",
+    "romaji": "odoru",
+    "kanji": "踊る",
+    "hanviet": "dũng"
+   },
+   {
+    "id": "n4-091",
+    "jp": "祈る",
+    "kana": "いのる",
+    "vi": "cầu nguyện",
+    "romaji": "inoru",
+    "kanji": "祈る",
+    "hanviet": "kỳ"
+   },
+   {
+    "id": "n4-092",
+    "jp": "約束する",
+    "kana": "やくそくする",
+    "vi": "hứa hẹn",
+    "romaji": "yakusokusuru",
+    "kanji": "約束する",
+    "hanviet": "ước thúc"
+   },
+   {
+    "id": "n4-093",
+    "jp": "遠慮する",
+    "kana": "えんりょする",
+    "vi": "ngại, khách sáo",
+    "romaji": "enryosuru",
+    "kanji": "遠慮する",
+    "hanviet": "viễn lự"
+   },
+   {
+    "id": "n4-094",
+    "jp": "我慢する",
+    "kana": "がまんする",
+    "vi": "chịu đựng",
+    "romaji": "gamansuru",
+    "kanji": "我慢する",
+    "hanviet": "ngã mạn"
+   },
+   {
+    "id": "n4-095",
+    "jp": "謝る",
+    "kana": "あやまる",
+    "vi": "xin lỗi",
+    "romaji": "ayamaru",
+    "kanji": "謝る",
+    "hanviet": "tạ"
+   },
+   {
+    "id": "n4-096",
+    "jp": "褒める",
+    "kana": "ほめる",
+    "vi": "khen",
+    "romaji": "homeru",
+    "kanji": "褒める",
+    "hanviet": "bao"
+   },
+   {
+    "id": "n4-097",
+    "jp": "叱る",
+    "kana": "しかる",
+    "vi": "mắng",
+    "romaji": "shikaru",
+    "kanji": "叱る",
+    "hanviet": "sất"
+   },
+   {
+    "id": "n4-098",
+    "jp": "誘う",
+    "kana": "さそう",
+    "vi": "rủ rê, mời",
+    "romaji": "sasou",
+    "kanji": "誘う",
+    "hanviet": "dụ"
+   },
+   {
+    "id": "n4-099",
+    "jp": "断る",
+    "kana": "ことわる",
+    "vi": "từ chối",
+    "romaji": "kotowaru",
+    "kanji": "断る",
+    "hanviet": "đoạn"
+   },
+   {
+    "id": "n4-100",
+    "jp": "払う",
+    "kana": "はらう",
+    "vi": "trả tiền",
+    "romaji": "harau",
+    "kanji": "払う",
+    "hanviet": "phất"
+   }
+  ]
+ },
+ {
+  "id": "n4-l06",
+  "level": "n4",
+  "group": "Động từ nhóm 1 & 2",
+  "title": "Động từ nhóm 1 & 2 6/6",
+  "emoji": "🏃",
+  "words": [
+   {
+    "id": "n4-101",
+    "jp": "貯める",
+    "kana": "ためる",
+    "vi": "tích trữ, tiết kiệm",
+    "romaji": "tameru",
+    "kanji": "貯める",
+    "hanviet": "trữ"
+   },
+   {
+    "id": "n4-102",
+    "jp": "稼ぐ",
+    "kana": "かせぐ",
+    "vi": "kiếm tiền",
+    "romaji": "kasegu",
+    "kanji": "稼ぐ",
+    "hanviet": "giá"
+   },
+   {
+    "id": "n4-103",
+    "jp": "足りる",
+    "kana": "たりる",
+    "vi": "đủ",
+    "romaji": "tariru",
+    "kanji": "足りる",
+    "hanviet": "túc"
+   },
+   {
+    "id": "n4-104",
+    "jp": "余る",
+    "kana": "あまる",
+    "vi": "còn thừa",
+    "romaji": "amaru",
+    "kanji": "余る",
+    "hanviet": "dư"
+   },
+   {
+    "id": "n4-105",
+    "jp": "増える",
+    "kana": "ふえる",
+    "vi": "tăng lên",
+    "romaji": "fueru",
+    "kanji": "増える",
+    "hanviet": "tăng"
+   },
+   {
+    "id": "n4-106",
+    "jp": "減る",
+    "kana": "へる",
+    "vi": "giảm đi",
+    "romaji": "heru",
+    "kanji": "減る",
+    "hanviet": "giảm"
+   },
+   {
+    "id": "n4-107",
+    "jp": "上がる",
+    "kana": "あがる",
+    "vi": "tăng lên, đi lên",
+    "romaji": "agaru",
+    "kanji": "上がる",
+    "hanviet": "thượng"
+   },
+   {
+    "id": "n4-108",
+    "jp": "下がる",
+    "kana": "さがる",
+    "vi": "giảm xuống",
+    "romaji": "sagaru",
+    "kanji": "下がる",
+    "hanviet": "hạ"
+   },
+   {
+    "id": "n4-109",
+    "jp": "太る",
+    "kana": "ふとる",
+    "vi": "béo lên",
+    "romaji": "futoru",
+    "kanji": "太る",
+    "hanviet": "thái"
+   },
+   {
+    "id": "n4-110",
+    "jp": "痩せる",
+    "kana": "やせる",
+    "vi": "gầy đi",
+    "romaji": "yaseru",
+    "kanji": "痩せる",
+    "hanviet": "sấu"
+   },
+   {
+    "id": "n4-111",
+    "jp": "慣れる",
+    "kana": "なれる",
+    "vi": "quen",
+    "romaji": "nareru",
+    "kanji": "慣れる",
+    "hanviet": "quán"
+   },
+   {
+    "id": "n4-112",
+    "jp": "似る",
+    "kana": "にる",
+    "vi": "giống",
+    "romaji": "niru",
+    "kanji": "似る",
+    "hanviet": "tự"
+   },
+   {
+    "id": "n4-113",
+    "jp": "合う",
+    "kana": "あう",
+    "vi": "vừa, hợp",
+    "romaji": "au",
+    "kanji": "合う",
+    "hanviet": "hợp"
+   },
+   {
+    "id": "n4-114",
+    "jp": "役に立つ",
+    "kana": "やくにたつ",
+    "vi": "có ích",
+    "romaji": "yakunitatsu",
+    "kanji": "役に立つ",
+    "hanviet": "dịch lập"
+   },
+   {
+    "id": "n4-115",
+    "jp": "なる",
+    "kana": "なる",
+    "vi": "trở thành",
+    "romaji": "naru"
+   }
+  ]
+ },
+ {
+  "id": "n4-l07",
+  "level": "n4",
+  "group": "Tính từ N4",
+  "title": "Tính từ N4 1/3",
+  "emoji": "🎨",
+  "words": [
+   {
+    "id": "n4-116",
+    "jp": "危ない",
+    "kana": "あぶない",
+    "vi": "nguy hiểm",
+    "romaji": "abunai",
+    "kanji": "危ない",
+    "hanviet": "nguy"
+   },
+   {
+    "id": "n4-117",
+    "jp": "汚い",
+    "kana": "きたない",
+    "vi": "bẩn",
+    "romaji": "kitanai",
+    "kanji": "汚い",
+    "hanviet": "ô"
+   },
+   {
+    "id": "n4-118",
+    "jp": "硬い",
+    "kana": "かたい",
+    "vi": "cứng",
+    "romaji": "katai",
+    "kanji": "硬い",
+    "hanviet": "ngạnh"
+   },
+   {
+    "id": "n4-119",
+    "jp": "柔らかい",
+    "kana": "やわらかい",
+    "vi": "mềm",
+    "romaji": "yawarakai",
+    "kanji": "柔らかい",
+    "hanviet": "nhu"
+   },
+   {
+    "id": "n4-120",
+    "jp": "厚い",
+    "kana": "あつい",
+    "vi": "dày",
+    "romaji": "atsui",
+    "kanji": "厚い",
+    "hanviet": "hậu"
+   },
+   {
+    "id": "n4-121",
+    "jp": "薄い",
+    "kana": "うすい",
+    "vi": "mỏng, nhạt",
+    "romaji": "usui",
+    "kanji": "薄い",
+    "hanviet": "bạc"
+   },
+   {
+    "id": "n4-122",
+    "jp": "深い",
+    "kana": "ふかい",
+    "vi": "sâu",
+    "romaji": "fukai",
+    "kanji": "深い",
+    "hanviet": "thâm"
+   },
+   {
+    "id": "n4-123",
+    "jp": "浅い",
+    "kana": "あさい",
+    "vi": "nông",
+    "romaji": "asai",
+    "kanji": "浅い",
+    "hanviet": "thiển"
+   },
+   {
+    "id": "n4-124",
+    "jp": "怖い",
+    "kana": "こわい",
+    "vi": "đáng sợ",
+    "romaji": "kowai",
+    "kanji": "怖い",
+    "hanviet": "bố"
+   },
+   {
+    "id": "n4-125",
+    "jp": "恥ずかしい",
+    "kana": "はずかしい",
+    "vi": "xấu hổ",
+    "romaji": "hazukashii",
+    "kanji": "恥ずかしい",
+    "hanviet": "sỉ"
+   },
+   {
+    "id": "n4-126",
+    "jp": "寂しい",
+    "kana": "さびしい",
+    "vi": "cô đơn, buồn",
+    "romaji": "sabishii",
+    "kanji": "寂しい",
+    "hanviet": "tịch"
+   },
+   {
+    "id": "n4-127",
+    "jp": "嬉しい",
+    "kana": "うれしい",
+    "vi": "vui mừng",
+    "romaji": "ureshii",
+    "kanji": "嬉しい",
+    "hanviet": "hỉ"
+   },
+   {
+    "id": "n4-128",
+    "jp": "悲しい",
+    "kana": "かなしい",
+    "vi": "buồn",
+    "romaji": "kanashii",
+    "kanji": "悲しい",
+    "hanviet": "bi"
+   },
+   {
+    "id": "n4-129",
+    "jp": "眠い",
+    "kana": "ねむい",
+    "vi": "buồn ngủ",
+    "romaji": "nemui",
+    "kanji": "眠い",
+    "hanviet": "miên"
+   },
+   {
+    "id": "n4-130",
+    "jp": "痛い",
+    "kana": "いたい",
+    "vi": "đau",
+    "romaji": "itai",
+    "kanji": "痛い",
+    "hanviet": "thống"
+   },
+   {
+    "id": "n4-131",
+    "jp": "苦い",
+    "kana": "にがい",
+    "vi": "đắng",
+    "romaji": "nigai",
+    "kanji": "苦い",
+    "hanviet": "khổ"
+   },
+   {
+    "id": "n4-132",
+    "jp": "酸っぱい",
+    "kana": "すっぱい",
+    "vi": "chua",
+    "romaji": "suppai",
+    "kanji": "酸っぱい",
+    "hanviet": "toan"
+   }
+  ]
+ },
+ {
+  "id": "n4-l08",
+  "level": "n4",
+  "group": "Tính từ N4",
+  "title": "Tính từ N4 2/3",
+  "emoji": "🎨",
+  "words": [
+   {
+    "id": "n4-133",
+    "jp": "美しい",
+    "kana": "うつくしい",
+    "vi": "đẹp (văn chương)",
+    "romaji": "utsukushii",
+    "kanji": "美しい",
+    "hanviet": "mỹ"
+   },
+   {
+    "id": "n4-134",
+    "jp": "正しい",
+    "kana": "ただしい",
+    "vi": "đúng",
+    "romaji": "tadashii",
+    "kanji": "正しい",
+    "hanviet": "chính"
+   },
+   {
+    "id": "n4-135",
+    "jp": "詳しい",
+    "kana": "くわしい",
+    "vi": "chi tiết, am hiểu",
+    "romaji": "kuwashii",
+    "kanji": "詳しい",
+    "hanviet": "tường"
+   },
+   {
+    "id": "n4-136",
+    "jp": "珍しい",
+    "kana": "めずらしい",
+    "vi": "hiếm, lạ",
+    "romaji": "mezurashii",
+    "kanji": "珍しい",
+    "hanviet": "trân"
+   },
+   {
+    "id": "n4-137",
+    "jp": "細かい",
+    "kana": "こまかい",
+    "vi": "nhỏ nhặt, tỉ mỉ",
+    "romaji": "komakai",
+    "kanji": "細かい",
+    "hanviet": "tế"
+   },
+   {
+    "id": "n4-138",
+    "jp": "激しい",
+    "kana": "はげしい",
+    "vi": "dữ dội",
+    "romaji": "hageshii",
+    "kanji": "激しい",
+    "hanviet": "kích"
+   },
+   {
+    "id": "n4-139",
+    "jp": "ひどい",
+    "kana": "ひどい",
+    "vi": "tồi tệ, khủng khiếp",
+    "romaji": "hidoi"
+   },
+   {
+    "id": "n4-140",
+    "jp": "ずるい",
+    "kana": "ずるい",
+    "vi": "gian xảo, không công bằng",
+    "romaji": "zurui"
+   },
+   {
+    "id": "n4-141",
+    "jp": "厳しい",
+    "kana": "きびしい",
+    "vi": "nghiêm khắc",
+    "romaji": "kibishii",
+    "kanji": "厳しい",
+    "hanviet": "nghiêm"
+   },
+   {
+    "id": "n4-142",
+    "jp": "欲しい",
+    "kana": "ほしい",
+    "vi": "muốn có",
+    "romaji": "hoshii",
+    "kanji": "欲しい",
+    "hanviet": "dục"
+   },
+   {
+    "id": "n4-143",
+    "jp": "羨ましい",
+    "kana": "うらやましい",
+    "vi": "ghen tị, ngưỡng mộ",
+    "romaji": "urayamashii",
+    "kanji": "羨ましい",
+    "hanviet": "tiện"
+   },
+   {
+    "id": "n4-144",
+    "jp": "懐かしい",
+    "kana": "なつかしい",
+    "vi": "hoài niệm, nhớ nhung",
+    "romaji": "natsukashii",
+    "kanji": "懐かしい",
+    "hanviet": "hoài"
+   },
+   {
+    "id": "n4-145",
+    "jp": "うまい",
+    "kana": "うまい",
+    "vi": "ngon, giỏi",
+    "romaji": "umai"
+   },
+   {
+    "id": "n4-146",
+    "jp": "丁寧",
+    "kana": "ていねい",
+    "vi": "lịch sự, cẩn thận",
+    "romaji": "teinei",
+    "kanji": "丁寧",
+    "hanviet": "đinh ninh"
+   },
+   {
+    "id": "n4-147",
+    "jp": "特別",
+    "kana": "とくべつ",
+    "vi": "đặc biệt",
+    "romaji": "tokubetsu",
+    "kanji": "特別",
+    "hanviet": "đặc biệt"
+   },
+   {
+    "id": "n4-148",
+    "jp": "普通",
+    "kana": "ふつう",
+    "vi": "bình thường",
+    "romaji": "futsuu",
+    "kanji": "普通",
+    "hanviet": "phổ thông"
+   },
+   {
+    "id": "n4-149",
+    "jp": "必要",
+    "kana": "ひつよう",
+    "vi": "cần thiết",
+    "romaji": "hitsuyou",
+    "kanji": "必要",
+    "hanviet": "tất yếu"
+   }
+  ]
+ },
+ {
+  "id": "n4-l09",
+  "level": "n4",
+  "group": "Tính từ N4",
+  "title": "Tính từ N4 3/3",
+  "emoji": "🎨",
+  "words": [
+   {
+    "id": "n4-150",
+    "jp": "不便",
+    "kana": "ふべん",
+    "vi": "bất tiện",
+    "romaji": "fuben",
+    "kanji": "不便",
+    "hanviet": "bất tiện"
+   },
+   {
+    "id": "n4-151",
+    "jp": "簡単",
+    "kana": "かんたん",
+    "vi": "đơn giản",
+    "romaji": "kantan",
+    "kanji": "簡単",
+    "hanviet": "giản đơn"
+   },
+   {
+    "id": "n4-152",
+    "jp": "複雑",
+    "kana": "ふくざつ",
+    "vi": "phức tạp",
+    "romaji": "fukuzatsu",
+    "kanji": "複雑",
+    "hanviet": "phức tạp"
+   },
+   {
+    "id": "n4-153",
+    "jp": "無理",
+    "kana": "むり",
+    "vi": "vô lý, không thể",
+    "romaji": "muri",
+    "kanji": "無理",
+    "hanviet": "vô lý"
+   },
+   {
+    "id": "n4-154",
+    "jp": "立派",
+    "kana": "りっぱ",
+    "vi": "tuyệt vời, đường hoàng",
+    "romaji": "rippa",
+    "kanji": "立派",
+    "hanviet": "lập phái"
+   },
+   {
+    "id": "n4-155",
+    "jp": "盛ん",
+    "kana": "さかん",
+    "vi": "thịnh vượng, phát triển",
+    "romaji": "sakan",
+    "kanji": "盛ん",
+    "hanviet": "thịnh"
+   },
+   {
+    "id": "n4-156",
+    "jp": "確か",
+    "kana": "たしか",
+    "vi": "chắc chắn",
+    "romaji": "tashika",
+    "kanji": "確か",
+    "hanviet": "xác"
+   },
+   {
+    "id": "n4-157",
+    "jp": "自由",
+    "kana": "じゆう",
+    "vi": "tự do",
+    "romaji": "jiyuu",
+    "kanji": "自由",
+    "hanviet": "tự do"
+   },
+   {
+    "id": "n4-158",
+    "jp": "真面目",
+    "kana": "まじめ",
+    "vi": "nghiêm túc, chăm chỉ",
+    "romaji": "majime",
+    "kanji": "真面目",
+    "hanviet": "chân diện mục"
+   },
+   {
+    "id": "n4-159",
+    "jp": "残念",
+    "kana": "ざんねん",
+    "vi": "đáng tiếc",
+    "romaji": "zannen",
+    "kanji": "残念",
+    "hanviet": "tàn niệm"
+   },
+   {
+    "id": "n4-160",
+    "jp": "幸せ",
+    "kana": "しあわせ",
+    "vi": "hạnh phúc",
+    "romaji": "shiawase",
+    "kanji": "幸せ",
+    "hanviet": "hạnh"
+   },
+   {
+    "id": "n4-161",
+    "jp": "素敵",
+    "kana": "すてき",
+    "vi": "tuyệt vời, đẹp",
+    "romaji": "suteki",
+    "kanji": "素敵",
+    "hanviet": "tố địch"
+   },
+   {
+    "id": "n4-162",
+    "jp": "適当",
+    "kana": "てきとう",
+    "vi": "thích hợp, qua loa",
+    "romaji": "tekitou",
+    "kanji": "適当",
+    "hanviet": "thích đương"
+   },
+   {
+    "id": "n4-163",
+    "jp": "意外",
+    "kana": "いがい",
+    "vi": "bất ngờ",
+    "romaji": "igai",
+    "kanji": "意外",
+    "hanviet": "ý ngoại"
+   },
+   {
+    "id": "n4-164",
+    "jp": "十分",
+    "kana": "じゅうぶん",
+    "vi": "đủ, đầy đủ",
+    "romaji": "juubun",
+    "kanji": "十分",
+    "hanviet": "thập phân"
+   },
+   {
+    "id": "n4-165",
+    "jp": "急",
+    "kana": "きゅう",
+    "vi": "đột ngột, gấp",
+    "romaji": "kyuu",
+    "kanji": "急",
+    "hanviet": "cấp"
+   }
+  ]
+ },
+ {
+  "id": "n4-l10",
+  "level": "n4",
+  "group": "Danh từ đời sống",
+  "title": "Danh từ đời sống 1/5",
+  "emoji": "🏠",
+  "words": [
+   {
+    "id": "n4-166",
+    "jp": "趣味",
+    "kana": "しゅみ",
+    "vi": "sở thích",
+    "romaji": "shumi",
+    "kanji": "趣味",
+    "hanviet": "thú vị"
+   },
+   {
+    "id": "n4-167",
+    "jp": "旅行",
+    "kana": "りょこう",
+    "vi": "chuyến du lịch",
+    "romaji": "ryokou",
+    "kanji": "旅行",
+    "hanviet": "lữ hành"
+   },
+   {
+    "id": "n4-168",
+    "jp": "経験",
+    "kana": "けいけん",
+    "vi": "kinh nghiệm",
+    "romaji": "keiken",
+    "kanji": "経験",
+    "hanviet": "kinh nghiệm"
+   },
+   {
+    "id": "n4-169",
+    "jp": "習慣",
+    "kana": "しゅうかん",
+    "vi": "thói quen",
+    "romaji": "shuukan",
+    "kanji": "習慣",
+    "hanviet": "tập quán"
+   },
+   {
+    "id": "n4-170",
+    "jp": "予定",
+    "kana": "よてい",
+    "vi": "dự định, kế hoạch",
+    "romaji": "yotei",
+    "kanji": "予定",
+    "hanviet": "dự định"
+   },
+   {
+    "id": "n4-171",
+    "jp": "約束",
+    "kana": "やくそく",
+    "vi": "lời hứa, cuộc hẹn",
+    "romaji": "yakusoku",
+    "kanji": "約束",
+    "hanviet": "ước thúc"
+   },
+   {
+    "id": "n4-172",
+    "jp": "用事",
+    "kana": "ようじ",
+    "vi": "việc bận",
+    "romaji": "youji",
+    "kanji": "用事",
+    "hanviet": "dụng sự"
+   },
+   {
+    "id": "n4-173",
+    "jp": "都合",
+    "kana": "つごう",
+    "vi": "điều kiện thuận tiện",
+    "romaji": "tsugou",
+    "kanji": "都合",
+    "hanviet": "đô hợp"
+   },
+   {
+    "id": "n4-174",
+    "jp": "場合",
+    "kana": "ばあい",
+    "vi": "trường hợp",
+    "romaji": "baai",
+    "kanji": "場合",
+    "hanviet": "trường hợp"
+   },
+   {
+    "id": "n4-175",
+    "jp": "理由",
+    "kana": "りゆう",
+    "vi": "lý do",
+    "romaji": "riyuu",
+    "kanji": "理由",
+    "hanviet": "lý do"
+   },
+   {
+    "id": "n4-176",
+    "jp": "意見",
+    "kana": "いけん",
+    "vi": "ý kiến",
+    "romaji": "iken",
+    "kanji": "意見",
+    "hanviet": "ý kiến"
+   },
+   {
+    "id": "n4-177",
+    "jp": "考え",
+    "kana": "かんがえ",
+    "vi": "suy nghĩ",
+    "romaji": "kangae",
+    "kanji": "考え",
+    "hanviet": "khảo"
+   },
+   {
+    "id": "n4-178",
+    "jp": "気持ち",
+    "kana": "きもち",
+    "vi": "tâm trạng, cảm giác",
+    "romaji": "kimochi",
+    "kanji": "気持ち",
+    "hanviet": "khí trì"
+   },
+   {
+    "id": "n4-179",
+    "jp": "気分",
+    "kana": "きぶん",
+    "vi": "tâm trạng",
+    "romaji": "kibun",
+    "kanji": "気分",
+    "hanviet": "khí phận"
+   },
+   {
+    "id": "n4-180",
+    "jp": "夢",
+    "kana": "ゆめ",
+    "vi": "giấc mơ, ước mơ",
+    "romaji": "yume",
+    "kanji": "夢",
+    "hanviet": "mộng"
+   },
+   {
+    "id": "n4-181",
+    "jp": "思い出",
+    "kana": "おもいで",
+    "vi": "kỷ niệm",
+    "romaji": "omoide",
+    "kanji": "思い出",
+    "hanviet": "tư xuất"
+   },
+   {
+    "id": "n4-182",
+    "jp": "文化",
+    "kana": "ぶんか",
+    "vi": "văn hoá",
+    "romaji": "bunka",
+    "kanji": "文化",
+    "hanviet": "văn hoá"
+   },
+   {
+    "id": "n4-183",
+    "jp": "歴史",
+    "kana": "れきし",
+    "vi": "lịch sử",
+    "romaji": "rekishi",
+    "kanji": "歴史",
+    "hanviet": "lịch sử"
+   },
+   {
+    "id": "n4-184",
+    "jp": "社会",
+    "kana": "しゃかい",
+    "vi": "xã hội",
+    "romaji": "shakai",
+    "kanji": "社会",
+    "hanviet": "xã hội"
+   },
+   {
+    "id": "n4-185",
+    "jp": "政治",
+    "kana": "せいじ",
+    "vi": "chính trị",
+    "romaji": "seiji",
+    "kanji": "政治",
+    "hanviet": "chính trị"
+   }
+  ]
+ },
+ {
+  "id": "n4-l11",
+  "level": "n4",
+  "group": "Danh từ đời sống",
+  "title": "Danh từ đời sống 2/5",
+  "emoji": "🏠",
+  "words": [
+   {
+    "id": "n4-186",
+    "jp": "経済",
+    "kana": "けいざい",
+    "vi": "kinh tế",
+    "romaji": "keizai",
+    "kanji": "経済",
+    "hanviet": "kinh tế"
+   },
+   {
+    "id": "n4-187",
+    "jp": "会議",
+    "kana": "かいぎ",
+    "vi": "cuộc họp",
+    "romaji": "kaigi",
+    "kanji": "会議",
+    "hanviet": "hội nghị"
+   },
+   {
+    "id": "n4-188",
+    "jp": "仕事",
+    "kana": "しごと",
+    "vi": "công việc",
+    "romaji": "shigoto",
+    "kanji": "仕事",
+    "hanviet": "sĩ sự"
+   },
+   {
+    "id": "n4-189",
+    "jp": "お客さん",
+    "kana": "おきゃくさん",
+    "vi": "khách hàng",
+    "romaji": "okyakusan",
+    "kanji": "お客さん",
+    "hanviet": "khách"
+   },
+   {
+    "id": "n4-190",
+    "jp": "社長",
+    "kana": "しゃちょう",
+    "vi": "giám đốc, chủ tịch",
+    "romaji": "shachou",
+    "kanji": "社長",
+    "hanviet": "xã trưởng"
+   },
+   {
+    "id": "n4-191",
+    "jp": "部長",
+    "kana": "ぶちょう",
+    "vi": "trưởng phòng",
+    "romaji": "buchou",
+    "kanji": "部長",
+    "hanviet": "bộ trưởng"
+   },
+   {
+    "id": "n4-192",
+    "jp": "課長",
+    "kana": "かちょう",
+    "vi": "trưởng ban",
+    "romaji": "kachou",
+    "kanji": "課長",
+    "hanviet": "khoá trưởng"
+   },
+   {
+    "id": "n4-193",
+    "jp": "給料",
+    "kana": "きゅうりょう",
+    "vi": "tiền lương",
+    "romaji": "kyuuryou",
+    "kanji": "給料",
+    "hanviet": "cấp liệu"
+   },
+   {
+    "id": "n4-194",
+    "jp": "会場",
+    "kana": "かいじょう",
+    "vi": "hội trường",
+    "romaji": "kaijou",
+    "kanji": "会場",
+    "hanviet": "hội trường"
+   },
+   {
+    "id": "n4-195",
+    "jp": "工場",
+    "kana": "こうじょう",
+    "vi": "nhà máy",
+    "romaji": "koujou",
+    "kanji": "工場",
+    "hanviet": "công trường"
+   },
+   {
+    "id": "n4-196",
+    "jp": "事務所",
+    "kana": "じむしょ",
+    "vi": "văn phòng",
+    "romaji": "jimusho",
+    "kanji": "事務所",
+    "hanviet": "sự vụ sở"
+   },
+   {
+    "id": "n4-197",
+    "jp": "大使館",
+    "kana": "たいしかん",
+    "vi": "đại sứ quán",
+    "romaji": "taishikan",
+    "kanji": "大使館",
+    "hanviet": "đại sứ quán"
+   },
+   {
+    "id": "n4-198",
+    "jp": "教会",
+    "kana": "きょうかい",
+    "vi": "nhà thờ",
+    "romaji": "kyoukai",
+    "kanji": "教会",
+    "hanviet": "giáo hội"
+   },
+   {
+    "id": "n4-199",
+    "jp": "神社",
+    "kana": "じんじゃ",
+    "vi": "đền thần đạo",
+    "romaji": "jinja",
+    "kanji": "神社",
+    "hanviet": "thần xã"
+   },
+   {
+    "id": "n4-200",
+    "jp": "お寺",
+    "kana": "おてら",
+    "vi": "chùa",
+    "romaji": "otera",
+    "kanji": "お寺",
+    "hanviet": "tự"
+   },
+   {
+    "id": "n4-201",
+    "jp": "動物園",
+    "kana": "どうぶつえん",
+    "vi": "sở thú",
+    "romaji": "doubutsuen",
+    "kanji": "動物園",
+    "hanviet": "động vật viên"
+   },
+   {
+    "id": "n4-202",
+    "jp": "美術館",
+    "kana": "びじゅつかん",
+    "vi": "bảo tàng mỹ thuật",
+    "romaji": "bijutsukan",
+    "kanji": "美術館",
+    "hanviet": "mỹ thuật quán"
+   },
+   {
+    "id": "n4-203",
+    "jp": "博物館",
+    "kana": "はくぶつかん",
+    "vi": "bảo tàng",
+    "romaji": "hakubutsukan",
+    "kanji": "博物館",
+    "hanviet": "bác vật quán"
+   },
+   {
+    "id": "n4-204",
+    "jp": "海岸",
+    "kana": "かいがん",
+    "vi": "bờ biển",
+    "romaji": "kaigan",
+    "kanji": "海岸",
+    "hanviet": "hải ngạn"
+   },
+   {
+    "id": "n4-205",
+    "jp": "田舎",
+    "kana": "いなか",
+    "vi": "nông thôn, quê",
+    "romaji": "inaka",
+    "kanji": "田舎",
+    "hanviet": "điền xá"
+   }
+  ]
+ },
+ {
+  "id": "n4-l12",
+  "level": "n4",
+  "group": "Danh từ đời sống",
+  "title": "Danh từ đời sống 3/5",
+  "emoji": "🏠",
+  "words": [
+   {
+    "id": "n4-206",
+    "jp": "都会",
+    "kana": "とかい",
+    "vi": "thành phố lớn",
+    "romaji": "tokai",
+    "kanji": "都会",
+    "hanviet": "đô hội"
+   },
+   {
+    "id": "n4-207",
+    "jp": "橋",
+    "kana": "はし",
+    "vi": "cây cầu",
+    "romaji": "hashi",
+    "kanji": "橋",
+    "hanviet": "kiều"
+   },
+   {
+    "id": "n4-208",
+    "jp": "交差点",
+    "kana": "こうさてん",
+    "vi": "ngã tư",
+    "romaji": "kousaten",
+    "kanji": "交差点",
+    "hanviet": "giao sai điểm"
+   },
+   {
+    "id": "n4-209",
+    "jp": "信号",
+    "kana": "しんごう",
+    "vi": "đèn tín hiệu",
+    "romaji": "shingou",
+    "kanji": "信号",
+    "hanviet": "tín hiệu"
+   },
+   {
+    "id": "n4-210",
+    "jp": "踏切",
+    "kana": "ふみきり",
+    "vi": "chỗ chắn tàu",
+    "romaji": "fumikiri",
+    "kanji": "踏切",
+    "hanviet": "đạp thiết"
+   },
+   {
+    "id": "n4-211",
+    "jp": "角",
+    "kana": "かど",
+    "vi": "góc, ngã rẽ",
+    "romaji": "kado",
+    "kanji": "角",
+    "hanviet": "giác"
+   },
+   {
+    "id": "n4-212",
+    "jp": "地図",
+    "kana": "ちず",
+    "vi": "bản đồ",
+    "romaji": "chizu",
+    "kanji": "地図",
+    "hanviet": "địa đồ"
+   },
+   {
+    "id": "n4-213",
+    "jp": "地震",
+    "kana": "じしん",
+    "vi": "động đất",
+    "romaji": "jishin",
+    "kanji": "地震",
+    "hanviet": "địa chấn"
+   },
+   {
+    "id": "n4-214",
+    "jp": "火事",
+    "kana": "かじ",
+    "vi": "hoả hoạn",
+    "romaji": "kaji",
+    "kanji": "火事",
+    "hanviet": "hoả sự"
+   },
+   {
+    "id": "n4-215",
+    "jp": "事故",
+    "kana": "じこ",
+    "vi": "tai nạn",
+    "romaji": "jiko",
+    "kanji": "事故",
+    "hanviet": "sự cố"
+   },
+   {
+    "id": "n4-216",
+    "jp": "試合",
+    "kana": "しあい",
+    "vi": "trận đấu",
+    "romaji": "shiai",
+    "kanji": "試合",
+    "hanviet": "thí hợp"
+   },
+   {
+    "id": "n4-217",
+    "jp": "試験",
+    "kana": "しけん",
+    "vi": "kỳ thi",
+    "romaji": "shiken",
+    "kanji": "試験",
+    "hanviet": "thí nghiệm"
+   },
+   {
+    "id": "n4-218",
+    "jp": "宿題",
+    "kana": "しゅくだい",
+    "vi": "bài tập về nhà",
+    "romaji": "shukudai",
+    "kanji": "宿題",
+    "hanviet": "túc đề"
+   },
+   {
+    "id": "n4-219",
+    "jp": "作文",
+    "kana": "さくぶん",
+    "vi": "bài văn",
+    "romaji": "sakubun",
+    "kanji": "作文",
+    "hanviet": "tác văn"
+   },
+   {
+    "id": "n4-220",
+    "jp": "説明",
+    "kana": "せつめい",
+    "vi": "sự giải thích",
+    "romaji": "setsumei",
+    "kanji": "説明",
+    "hanviet": "thuyết minh"
+   },
+   {
+    "id": "n4-221",
+    "jp": "意味",
+    "kana": "いみ",
+    "vi": "ý nghĩa",
+    "romaji": "imi",
+    "kanji": "意味",
+    "hanviet": "ý vị"
+   },
+   {
+    "id": "n4-222",
+    "jp": "言葉",
+    "kana": "ことば",
+    "vi": "từ ngữ, lời nói",
+    "romaji": "kotoba",
+    "kanji": "言葉",
+    "hanviet": "ngôn diệp"
+   },
+   {
+    "id": "n4-223",
+    "jp": "漢字",
+    "kana": "かんじ",
+    "vi": "chữ Hán",
+    "romaji": "kanji",
+    "kanji": "漢字",
+    "hanviet": "hán tự"
+   },
+   {
+    "id": "n4-224",
+    "jp": "文法",
+    "kana": "ぶんぽう",
+    "vi": "ngữ pháp",
+    "romaji": "bunpou",
+    "kanji": "文法",
+    "hanviet": "văn pháp"
+   },
+   {
+    "id": "n4-225",
+    "jp": "会話",
+    "kana": "かいわ",
+    "vi": "hội thoại",
+    "romaji": "kaiwa",
+    "kanji": "会話",
+    "hanviet": "hội thoại"
+   }
+  ]
+ },
+ {
+  "id": "n4-l13",
+  "level": "n4",
+  "group": "Danh từ đời sống",
+  "title": "Danh từ đời sống 4/5",
+  "emoji": "🏠",
+  "words": [
+   {
+    "id": "n4-226",
+    "jp": "発音",
+    "kana": "はつおん",
+    "vi": "phát âm",
+    "romaji": "hatsuon",
+    "kanji": "発音",
+    "hanviet": "phát âm"
+   },
+   {
+    "id": "n4-227",
+    "jp": "初め",
+    "kana": "はじめ",
+    "vi": "lúc đầu",
+    "romaji": "hajime",
+    "kanji": "初め",
+    "hanviet": "sơ"
+   },
+   {
+    "id": "n4-228",
+    "jp": "最後",
+    "kana": "さいご",
+    "vi": "cuối cùng",
+    "romaji": "saigo",
+    "kanji": "最後",
+    "hanviet": "tối hậu"
+   },
+   {
+    "id": "n4-229",
+    "jp": "最初",
+    "kana": "さいしょ",
+    "vi": "đầu tiên",
+    "romaji": "saisho",
+    "kanji": "最初",
+    "hanviet": "tối sơ"
+   },
+   {
+    "id": "n4-230",
+    "jp": "番号",
+    "kana": "ばんごう",
+    "vi": "số, con số",
+    "romaji": "bangou",
+    "kanji": "番号",
+    "hanviet": "phiên hiệu"
+   },
+   {
+    "id": "n4-231",
+    "jp": "住所",
+    "kana": "じゅうしょ",
+    "vi": "địa chỉ",
+    "romaji": "juusho",
+    "kanji": "住所",
+    "hanviet": "trú sở"
+   },
+   {
+    "id": "n4-232",
+    "jp": "名前",
+    "kana": "なまえ",
+    "vi": "tên",
+    "romaji": "namae",
+    "kanji": "名前",
+    "hanviet": "danh tiền"
+   },
+   {
+    "id": "n4-233",
+    "jp": "お土産",
+    "kana": "おみやげ",
+    "vi": "quà lưu niệm",
+    "romaji": "omiyage",
+    "kanji": "お土産",
+    "hanviet": "thổ sản"
+   },
+   {
+    "id": "n4-234",
+    "jp": "プレゼント",
+    "kana": "プレゼント",
+    "vi": "món quà",
+    "romaji": "purezento"
+   },
+   {
+    "id": "n4-235",
+    "jp": "お祝い",
+    "kana": "おいわい",
+    "vi": "chúc mừng, quà mừng",
+    "romaji": "oiwai",
+    "kanji": "お祝い",
+    "hanviet": "chúc"
+   },
+   {
+    "id": "n4-236",
+    "jp": "お見舞い",
+    "kana": "おみまい",
+    "vi": "thăm bệnh",
+    "romaji": "omimai",
+    "kanji": "お見舞い",
+    "hanviet": "kiến vũ"
+   },
+   {
+    "id": "n4-237",
+    "jp": "留守",
+    "kana": "るす",
+    "vi": "vắng nhà",
+    "romaji": "rusu",
+    "kanji": "留守",
+    "hanviet": "lưu thủ"
+   },
+   {
+    "id": "n4-238",
+    "jp": "お弁当",
+    "kana": "おべんとう",
+    "vi": "cơm hộp",
+    "romaji": "obentou",
+    "kanji": "お弁当",
+    "hanviet": "biện đương"
+   },
+   {
+    "id": "n4-239",
+    "jp": "お風呂",
+    "kana": "おふろ",
+    "vi": "bồn tắm, tắm",
+    "romaji": "ofuro",
+    "kanji": "お風呂",
+    "hanviet": "phong lữ"
+   },
+   {
+    "id": "n4-240",
+    "jp": "シャワー",
+    "kana": "シャワー",
+    "vi": "vòi hoa sen",
+    "romaji": "shawaa"
+   },
+   {
+    "id": "n4-241",
+    "jp": "エアコン",
+    "kana": "エアコン",
+    "vi": "máy điều hoà",
+    "romaji": "eakon"
+   },
+   {
+    "id": "n4-242",
+    "jp": "ストーブ",
+    "kana": "ストーブ",
+    "vi": "lò sưởi",
+    "romaji": "sutoobu"
+   },
+   {
+    "id": "n4-243",
+    "jp": "ガス",
+    "kana": "ガス",
+    "vi": "ga",
+    "romaji": "gasu"
+   },
+   {
+    "id": "n4-244",
+    "jp": "ラジオ",
+    "kana": "ラジオ",
+    "vi": "radio",
+    "romaji": "rajio"
+   },
+   {
+    "id": "n4-245",
+    "jp": "スマホ",
+    "kana": "スマホ",
+    "vi": "điện thoại thông minh",
+    "romaji": "sumaho"
+   }
+  ]
+ },
+ {
+  "id": "n4-l14",
+  "level": "n4",
+  "group": "Danh từ đời sống",
+  "title": "Danh từ đời sống 5/5",
+  "emoji": "🏠",
+  "words": [
+   {
+    "id": "n4-246",
+    "jp": "メール",
+    "kana": "メール",
+    "vi": "email",
+    "romaji": "meeru"
+   },
+   {
+    "id": "n4-247",
+    "jp": "インターネット",
+    "kana": "インターネット",
+    "vi": "internet",
+    "romaji": "intaanetto"
+   },
+   {
+    "id": "n4-248",
+    "jp": "ニュース",
+    "kana": "ニュース",
+    "vi": "bản tin",
+    "romaji": "nyuusu"
+   },
+   {
+    "id": "n4-249",
+    "jp": "番組",
+    "kana": "ばんぐみ",
+    "vi": "chương trình (TV)",
+    "romaji": "bangumi",
+    "kanji": "番組",
+    "hanviet": "phiên tổ"
+   },
+   {
+    "id": "n4-250",
+    "jp": "ゲーム",
+    "kana": "ゲーム",
+    "vi": "trò chơi",
+    "romaji": "geemu"
+   },
+   {
+    "id": "n4-251",
+    "jp": "スポーツ",
+    "kana": "スポーツ",
+    "vi": "thể thao",
+    "romaji": "supootsu"
+   },
+   {
+    "id": "n4-252",
+    "jp": "サッカー",
+    "kana": "サッカー",
+    "vi": "bóng đá",
+    "romaji": "sakkaa"
+   },
+   {
+    "id": "n4-253",
+    "jp": "テニス",
+    "kana": "テニス",
+    "vi": "quần vợt",
+    "romaji": "tenisu"
+   },
+   {
+    "id": "n4-254",
+    "jp": "ピアノ",
+    "kana": "ピアノ",
+    "vi": "đàn piano",
+    "romaji": "piano"
+   },
+   {
+    "id": "n4-255",
+    "jp": "ギター",
+    "kana": "ギター",
+    "vi": "đàn ghi-ta",
+    "romaji": "gitaa"
+   },
+   {
+    "id": "n4-256",
+    "jp": "音楽",
+    "kana": "おんがく",
+    "vi": "âm nhạc",
+    "romaji": "ongaku",
+    "kanji": "音楽",
+    "hanviet": "âm nhạc"
+   },
+   {
+    "id": "n4-257",
+    "jp": "絵",
+    "kana": "え",
+    "vi": "bức tranh",
+    "romaji": "e",
+    "kanji": "絵",
+    "hanviet": "hội"
+   },
+   {
+    "id": "n4-258",
+    "jp": "映画",
+    "kana": "えいが",
+    "vi": "phim",
+    "romaji": "eiga",
+    "kanji": "映画",
+    "hanviet": "ánh hoạ"
+   },
+   {
+    "id": "n4-259",
+    "jp": "小説",
+    "kana": "しょうせつ",
+    "vi": "tiểu thuyết",
+    "romaji": "shousetsu",
+    "kanji": "小説",
+    "hanviet": "tiểu thuyết"
+   },
+   {
+    "id": "n4-260",
+    "jp": "漫画",
+    "kana": "まんが",
+    "vi": "truyện tranh",
+    "romaji": "manga",
+    "kanji": "漫画",
+    "hanviet": "mạn hoạ"
+   },
+   {
+    "id": "n4-261",
+    "jp": "祭り",
+    "kana": "まつり",
+    "vi": "lễ hội",
+    "romaji": "matsuri",
+    "kanji": "祭り",
+    "hanviet": "tế"
+   },
+   {
+    "id": "n4-262",
+    "jp": "花見",
+    "kana": "はなみ",
+    "vi": "ngắm hoa anh đào",
+    "romaji": "hanami",
+    "kanji": "花見",
+    "hanviet": "hoa kiến"
+   },
+   {
+    "id": "n4-263",
+    "jp": "正月",
+    "kana": "しょうがつ",
+    "vi": "Tết (Nhật)",
+    "romaji": "shougatsu",
+    "kanji": "正月",
+    "hanviet": "chính nguyệt"
+   },
+   {
+    "id": "n4-264",
+    "jp": "桜",
+    "kana": "さくら",
+    "vi": "hoa anh đào",
+    "romaji": "sakura",
+    "kanji": "桜",
+    "hanviet": "anh"
+   }
+  ]
+ },
+ {
+  "id": "n4-l15",
+  "level": "n4",
+  "group": "Sức khoẻ & Cơ thể",
+  "title": "Sức khoẻ & Cơ thể",
+  "emoji": "💊",
+  "words": [
+   {
+    "id": "n4-265",
+    "jp": "病気",
+    "kana": "びょうき",
+    "vi": "bệnh",
+    "romaji": "byouki",
+    "kanji": "病気",
+    "hanviet": "bệnh khí"
+   },
+   {
+    "id": "n4-266",
+    "jp": "風邪",
+    "kana": "かぜ",
+    "vi": "cảm lạnh",
+    "romaji": "kaze",
+    "kanji": "風邪",
+    "hanviet": "phong tà"
+   },
+   {
+    "id": "n4-267",
+    "jp": "熱",
+    "kana": "ねつ",
+    "vi": "sốt, nhiệt",
+    "romaji": "netsu",
+    "kanji": "熱",
+    "hanviet": "nhiệt"
+   },
+   {
+    "id": "n4-268",
+    "jp": "咳",
+    "kana": "せき",
+    "vi": "ho",
+    "romaji": "seki",
+    "kanji": "咳",
+    "hanviet": "khái"
+   },
+   {
+    "id": "n4-269",
+    "jp": "怪我",
+    "kana": "けが",
+    "vi": "vết thương",
+    "romaji": "kega",
+    "kanji": "怪我",
+    "hanviet": "quái ngã"
+   },
+   {
+    "id": "n4-270",
+    "jp": "具合",
+    "kana": "ぐあい",
+    "vi": "tình trạng (sức khoẻ)",
+    "romaji": "guai",
+    "kanji": "具合",
+    "hanviet": "cụ hợp"
+   },
+   {
+    "id": "n4-271",
+    "jp": "健康",
+    "kana": "けんこう",
+    "vi": "sức khoẻ",
+    "romaji": "kenkou",
+    "kanji": "健康",
+    "hanviet": "kiện khang"
+   },
+   {
+    "id": "n4-272",
+    "jp": "歯医者",
+    "kana": "はいしゃ",
+    "vi": "nha sĩ",
+    "romaji": "haisha",
+    "kanji": "歯医者",
+    "hanviet": "xỉ y giả"
+   },
+   {
+    "id": "n4-273",
+    "jp": "体温",
+    "kana": "たいおん",
+    "vi": "thân nhiệt",
+    "romaji": "taion",
+    "kanji": "体温",
+    "hanviet": "thể ôn"
+   },
+   {
+    "id": "n4-274",
+    "jp": "髪",
+    "kana": "かみ",
+    "vi": "tóc",
+    "romaji": "kami",
+    "kanji": "髪",
+    "hanviet": "phát"
+   },
+   {
+    "id": "n4-275",
+    "jp": "首",
+    "kana": "くび",
+    "vi": "cổ",
+    "romaji": "kubi",
+    "kanji": "首",
+    "hanviet": "thủ"
+   },
+   {
+    "id": "n4-276",
+    "jp": "喉",
+    "kana": "のど",
+    "vi": "cổ họng",
+    "romaji": "nodo",
+    "kanji": "喉",
+    "hanviet": "hầu"
+   },
+   {
+    "id": "n4-277",
+    "jp": "背",
+    "kana": "せ",
+    "vi": "lưng, chiều cao",
+    "romaji": "se",
+    "kanji": "背",
+    "hanviet": "bối"
+   },
+   {
+    "id": "n4-278",
+    "jp": "胸",
+    "kana": "むね",
+    "vi": "ngực",
+    "romaji": "mune",
+    "kanji": "胸",
+    "hanviet": "hung"
+   },
+   {
+    "id": "n4-279",
+    "jp": "指",
+    "kana": "ゆび",
+    "vi": "ngón tay",
+    "romaji": "yubi",
+    "kanji": "指",
+    "hanviet": "chỉ"
+   },
+   {
+    "id": "n4-280",
+    "jp": "心",
+    "kana": "こころ",
+    "vi": "trái tim, tâm hồn",
+    "romaji": "kokoro",
+    "kanji": "心",
+    "hanviet": "tâm"
+   }
+  ]
+ },
+ {
+  "id": "n4-l16",
+  "level": "n4",
+  "group": "Ăn uống & Mua sắm",
+  "title": "Ăn uống & Mua sắm 1/2",
+  "emoji": "🛒",
+  "words": [
+   {
+    "id": "n4-281",
+    "jp": "味",
+    "kana": "あじ",
+    "vi": "vị",
+    "romaji": "aji",
+    "kanji": "味",
+    "hanviet": "vị"
+   },
+   {
+    "id": "n4-282",
+    "jp": "お皿",
+    "kana": "おさら",
+    "vi": "cái đĩa",
+    "romaji": "osara",
+    "kanji": "お皿",
+    "hanviet": "mãnh"
+   },
+   {
+    "id": "n4-283",
+    "jp": "茶碗",
+    "kana": "ちゃわん",
+    "vi": "bát cơm",
+    "romaji": "chawan",
+    "kanji": "茶碗",
+    "hanviet": "trà uyển"
+   },
+   {
+    "id": "n4-284",
+    "jp": "箸",
+    "kana": "はし",
+    "vi": "đũa",
+    "romaji": "hashi",
+    "kanji": "箸",
+    "hanviet": "trợ"
+   },
+   {
+    "id": "n4-285",
+    "jp": "スプーン",
+    "kana": "スプーン",
+    "vi": "cái thìa",
+    "romaji": "supuun"
+   },
+   {
+    "id": "n4-286",
+    "jp": "フォーク",
+    "kana": "フォーク",
+    "vi": "cái dĩa",
+    "romaji": "fooku"
+   },
+   {
+    "id": "n4-287",
+    "jp": "ナイフ",
+    "kana": "ナイフ",
+    "vi": "con dao ăn",
+    "romaji": "naifu"
+   },
+   {
+    "id": "n4-288",
+    "jp": "コップ",
+    "kana": "コップ",
+    "vi": "cái cốc",
+    "romaji": "koppu"
+   },
+   {
+    "id": "n4-289",
+    "jp": "ビール",
+    "kana": "ビール",
+    "vi": "bia",
+    "romaji": "biiru"
+   },
+   {
+    "id": "n4-290",
+    "jp": "ワイン",
+    "kana": "ワイン",
+    "vi": "rượu vang",
+    "romaji": "wain"
+   },
+   {
+    "id": "n4-291",
+    "jp": "米",
+    "kana": "こめ",
+    "vi": "gạo",
+    "romaji": "kome",
+    "kanji": "米",
+    "hanviet": "mễ"
+   },
+   {
+    "id": "n4-292",
+    "jp": "肉屋",
+    "kana": "にくや",
+    "vi": "cửa hàng thịt",
+    "romaji": "nikuya",
+    "kanji": "肉屋",
+    "hanviet": "nhục ốc"
+   },
+   {
+    "id": "n4-293",
+    "jp": "八百屋",
+    "kana": "やおや",
+    "vi": "cửa hàng rau",
+    "romaji": "yaoya",
+    "kanji": "八百屋",
+    "hanviet": "bát bách ốc"
+   },
+   {
+    "id": "n4-294",
+    "jp": "値段",
+    "kana": "ねだん",
+    "vi": "giá cả",
+    "romaji": "nedan",
+    "kanji": "値段",
+    "hanviet": "trị đoạn"
+   }
+  ]
+ },
+ {
+  "id": "n4-l17",
+  "level": "n4",
+  "group": "Ăn uống & Mua sắm",
+  "title": "Ăn uống & Mua sắm 2/2",
+  "emoji": "🛒",
+  "words": [
+   {
+    "id": "n4-295",
+    "jp": "割引",
+    "kana": "わりびき",
+    "vi": "giảm giá",
+    "romaji": "waribiki",
+    "kanji": "割引",
+    "hanviet": "cát dẫn"
+   },
+   {
+    "id": "n4-296",
+    "jp": "無料",
+    "kana": "むりょう",
+    "vi": "miễn phí",
+    "romaji": "muryou",
+    "kanji": "無料",
+    "hanviet": "vô liệu"
+   },
+   {
+    "id": "n4-297",
+    "jp": "おつり",
+    "kana": "おつり",
+    "vi": "tiền thừa",
+    "romaji": "otsuri"
+   },
+   {
+    "id": "n4-298",
+    "jp": "袋",
+    "kana": "ふくろ",
+    "vi": "cái túi",
+    "romaji": "fukuro",
+    "kanji": "袋",
+    "hanviet": "đại"
+   },
+   {
+    "id": "n4-299",
+    "jp": "商品",
+    "kana": "しょうひん",
+    "vi": "hàng hoá",
+    "romaji": "shouhin",
+    "kanji": "商品",
+    "hanviet": "thương phẩm"
+   },
+   {
+    "id": "n4-300",
+    "jp": "品物",
+    "kana": "しなもの",
+    "vi": "hàng, đồ vật",
+    "romaji": "shinamono",
+    "kanji": "品物",
+    "hanviet": "phẩm vật"
+   },
+   {
+    "id": "n4-301",
+    "jp": "サイズ",
+    "kana": "サイズ",
+    "vi": "kích cỡ",
+    "romaji": "saizu"
+   },
+   {
+    "id": "n4-302",
+    "jp": "セーター",
+    "kana": "セーター",
+    "vi": "áo len",
+    "romaji": "seetaa"
+   },
+   {
+    "id": "n4-303",
+    "jp": "スカート",
+    "kana": "スカート",
+    "vi": "váy",
+    "romaji": "sukaato"
+   },
+   {
+    "id": "n4-304",
+    "jp": "ズボン",
+    "kana": "ズボン",
+    "vi": "quần dài",
+    "romaji": "zubon"
+   },
+   {
+    "id": "n4-305",
+    "jp": "ネクタイ",
+    "kana": "ネクタイ",
+    "vi": "cà vạt",
+    "romaji": "nekutai"
+   },
+   {
+    "id": "n4-306",
+    "jp": "指輪",
+    "kana": "ゆびわ",
+    "vi": "nhẫn",
+    "romaji": "yubiwa",
+    "kanji": "指輪",
+    "hanviet": "chỉ luân"
+   },
+   {
+    "id": "n4-307",
+    "jp": "手袋",
+    "kana": "てぶくろ",
+    "vi": "găng tay",
+    "romaji": "tebukuro",
+    "kanji": "手袋",
+    "hanviet": "thủ đại"
+   },
+   {
+    "id": "n4-308",
+    "jp": "着物",
+    "kana": "きもの",
+    "vi": "kimono",
+    "romaji": "kimono",
+    "kanji": "着物",
+    "hanviet": "trước vật"
+   }
+  ]
+ },
+ {
+  "id": "n4-l18",
+  "level": "n4",
+  "group": "Giao thông & Nơi chốn",
+  "title": "Giao thông & Nơi chốn 1/2",
+  "emoji": "🚉",
+  "words": [
+   {
+    "id": "n4-309",
+    "jp": "運転手",
+    "kana": "うんてんしゅ",
+    "vi": "tài xế",
+    "romaji": "untenshu",
+    "kanji": "運転手",
+    "hanviet": "vận chuyển thủ"
+   },
+   {
+    "id": "n4-310",
+    "jp": "道路",
+    "kana": "どうろ",
+    "vi": "đường sá",
+    "romaji": "douro",
+    "kanji": "道路",
+    "hanviet": "đạo lộ"
+   },
+   {
+    "id": "n4-311",
+    "jp": "歩道",
+    "kana": "ほどう",
+    "vi": "vỉa hè",
+    "romaji": "hodou",
+    "kanji": "歩道",
+    "hanviet": "bộ đạo"
+   },
+   {
+    "id": "n4-312",
+    "jp": "駐車場",
+    "kana": "ちゅうしゃじょう",
+    "vi": "bãi đỗ xe",
+    "romaji": "chuushajou",
+    "kanji": "駐車場",
+    "hanviet": "trú xa trường"
+   },
+   {
+    "id": "n4-313",
+    "jp": "乗り場",
+    "kana": "のりば",
+    "vi": "bến xe",
+    "romaji": "noriba",
+    "kanji": "乗り場",
+    "hanviet": "thừa trường"
+   },
+   {
+    "id": "n4-314",
+    "jp": "切符売り場",
+    "kana": "きっぷうりば",
+    "vi": "chỗ bán vé",
+    "romaji": "kippuuriba",
+    "kanji": "切符売り場",
+    "hanviet": "thiết phù mại trường"
+   },
+   {
+    "id": "n4-315",
+    "jp": "特急",
+    "kana": "とっきゅう",
+    "vi": "tàu tốc hành đặc biệt",
+    "romaji": "tokkyuu",
+    "kanji": "特急",
+    "hanviet": "đặc cấp"
+   },
+   {
+    "id": "n4-316",
+    "jp": "急行",
+    "kana": "きゅうこう",
+    "vi": "tàu nhanh",
+    "romaji": "kyuukou",
+    "kanji": "急行",
+    "hanviet": "cấp hành"
+   },
+   {
+    "id": "n4-317",
+    "jp": "普通電車",
+    "kana": "ふつうでんしゃ",
+    "vi": "tàu thường",
+    "romaji": "futsuudensha",
+    "kanji": "普通電車",
+    "hanviet": "phổ thông điện xa"
+   },
+   {
+    "id": "n4-318",
+    "jp": "最終",
+    "kana": "さいしゅう",
+    "vi": "chuyến cuối",
+    "romaji": "saishuu",
+    "kanji": "最終",
+    "hanviet": "tối chung"
+   },
+   {
+    "id": "n4-319",
+    "jp": "片道",
+    "kana": "かたみち",
+    "vi": "một chiều",
+    "romaji": "katamichi",
+    "kanji": "片道",
+    "hanviet": "phiến đạo"
+   }
+  ]
+ },
+ {
+  "id": "n4-l19",
+  "level": "n4",
+  "group": "Giao thông & Nơi chốn",
+  "title": "Giao thông & Nơi chốn 2/2",
+  "emoji": "🚉",
+  "words": [
+   {
+    "id": "n4-320",
+    "jp": "往復",
+    "kana": "おうふく",
+    "vi": "khứ hồi",
+    "romaji": "oufuku",
+    "kanji": "往復",
+    "hanviet": "vãng phục"
+   },
+   {
+    "id": "n4-321",
+    "jp": "出口",
+    "kana": "でぐち",
+    "vi": "lối ra",
+    "romaji": "deguchi",
+    "kanji": "出口",
+    "hanviet": "xuất khẩu"
+   },
+   {
+    "id": "n4-322",
+    "jp": "入口",
+    "kana": "いりぐち",
+    "vi": "lối vào",
+    "romaji": "iriguchi",
+    "kanji": "入口",
+    "hanviet": "nhập khẩu"
+   },
+   {
+    "id": "n4-323",
+    "jp": "非常口",
+    "kana": "ひじょうぐち",
+    "vi": "lối thoát hiểm",
+    "romaji": "hijouguchi",
+    "kanji": "非常口",
+    "hanviet": "phi thường khẩu"
+   },
+   {
+    "id": "n4-324",
+    "jp": "階段",
+    "kana": "かいだん",
+    "vi": "cầu thang",
+    "romaji": "kaidan",
+    "kanji": "階段",
+    "hanviet": "giai đoạn"
+   },
+   {
+    "id": "n4-325",
+    "jp": "エレベーター",
+    "kana": "エレベーター",
+    "vi": "thang máy",
+    "romaji": "erebeetaa"
+   },
+   {
+    "id": "n4-326",
+    "jp": "エスカレーター",
+    "kana": "エスカレーター",
+    "vi": "thang cuốn",
+    "romaji": "esukareetaa"
+   },
+   {
+    "id": "n4-327",
+    "jp": "寝室",
+    "kana": "しんしつ",
+    "vi": "phòng ngủ",
+    "romaji": "shinshitsu",
+    "kanji": "寝室",
+    "hanviet": "tẩm thất"
+   },
+   {
+    "id": "n4-328",
+    "jp": "屋上",
+    "kana": "おくじょう",
+    "vi": "sân thượng",
+    "romaji": "okujou",
+    "kanji": "屋上",
+    "hanviet": "ốc thượng"
+   },
+   {
+    "id": "n4-329",
+    "jp": "地下",
+    "kana": "ちか",
+    "vi": "tầng hầm",
+    "romaji": "chika",
+    "kanji": "地下",
+    "hanviet": "địa hạ"
+   },
+   {
+    "id": "n4-330",
+    "jp": "建物",
+    "kana": "たてもの",
+    "vi": "toà nhà",
+    "romaji": "tatemono",
+    "kanji": "建物",
+    "hanviet": "kiến vật"
+   }
+  ]
+ },
+ {
+  "id": "n4-l20",
+  "level": "n4",
+  "group": "Thời gian & Số lượng",
+  "title": "Thời gian & Số lượng 1/4",
+  "emoji": "⏳",
+  "words": [
+   {
+    "id": "n4-331",
+    "jp": "最近",
+    "kana": "さいきん",
+    "vi": "gần đây",
+    "romaji": "saikin",
+    "kanji": "最近",
+    "hanviet": "tối cận"
+   },
+   {
+    "id": "n4-332",
+    "jp": "将来",
+    "kana": "しょうらい",
+    "vi": "tương lai",
+    "romaji": "shourai",
+    "kanji": "将来",
+    "hanviet": "tương lai"
+   },
+   {
+    "id": "n4-333",
+    "jp": "昔",
+    "kana": "むかし",
+    "vi": "ngày xưa",
+    "romaji": "mukashi",
+    "kanji": "昔",
+    "hanviet": "tích"
+   },
+   {
+    "id": "n4-334",
+    "jp": "今度",
+    "kana": "こんど",
+    "vi": "lần này, lần sau",
+    "romaji": "kondo",
+    "kanji": "今度",
+    "hanviet": "kim độ"
+   },
+   {
+    "id": "n4-335",
+    "jp": "この間",
+    "kana": "このあいだ",
+    "vi": "hôm trước",
+    "romaji": "konoaida",
+    "kanji": "この間",
+    "hanviet": "gian"
+   },
+   {
+    "id": "n4-336",
+    "jp": "先",
+    "kana": "さき",
+    "vi": "trước, tiếp theo",
+    "romaji": "saki",
+    "kanji": "先",
+    "hanviet": "tiên"
+   },
+   {
+    "id": "n4-337",
+    "jp": "後",
+    "kana": "あと",
+    "vi": "sau",
+    "romaji": "ato",
+    "kanji": "後",
+    "hanviet": "hậu"
+   },
+   {
+    "id": "n4-338",
+    "jp": "夕方",
+    "kana": "ゆうがた",
+    "vi": "chiều tối",
+    "romaji": "yuugata",
+    "kanji": "夕方",
+    "hanviet": "tịch phương"
+   },
+   {
+    "id": "n4-339",
+    "jp": "夜中",
+    "kana": "よなか",
+    "vi": "nửa đêm",
+    "romaji": "yonaka",
+    "kanji": "夜中",
+    "hanviet": "dạ trung"
+   },
+   {
+    "id": "n4-340",
+    "jp": "毎週",
+    "kana": "まいしゅう",
+    "vi": "mỗi tuần",
+    "romaji": "maishuu",
+    "kanji": "毎週",
+    "hanviet": "mỗi chu"
+   },
+   {
+    "id": "n4-341",
+    "jp": "毎月",
+    "kana": "まいつき",
+    "vi": "mỗi tháng",
+    "romaji": "maitsuki",
+    "kanji": "毎月",
+    "hanviet": "mỗi nguyệt"
+   },
+   {
+    "id": "n4-342",
+    "jp": "毎年",
+    "kana": "まいとし",
+    "vi": "mỗi năm",
+    "romaji": "maitoshi",
+    "kanji": "毎年",
+    "hanviet": "mỗi niên"
+   },
+   {
+    "id": "n4-343",
+    "jp": "週末",
+    "kana": "しゅうまつ",
+    "vi": "cuối tuần",
+    "romaji": "shuumatsu",
+    "kanji": "週末",
+    "hanviet": "chu mạt"
+   },
+   {
+    "id": "n4-344",
+    "jp": "平日",
+    "kana": "へいじつ",
+    "vi": "ngày thường",
+    "romaji": "heijitsu",
+    "kanji": "平日",
+    "hanviet": "bình nhật"
+   },
+   {
+    "id": "n4-345",
+    "jp": "季節",
+    "kana": "きせつ",
+    "vi": "mùa",
+    "romaji": "kisetsu",
+    "kanji": "季節",
+    "hanviet": "quý tiết"
+   },
+   {
+    "id": "n4-346",
+    "jp": "梅雨",
+    "kana": "つゆ",
+    "vi": "mùa mưa",
+    "romaji": "tsuyu",
+    "kanji": "梅雨",
+    "hanviet": "mai vũ"
+   }
+  ]
+ },
+ {
+  "id": "n4-l21",
+  "level": "n4",
+  "group": "Thời gian & Số lượng",
+  "title": "Thời gian & Số lượng 2/4",
+  "emoji": "⏳",
+  "words": [
+   {
+    "id": "n4-347",
+    "jp": "世紀",
+    "kana": "せいき",
+    "vi": "thế kỷ",
+    "romaji": "seiki",
+    "kanji": "世紀",
+    "hanviet": "thế kỷ"
+   },
+   {
+    "id": "n4-348",
+    "jp": "半年",
+    "kana": "はんとし",
+    "vi": "nửa năm",
+    "romaji": "hantoshi",
+    "kanji": "半年",
+    "hanviet": "bán niên"
+   },
+   {
+    "id": "n4-349",
+    "jp": "ずっと",
+    "kana": "ずっと",
+    "vi": "suốt, liên tục",
+    "romaji": "zutto"
+   },
+   {
+    "id": "n4-350",
+    "jp": "もうすぐ",
+    "kana": "もうすぐ",
+    "vi": "sắp sửa",
+    "romaji": "mousugu"
+   },
+   {
+    "id": "n4-351",
+    "jp": "やっと",
+    "kana": "やっと",
+    "vi": "cuối cùng cũng",
+    "romaji": "yatto"
+   },
+   {
+    "id": "n4-352",
+    "jp": "とうとう",
+    "kana": "とうとう",
+    "vi": "rốt cuộc",
+    "romaji": "toutou"
+   },
+   {
+    "id": "n4-353",
+    "jp": "急に",
+    "kana": "きゅうに",
+    "vi": "đột nhiên",
+    "romaji": "kyuuni",
+    "kanji": "急に",
+    "hanviet": "cấp"
+   },
+   {
+    "id": "n4-354",
+    "jp": "突然",
+    "kana": "とつぜん",
+    "vi": "đột ngột",
+    "romaji": "totsuzen",
+    "kanji": "突然",
+    "hanviet": "đột nhiên"
+   },
+   {
+    "id": "n4-355",
+    "jp": "たまに",
+    "kana": "たまに",
+    "vi": "hiếm khi, thỉnh thoảng",
+    "romaji": "tamani"
+   },
+   {
+    "id": "n4-356",
+    "jp": "まず",
+    "kana": "まず",
+    "vi": "trước hết",
+    "romaji": "mazu"
+   },
+   {
+    "id": "n4-357",
+    "jp": "次に",
+    "kana": "つぎに",
+    "vi": "tiếp theo",
+    "romaji": "tsugini",
+    "kanji": "次に",
+    "hanviet": "thứ"
+   },
+   {
+    "id": "n4-358",
+    "jp": "もし",
+    "kana": "もし",
+    "vi": "nếu",
+    "romaji": "moshi"
+   },
+   {
+    "id": "n4-359",
+    "jp": "例えば",
+    "kana": "たとえば",
+    "vi": "ví dụ",
+    "romaji": "tatoeba",
+    "kanji": "例えば",
+    "hanviet": "lệ"
+   },
+   {
+    "id": "n4-360",
+    "jp": "特に",
+    "kana": "とくに",
+    "vi": "đặc biệt là",
+    "romaji": "tokuni",
+    "kanji": "特に",
+    "hanviet": "đặc"
+   },
+   {
+    "id": "n4-361",
+    "jp": "必ず",
+    "kana": "かならず",
+    "vi": "nhất định",
+    "romaji": "kanarazu",
+    "kanji": "必ず",
+    "hanviet": "tất"
+   },
+   {
+    "id": "n4-362",
+    "jp": "きっと",
+    "kana": "きっと",
+    "vi": "chắc chắn",
+    "romaji": "kitto"
+   }
+  ]
+ },
+ {
+  "id": "n4-l22",
+  "level": "n4",
+  "group": "Thời gian & Số lượng",
+  "title": "Thời gian & Số lượng 3/4",
+  "emoji": "⏳",
+  "words": [
+   {
+    "id": "n4-363",
+    "jp": "たぶん",
+    "kana": "たぶん",
+    "vi": "có lẽ",
+    "romaji": "tabun"
+   },
+   {
+    "id": "n4-364",
+    "jp": "もちろん",
+    "kana": "もちろん",
+    "vi": "tất nhiên",
+    "romaji": "mochiron"
+   },
+   {
+    "id": "n4-365",
+    "jp": "本当に",
+    "kana": "ほんとうに",
+    "vi": "thật sự",
+    "romaji": "hontouni",
+    "kanji": "本当に",
+    "hanviet": "bản đương"
+   },
+   {
+    "id": "n4-366",
+    "jp": "実は",
+    "kana": "じつは",
+    "vi": "thật ra thì",
+    "romaji": "jitsuha",
+    "kanji": "実は",
+    "hanviet": "thực"
+   },
+   {
+    "id": "n4-367",
+    "jp": "相変わらず",
+    "kana": "あいかわらず",
+    "vi": "vẫn như mọi khi",
+    "romaji": "aikawarazu",
+    "kanji": "相変わらず",
+    "hanviet": "tương biến"
+   },
+   {
+    "id": "n4-368",
+    "jp": "なるべく",
+    "kana": "なるべく",
+    "vi": "càng... càng tốt",
+    "romaji": "narubeku"
+   },
+   {
+    "id": "n4-369",
+    "jp": "できるだけ",
+    "kana": "できるだけ",
+    "vi": "hết sức có thể",
+    "romaji": "dekirudake"
+   },
+   {
+    "id": "n4-370",
+    "jp": "全く",
+    "kana": "まったく",
+    "vi": "hoàn toàn",
+    "romaji": "mattaku",
+    "kanji": "全く",
+    "hanviet": "toàn"
+   },
+   {
+    "id": "n4-371",
+    "jp": "絶対に",
+    "kana": "ぜったいに",
+    "vi": "tuyệt đối",
+    "romaji": "zettaini",
+    "kanji": "絶対に",
+    "hanviet": "tuyệt đối"
+   },
+   {
+    "id": "n4-372",
+    "jp": "非常に",
+    "kana": "ひじょうに",
+    "vi": "vô cùng",
+    "romaji": "hijouni",
+    "kanji": "非常に",
+    "hanviet": "phi thường"
+   },
+   {
+    "id": "n4-373",
+    "jp": "かなり",
+    "kana": "かなり",
+    "vi": "khá",
+    "romaji": "kanari"
+   },
+   {
+    "id": "n4-374",
+    "jp": "大体",
+    "kana": "だいたい",
+    "vi": "đại khái",
+    "romaji": "daitai",
+    "kanji": "大体",
+    "hanviet": "đại thể"
+   },
+   {
+    "id": "n4-375",
+    "jp": "ほとんど",
+    "kana": "ほとんど",
+    "vi": "hầu như",
+    "romaji": "hotondo"
+   },
+   {
+    "id": "n4-376",
+    "jp": "ほぼ",
+    "kana": "ほぼ",
+    "vi": "gần như",
+    "romaji": "hobo"
+   },
+   {
+    "id": "n4-377",
+    "jp": "およそ",
+    "kana": "およそ",
+    "vi": "khoảng chừng",
+    "romaji": "oyoso"
+   },
+   {
+    "id": "n4-378",
+    "jp": "全体",
+    "kana": "ぜんたい",
+    "vi": "toàn thể",
+    "romaji": "zentai",
+    "kanji": "全体",
+    "hanviet": "toàn thể"
+   }
+  ]
+ },
+ {
+  "id": "n4-l23",
+  "level": "n4",
+  "group": "Thời gian & Số lượng",
+  "title": "Thời gian & Số lượng 4/4",
+  "emoji": "⏳",
+  "words": [
+   {
+    "id": "n4-379",
+    "jp": "倍",
+    "kana": "ばい",
+    "vi": "gấp đôi, lần",
+    "romaji": "bai",
+    "kanji": "倍",
+    "hanviet": "bội"
+   },
+   {
+    "id": "n4-380",
+    "jp": "例",
+    "kana": "れい",
+    "vi": "ví dụ",
+    "romaji": "rei",
+    "kanji": "例",
+    "hanviet": "lệ"
+   },
+   {
+    "id": "n4-381",
+    "jp": "別",
+    "kana": "べつ",
+    "vi": "khác, riêng biệt",
+    "romaji": "betsu",
+    "kanji": "別",
+    "hanviet": "biệt"
+   },
+   {
+    "id": "n4-382",
+    "jp": "他",
+    "kana": "ほか",
+    "vi": "cái khác",
+    "romaji": "hoka",
+    "kanji": "他",
+    "hanviet": "tha"
+   },
+   {
+    "id": "n4-383",
+    "jp": "全て",
+    "kana": "すべて",
+    "vi": "tất cả",
+    "romaji": "subete",
+    "kanji": "全て",
+    "hanviet": "toàn"
+   },
+   {
+    "id": "n4-384",
+    "jp": "さらに",
+    "kana": "さらに",
+    "vi": "hơn nữa",
+    "romaji": "sarani"
+   },
+   {
+    "id": "n4-385",
+    "jp": "それとも",
+    "kana": "それとも",
+    "vi": "hay là",
+    "romaji": "soretomo"
+   },
+   {
+    "id": "n4-386",
+    "jp": "または",
+    "kana": "または",
+    "vi": "hoặc",
+    "romaji": "mataha"
+   },
+   {
+    "id": "n4-387",
+    "jp": "なぜなら",
+    "kana": "なぜなら",
+    "vi": "bởi vì",
+    "romaji": "nazenara"
+   },
+   {
+    "id": "n4-388",
+    "jp": "ところが",
+    "kana": "ところが",
+    "vi": "thế nhưng",
+    "romaji": "tokoroga"
+   },
+   {
+    "id": "n4-389",
+    "jp": "ところで",
+    "kana": "ところで",
+    "vi": "nhân tiện",
+    "romaji": "tokorode"
+   },
+   {
+    "id": "n4-390",
+    "jp": "つまり",
+    "kana": "つまり",
+    "vi": "nói cách khác",
+    "romaji": "tsumari"
+   },
+   {
+    "id": "n4-391",
+    "jp": "けれども",
+    "kana": "けれども",
+    "vi": "nhưng mà",
+    "romaji": "keredomo"
+   },
+   {
+    "id": "n4-392",
+    "jp": "それでは",
+    "kana": "それでは",
+    "vi": "vậy thì",
+    "romaji": "soredeha"
+   },
+   {
+    "id": "n4-393",
+    "jp": "それに",
+    "kana": "それに",
+    "vi": "hơn nữa, thêm vào đó",
+    "romaji": "soreni"
+   }
+  ]
+ },
+ {
+  "id": "n4-l24",
+  "level": "n4",
+  "group": "Mẫu câu & Cách nói hay dùng",
+  "title": "Mẫu câu & Cách nói hay dùng 1/2",
+  "emoji": "💬",
+  "words": [
+   {
+    "id": "n4-394",
+    "jp": "お先に失礼します",
+    "kana": "おさきにしつれいします",
+    "vi": "xin phép về trước",
+    "romaji": "osakinishitsureishimasu",
+    "kanji": "お先に失礼します"
+   },
+   {
+    "id": "n4-395",
+    "jp": "お疲れ様でした",
+    "kana": "おつかれさまでした",
+    "vi": "bạn vất vả rồi",
+    "romaji": "otsukaresamadeshita",
+    "kanji": "お疲れ様でした"
+   },
+   {
+    "id": "n4-396",
+    "jp": "お待たせしました",
+    "kana": "おまたせしました",
+    "vi": "xin lỗi đã để bạn đợi",
+    "romaji": "omataseshimashita",
+    "kanji": "お待たせしました"
+   },
+   {
+    "id": "n4-397",
+    "jp": "お邪魔します",
+    "kana": "おじゃまします",
+    "vi": "xin phép làm phiền (khi vào nhà)",
+    "romaji": "ojamashimasu",
+    "kanji": "お邪魔します"
+   },
+   {
+    "id": "n4-398",
+    "jp": "失礼します",
+    "kana": "しつれいします",
+    "vi": "xin thất lễ / xin phép",
+    "romaji": "shitsureishimasu",
+    "kanji": "失礼します"
+   },
+   {
+    "id": "n4-399",
+    "jp": "お元気ですか",
+    "kana": "おげんきですか",
+    "vi": "bạn có khoẻ không?",
+    "romaji": "ogenkidesuka",
+    "kanji": "お元気ですか"
+   },
+   {
+    "id": "n4-400",
+    "jp": "お大事に",
+    "kana": "おだいじに",
+    "vi": "chúc mau khoẻ",
+    "romaji": "odaijini",
+    "kanji": "お大事に"
+   },
+   {
+    "id": "n4-401",
+    "jp": "おめでとうございます",
+    "kana": "おめでとうございます",
+    "vi": "chúc mừng",
+    "romaji": "omedetougozaimasu"
+   },
+   {
+    "id": "n4-402",
+    "jp": "気をつけて",
+    "kana": "きをつけて",
+    "vi": "hãy cẩn thận",
+    "romaji": "kiotsukete",
+    "kanji": "気をつけて"
+   },
+   {
+    "id": "n4-403",
+    "jp": "頑張って",
+    "kana": "がんばって",
+    "vi": "cố lên",
+    "romaji": "ganbatte",
+    "kanji": "頑張って"
+   },
+   {
+    "id": "n4-404",
+    "jp": "久しぶり",
+    "kana": "ひさしぶり",
+    "vi": "lâu rồi không gặp",
+    "romaji": "hisashiburi",
+    "kanji": "久しぶり",
+    "hanviet": "cửu"
+   }
+  ]
+ },
+ {
+  "id": "n4-l25",
+  "level": "n4",
+  "group": "Mẫu câu & Cách nói hay dùng",
+  "title": "Mẫu câu & Cách nói hay dùng 2/2",
+  "emoji": "💬",
+  "words": [
+   {
+    "id": "n4-405",
+    "jp": "どうぞ",
+    "kana": "どうぞ",
+    "vi": "xin mời",
+    "romaji": "douzo"
+   },
+   {
+    "id": "n4-406",
+    "jp": "どうも",
+    "kana": "どうも",
+    "vi": "cảm ơn / xin chào (thân mật)",
+    "romaji": "doumo"
+   },
+   {
+    "id": "n4-407",
+    "jp": "ちょうどいい",
+    "kana": "ちょうどいい",
+    "vi": "vừa vặn, đúng lúc",
+    "romaji": "choudoii"
+   },
+   {
+    "id": "n4-408",
+    "jp": "お願い",
+    "kana": "おねがい",
+    "vi": "lời nhờ vả",
+    "romaji": "onegai",
+    "kanji": "お願い",
+    "hanviet": "nguyện"
+   },
+   {
+    "id": "n4-409",
+    "jp": "そうですね",
+    "kana": "そうですね",
+    "vi": "ừ nhỉ, đúng vậy",
+    "romaji": "soudesune"
+   },
+   {
+    "id": "n4-410",
+    "jp": "そうですか",
+    "kana": "そうですか",
+    "vi": "thế à",
+    "romaji": "soudesuka"
+   },
+   {
+    "id": "n4-411",
+    "jp": "本当ですか",
+    "kana": "ほんとうですか",
+    "vi": "thật không?",
+    "romaji": "hontoudesuka",
+    "kanji": "本当ですか"
+   },
+   {
+    "id": "n4-412",
+    "jp": "仕方がない",
+    "kana": "しかたがない",
+    "vi": "hết cách rồi",
+    "romaji": "shikataganai",
+    "kanji": "仕方がない",
+    "hanviet": "sĩ phương"
+   },
+   {
+    "id": "n4-413",
+    "jp": "もちろんです",
+    "kana": "もちろんです",
+    "vi": "tất nhiên rồi",
+    "romaji": "mochirondesu"
+   },
+   {
+    "id": "n4-414",
+    "jp": "いらっしゃいませ",
+    "kana": "いらっしゃいませ",
+    "vi": "kính chào quý khách",
+    "romaji": "irasshaimase"
+   },
+   {
+    "id": "n4-415",
+    "jp": "少々お待ちください",
+    "kana": "しょうしょうおまちください",
+    "vi": "xin vui lòng đợi một chút",
+    "romaji": "shoushouomachikudasai",
+    "kanji": "少々お待ちください"
+   }
+  ]
+ }
+]
