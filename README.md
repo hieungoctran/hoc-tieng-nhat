@@ -13,7 +13,7 @@ npm install
 npm run dev
 ```
 
-Mở http://localhost:5173/nihongo-flashcards/
+Mở http://localhost:5173/hoc-tieng-nhat/
 
 ## Thêm chủ đề hoặc từ mới
 

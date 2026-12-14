@@ -2,9 +2,9 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
-// Served from https://<user>.github.io/nihongo-flashcards/
+// Served from https://<user>.github.io/hoc-tieng-nhat/
 export default defineConfig({
-  base: '/nihongo-flashcards/',
+  base: '/hoc-tieng-nhat/',
   plugins: [
     react(),
     VitePWA({
