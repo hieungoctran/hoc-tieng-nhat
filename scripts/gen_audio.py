@@ -1,0 +1,35 @@
+# Generate one Japanese mp3 per word with edge-tts (ja-JP-NanamiNeural).
+# Usage: E:\tools\pyenv\Scripts\python.exe scripts\gen_audio.py [--force]
+# Reads src/data/decks.ts, writes public/audio/<id>.mp3, skips files that exist unless --force.
+import asyncio, pathlib, re, sys
+import edge_tts
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+OUT = ROOT / "public" / "audio"
+VOICE = "ja-JP-NanamiNeural"
+RATE = "-10%"
+ROW = re.compile(r"w\('([^']+)',\s*'[^']*',\s*'([^']+)',\s*'([^']+)'")
+
+def words():
+    src = (ROOT / "src" / "data" / "decks.ts").read_text(encoding="utf-8")
+    for wid, jp, kana in ROW.findall(src):
+        # A lone kanji is often read with its on-yomi by TTS (目 -> moku), so speak the kana instead.
+        text = kana if len(jp) == 1 else jp
+        yield wid, text
+
+async def one(wid, text, sem):
+    out = OUT / f"{wid}.mp3"
+    if out.exists() and "--force" not in sys.argv:
+        return
+    async with sem:
+        await edge_tts.Communicate(text, VOICE, rate=RATE).save(str(out))
+        print("ok", wid, text)
+
+async def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    sem = asyncio.Semaphore(6)
+    items = list(words())
+    await asyncio.gather(*(one(w, t, sem) for w, t in items))
+    print(len(items), "words")
+
+asyncio.run(main())

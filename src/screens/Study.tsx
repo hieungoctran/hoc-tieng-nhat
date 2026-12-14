@@ -1,0 +1,136 @@
+import { useEffect, useRef, useState } from 'react';
+import type { Deck, Word } from '../data/decks';
+import { speak } from '../lib/audio';
+import { toHira, toKata } from '../lib/kana';
+import { actions, go, hashParam, useStore } from '../lib/store';
+
+export default function Study({ deck }: { deck: Deck }) {
+  const s = useStore();
+  const [review] = useState(() => hashParam('review')?.split(',') ?? null);
+  const [words] = useState(() => (review ? deck.words.filter((w) => review.includes(w.id)) : deck.words));
+  const [queue, setQueue] = useState<Word[]>(words);
+  const [flipped, setFlipped] = useState(false);
+  const [doneCount, setDoneCount] = useState(0);
+  const [dx, setDx] = useState(0);
+  const [leaving, setLeaving] = useState<0 | 1 | -1>(0);
+  const drag = useRef<{ x: number; moved: boolean } | null>(null);
+
+  const card = queue[0];
+
+  useEffect(() => {
+    if (card && s.settings.autoplay) speak(card);
+    setFlipped(false);
+  }, [card?.id, queue.length]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  useEffect(() => { if (!card) actions.finishStudy(deck.id); }, [card, deck.id]);
+
+  function answer(known: boolean) {
+    if (!card || leaving) return;
+    actions.markKnown(deck.id, card.id, known);
+    setLeaving(known ? 1 : -1);
+    setTimeout(() => {
+      setQueue((q) => (known ? q.slice(1) : [...q.slice(1), q[0]]));
+      if (known) setDoneCount((n) => n + 1);
+      setLeaving(0);
+      setDx(0);
+    }, 220);
+  }
+
+  // keyboard: space flips, arrows answer
+  useEffect(() => {
+    const on = (e: KeyboardEvent) => {
+      if (e.key === ' ') { e.preventDefault(); setFlipped((f) => !f); }
+      if (e.key === 'ArrowRight') answer(true);
+      if (e.key === 'ArrowLeft') answer(false);
+    };
+    window.addEventListener('keydown', on);
+    return () => window.removeEventListener('keydown', on);
+  });
+
+  if (!card) {
+    return (
+      <div className="screen center-screen">
+        <div className="done-burst">🎉</div>
+        <h1>{review ? 'Ôn xong rồi!' : 'Học hết bộ rồi!'}</h1>
+        <p className="muted">Bạn đã đi qua {words.length} từ của chủ đề <b>{deck.title}</b>.<br />Quiz đã được mở, thử kiểm tra trí nhớ nhé.</p>
+        <div className="stack">
+          <button className="btn primary big" onClick={() => go(`/quiz/${deck.id}`)}>🎯 Làm Quiz</button>
+          <button className="btn ghost" onClick={() => { setQueue(words); setDoneCount(0); }}>Học lại từ đầu</button>
+          <button className="btn ghost" onClick={() => go(`/deck/${deck.id}`)}>Về chủ đề</button>
+        </div>
+      </div>
+    );
+  }
+
+  const progress = doneCount / words.length;
+  const offset = leaving ? leaving * 500 : dx;
+
+  return (
+    <div className="screen study" style={{ ['--c' as string]: deck.color }}>
+      <header className="topbar">
+        <button className="icon-btn" aria-label="Đóng" onClick={() => go(`/deck/${deck.id}`)}>✕</button>
+        <span className="bar grow"><i style={{ width: `${progress * 100}%` }} /></span>
+        <span className="count">{doneCount}/{words.length}</span>
+      </header>
+
+      <div className="card-stage">
+        {queue[1] && <div className="flashcard ghost-card" />}
+        <div
+          className={`flashcard ${flipped ? 'flipped' : ''}`}
+          style={{
+            transform: `translateX(${offset}px) rotate(${offset / 20}deg)`,
+            transition: drag.current ? 'none' : 'transform .22s ease',
+            opacity: leaving ? 0 : 1,
+          }}
+          onPointerDown={(e) => { drag.current = { x: e.clientX, moved: false }; e.currentTarget.setPointerCapture(e.pointerId); }}
+          onPointerMove={(e) => {
+            if (!drag.current) return;
+            const d = e.clientX - drag.current.x;
+            if (Math.abs(d) > 6) drag.current.moved = true;
+            setDx(d);
+          }}
+          onPointerUp={() => {
+            const d = drag.current; drag.current = null;
+            if (!d) return;
+            if (!d.moved) { setFlipped((f) => !f); setDx(0); return; }
+            if (dx > 90) answer(true); else if (dx < -90) answer(false); else setDx(0);
+          }}
+          onPointerCancel={() => { drag.current = null; setDx(0); }}
+        >
+          <div className="swipe-tag left" style={{ opacity: Math.max(0, -dx / 90) }}>Chưa nhớ</div>
+          <div className="swipe-tag right" style={{ opacity: Math.max(0, dx / 90) }}>Đã nhớ</div>
+          <div className="card-inner">
+            <div className="face front">
+              <div className="card-emoji">{card.emoji}</div>
+              <div className="card-jp">{card.jp}</div>
+              {s.settings.romajiOnFront && <div className="card-romaji">{card.romaji}</div>}
+              <div className="hint">Chạm để lật thẻ</div>
+            </div>
+            <div className="face back">
+              <div className="back-top">
+                <span className="card-emoji small">{card.emoji}</span>
+                <div>
+                  <div className="card-vi">{card.vi}</div>
+                  <div className="card-romaji">{card.romaji}</div>
+                </div>
+              </div>
+              <dl className="scripts">
+                <div><dt>Kanji</dt><dd className="jp">{card.kanji ?? <span className="muted">— (không dùng kanji)</span>}</dd></div>
+                <div><dt>Hiragana</dt><dd className="jp">{toHira(card.kana)}</dd></div>
+                <div><dt>Katakana</dt><dd className="jp">{toKata(card.kana)}</dd></div>
+                <div><dt>Romaji</dt><dd>{card.romaji}</dd></div>
+              </dl>
+              <div className="back-jp">{card.jp}</div>
+            </div>
+          </div>
+        </div>
+        <button className="speak-fab" aria-label="Nghe phát âm" onClick={() => speak(card)}>🔊</button>
+      </div>
+
+      <footer className="study-actions">
+        <button className="btn again" onClick={() => answer(false)}>↺ Chưa nhớ</button>
+        <button className="btn know" onClick={() => answer(true)}>✓ Đã nhớ</button>
+      </footer>
+    </div>
+  );
+}

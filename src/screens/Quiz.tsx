@@ -1,0 +1,220 @@
+import { useEffect, useRef, useState } from 'react';
+import type { Deck, Word } from '../data/decks';
+import { blip, speak } from '../lib/audio';
+import { toHira } from '../lib/kana';
+import { checkRomaji, type RomajiResult } from '../lib/romaji';
+import { actions, deckProgress, go, shuffle, useStore } from '../lib/store';
+
+type QType = 'pic-word' | 'word-pic' | 'listen' | 'kanji-kana' | 'vi-word' | 'type';
+
+interface Question { type: QType; word: Word; options: Word[] }
+
+const TYPE_LABEL: Record<QType, string> = {
+  'pic-word': 'Hình này là từ nào?',
+  'word-pic': 'Chọn hình đúng với từ',
+  listen: 'Nghe và chọn từ đúng',
+  'kanji-kana': 'Chữ kanji này đọc là gì?',
+  'vi-word': 'Chọn từ tiếng Nhật đúng nghĩa',
+  type: 'Gõ romaji của từ này',
+};
+
+function buildQuiz(words: Word[]): Question[] {
+  const types: QType[] = ['pic-word', 'word-pic', 'listen', 'kanji-kana', 'vi-word', 'type'];
+  let bag: QType[] = [];
+  return shuffle(words).map((word) => {
+    if (!bag.length) bag = shuffle(types);
+    let type = bag.pop()!;
+    // kanji question only makes sense when the word has a kanji spelling different from its kana
+    if (type === 'kanji-kana' && (!word.kanji || word.kanji === word.kana)) type = 'pic-word';
+    // for the kanji question, wrong options are readings of other kanji words (so no katakana gives it away)
+    const pool = words.filter((x) => x.id !== word.id && x.kana !== word.kana && (type !== 'kanji-kana' || x.kanji));
+    const others = shuffle(pool).slice(0, 3);
+    return { type, word, options: shuffle([word, ...others]) };
+  });
+}
+
+export default function Quiz({ deck }: { deck: Deck }) {
+  const s = useStore();
+  const unlocked = deckProgress(s, deck.id).studied;
+  const [questions, setQuestions] = useState(() => buildQuiz(deck.words));
+  const [i, setI] = useState(0);
+  const [picked, setPicked] = useState<string | null>(null);
+  const [typed, setTyped] = useState('');
+  const [typedResult, setTypedResult] = useState<RomajiResult | null>(null);
+  const [wrong, setWrong] = useState<Word[]>([]);
+  const [finished, setFinished] = useState(false);
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  const q = questions[i];
+  const answered = picked !== null || typedResult !== null;
+  const correct = q && (q.type === 'type' ? typedResult !== 'wrong' && typedResult !== null : picked === q.word.id);
+
+  useEffect(() => {
+    if (!q || finished) return;
+    if (q.type === 'listen') setTimeout(() => speak(q.word), 250);
+    if (q.type === 'type') setTimeout(() => inputRef.current?.focus(), 250);
+  }, [i, finished]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  if (!unlocked) {
+    return (
+      <div className="screen center-screen">
+        <div className="done-burst">🔒</div>
+        <h1>Quiz chưa mở</h1>
+        <p className="muted">Học hết các thẻ của chủ đề <b>{deck.title}</b> trong chế độ Study để mở Quiz.</p>
+        <div className="stack">
+          <button className="btn primary big" onClick={() => go(`/study/${deck.id}`)}>🃏 Vào Study</button>
+          <button className="btn ghost" onClick={() => go(`/deck/${deck.id}`)}>Về chủ đề</button>
+        </div>
+      </div>
+    );
+  }
+
+  function settle(ok: boolean) {
+    blip(ok ? 'good' : 'bad');
+    speak(q.word);
+    if (!ok) { setWrong((w) => [...w, q.word]); actions.markKnown(deck.id, q.word.id, false); }
+  }
+
+  function pick(id: string) {
+    if (answered) return;
+    setPicked(id);
+    settle(id === q.word.id);
+  }
+
+  function submitTyped() {
+    if (answered || !typed.trim()) return;
+    const r = checkRomaji(typed, q.word.romaji);
+    setTypedResult(r);
+    settle(r !== 'wrong');
+  }
+
+  function next() {
+    if (i + 1 >= questions.length) {
+      const score = Math.round(((questions.length - wrong.length) / questions.length) * 100);
+      actions.saveQuiz(deck.id, score);
+      setFinished(true);
+      return;
+    }
+    setI(i + 1); setPicked(null); setTyped(''); setTypedResult(null);
+  }
+
+  function restart() {
+    setQuestions(buildQuiz(deck.words));
+    setI(0); setPicked(null); setTyped(''); setTypedResult(null); setWrong([]); setFinished(false);
+  }
+
+  if (finished) {
+    const score = Math.round(((questions.length - wrong.length) / questions.length) * 100);
+    const stars = score >= 90 ? 3 : score >= 70 ? 2 : score >= 40 ? 1 : 0;
+    const msg = score === 100 ? 'Hoàn hảo! すごい！' : score >= 70 ? 'Giỏi lắm! よくできました' : score >= 40 ? 'Khá rồi, ôn thêm chút nhé' : 'Cố lên! がんばって';
+    return (
+      <div className="screen result" style={{ ['--c' as string]: deck.color }}>
+        <div className="result-card">
+          <div className="stars">{[0, 1, 2].map((k) => <span key={k} className={k < stars ? 'on' : ''}>★</span>)}</div>
+          <div className="score">{score}<small>%</small></div>
+          <div className="msg">{msg}</div>
+          <p className="muted">Đúng {questions.length - wrong.length}/{questions.length} câu · {deck.title}</p>
+        </div>
+
+        <div className="stack">
+          {wrong.length > 0 && (
+            <button className="btn primary big" onClick={() => go(`/study/${deck.id}?review=${wrong.map((w) => w.id).join(',')}`)}>
+              🃏 Ôn lại {wrong.length} từ sai
+            </button>
+          )}
+          <button className={`btn ${wrong.length ? 'ghost' : 'primary big'}`} onClick={restart}>🔁 Làm lại Quiz</button>
+          <button className="btn ghost" onClick={() => go(`/deck/${deck.id}`)}>Về chủ đề</button>
+        </div>
+        {wrong.length > 0 && (
+          <>
+            <h2 className="section-title">Từ cần ôn lại</h2>
+            <ul className="word-list">
+              {wrong.map((w) => (
+                <li key={w.id}>
+                  <span className="wl-emoji">{w.emoji}</span>
+                  <span className="wl-main"><span className="jp">{w.jp}</span><small>{w.romaji} · {w.vi}</small></span>
+                  <button className="icon-btn small" aria-label={`Nghe ${w.jp}`} onClick={() => speak(w)}>🔊</button>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+
+      </div>
+    );
+  }
+
+  const optClass = (o: Word) =>
+    !answered ? '' : o.id === q.word.id ? 'right' : o.id === picked ? 'wrong' : 'dim';
+
+  return (
+    <div className="screen quiz" style={{ ['--c' as string]: deck.color }}>
+      <header className="topbar">
+        <button className="icon-btn" aria-label="Thoát quiz" onClick={() => go(`/deck/${deck.id}`)}>✕</button>
+        <span className="bar grow"><i style={{ width: `${(i / questions.length) * 100}%` }} /></span>
+        <span className="count">{i + 1}/{questions.length}</span>
+      </header>
+
+      <div className="q-label">{TYPE_LABEL[q.type]}</div>
+
+      <div className="prompt">
+        {q.type === 'pic-word' && <div className="prompt-emoji">{q.word.emoji}</div>}
+        {q.type === 'word-pic' && (
+          <button className="prompt-jp tappable" onClick={() => speak(q.word)}>{q.word.jp} <span className="mini-speak">🔊</span></button>
+        )}
+        {q.type === 'listen' && <button className="listen-btn" onClick={() => speak(q.word)} aria-label="Nghe lại">🔊</button>}
+        {q.type === 'kanji-kana' && <div className="prompt-jp big">{q.word.kanji}</div>}
+        {q.type === 'vi-word' && <div className="prompt-vi">“{q.word.vi}”</div>}
+        {q.type === 'type' && (
+          <>
+            <div className="prompt-emoji small">{q.word.emoji}</div>
+            <div className="prompt-jp">{q.word.jp}</div>
+          </>
+        )}
+      </div>
+
+      {q.type === 'type' ? (
+        <form className="type-box" onSubmit={(e) => { e.preventDefault(); if (answered) next(); else submitTyped(); }}>
+          <input
+            ref={inputRef}
+            className={typedResult ? (typedResult === 'wrong' ? 'wrong' : 'right') : ''}
+            value={typed}
+            onChange={(e) => setTyped(e.target.value)}
+            readOnly={answered}
+            placeholder="vd: neko"
+            autoCapitalize="none" autoCorrect="off" autoComplete="off" spellCheck={false}
+            enterKeyHint="done"
+          />
+          {!answered && <button className="btn primary" type="submit" disabled={!typed.trim()}>Kiểm tra</button>}
+        </form>
+      ) : (
+        <div className={`options ${q.type === 'word-pic' ? 'pics' : ''}`}>
+          {q.options.map((o) => (
+            <button key={o.id} className={`opt ${optClass(o)}`} onClick={() => pick(o.id)}>
+              {q.type === 'word-pic' ? <span className="opt-emoji">{o.emoji}</span>
+                : q.type === 'kanji-kana' ? <span className="jp">{toHira(o.kana)}</span>
+                : <span className="jp">{o.jp}</span>}
+            </button>
+          ))}
+        </div>
+      )}
+
+      {answered && (
+        <div className={`feedback ${correct ? 'ok' : 'no'}`}>
+          <div className="fb-head">
+            {correct ? (typedResult === 'long-vowel' ? '👍 Gần đúng! Chú ý trường âm' : '🎉 Chính xác!') : '😅 Chưa đúng'}
+          </div>
+          <div className="fb-word">
+            <span className="fb-emoji">{q.word.emoji}</span>
+            <span>
+              <span className="jp">{q.word.jp}</span>{q.word.jp !== q.word.kana && <span className="jp muted"> ({q.word.kana})</span>}
+              <small>{q.word.romaji} · {q.word.vi}</small>
+            </span>
+            <button className="icon-btn small" aria-label="Nghe lại" onClick={() => speak(q.word)}>🔊</button>
+          </div>
+          <button className="btn big next" onClick={next}>{i + 1 >= questions.length ? 'Xem kết quả' : 'Tiếp tục'}</button>
+        </div>
+      )}
+    </div>
+  );
+}
