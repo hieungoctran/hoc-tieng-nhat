@@ -25,6 +25,11 @@ function bankFor(q: Practice) {
   return b;
 }
 
+// Display order of a question's options, shuffled so the right answer is not always in the same place.
+function optionOrder(q: Practice) {
+  return q.type === 'order' ? [] : shuffle(q.options.map((_, n) => n));
+}
+
 // Practice page of a grammar point: one question at a time, each answer followed by what the sentence means.
 export default function GrammarPractice({ point }: { point: GrammarPoint }) {
   const info = EXAM_LEVELS.find((l) => l.id === point.level)!;
@@ -37,6 +42,7 @@ export default function GrammarPractice({ point }: { point: GrammarPoint }) {
   const [built, setBuilt] = useState<number[]>([]);
   const [orderOk, setOrderOk] = useState<boolean | null>(null);
   const [bank, setBank] = useState(() => bankFor(point.practice[0]));
+  const [order, setOrder] = useState(() => optionOrder(point.practice[0]));
   const [score, setScore] = useState(0);
   const [xp, setXp] = useState(0);
   const [lastXp, setLastXp] = useState(0);
@@ -73,12 +79,12 @@ export default function GrammarPractice({ point }: { point: GrammarPoint }) {
       window.scrollTo(0, 0);
       return;
     }
-    setI(i + 1); setPicked(null); setBuilt([]); setOrderOk(null); setBank(bankFor(point.practice[i + 1]));
+    setI(i + 1); setPicked(null); setBuilt([]); setOrderOk(null); setBank(bankFor(point.practice[i + 1])); setOrder(optionOrder(point.practice[i + 1]));
     window.scrollTo(0, 0);
   }
   function restart() {
     setI(0); setPicked(null); setBuilt([]); setOrderOk(null); setScore(0); setXp(0); setDone(false);
-    setBank(bankFor(point.practice[0]));
+    setBank(bankFor(point.practice[0])); setOrder(optionOrder(point.practice[0]));
   }
 
   if (done) {
@@ -130,8 +136,8 @@ export default function GrammarPractice({ point }: { point: GrammarPoint }) {
         </div>
       ) : (
         <div className={`g-options ${q.type === 'translate' || q.options.some((o) => o.length > 8) ? 'stack' : ''}`}>
-          {q.options.map((o, n) => (
-            <button key={n} className={`opt jp ${answered ? (n === q.answer ? 'right' : n === picked ? 'wrong' : 'dim') : ''}`} onClick={() => pick(n)}>{o}</button>
+          {order.map((n) => (
+            <button key={n} className={`opt jp ${answered ? (n === q.answer ? 'right' : n === picked ? 'wrong' : 'dim') : ''}`} onClick={() => pick(n)}>{q.options[n]}</button>
           ))}
         </div>
       )}
