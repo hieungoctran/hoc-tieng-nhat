@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Deck, Word } from '../data/decks';
 import { speak } from '../lib/audio';
-import { toHira, toKata } from '../lib/kana';
 import { actions, go, hashParam, useStore } from '../lib/store';
 
 export default function Study({ deck }: { deck: Deck }) {
@@ -69,6 +68,8 @@ export default function Study({ deck }: { deck: Deck }) {
   }
 
   const progress = doneCount / words.length;
+  // a word is written in katakana (loanword) or hiragana/kanji (native), never both, so the other row stays empty
+  const isKata = /[\u30a1-\u30fa]/.test(card.kana);
   const offset = leaving ? leaving * 500 : dx;
 
   return (
@@ -122,8 +123,8 @@ export default function Study({ deck }: { deck: Deck }) {
               </div>
               <dl className="scripts">
                 <div><dt>Kanji</dt><dd className="jp">{card.kanji ?? <span className="muted">— (không dùng kanji)</span>}</dd></div>
-                <div><dt>Hiragana</dt><dd className="jp">{toHira(card.kana)}</dd></div>
-                <div><dt>Katakana</dt><dd className="jp">{toKata(card.kana)}</dd></div>
+                <div><dt>Hiragana</dt><dd className="jp">{isKata ? <span className="muted">—</span> : card.kana}</dd></div>
+                <div><dt>Katakana</dt><dd className="jp">{isKata ? card.kana : <span className="muted">—</span>}</dd></div>
                 <div><dt>Romaji</dt><dd>{card.romaji}</dd></div>
               </dl>
               <div className="back-jp">{card.jp}</div>
