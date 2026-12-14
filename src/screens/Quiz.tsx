@@ -79,7 +79,7 @@ export default function Quiz({ deck }: { deck: Deck }) {
 
   function settle(ok: boolean) {
     blip(ok ? 'good' : 'bad');
-    actions.logActivity();
+    actions.logActivity(deck.id);
     speak(q.word);
     if (!ok) { setWrong((w) => [...w, q.word]); actions.markKnown(deck.id, q.word.id, false); setLastXp(0); return; }
     // +3 XP the first time ever this word is answered right

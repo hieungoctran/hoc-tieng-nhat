@@ -1,7 +1,8 @@
 import { EXAM_LEVELS, examDecks, type ExamLevel } from '../data/decks';
-import { deckProgress, go, useStore } from '../lib/store';
+import { useEffect } from 'react';
+import { deckProgress, go, rememberExamLevel, useStore } from '../lib/store';
 
-// One JLPT level: its lessons in order, each with progress, a ✓ once studied and the best quiz score.
+// Luyện thi tab, one JLPT level at a time: its lessons in order, each with progress, a ✓ once studied and the best quiz score.
 export default function ExamScreen({ level }: { level: ExamLevel }) {
   const s = useStore();
   const info = EXAM_LEVELS.find((l) => l.id === level)!;
@@ -9,13 +10,18 @@ export default function ExamScreen({ level }: { level: ExamLevel }) {
   const total = lessons.reduce((n, d) => n + d.words.length, 0);
   const known = lessons.reduce((n, d) => n + deckProgress(s, d.id).known.length, 0);
   const done = lessons.filter((d) => deckProgress(s, d.id).studied).length;
+  useEffect(() => { rememberExamLevel(level); }, [level]);
 
   return (
-    <div className="screen" style={{ ['--c' as string]: info.color }}>
-      <header className="topbar">
-        <button className="icon-btn" aria-label="Quay lại" onClick={() => go('/')}>←</button>
-        <span className="topbar-title">Luyện thi</span>
-        <span className="icon-btn placeholder" />
+    <div className="screen with-tabs" style={{ ['--c' as string]: info.color }}>
+      <header className="tab-head">
+        <h1>Luyện thi</h1>
+        <div className="segmented level-switch" role="tablist" aria-label="Cấp độ JLPT">
+          {EXAM_LEVELS.map((l) => (
+            <button key={l.id} role="tab" aria-selected={l.id === level} className={l.id === level ? 'on' : ''}
+              onClick={() => { rememberExamLevel(l.id); go(`/exam/${l.id}`); }}>{l.id.toUpperCase()}</button>
+          ))}
+        </div>
       </header>
 
       <section className="deck-hero">

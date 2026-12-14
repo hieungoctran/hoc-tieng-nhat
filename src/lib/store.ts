@@ -13,6 +13,7 @@ interface Rewards { study: string[]; quiz: string[] }
 export interface State {
   decks: Record<string, DeckProgress>; settings: Settings; xp: number; rewards: Rewards;
   activity: Record<string, number>; // 'YYYY-MM-DD' (local) -> cards answered + quiz questions answered that day
+  last?: string;                    // deck id last studied or quizzed, for "Học tiếp"
 }
 
 const KEY = 'nihongo-flashcards-v1';
@@ -102,9 +103,9 @@ export const actions = {
   },
   reset() { set(initial); },
   // One answered card or quiz question today.
-  logActivity() {
+  logActivity(deckId: string) {
     const k = dayKey(new Date());
-    set({ ...state, activity: { ...state.activity, [k]: (state.activity[k] ?? 0) + 1 } });
+    set({ ...state, last: deckId, activity: { ...state.activity, [k]: (state.activity[k] ?? 0) + 1 } });
   },
   // Returns the XP paid (0 when this reward was already claimed).
   claim(kind: keyof Rewards, key: string): number {
@@ -132,6 +133,11 @@ export function useRoute() {
 }
 
 export const go = (path: string) => { location.hash = path; };
+
+// Last JLPT level opened in the Luyện thi tab, so the tab reopens where you left it.
+const EXAM_KEY = 'nihongo-exam-level';
+export const lastExamLevel = () => (localStorage.getItem(EXAM_KEY) === 'n4' ? 'n4' : 'n5');
+export const rememberExamLevel = (l: string) => localStorage.setItem(EXAM_KEY, l);
 
 // Query value from the hash, e.g. #/study/family?review=a,b -> hashParam('review') = 'a,b'
 export const hashParam = (k: string) => new URLSearchParams(location.hash.split('?')[1] ?? '').get(k);
