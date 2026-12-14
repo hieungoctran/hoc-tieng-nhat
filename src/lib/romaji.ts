@@ -25,7 +25,8 @@ export function checkRomaji(input: string, answer: string): RomajiResult {
   const a = normalize(input);
   const b = normalize(answer);
   if (!a) return 'wrong';
-  if (a === b) return 'correct';
+  // The particle は is written "wa" (konnichiwa); also accept a learner spelling it by its kana, "ha".
+  if (a === b || a === b.replace(/wa/g, 'ha')) return 'correct';
   if (shortVowels(a) === shortVowels(b)) return 'long-vowel';
   return 'wrong';
 }
