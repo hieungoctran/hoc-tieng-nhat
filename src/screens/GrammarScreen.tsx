@@ -1,8 +1,7 @@
-import { useState } from 'react';
 import { EXAM_LEVELS } from '../data/decks';
-import { exampleAudioId, formulaRomaji, grammarFor, grammarKey, SITUATIONS, type GrammarPoint, type Practice } from '../data/grammar';
-import { blip, speakClip } from '../lib/audio';
-import { actions, deckProgress, examPath, go, shuffle, useStore, XP } from '../lib/store';
+import { exampleAudioId, formulaRomaji, grammarKey, SITUATIONS, type GrammarPoint } from '../data/grammar';
+import { speakClip } from '../lib/audio';
+import { deckProgress, examPath, go, useStore, XP } from '../lib/store';
 
 const KIND_LABEL = { n: 'Danh từ', v: 'Động từ', a: 'Tính từ', g: 'Ngữ pháp', x: 'Khác' };
 
@@ -11,9 +10,6 @@ export default function GrammarScreen({ point }: { point: GrammarPoint }) {
   const s = useStore();
   const info = EXAM_LEVELS.find((l) => l.id === point.level)!;
   const p = deckProgress(s, grammarKey(point.id));
-  const [practicing, setPracticing] = useState(false);
-  const list = grammarFor(point.level);
-  const next = list[list.indexOf(point) + 1];
 
   return (
     <div className="screen grammar" style={{ ['--c' as string]: info.color }}>
@@ -100,134 +96,11 @@ export default function GrammarScreen({ point }: { point: GrammarPoint }) {
       </ul>
 
       <h2 className="section-title">✍️ Luyện tập</h2>
-      {practicing ? (
-        <PracticeRound point={point} onExit={() => setPracticing(false)} next={next} />
-      ) : (
-        <section className="g-card g-start">
-          <p>{point.practice.length} câu: chọn đáp án, sắp xếp câu, chọn câu dịch đúng.<br />
-            <span className="muted">+{XP.quizWord} XP cho mỗi câu đúng lần đầu.</span></p>
-          <button className="btn primary big" onClick={() => setPracticing(true)}>{p.studied ? '↻ Luyện lại' : '▶ Bắt đầu luyện tập'}</button>
-        </section>
-      )}
+      <section className="g-card g-start">
+        <p>{point.practice.length} câu: chọn đáp án, sắp xếp câu, chọn câu dịch đúng. Làm xong mỗi câu sẽ có giải thích nghĩa.<br />
+          <span className="muted">+{XP.quizWord} XP cho mỗi câu đúng lần đầu.</span></p>
+        <button className="btn primary big" onClick={() => go(`/grammar/${point.id}/practice`)}>{p.studied ? '↻ Luyện lại' : '▶ Bắt đầu luyện tập'}</button>
+      </section>
     </div>
   );
-}
-
-function PracticeRound({ point, onExit, next }: { point: GrammarPoint; onExit: () => void; next?: GrammarPoint }) {
-  const [i, setI] = useState(0);
-  const [picked, setPicked] = useState<number | null>(null);
-  const [built, setBuilt] = useState<number[]>([]);            // order: indexes into `bank`
-  const [orderOk, setOrderOk] = useState<boolean | null>(null);
-  const [score, setScore] = useState(0);
-  const [xp, setXp] = useState(0);
-  const [done, setDone] = useState(false);
-  const [bank, setBank] = useState(() => bankFor(point.practice[0]));
-
-  const q = point.practice[i];
-  const answered = q.type === 'order' ? orderOk !== null : picked !== null;
-  const correct = q.type === 'order' ? orderOk === true : picked === q.answer;
-
-  function settle(ok: boolean) {
-    blip(ok ? 'good' : 'bad');
-    actions.logActivity();
-    if (!ok) return;
-    setScore((n) => n + 1);
-    setXp((n) => n + actions.claim('quiz', `${grammarKey(point.id)}#${i}`));
-  }
-  function pick(n: number) {
-    if (answered || q.type === 'order') return;
-    setPicked(n);
-    settle(n === q.answer);
-  }
-  function checkOrder() {
-    if (q.type !== 'order') return;
-    const ok = built.map((b) => bank[b]).join('') === q.pieces.join('');
-    setOrderOk(ok);
-    settle(ok);
-  }
-  function goNext() {
-    if (i + 1 >= point.practice.length) {
-      const pct = Math.round((score / point.practice.length) * 100);
-      actions.saveQuiz(grammarKey(point.id), pct);
-      actions.finishStudy(grammarKey(point.id));
-      setDone(true);
-      return;
-    }
-    const nq = point.practice[i + 1];
-    setI(i + 1); setPicked(null); setBuilt([]); setOrderOk(null); setBank(bankFor(nq));
-  }
-  function restart() {
-    setI(0); setPicked(null); setBuilt([]); setOrderOk(null); setScore(0); setXp(0); setDone(false);
-    setBank(bankFor(point.practice[0]));
-  }
-
-  if (done) {
-    const total = point.practice.length;
-    return (
-      <section className="g-card g-result">
-        <div className="g-score">{score === total ? '🎉' : score >= total / 2 ? '👍' : '💪'} {score}/{total}</div>
-        <p>{xp > 0 ? <b className="xp-pill">+{xp} XP</b> : <span className="muted">Không có XP mới (câu đúng đã được thưởng trước đó)</span>}</p>
-        <div className="g-result-btns">
-          <button className="btn ghost" onClick={restart}>↻ Làm lại</button>
-          {next ? <button className="btn primary" onClick={() => go(`/grammar/${next.id}`)}>Bài tiếp: {next.title} →</button>
-            : <button className="btn primary" onClick={onExit}>Xong</button>}
-        </div>
-      </section>
-    );
-  }
-
-  return (
-    <section className="g-card g-practice">
-      <div className="gp-top">
-        <span>Câu {i + 1}/{point.practice.length}</span>
-        <span className="bar grow"><i style={{ width: `${(i / point.practice.length) * 100}%` }} /></span>
-      </div>
-
-      {q.type === 'choice' && <div className="gp-q jp">{q.q}</div>}
-      {q.type === 'translate' && <div className="gp-q"><small>Chọn câu tiếng Nhật đúng:</small>“{q.vi}”</div>}
-      {q.type === 'order' && <div className="gp-q"><small>Sắp xếp thành câu:</small>“{q.vi}”</div>}
-
-      {q.type === 'order' ? (
-        <>
-          <div className={`order-line ${orderOk === null ? '' : orderOk ? 'right' : 'wrong'}`}>
-            {built.length === 0 && <span className="muted">Chạm các mảnh bên dưới theo thứ tự…</span>}
-            {built.map((b) => (
-              <button key={b} className="piece jp" disabled={answered} onClick={() => setBuilt(built.filter((x) => x !== b))}>{bank[b]}</button>
-            ))}
-          </div>
-          <div className="order-bank">
-            {bank.map((t, b) => (
-              <button key={b} className="piece jp" disabled={answered || built.includes(b)} onClick={() => setBuilt([...built, b])}>{t}</button>
-            ))}
-          </div>
-          {!answered && <button className="btn primary" disabled={built.length !== bank.length} onClick={checkOrder}>Kiểm tra</button>}
-        </>
-      ) : (
-        <div className={`g-options ${q.type === 'translate' || q.options.some((o) => o.length > 8) ? 'stack' : ''}`}>
-          {q.options.map((o, n) => (
-            <button key={n} className={`opt jp ${answered ? (n === q.answer ? 'right' : n === picked ? 'wrong' : 'dim') : ''}`} onClick={() => pick(n)}>{o}</button>
-          ))}
-        </div>
-      )}
-
-      {answered && (
-        <div className={`gp-feedback ${correct ? "ok" : "no"}`}>
-          <div>
-            <b>{correct ? 'Chính xác!' : 'Chưa đúng'}</b>
-            {!correct && q.type === 'order' && <div className="jp">Đáp án: {q.pieces.join(' ')}</div>}
-            {q.explain && <div>{q.explain}</div>}
-          </div>
-          <button className="btn primary" onClick={goNext}>{i + 1 >= point.practice.length ? 'Xem kết quả' : 'Câu tiếp →'}</button>
-        </div>
-      )}
-    </section>
-  );
-}
-
-// Shuffled pieces for an ordering question (never left in the right order when there are 2+ pieces).
-function bankFor(q: Practice) {
-  if (q.type !== 'order') return [];
-  let b = shuffle(q.pieces);
-  for (let n = 0; n < 5 && b.join('') === q.pieces.join('') && q.pieces.length > 1; n++) b = shuffle(q.pieces);
-  return b;
 }

@@ -1,10 +1,54 @@
 [
   {
-    "id": "n5-desu", "level": "n5", "title": "〜は〜です", "vi": "A là B",
-    "situations": ["intro"],
+    "id": "n5-desu",
+    "level": "n5",
+    "title": "〜は〜です",
+    "vi": "A là B",
+    "situations": [
+      "intro"
+    ],
     "formulas": [
-      { "parts": [["Danh từ 1", "n"], ["は", "g"], ["Danh từ 2", "n"], ["です", "g"]] },
-      { "label": "Phủ định", "parts": [["Danh từ 1", "n"], ["は", "g"], ["Danh từ 2", "n"], ["じゃありません", "g"]] }
+      {
+        "parts": [
+          [
+            "Danh từ 1",
+            "n"
+          ],
+          [
+            "は",
+            "g"
+          ],
+          [
+            "Danh từ 2",
+            "n"
+          ],
+          [
+            "です",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Phủ định",
+        "parts": [
+          [
+            "Danh từ 1",
+            "n"
+          ],
+          [
+            "は",
+            "g"
+          ],
+          [
+            "Danh từ 2",
+            "n"
+          ],
+          [
+            "じゃありません",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Câu cơ bản nhất để nói \"A là B\": giới thiệu tên, nghề nghiệp, quốc tịch.",
     "notes": [
@@ -12,25 +56,140 @@
       "です làm câu lịch sự, dùng với người lạ, thầy cô, đồng nghiệp.",
       "Phủ định trang trọng hơn: ではありません."
     ],
-    "breakdown": [["わたし", "tôi (chủ đề của câu)", "watashi"], ["は", "trợ từ đánh dấu chủ đề – \"về phần…\"", "wa"], ["学生", "học sinh", "gakusei"], ["です", "là (lịch sự)", "desu"]],
+    "breakdown": [
+      [
+        "わたし",
+        "tôi (chủ đề của câu)",
+        "watashi"
+      ],
+      [
+        "は",
+        "trợ từ đánh dấu chủ đề – \"về phần…\"",
+        "wa"
+      ],
+      [
+        "学生",
+        "học sinh",
+        "gakusei"
+      ],
+      [
+        "です",
+        "là (lịch sự)",
+        "desu"
+      ]
+    ],
     "examples": [
-      { "jp": "わたしは学生です。", "romaji": "Watashi wa gakusei desu.", "vi": "Tôi là học sinh." },
-      { "jp": "田中さんは先生です。", "romaji": "Tanaka-san wa sensei desu.", "vi": "Anh Tanaka là giáo viên." },
-      { "jp": "わたしは日本人じゃありません。", "romaji": "Watashi wa nihonjin ja arimasen.", "vi": "Tôi không phải người Nhật." }
+      {
+        "jp": "わたしは学生です。",
+        "romaji": "Watashi wa gakusei desu.",
+        "vi": "Tôi là học sinh."
+      },
+      {
+        "jp": "田中さんは先生です。",
+        "romaji": "Tanaka-san wa sensei desu.",
+        "vi": "Anh Tanaka là giáo viên."
+      },
+      {
+        "jp": "わたしは日本人じゃありません。",
+        "romaji": "Watashi wa nihonjin ja arimasen.",
+        "vi": "Tôi không phải người Nhật."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "わたし＿＿ベトナム人です。", "options": ["は", "を", "に", "で"], "answer": 0, "explain": "は đánh dấu chủ đề \"tôi\"." },
-      { "type": "choice", "q": "Tôi không phải bác sĩ: わたしは医者＿＿。", "options": ["です", "じゃありません", "ですか", "でした"], "answer": 1 },
-      { "type": "order", "pieces": ["マイさんは", "会社員", "です。"], "vi": "Chị Mai là nhân viên công ty." },
-      { "type": "translate", "vi": "Anh ấy là giáo viên.", "options": ["かれは先生です。", "かれは学生です。", "かれを先生です。", "かれは先生ですか。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "わたし＿＿ベトナム人です。",
+        "options": [
+          "は",
+          "を",
+          "に",
+          "で"
+        ],
+        "answer": 0,
+        "explain": "は đánh dấu chủ đề \"tôi\".",
+        "jp": "わたしはベトナム人です。",
+        "romaji": "Watashi wa betonamujin desu.",
+        "meaning": "Tôi là người Việt Nam."
+      },
+      {
+        "type": "choice",
+        "q": "Tôi không phải bác sĩ: わたしは医者＿＿。",
+        "options": [
+          "です",
+          "じゃありません",
+          "ですか",
+          "でした"
+        ],
+        "answer": 1,
+        "jp": "わたしは医者じゃありません。",
+        "romaji": "Watashi wa isha ja arimasen.",
+        "meaning": "Tôi không phải bác sĩ.",
+        "explain": "Phủ định của です là じゃありません."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "マイさんは",
+          "会社員",
+          "です。"
+        ],
+        "vi": "Chị Mai là nhân viên công ty.",
+        "romaji": "Mai-san wa kaishain desu.",
+        "explain": "Chủ đề + は + danh từ + です."
+      },
+      {
+        "type": "translate",
+        "vi": "Anh ấy là giáo viên.",
+        "options": [
+          "かれは先生です。",
+          "かれは学生です。",
+          "かれを先生です。",
+          "かれは先生ですか。"
+        ],
+        "answer": 0,
+        "romaji": "Kare wa sensei desu.",
+        "explain": "かれ = anh ấy; 学生 là học sinh, を không dùng với です."
+      }
     ]
   },
   {
-    "id": "n5-ka", "level": "n5", "title": "〜ですか", "vi": "Câu hỏi có/không",
-    "situations": ["intro"],
+    "id": "n5-ka",
+    "level": "n5",
+    "title": "〜ですか",
+    "vi": "Câu hỏi có/không",
+    "situations": [
+      "intro"
+    ],
     "formulas": [
-      { "parts": [["Câu khẳng định", "x"], ["か", "g"]] },
-      { "label": "Trả lời", "parts": [["はい、そうです", "g"], ["/", "x"], ["いいえ、ちがいます", "g"]] }
+      {
+        "parts": [
+          [
+            "Câu khẳng định",
+            "x"
+          ],
+          [
+            "か",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Trả lời",
+        "parts": [
+          [
+            "はい、そうです",
+            "g"
+          ],
+          [
+            "/",
+            "x"
+          ],
+          [
+            "いいえ、ちがいます",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Thêm か vào cuối câu để biến câu thành câu hỏi, không cần đảo trật tự từ.",
     "notes": [
@@ -39,22 +198,105 @@
       "はい = vâng/đúng, いいえ = không. ちがいます = không phải."
     ],
     "examples": [
-      { "jp": "リンさんは学生ですか。", "romaji": "Rin-san wa gakusei desu ka.", "vi": "Chị Linh là học sinh phải không?" },
-      { "jp": "はい、そうです。", "romaji": "Hai, sou desu.", "vi": "Vâng, đúng vậy." },
-      { "jp": "これはなんですか。", "romaji": "Kore wa nan desu ka.", "vi": "Cái này là cái gì?" }
+      {
+        "jp": "リンさんは学生ですか。",
+        "romaji": "Rin-san wa gakusei desu ka.",
+        "vi": "Chị Linh là học sinh phải không?"
+      },
+      {
+        "jp": "はい、そうです。",
+        "romaji": "Hai, sou desu.",
+        "vi": "Vâng, đúng vậy."
+      },
+      {
+        "jp": "これはなんですか。",
+        "romaji": "Kore wa nan desu ka.",
+        "vi": "Cái này là cái gì?"
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "あの人はだれです＿＿。", "options": ["か", "は", "の", "を"], "answer": 0 },
-      { "type": "choice", "q": "Hỏi \"Đây là gì?\": これは＿＿ですか。", "options": ["なん", "だれ", "どこ", "いつ"], "answer": 0 },
-      { "type": "order", "pieces": ["田中さんは", "先生", "ですか。"], "vi": "Anh Tanaka là giáo viên phải không?" },
-      { "type": "translate", "vi": "Không, không phải.", "options": ["いいえ、ちがいます。", "はい、そうです。", "いいえ、そうです。", "はい、ちがいます。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "あの人はだれです＿＿。",
+        "options": [
+          "か",
+          "は",
+          "の",
+          "を"
+        ],
+        "answer": 0,
+        "jp": "あの人はだれですか。",
+        "romaji": "Ano hito wa dare desu ka.",
+        "meaning": "Người kia là ai vậy?",
+        "explain": "Thêm か vào cuối câu để thành câu hỏi."
+      },
+      {
+        "type": "choice",
+        "q": "Hỏi \"Đây là gì?\": これは＿＿ですか。",
+        "options": [
+          "なん",
+          "だれ",
+          "どこ",
+          "いつ"
+        ],
+        "answer": 0,
+        "jp": "これはなんですか。",
+        "romaji": "Kore wa nan desu ka.",
+        "meaning": "Đây là cái gì?",
+        "explain": "なん = cái gì; だれ = ai, どこ = ở đâu, いつ = khi nào."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "田中さんは",
+          "先生",
+          "ですか。"
+        ],
+        "vi": "Anh Tanaka là giáo viên phải không?",
+        "romaji": "Tanaka-san wa sensei desu ka.",
+        "explain": "Câu khẳng định + か = câu hỏi."
+      },
+      {
+        "type": "translate",
+        "vi": "Không, không phải.",
+        "options": [
+          "いいえ、ちがいます。",
+          "はい、そうです。",
+          "いいえ、そうです。",
+          "はい、ちがいます。"
+        ],
+        "answer": 0,
+        "romaji": "Iie, chigaimasu.",
+        "explain": "いいえ = không; ちがいます = không phải vậy."
+      }
     ]
   },
   {
-    "id": "n5-no", "level": "n5", "title": "〜の〜", "vi": "Của / thuộc về",
-    "situations": ["intro", "describe"],
+    "id": "n5-no",
+    "level": "n5",
+    "title": "〜の〜",
+    "vi": "Của / thuộc về",
+    "situations": [
+      "intro",
+      "describe"
+    ],
     "formulas": [
-      { "parts": [["Danh từ 1", "n"], ["の", "g"], ["Danh từ 2", "n"]] }
+      {
+        "parts": [
+          [
+            "Danh từ 1",
+            "n"
+          ],
+          [
+            "の",
+            "g"
+          ],
+          [
+            "Danh từ 2",
+            "n"
+          ]
+        ]
+      }
     ],
     "purpose": "Nối hai danh từ: danh từ 1 bổ nghĩa cho danh từ 2 (sở hữu, nguồn gốc, loại).",
     "notes": [
@@ -62,25 +304,139 @@
       "Có thể bỏ danh từ 2 khi đã rõ: この本はわたしのです = quyển sách này là của tôi.",
       "Còn dùng cho nguồn gốc/loại: 日本の車 = xe của Nhật, 日本語の本 = sách tiếng Nhật."
     ],
-    "breakdown": [["わたし", "tôi", "watashi"], ["の", "của (nối 2 danh từ)", "no"], ["かばん", "cái cặp → \"cặp của tôi\"", "kaban"]],
+    "breakdown": [
+      [
+        "わたし",
+        "tôi",
+        "watashi"
+      ],
+      [
+        "の",
+        "của (nối 2 danh từ)",
+        "no"
+      ],
+      [
+        "かばん",
+        "cái cặp → \"cặp của tôi\"",
+        "kaban"
+      ]
+    ],
     "examples": [
-      { "jp": "これはわたしのかばんです。", "romaji": "Kore wa watashi no kaban desu.", "vi": "Đây là cặp của tôi." },
-      { "jp": "ハノイ大学の学生です。", "romaji": "Hanoi daigaku no gakusei desu.", "vi": "Tôi là sinh viên Đại học Hà Nội." },
-      { "jp": "それは日本語の本です。", "romaji": "Sore wa nihongo no hon desu.", "vi": "Đó là sách tiếng Nhật." }
+      {
+        "jp": "これはわたしのかばんです。",
+        "romaji": "Kore wa watashi no kaban desu.",
+        "vi": "Đây là cặp của tôi."
+      },
+      {
+        "jp": "ハノイ大学の学生です。",
+        "romaji": "Hanoi daigaku no gakusei desu.",
+        "vi": "Tôi là sinh viên Đại học Hà Nội."
+      },
+      {
+        "jp": "それは日本語の本です。",
+        "romaji": "Sore wa nihongo no hon desu.",
+        "vi": "Đó là sách tiếng Nhật."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "これは先生＿＿ペンです。", "options": ["の", "は", "を", "か"], "answer": 0 },
-      { "type": "choice", "q": "\"Bạn của tôi\" là:", "options": ["わたしのともだち", "ともだちのわたし", "わたしはともだち", "ともだちはわたし"], "answer": 0 },
-      { "type": "order", "pieces": ["これは", "母の", "車です。"], "vi": "Đây là xe của mẹ tôi." },
-      { "type": "translate", "vi": "Đó là điện thoại của anh Tanaka.", "options": ["それは田中さんのでんわです。", "それはでんわの田中さんです。", "それは田中さんはでんわです。", "田中さんのそれはでんわです。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "これは先生＿＿ペンです。",
+        "options": [
+          "の",
+          "は",
+          "を",
+          "か"
+        ],
+        "answer": 0,
+        "jp": "これは先生のペンです。",
+        "romaji": "Kore wa sensei no pen desu.",
+        "meaning": "Đây là bút của thầy giáo.",
+        "explain": "の nối hai danh từ: 先生の ペン = bút của thầy."
+      },
+      {
+        "type": "choice",
+        "q": "\"Bạn của tôi\" là:",
+        "options": [
+          "わたしのともだち",
+          "ともだちのわたし",
+          "わたしはともだち",
+          "ともだちはわたし"
+        ],
+        "answer": 0,
+        "jp": "わたしのともだち",
+        "romaji": "watashi no tomodachi",
+        "meaning": "bạn của tôi",
+        "explain": "Người sở hữu đứng trước の, vật/người được sở hữu đứng sau."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "これは",
+          "母の",
+          "車です。"
+        ],
+        "vi": "Đây là xe của mẹ tôi.",
+        "romaji": "Kore wa haha no kuruma desu.",
+        "explain": "母の車 = xe của mẹ (người sở hữu đứng trước の)."
+      },
+      {
+        "type": "translate",
+        "vi": "Đó là điện thoại của anh Tanaka.",
+        "options": [
+          "それは田中さんのでんわです。",
+          "それはでんわの田中さんです。",
+          "それは田中さんはでんわです。",
+          "田中さんのそれはでんわです。"
+        ],
+        "answer": 0,
+        "romaji": "Sore wa Tanaka-san no denwa desu.",
+        "explain": "田中さんの でんわ = điện thoại của anh Tanaka."
+      }
     ]
   },
   {
-    "id": "n5-kore", "level": "n5", "title": "これ・それ・あれ", "vi": "Cái này / đó / kia",
-    "situations": ["shopping"],
+    "id": "n5-kore",
+    "level": "n5",
+    "title": "これ・それ・あれ",
+    "vi": "Cái này / đó / kia",
+    "situations": [
+      "shopping"
+    ],
     "formulas": [
-      { "parts": [["これ / それ / あれ", "g"], ["は", "g"], ["Danh từ", "n"], ["です", "g"]] },
-      { "label": "Đi kèm danh từ", "parts": [["この / その / あの", "g"], ["Danh từ", "n"]] }
+      {
+        "parts": [
+          [
+            "これ / それ / あれ",
+            "g"
+          ],
+          [
+            "は",
+            "g"
+          ],
+          [
+            "Danh từ",
+            "n"
+          ],
+          [
+            "です",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Đi kèm danh từ",
+        "parts": [
+          [
+            "この / その / あの",
+            "g"
+          ],
+          [
+            "Danh từ",
+            "n"
+          ]
+        ]
+      }
     ],
     "purpose": "Chỉ đồ vật theo khoảng cách: これ gần người nói, それ gần người nghe, あれ xa cả hai.",
     "notes": [
@@ -89,23 +445,130 @@
       "Cách nhớ: こ = gần tôi, そ = gần bạn, あ = xa, ど = hỏi."
     ],
     "examples": [
-      { "jp": "これはいくらですか。", "romaji": "Kore wa ikura desu ka.", "vi": "Cái này bao nhiêu tiền?" },
-      { "jp": "そのかさはわたしのです。", "romaji": "Sono kasa wa watashi no desu.", "vi": "Cái ô đó là của tôi." },
-      { "jp": "あれはなんですか。", "romaji": "Are wa nan desu ka.", "vi": "Cái kia là cái gì?" }
+      {
+        "jp": "これはいくらですか。",
+        "romaji": "Kore wa ikura desu ka.",
+        "vi": "Cái này bao nhiêu tiền?"
+      },
+      {
+        "jp": "そのかさはわたしのです。",
+        "romaji": "Sono kasa wa watashi no desu.",
+        "vi": "Cái ô đó là của tôi."
+      },
+      {
+        "jp": "あれはなんですか。",
+        "romaji": "Are wa nan desu ka.",
+        "vi": "Cái kia là cái gì?"
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "＿＿本はいくらですか。(quyển sách này)", "options": ["この", "これ", "ここ", "こちら"], "answer": 0, "explain": "Đi kèm danh từ phải dùng この." },
-      { "type": "choice", "q": "Chỉ vào tòa nhà ở xa: ＿＿は学校です。", "options": ["あれ", "これ", "それ", "どれ"], "answer": 0 },
-      { "type": "order", "pieces": ["それは", "だれの", "かさですか。"], "vi": "Cái ô đó là của ai?" },
-      { "type": "translate", "vi": "Cái nào là của bạn?", "options": ["どれがあなたのですか。", "これがあなたのですか。", "どこがあなたのですか。", "どのがあなたですか。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "＿＿本はいくらですか。(quyển sách này)",
+        "options": [
+          "この",
+          "これ",
+          "ここ",
+          "こちら"
+        ],
+        "answer": 0,
+        "explain": "Đi kèm danh từ phải dùng この.",
+        "jp": "この本はいくらですか。",
+        "romaji": "Kono hon wa ikura desu ka.",
+        "meaning": "Quyển sách này bao nhiêu tiền?"
+      },
+      {
+        "type": "choice",
+        "q": "Chỉ vào tòa nhà ở xa: ＿＿は学校です。",
+        "options": [
+          "あれ",
+          "これ",
+          "それ",
+          "どれ"
+        ],
+        "answer": 0,
+        "jp": "あれは学校です。",
+        "romaji": "Are wa gakkou desu.",
+        "meaning": "Kia là trường học.",
+        "explain": "Vật ở xa cả người nói và người nghe → あれ."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "それは",
+          "だれの",
+          "かさですか。"
+        ],
+        "vi": "Cái ô đó là của ai?",
+        "romaji": "Sore wa dare no kasa desu ka.",
+        "explain": "だれの = của ai."
+      },
+      {
+        "type": "translate",
+        "vi": "Cái nào là của bạn?",
+        "options": [
+          "どれがあなたのですか。",
+          "これがあなたのですか。",
+          "どこがあなたのですか。",
+          "どのがあなたですか。"
+        ],
+        "answer": 0,
+        "romaji": "Dore ga anata no desu ka.",
+        "explain": "どれ = cái nào (đứng một mình, không cần danh từ)."
+      }
     ]
   },
   {
-    "id": "n5-suki", "level": "n5", "title": "〜が好きです", "vi": "Thích / giỏi",
-    "situations": ["intro", "describe"],
+    "id": "n5-suki",
+    "level": "n5",
+    "title": "〜が好きです",
+    "vi": "Thích / giỏi",
+    "situations": [
+      "intro",
+      "describe"
+    ],
     "formulas": [
-      { "parts": [["Người", "n"], ["は", "g"], ["Danh từ", "n"], ["が", "g"], ["好きです / きらいです", "a"]] },
-      { "label": "Giỏi / kém", "parts": [["Danh từ", "n"], ["が", "g"], ["上手です / 下手です", "a"]] }
+      {
+        "parts": [
+          [
+            "Người",
+            "n"
+          ],
+          [
+            "は",
+            "g"
+          ],
+          [
+            "Danh từ",
+            "n"
+          ],
+          [
+            "が",
+            "g"
+          ],
+          [
+            "好きです / きらいです",
+            "a"
+          ]
+        ]
+      },
+      {
+        "label": "Giỏi / kém",
+        "parts": [
+          [
+            "Danh từ",
+            "n"
+          ],
+          [
+            "が",
+            "g"
+          ],
+          [
+            "上手です / 下手です",
+            "a"
+          ]
+        ]
+      }
     ],
     "purpose": "Nói sở thích, điểm mạnh, điểm yếu. Đối tượng của cảm xúc dùng trợ từ が, không phải を.",
     "notes": [
@@ -113,25 +576,156 @@
       "大好き = rất thích, 大きらい = rất ghét.",
       "上手 (giỏi) không dùng để khen chính mình, nói về mình dùng とくい (sở trường)."
     ],
-    "breakdown": [["わたしは", "tôi (chủ đề)", "watashi wa"], ["ねこが", "con mèo (đối tượng của sở thích)", "neko ga"], ["好きです", "thích", "suki desu"]],
+    "breakdown": [
+      [
+        "わたしは",
+        "tôi (chủ đề)",
+        "watashi wa"
+      ],
+      [
+        "ねこが",
+        "con mèo (đối tượng của sở thích)",
+        "neko ga"
+      ],
+      [
+        "好きです",
+        "thích",
+        "suki desu"
+      ]
+    ],
     "examples": [
-      { "jp": "わたしはねこが好きです。", "romaji": "Watashi wa neko ga suki desu.", "vi": "Tôi thích mèo." },
-      { "jp": "兄はサッカーが上手です。", "romaji": "Ani wa sakkaa ga jouzu desu.", "vi": "Anh trai tôi đá bóng giỏi." },
-      { "jp": "やさいがきらいです。", "romaji": "Yasai ga kirai desu.", "vi": "Tôi ghét rau." }
+      {
+        "jp": "わたしはねこが好きです。",
+        "romaji": "Watashi wa neko ga suki desu.",
+        "vi": "Tôi thích mèo."
+      },
+      {
+        "jp": "兄はサッカーが上手です。",
+        "romaji": "Ani wa sakkaa ga jouzu desu.",
+        "vi": "Anh trai tôi đá bóng giỏi."
+      },
+      {
+        "jp": "やさいがきらいです。",
+        "romaji": "Yasai ga kirai desu.",
+        "vi": "Tôi ghét rau."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "わたしはすし＿＿好きです。", "options": ["が", "を", "に", "で"], "answer": 0, "explain": "好き đi với が." },
-      { "type": "choice", "q": "\"Rất thích\" là:", "options": ["大好き", "上手", "好きじゃない", "きらい"], "answer": 0 },
-      { "type": "order", "pieces": ["妹は", "うたが", "上手です。"], "vi": "Em gái tôi hát giỏi." },
-      { "type": "translate", "vi": "Bạn có thích bóng chày không?", "options": ["やきゅうが好きですか。", "やきゅうを好きですか。", "やきゅうは好きです。", "やきゅうが上手ですか。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "わたしはすし＿＿好きです。",
+        "options": [
+          "が",
+          "を",
+          "に",
+          "で"
+        ],
+        "answer": 0,
+        "explain": "好き đi với が.",
+        "jp": "わたしはすしが好きです。",
+        "romaji": "Watashi wa sushi ga suki desu.",
+        "meaning": "Tôi thích sushi."
+      },
+      {
+        "type": "choice",
+        "q": "\"Rất thích\" là:",
+        "options": [
+          "大好き",
+          "上手",
+          "好きじゃない",
+          "きらい"
+        ],
+        "answer": 0,
+        "jp": "大好き",
+        "romaji": "daisuki",
+        "meaning": "rất thích",
+        "explain": "大 (to) + 好き (thích) = rất thích."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "妹は",
+          "うたが",
+          "上手です。"
+        ],
+        "vi": "Em gái tôi hát giỏi.",
+        "romaji": "Imouto wa uta ga jouzu desu.",
+        "explain": "Giỏi cái gì → cái đó + が + 上手です."
+      },
+      {
+        "type": "translate",
+        "vi": "Bạn có thích bóng chày không?",
+        "options": [
+          "やきゅうが好きですか。",
+          "やきゅうを好きですか。",
+          "やきゅうは好きです。",
+          "やきゅうが上手ですか。"
+        ],
+        "answer": 0,
+        "romaji": "Yakyuu ga suki desu ka.",
+        "explain": "好き đi với が, không dùng を."
+      }
     ]
   },
   {
-    "id": "n5-arimasu", "level": "n5", "title": "〜に〜があります・います", "vi": "Ở đâu có cái gì",
-    "situations": ["directions"],
+    "id": "n5-arimasu",
+    "level": "n5",
+    "title": "〜に〜があります・います",
+    "vi": "Ở đâu có cái gì",
+    "situations": [
+      "directions"
+    ],
     "formulas": [
-      { "label": "Đồ vật, cây cối", "parts": [["Nơi chốn", "n"], ["に", "g"], ["Vật", "n"], ["が", "g"], ["あります", "v"]] },
-      { "label": "Người, con vật", "parts": [["Nơi chốn", "n"], ["に", "g"], ["Người/vật sống", "n"], ["が", "g"], ["います", "v"]] }
+      {
+        "label": "Đồ vật, cây cối",
+        "parts": [
+          [
+            "Nơi chốn",
+            "n"
+          ],
+          [
+            "に",
+            "g"
+          ],
+          [
+            "Vật",
+            "n"
+          ],
+          [
+            "が",
+            "g"
+          ],
+          [
+            "あります",
+            "v"
+          ]
+        ]
+      },
+      {
+        "label": "Người, con vật",
+        "parts": [
+          [
+            "Nơi chốn",
+            "n"
+          ],
+          [
+            "に",
+            "g"
+          ],
+          [
+            "Người/vật sống",
+            "n"
+          ],
+          [
+            "が",
+            "g"
+          ],
+          [
+            "います",
+            "v"
+          ]
+        ]
+      }
     ],
     "purpose": "Nói sự tồn tại: ở đâu có cái gì / có ai.",
     "notes": [
@@ -139,25 +733,131 @@
       "Đảo lại để nói vị trí của vật đã biết: 本はつくえの上にあります (Quyển sách ở trên bàn).",
       "Phủ định: ありません / いません."
     ],
-    "breakdown": [["へやに", "trong phòng (に = ở)", "heya ni"], ["ねこが", "con mèo (chủ thể)", "neko ga"], ["います", "có (vật sống)", "imasu"]],
+    "breakdown": [
+      [
+        "へやに",
+        "trong phòng (に = ở)",
+        "heya ni"
+      ],
+      [
+        "ねこが",
+        "con mèo (chủ thể)",
+        "neko ga"
+      ],
+      [
+        "います",
+        "có (vật sống)",
+        "imasu"
+      ]
+    ],
     "examples": [
-      { "jp": "へやにねこがいます。", "romaji": "Heya ni neko ga imasu.", "vi": "Trong phòng có con mèo." },
-      { "jp": "えきの前にコンビニがあります。", "romaji": "Eki no mae ni konbini ga arimasu.", "vi": "Trước nhà ga có cửa hàng tiện lợi." },
-      { "jp": "トイレはどこにありますか。", "romaji": "Toire wa doko ni arimasu ka.", "vi": "Nhà vệ sinh ở đâu ạ?" }
+      {
+        "jp": "へやにねこがいます。",
+        "romaji": "Heya ni neko ga imasu.",
+        "vi": "Trong phòng có con mèo."
+      },
+      {
+        "jp": "えきの前にコンビニがあります。",
+        "romaji": "Eki no mae ni konbini ga arimasu.",
+        "vi": "Trước nhà ga có cửa hàng tiện lợi."
+      },
+      {
+        "jp": "トイレはどこにありますか。",
+        "romaji": "Toire wa doko ni arimasu ka.",
+        "vi": "Nhà vệ sinh ở đâu ạ?"
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "こうえんに子どもが＿＿。", "options": ["います", "あります", "です", "します"], "answer": 0, "explain": "Trẻ con là người → います." },
-      { "type": "choice", "q": "つくえの上に本が＿＿。", "options": ["あります", "います", "いきます", "です"], "answer": 0 },
-      { "type": "order", "pieces": ["にわに", "犬が", "います。"], "vi": "Trong vườn có con chó." },
-      { "type": "translate", "vi": "Gần đây có ngân hàng không?", "options": ["この近くにぎんこうがありますか。", "この近くにぎんこうがいますか。", "この近くでぎんこうがありますか。", "この近くにぎんこうをありますか。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "こうえんに子どもが＿＿。",
+        "options": [
+          "います",
+          "あります",
+          "です",
+          "します"
+        ],
+        "answer": 0,
+        "explain": "Trẻ con là người → います.",
+        "jp": "こうえんに子どもがいます。",
+        "romaji": "Kouen ni kodomo ga imasu.",
+        "meaning": "Ở công viên có trẻ con."
+      },
+      {
+        "type": "choice",
+        "q": "つくえの上に本が＿＿。",
+        "options": [
+          "あります",
+          "います",
+          "いきます",
+          "です"
+        ],
+        "answer": 0,
+        "jp": "つくえの上に本があります。",
+        "romaji": "Tsukue no ue ni hon ga arimasu.",
+        "meaning": "Trên bàn có quyển sách.",
+        "explain": "Sách là đồ vật → あります."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "にわに",
+          "犬が",
+          "います。"
+        ],
+        "vi": "Trong vườn có con chó.",
+        "romaji": "Niwa ni inu ga imasu.",
+        "explain": "Con chó là vật sống → います."
+      },
+      {
+        "type": "translate",
+        "vi": "Gần đây có ngân hàng không?",
+        "options": [
+          "この近くにぎんこうがありますか。",
+          "この近くにぎんこうがいますか。",
+          "この近くでぎんこうがありますか。",
+          "この近くにぎんこうをありますか。"
+        ],
+        "answer": 0,
+        "romaji": "Kono chikaku ni ginkou ga arimasu ka.",
+        "explain": "Ngân hàng là địa điểm/đồ vật → あります; nơi tồn tại dùng に."
+      }
     ]
   },
   {
-    "id": "n5-masu", "level": "n5", "title": "〜ます・〜ません", "vi": "Động từ lịch sự hiện tại",
-    "situations": ["daily"],
+    "id": "n5-masu",
+    "level": "n5",
+    "title": "〜ます・〜ません",
+    "vi": "Động từ lịch sự hiện tại",
+    "situations": [
+      "daily"
+    ],
     "formulas": [
-      { "parts": [["Gốc động từ", "v"], ["ます", "g"]] },
-      { "label": "Phủ định", "parts": [["Gốc động từ", "v"], ["ません", "g"]] }
+      {
+        "parts": [
+          [
+            "Gốc động từ",
+            "v"
+          ],
+          [
+            "ます",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Phủ định",
+        "parts": [
+          [
+            "Gốc động từ",
+            "v"
+          ],
+          [
+            "ません",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Dạng lịch sự của động từ, dùng cho thói quen, việc ở hiện tại và cả tương lai.",
     "notes": [
@@ -165,25 +865,131 @@
       "Cùng một dạng cho hiện tại và tương lai: あした行きます = mai tôi sẽ đi.",
       "Động từ luôn đứng cuối câu."
     ],
-    "breakdown": [["まいにち", "mỗi ngày", "mainichi"], ["コーヒーを", "cà phê (tân ngữ)", "koohii o"], ["のみます", "uống (のみ + ます)", "nomimasu"]],
+    "breakdown": [
+      [
+        "まいにち",
+        "mỗi ngày",
+        "mainichi"
+      ],
+      [
+        "コーヒーを",
+        "cà phê (tân ngữ)",
+        "koohii o"
+      ],
+      [
+        "のみます",
+        "uống (のみ + ます)",
+        "nomimasu"
+      ]
+    ],
     "examples": [
-      { "jp": "まいにちコーヒーをのみます。", "romaji": "Mainichi koohii o nomimasu.", "vi": "Mỗi ngày tôi uống cà phê." },
-      { "jp": "あした学校へ行きます。", "romaji": "Ashita gakkou e ikimasu.", "vi": "Ngày mai tôi sẽ đến trường." },
-      { "jp": "わたしはおさけをのみません。", "romaji": "Watashi wa osake o nomimasen.", "vi": "Tôi không uống rượu." }
+      {
+        "jp": "まいにちコーヒーをのみます。",
+        "romaji": "Mainichi koohii o nomimasu.",
+        "vi": "Mỗi ngày tôi uống cà phê."
+      },
+      {
+        "jp": "あした学校へ行きます。",
+        "romaji": "Ashita gakkou e ikimasu.",
+        "vi": "Ngày mai tôi sẽ đến trường."
+      },
+      {
+        "jp": "わたしはおさけをのみません。",
+        "romaji": "Watashi wa osake o nomimasen.",
+        "vi": "Tôi không uống rượu."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "Tôi không ăn thịt: にくをたべ＿＿。", "options": ["ません", "ます", "ました", "ましょう"], "answer": 0 },
-      { "type": "choice", "q": "まいあさ6時におき＿＿。(Mỗi sáng tôi dậy lúc 6 giờ)", "options": ["ます", "ません", "ませんでした", "たい"], "answer": 0 },
-      { "type": "order", "pieces": ["わたしは", "テレビを", "見ません。"], "vi": "Tôi không xem tivi." },
-      { "type": "translate", "vi": "Ngày mai tôi sẽ làm việc.", "options": ["あしたはたらきます。", "あしたはたらきました。", "きのうはたらきます。", "あしたはたらきません。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "Tôi không ăn thịt: にくをたべ＿＿。",
+        "options": [
+          "ません",
+          "ます",
+          "ました",
+          "ましょう"
+        ],
+        "answer": 0,
+        "jp": "にくをたべません。",
+        "romaji": "Niku o tabemasen.",
+        "meaning": "Tôi không ăn thịt.",
+        "explain": "Phủ định hiện tại: ます → ません."
+      },
+      {
+        "type": "choice",
+        "q": "まいあさ6時におき＿＿。(Mỗi sáng tôi dậy lúc 6 giờ)",
+        "options": [
+          "ます",
+          "ません",
+          "ませんでした",
+          "たい"
+        ],
+        "answer": 0,
+        "jp": "まいあさ6時におきます。",
+        "romaji": "Maiasa rokuji ni okimasu.",
+        "meaning": "Mỗi sáng tôi dậy lúc 6 giờ.",
+        "explain": "Thói quen hằng ngày dùng thể ます."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "わたしは",
+          "テレビを",
+          "見ません。"
+        ],
+        "vi": "Tôi không xem tivi.",
+        "romaji": "Watashi wa terebi o mimasen.",
+        "explain": "Phủ định: 見ます → 見ません."
+      },
+      {
+        "type": "translate",
+        "vi": "Ngày mai tôi sẽ làm việc.",
+        "options": [
+          "あしたはたらきます。",
+          "あしたはたらきました。",
+          "きのうはたらきます。",
+          "あしたはたらきません。"
+        ],
+        "answer": 0,
+        "romaji": "Ashita hatarakimasu.",
+        "explain": "Thể ます dùng cả cho tương lai."
+      }
     ]
   },
   {
-    "id": "n5-mashita", "level": "n5", "title": "〜ました・〜ませんでした", "vi": "Động từ quá khứ",
-    "situations": ["past"],
+    "id": "n5-mashita",
+    "level": "n5",
+    "title": "〜ました・〜ませんでした",
+    "vi": "Động từ quá khứ",
+    "situations": [
+      "past"
+    ],
     "formulas": [
-      { "parts": [["Gốc động từ", "v"], ["ました", "g"]] },
-      { "label": "Phủ định", "parts": [["Gốc động từ", "v"], ["ませんでした", "g"]] }
+      {
+        "parts": [
+          [
+            "Gốc động từ",
+            "v"
+          ],
+          [
+            "ました",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Phủ định",
+        "parts": [
+          [
+            "Gốc động từ",
+            "v"
+          ],
+          [
+            "ませんでした",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Kể việc đã làm hoặc không làm trong quá khứ.",
     "notes": [
@@ -192,22 +998,105 @@
       "Hỏi \"đã … chưa?\" thì dùng もう〜ましたか."
     ],
     "examples": [
-      { "jp": "きのうえいがを見ました。", "romaji": "Kinou eiga o mimashita.", "vi": "Hôm qua tôi đã xem phim." },
-      { "jp": "けさあさごはんをたべませんでした。", "romaji": "Kesa asagohan o tabemasen deshita.", "vi": "Sáng nay tôi đã không ăn sáng." },
-      { "jp": "せんしゅう京都へ行きました。", "romaji": "Senshuu Kyouto e ikimashita.", "vi": "Tuần trước tôi đã đi Kyoto." }
+      {
+        "jp": "きのうえいがを見ました。",
+        "romaji": "Kinou eiga o mimashita.",
+        "vi": "Hôm qua tôi đã xem phim."
+      },
+      {
+        "jp": "けさあさごはんをたべませんでした。",
+        "romaji": "Kesa asagohan o tabemasen deshita.",
+        "vi": "Sáng nay tôi đã không ăn sáng."
+      },
+      {
+        "jp": "せんしゅう京都へ行きました。",
+        "romaji": "Senshuu Kyouto e ikimashita.",
+        "vi": "Tuần trước tôi đã đi Kyoto."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "きのう、ともだちにあい＿＿。(Hôm qua tôi đã gặp bạn)", "options": ["ました", "ます", "ません", "ましょう"], "answer": 0 },
-      { "type": "choice", "q": "Hôm qua tôi đã không học: きのうべんきょうし＿＿。", "options": ["ませんでした", "ません", "ました", "ます"], "answer": 0 },
-      { "type": "order", "pieces": ["せんげつ", "日本へ", "行きました。"], "vi": "Tháng trước tôi đã đi Nhật." },
-      { "type": "translate", "vi": "Tối qua bạn đã làm gì?", "options": ["きのうのよる、なにをしましたか。", "きのうのよる、なにをしますか。", "あしたのよる、なにをしましたか。", "きのうのよる、なにがしましたか。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "きのう、ともだちにあい＿＿。(Hôm qua tôi đã gặp bạn)",
+        "options": [
+          "ました",
+          "ます",
+          "ません",
+          "ましょう"
+        ],
+        "answer": 0,
+        "jp": "きのう、ともだちにあいました。",
+        "romaji": "Kinou, tomodachi ni aimashita.",
+        "meaning": "Hôm qua tôi đã gặp bạn.",
+        "explain": "きのう (hôm qua) → quá khứ ました."
+      },
+      {
+        "type": "choice",
+        "q": "Hôm qua tôi đã không học: きのうべんきょうし＿＿。",
+        "options": [
+          "ませんでした",
+          "ません",
+          "ました",
+          "ます"
+        ],
+        "answer": 0,
+        "jp": "きのうべんきょうしませんでした。",
+        "romaji": "Kinou benkyou shimasen deshita.",
+        "meaning": "Hôm qua tôi đã không học.",
+        "explain": "Phủ định quá khứ: ませんでした."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "せんげつ",
+          "日本へ",
+          "行きました。"
+        ],
+        "vi": "Tháng trước tôi đã đi Nhật.",
+        "romaji": "Sengetsu Nihon e ikimashita.",
+        "explain": "せんげつ (tháng trước) → quá khứ ました."
+      },
+      {
+        "type": "translate",
+        "vi": "Tối qua bạn đã làm gì?",
+        "options": [
+          "きのうのよる、なにをしましたか。",
+          "きのうのよる、なにをしますか。",
+          "あしたのよる、なにをしましたか。",
+          "きのうのよる、なにがしましたか。"
+        ],
+        "answer": 0,
+        "romaji": "Kinou no yoru, nani o shimashita ka.",
+        "explain": "なにを (cái gì – tân ngữ) + しました (đã làm)."
+      }
     ]
   },
   {
-    "id": "n5-wo", "level": "n5", "title": "〜を＋động từ", "vi": "Trợ từ tân ngữ を",
-    "situations": ["daily", "shopping"],
+    "id": "n5-wo",
+    "level": "n5",
+    "title": "〜を＋động từ",
+    "vi": "Trợ từ tân ngữ を",
+    "situations": [
+      "daily",
+      "shopping"
+    ],
     "formulas": [
-      { "parts": [["Danh từ (tân ngữ)", "n"], ["を", "g"], ["Động từ", "v"]] }
+      {
+        "parts": [
+          [
+            "Danh từ (tân ngữ)",
+            "n"
+          ],
+          [
+            "を",
+            "g"
+          ],
+          [
+            "Động từ",
+            "v"
+          ]
+        ]
+      }
     ],
     "purpose": "を đánh dấu đối tượng chịu tác động của hành động: ăn cái gì, uống gì, mua gì.",
     "notes": [
@@ -215,25 +1104,143 @@
       "Không dùng を với 好き, わかる, ある/いる (những từ này đi với が).",
       "Hỏi \"làm gì?\": なにをしますか."
     ],
-    "breakdown": [["パンを", "bánh mì (đối tượng của hành động)", "pan o"], ["かいます", "mua", "kaimasu"]],
+    "breakdown": [
+      [
+        "パンを",
+        "bánh mì (đối tượng của hành động)",
+        "pan o"
+      ],
+      [
+        "かいます",
+        "mua",
+        "kaimasu"
+      ]
+    ],
     "examples": [
-      { "jp": "パンをかいます。", "romaji": "Pan o kaimasu.", "vi": "Tôi mua bánh mì." },
-      { "jp": "日本語をべんきょうします。", "romaji": "Nihongo o benkyou shimasu.", "vi": "Tôi học tiếng Nhật." },
-      { "jp": "しゅうまつはなにをしますか。", "romaji": "Shuumatsu wa nani o shimasu ka.", "vi": "Cuối tuần bạn làm gì?" }
+      {
+        "jp": "パンをかいます。",
+        "romaji": "Pan o kaimasu.",
+        "vi": "Tôi mua bánh mì."
+      },
+      {
+        "jp": "日本語をべんきょうします。",
+        "romaji": "Nihongo o benkyou shimasu.",
+        "vi": "Tôi học tiếng Nhật."
+      },
+      {
+        "jp": "しゅうまつはなにをしますか。",
+        "romaji": "Shuumatsu wa nani o shimasu ka.",
+        "vi": "Cuối tuần bạn làm gì?"
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "みず＿＿のみます。", "options": ["を", "が", "に", "へ"], "answer": 0 },
-      { "type": "choice", "q": "Câu nào ĐÚNG?", "options": ["日本語がわかります。", "日本語をわかります。", "日本語にわかります。", "日本語でわかります。"], "answer": 0, "explain": "わかる đi với が." },
-      { "type": "order", "pieces": ["ははは", "てがみを", "かきます。"], "vi": "Mẹ tôi viết thư." },
-      { "type": "translate", "vi": "Tôi đọc sách.", "options": ["本をよみます。", "本がよみます。", "本によみます。", "本でよみます。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "みず＿＿のみます。",
+        "options": [
+          "を",
+          "が",
+          "に",
+          "へ"
+        ],
+        "answer": 0,
+        "jp": "みずをのみます。",
+        "romaji": "Mizu o nomimasu.",
+        "meaning": "Tôi uống nước.",
+        "explain": "Nước là đối tượng của hành động uống → を."
+      },
+      {
+        "type": "choice",
+        "q": "Câu nào ĐÚNG?",
+        "options": [
+          "日本語がわかります。",
+          "日本語をわかります。",
+          "日本語にわかります。",
+          "日本語でわかります。"
+        ],
+        "answer": 0,
+        "explain": "わかる đi với が.",
+        "jp": "日本語がわかります。",
+        "romaji": "Nihongo ga wakarimasu.",
+        "meaning": "Tôi hiểu tiếng Nhật."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "ははは",
+          "てがみを",
+          "かきます。"
+        ],
+        "vi": "Mẹ tôi viết thư.",
+        "romaji": "Haha wa tegami o kakimasu.",
+        "explain": "てがみ (thư) là đối tượng của かきます → を."
+      },
+      {
+        "type": "translate",
+        "vi": "Tôi đọc sách.",
+        "options": [
+          "本をよみます。",
+          "本がよみます。",
+          "本によみます。",
+          "本でよみます。"
+        ],
+        "answer": 0,
+        "romaji": "Hon o yomimasu.",
+        "explain": "Sách là đối tượng của hành động đọc → を."
+      }
     ]
   },
   {
-    "id": "n5-iku", "level": "n5", "title": "〜へ・に 行きます", "vi": "Đi / đến / về đâu",
-    "situations": ["directions", "plans"],
+    "id": "n5-iku",
+    "level": "n5",
+    "title": "〜へ・に 行きます",
+    "vi": "Đi / đến / về đâu",
+    "situations": [
+      "directions",
+      "plans"
+    ],
     "formulas": [
-      { "parts": [["Nơi chốn", "n"], ["へ / に", "g"], ["行きます / 来ます / 帰ります", "v"]] },
-      { "label": "Với phương tiện", "parts": [["Phương tiện", "n"], ["で", "g"], ["Nơi chốn", "n"], ["へ", "g"], ["行きます", "v"]] }
+      {
+        "parts": [
+          [
+            "Nơi chốn",
+            "n"
+          ],
+          [
+            "へ / に",
+            "g"
+          ],
+          [
+            "行きます / 来ます / 帰ります",
+            "v"
+          ]
+        ]
+      },
+      {
+        "label": "Với phương tiện",
+        "parts": [
+          [
+            "Phương tiện",
+            "n"
+          ],
+          [
+            "で",
+            "g"
+          ],
+          [
+            "Nơi chốn",
+            "n"
+          ],
+          [
+            "へ",
+            "g"
+          ],
+          [
+            "行きます",
+            "v"
+          ]
+        ]
+      }
     ],
     "purpose": "Chỉ hướng di chuyển: đi đâu, đến đâu, về đâu.",
     "notes": [
@@ -242,23 +1249,124 @@
       "\"Đi bộ\" là あるいて, không dùng で: あるいて行きます."
     ],
     "examples": [
-      { "jp": "らいねん日本へ行きます。", "romaji": "Rainen Nihon e ikimasu.", "vi": "Năm sau tôi sẽ đi Nhật." },
-      { "jp": "バスで会社へ行きます。", "romaji": "Basu de kaisha e ikimasu.", "vi": "Tôi đi làm bằng xe buýt." },
-      { "jp": "なん時にうちへ帰りますか。", "romaji": "Nanji ni uchi e kaerimasu ka.", "vi": "Mấy giờ bạn về nhà?" }
+      {
+        "jp": "らいねん日本へ行きます。",
+        "romaji": "Rainen Nihon e ikimasu.",
+        "vi": "Năm sau tôi sẽ đi Nhật."
+      },
+      {
+        "jp": "バスで会社へ行きます。",
+        "romaji": "Basu de kaisha e ikimasu.",
+        "vi": "Tôi đi làm bằng xe buýt."
+      },
+      {
+        "jp": "なん時にうちへ帰りますか。",
+        "romaji": "Nanji ni uchi e kaerimasu ka.",
+        "vi": "Mấy giờ bạn về nhà?"
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "あした、びょういん＿＿行きます。", "options": ["へ", "を", "が", "の"], "answer": 0 },
-      { "type": "choice", "q": "でんしゃ＿＿学校へ行きます。(bằng tàu điện)", "options": ["で", "に", "を", "へ"], "answer": 0 },
-      { "type": "order", "pieces": ["ちちは", "7時に", "うちへ", "帰ります。"], "vi": "Bố tôi về nhà lúc 7 giờ." },
-      { "type": "translate", "vi": "Bạn tôi sẽ đến Việt Nam.", "options": ["ともだちがベトナムへ来ます。", "ともだちがベトナムを来ます。", "ともだちがベトナムで来ます。", "ともだちがベトナムへ帰りました。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "あした、びょういん＿＿行きます。",
+        "options": [
+          "へ",
+          "を",
+          "が",
+          "の"
+        ],
+        "answer": 0,
+        "jp": "あした、びょういんへ行きます。",
+        "romaji": "Ashita, byouin e ikimasu.",
+        "meaning": "Ngày mai tôi sẽ đi bệnh viện.",
+        "explain": "へ chỉ hướng di chuyển, đọc là \"e\"."
+      },
+      {
+        "type": "choice",
+        "q": "でんしゃ＿＿学校へ行きます。(bằng tàu điện)",
+        "options": [
+          "で",
+          "に",
+          "を",
+          "へ"
+        ],
+        "answer": 0,
+        "jp": "でんしゃで学校へ行きます。",
+        "romaji": "Densha de gakkou e ikimasu.",
+        "meaning": "Tôi đi đến trường bằng tàu điện.",
+        "explain": "Phương tiện đi lại dùng で."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "ちちは",
+          "7時に",
+          "うちへ",
+          "帰ります。"
+        ],
+        "vi": "Bố tôi về nhà lúc 7 giờ.",
+        "romaji": "Chichi wa shichiji ni uchi e kaerimasu.",
+        "explain": "Giờ giấc + に; nơi về + へ."
+      },
+      {
+        "type": "translate",
+        "vi": "Bạn tôi sẽ đến Việt Nam.",
+        "options": [
+          "ともだちがベトナムへ来ます。",
+          "ともだちがベトナムを来ます。",
+          "ともだちがベトナムで来ます。",
+          "ともだちがベトナムへ帰りました。"
+        ],
+        "answer": 0,
+        "romaji": "Tomodachi ga Betonamu e kimasu.",
+        "explain": "来ます = đến (về phía người nói)."
+      }
     ]
   },
   {
-    "id": "n5-de", "level": "n5", "title": "〜で〜", "vi": "Làm gì ở đâu / bằng gì",
-    "situations": ["daily", "directions"],
+    "id": "n5-de",
+    "level": "n5",
+    "title": "〜で〜",
+    "vi": "Làm gì ở đâu / bằng gì",
+    "situations": [
+      "daily",
+      "directions"
+    ],
     "formulas": [
-      { "label": "Nơi xảy ra hành động", "parts": [["Nơi chốn", "n"], ["で", "g"], ["Động từ hành động", "v"]] },
-      { "label": "Công cụ, phương tiện", "parts": [["Công cụ", "n"], ["で", "g"], ["Động từ", "v"]] }
+      {
+        "label": "Nơi xảy ra hành động",
+        "parts": [
+          [
+            "Nơi chốn",
+            "n"
+          ],
+          [
+            "で",
+            "g"
+          ],
+          [
+            "Động từ hành động",
+            "v"
+          ]
+        ]
+      },
+      {
+        "label": "Công cụ, phương tiện",
+        "parts": [
+          [
+            "Công cụ",
+            "n"
+          ],
+          [
+            "で",
+            "g"
+          ],
+          [
+            "Động từ",
+            "v"
+          ]
+        ]
+      }
     ],
     "purpose": "で chỉ nơi một hành động diễn ra, hoặc công cụ/phương tiện để làm việc đó.",
     "notes": [
@@ -267,24 +1375,143 @@
       "Đũa, bút, máy tính… đều dùng で: はしでたべます."
     ],
     "examples": [
-      { "jp": "としょかんでべんきょうします。", "romaji": "Toshokan de benkyou shimasu.", "vi": "Tôi học ở thư viện." },
-      { "jp": "はしでごはんをたべます。", "romaji": "Hashi de gohan o tabemasu.", "vi": "Tôi ăn cơm bằng đũa." },
-      { "jp": "日本語でなまえをかいてください。", "romaji": "Nihongo de namae o kaite kudasai.", "vi": "Hãy viết tên bằng tiếng Nhật." }
+      {
+        "jp": "としょかんでべんきょうします。",
+        "romaji": "Toshokan de benkyou shimasu.",
+        "vi": "Tôi học ở thư viện."
+      },
+      {
+        "jp": "はしでごはんをたべます。",
+        "romaji": "Hashi de gohan o tabemasu.",
+        "vi": "Tôi ăn cơm bằng đũa."
+      },
+      {
+        "jp": "日本語でなまえをかいてください。",
+        "romaji": "Nihongo de namae o kaite kudasai.",
+        "vi": "Hãy viết tên bằng tiếng Nhật."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "レストラン＿＿ばんごはんをたべました。", "options": ["で", "に", "を", "へ"], "answer": 0 },
-      { "type": "choice", "q": "Câu nào ĐÚNG?", "options": ["へやでテレビを見ます。", "へやにテレビを見ます。", "へやをテレビを見ます。", "へやがテレビを見ます。"], "answer": 0 },
-      { "type": "order", "pieces": ["パソコンで", "メールを", "かきます。"], "vi": "Tôi viết email bằng máy tính." },
-      { "type": "translate", "vi": "Tôi mua rau ở siêu thị.", "options": ["スーパーでやさいをかいます。", "スーパーにやさいをかいます。", "スーパーへやさいをかいます。", "スーパーでやさいがかいます。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "レストラン＿＿ばんごはんをたべました。",
+        "options": [
+          "で",
+          "に",
+          "を",
+          "へ"
+        ],
+        "answer": 0,
+        "jp": "レストランでばんごはんをたべました。",
+        "romaji": "Resutoran de bangohan o tabemashita.",
+        "meaning": "Tôi đã ăn tối ở nhà hàng.",
+        "explain": "Nơi diễn ra hành động (ăn) → で."
+      },
+      {
+        "type": "choice",
+        "q": "Câu nào ĐÚNG?",
+        "options": [
+          "へやでテレビを見ます。",
+          "へやにテレビを見ます。",
+          "へやをテレビを見ます。",
+          "へやがテレビを見ます。"
+        ],
+        "answer": 0,
+        "jp": "へやでテレビを見ます。",
+        "romaji": "Heya de terebi o mimasu.",
+        "meaning": "Tôi xem tivi trong phòng.",
+        "explain": "Xem tivi là hành động → nơi chốn dùng で, không phải に."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "パソコンで",
+          "メールを",
+          "かきます。"
+        ],
+        "vi": "Tôi viết email bằng máy tính.",
+        "romaji": "Pasokon de meeru o kakimasu.",
+        "explain": "Công cụ (máy tính) → で."
+      },
+      {
+        "type": "translate",
+        "vi": "Tôi mua rau ở siêu thị.",
+        "options": [
+          "スーパーでやさいをかいます。",
+          "スーパーにやさいをかいます。",
+          "スーパーへやさいをかいます。",
+          "スーパーでやさいがかいます。"
+        ],
+        "answer": 0,
+        "romaji": "Suupaa de yasai o kaimasu.",
+        "explain": "Nơi diễn ra hành động mua → で."
+      }
     ]
   },
   {
-    "id": "n5-adj", "level": "n5", "title": "Tính từ い・な＋です", "vi": "Miêu tả người, vật",
-    "situations": ["describe"],
+    "id": "n5-adj",
+    "level": "n5",
+    "title": "Tính từ い・な＋です",
+    "vi": "Miêu tả người, vật",
+    "situations": [
+      "describe"
+    ],
     "formulas": [
-      { "label": "Tính từ い", "parts": [["Danh từ", "n"], ["は", "g"], ["Tính từ い", "a"], ["です", "g"]] },
-      { "label": "Tính từ な", "parts": [["Danh từ", "n"], ["は", "g"], ["Tính từ な (bỏ な)", "a"], ["です", "g"]] },
-      { "label": "Đứng trước danh từ", "parts": [["Tính từ い / Tính từ な + な", "a"], ["Danh từ", "n"]] }
+      {
+        "label": "Tính từ い",
+        "parts": [
+          [
+            "Danh từ",
+            "n"
+          ],
+          [
+            "は",
+            "g"
+          ],
+          [
+            "Tính từ い",
+            "a"
+          ],
+          [
+            "です",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Tính từ な",
+        "parts": [
+          [
+            "Danh từ",
+            "n"
+          ],
+          [
+            "は",
+            "g"
+          ],
+          [
+            "Tính từ な (bỏ な)",
+            "a"
+          ],
+          [
+            "です",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Đứng trước danh từ",
+        "parts": [
+          [
+            "Tính từ い / Tính từ な + な",
+            "a"
+          ],
+          [
+            "Danh từ",
+            "n"
+          ]
+        ]
+      }
     ],
     "purpose": "Miêu tả tính chất: to, nhỏ, đẹp, yên tĩnh…",
     "notes": [
@@ -293,23 +1520,115 @@
       "Trước danh từ: たかいやま (núi cao), しずかなまち (thị trấn yên tĩnh)."
     ],
     "examples": [
-      { "jp": "このラーメンはおいしいです。", "romaji": "Kono raamen wa oishii desu.", "vi": "Món ramen này ngon." },
-      { "jp": "ハノイはにぎやかなまちです。", "romaji": "Hanoi wa nigiyaka na machi desu.", "vi": "Hà Nội là thành phố nhộn nhịp." },
-      { "jp": "このへやはひろくないです。", "romaji": "Kono heya wa hirokunai desu.", "vi": "Căn phòng này không rộng." }
+      {
+        "jp": "このラーメンはおいしいです。",
+        "romaji": "Kono raamen wa oishii desu.",
+        "vi": "Món ramen này ngon."
+      },
+      {
+        "jp": "ハノイはにぎやかなまちです。",
+        "romaji": "Hanoi wa nigiyaka na machi desu.",
+        "vi": "Hà Nội là thành phố nhộn nhịp."
+      },
+      {
+        "jp": "このへやはひろくないです。",
+        "romaji": "Kono heya wa hirokunai desu.",
+        "vi": "Căn phòng này không rộng."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "このまちは＿＿です。(yên tĩnh)", "options": ["しずか", "しずかな", "しずかい", "しずかく"], "answer": 0, "explain": "Trước です, tính từ な bỏ な." },
-      { "type": "choice", "q": "Phủ định của たかいです:", "options": ["たかくないです", "たかいじゃありません", "たかじゃないです", "たかないです"], "answer": 0 },
-      { "type": "order", "pieces": ["ここは", "きれいな", "こうえんです。"], "vi": "Đây là công viên đẹp." },
-      { "type": "translate", "vi": "Hôm nay trời không lạnh.", "options": ["きょうはさむくないです。", "きょうはさむいじゃありません。", "きょうはさむじゃないです。", "きょうはさむいくないです。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "このまちは＿＿です。(yên tĩnh)",
+        "options": [
+          "しずか",
+          "しずかな",
+          "しずかい",
+          "しずかく"
+        ],
+        "answer": 0,
+        "explain": "Trước です, tính từ な bỏ な.",
+        "jp": "このまちはしずかです。",
+        "romaji": "Kono machi wa shizuka desu.",
+        "meaning": "Thị trấn này yên tĩnh."
+      },
+      {
+        "type": "choice",
+        "q": "Phủ định của たかいです:",
+        "options": [
+          "たかくないです",
+          "たかいじゃありません",
+          "たかじゃないです",
+          "たかないです"
+        ],
+        "answer": 0,
+        "jp": "たかくないです",
+        "romaji": "takakunai desu",
+        "meaning": "không đắt / không cao",
+        "explain": "Tính từ い phủ định: bỏ い, thêm くない."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "ここは",
+          "きれいな",
+          "こうえんです。"
+        ],
+        "vi": "Đây là công viên đẹp.",
+        "romaji": "Koko wa kirei na kouen desu.",
+        "explain": "Tính từ な đứng trước danh từ cần な: きれいな こうえん."
+      },
+      {
+        "type": "translate",
+        "vi": "Hôm nay trời không lạnh.",
+        "options": [
+          "きょうはさむくないです。",
+          "きょうはさむいじゃありません。",
+          "きょうはさむじゃないです。",
+          "きょうはさむいくないです。"
+        ],
+        "answer": 0,
+        "romaji": "Kyou wa samukunai desu.",
+        "explain": "さむい → さむくない."
+      }
     ]
   },
   {
-    "id": "n5-adjpast", "level": "n5", "title": "〜かったです・〜でした", "vi": "Tính từ quá khứ",
-    "situations": ["past", "describe"],
+    "id": "n5-adjpast",
+    "level": "n5",
+    "title": "〜かったです・〜でした",
+    "vi": "Tính từ quá khứ",
+    "situations": [
+      "past",
+      "describe"
+    ],
     "formulas": [
-      { "label": "Tính từ い", "parts": [["Tính từ い bỏ い", "a"], ["かったです", "g"]] },
-      { "label": "Tính từ な, danh từ", "parts": [["Tính từ な / Danh từ", "a"], ["でした", "g"]] }
+      {
+        "label": "Tính từ い",
+        "parts": [
+          [
+            "Tính từ い bỏ い",
+            "a"
+          ],
+          [
+            "かったです",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Tính từ な, danh từ",
+        "parts": [
+          [
+            "Tính từ な / Danh từ",
+            "a"
+          ],
+          [
+            "でした",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Miêu tả cảm nhận về việc đã qua: chuyến đi vui, món ăn ngon, thời tiết nóng.",
     "notes": [
@@ -318,23 +1637,117 @@
       "Phủ định quá khứ: たかくなかったです / しずかじゃありませんでした."
     ],
     "examples": [
-      { "jp": "りょこうはたのしかったです。", "romaji": "Ryokou wa tanoshikatta desu.", "vi": "Chuyến du lịch rất vui." },
-      { "jp": "きのうはひまでした。", "romaji": "Kinou wa hima deshita.", "vi": "Hôm qua tôi rảnh." },
-      { "jp": "テストはむずかしくなかったです。", "romaji": "Tesuto wa muzukashikunakatta desu.", "vi": "Bài kiểm tra không khó." }
+      {
+        "jp": "りょこうはたのしかったです。",
+        "romaji": "Ryokou wa tanoshikatta desu.",
+        "vi": "Chuyến du lịch rất vui."
+      },
+      {
+        "jp": "きのうはひまでした。",
+        "romaji": "Kinou wa hima deshita.",
+        "vi": "Hôm qua tôi rảnh."
+      },
+      {
+        "jp": "テストはむずかしくなかったです。",
+        "romaji": "Tesuto wa muzukashikunakatta desu.",
+        "vi": "Bài kiểm tra không khó."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "きのうはあつ＿＿です。", "options": ["かった", "いでした", "でした", "くない"], "answer": 0 },
-      { "type": "choice", "q": "Quá khứ của いいです:", "options": ["よかったです", "いいでした", "いかったです", "よいでした"], "answer": 0 },
-      { "type": "order", "pieces": ["パーティーは", "にぎやか", "でした。"], "vi": "Bữa tiệc đã rất náo nhiệt." },
-      { "type": "translate", "vi": "Món sushi rất ngon.", "options": ["すしはおいしかったです。", "すしはおいしいでした。", "すしはおいしでした。", "すしはおいしくかったです。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "きのうはあつ＿＿です。",
+        "options": [
+          "かった",
+          "いでした",
+          "でした",
+          "くない"
+        ],
+        "answer": 0,
+        "jp": "きのうはあつかったです。",
+        "romaji": "Kinou wa atsukatta desu.",
+        "meaning": "Hôm qua trời nóng.",
+        "explain": "Tính từ い quá khứ: bỏ い, thêm かった."
+      },
+      {
+        "type": "choice",
+        "q": "Quá khứ của いいです:",
+        "options": [
+          "よかったです",
+          "いいでした",
+          "いかったです",
+          "よいでした"
+        ],
+        "answer": 0,
+        "jp": "よかったです",
+        "romaji": "yokatta desu",
+        "meaning": "đã tốt / thật may quá",
+        "explain": "Ngoại lệ: いい → よかった."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "パーティーは",
+          "にぎやか",
+          "でした。"
+        ],
+        "vi": "Bữa tiệc đã rất náo nhiệt.",
+        "romaji": "Paatii wa nigiyaka deshita.",
+        "explain": "Tính từ な quá khứ: + でした."
+      },
+      {
+        "type": "translate",
+        "vi": "Món sushi rất ngon.",
+        "options": [
+          "すしはおいしかったです。",
+          "すしはおいしいでした。",
+          "すしはおいしでした。",
+          "すしはおいしくかったです。"
+        ],
+        "answer": 0,
+        "romaji": "Sushi wa oishikatta desu.",
+        "explain": "おいしい → おいしかった (không nói おいしいでした)."
+      }
     ]
   },
   {
-    "id": "n5-tai", "level": "n5", "title": "〜たいです", "vi": "Muốn làm gì",
-    "situations": ["plans"],
+    "id": "n5-tai",
+    "level": "n5",
+    "title": "〜たいです",
+    "vi": "Muốn làm gì",
+    "situations": [
+      "plans"
+    ],
     "formulas": [
-      { "parts": [["Gốc động từ (bỏ ます)", "v"], ["たいです", "g"]] },
-      { "label": "Muốn có vật gì", "parts": [["Danh từ", "n"], ["が", "g"], ["ほしいです", "a"]] }
+      {
+        "parts": [
+          [
+            "Gốc động từ (bỏ ます)",
+            "v"
+          ],
+          [
+            "たいです",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Muốn có vật gì",
+        "parts": [
+          [
+            "Danh từ",
+            "n"
+          ],
+          [
+            "が",
+            "g"
+          ],
+          [
+            "ほしいです",
+            "a"
+          ]
+        ]
+      }
     ],
     "purpose": "Nói mong muốn của bản thân: muốn ăn, muốn đi, muốn mua.",
     "notes": [
@@ -342,25 +1755,132 @@
       "Chỉ dùng cho mong muốn của mình (hoặc hỏi người nghe), không nói thẳng mong muốn của người khác.",
       "Muốn một đồ vật thì dùng ほしい: 新しいくつがほしいです."
     ],
-    "breakdown": [["日本へ", "đến Nhật", "Nihon e"], ["行き", "đi (gốc của 行きます)", "iki"], ["たいです", "muốn", "-tai desu"]],
+    "breakdown": [
+      [
+        "日本へ",
+        "đến Nhật",
+        "Nihon e"
+      ],
+      [
+        "行き",
+        "đi (gốc của 行きます)",
+        "iki"
+      ],
+      [
+        "たいです",
+        "muốn",
+        "-tai desu"
+      ]
+    ],
     "examples": [
-      { "jp": "日本へ行きたいです。", "romaji": "Nihon e ikitai desu.", "vi": "Tôi muốn đi Nhật." },
-      { "jp": "なにがたべたいですか。", "romaji": "Nani ga tabetai desu ka.", "vi": "Bạn muốn ăn gì?" },
-      { "jp": "あたらしいパソコンがほしいです。", "romaji": "Atarashii pasokon ga hoshii desu.", "vi": "Tôi muốn có máy tính mới." }
+      {
+        "jp": "日本へ行きたいです。",
+        "romaji": "Nihon e ikitai desu.",
+        "vi": "Tôi muốn đi Nhật."
+      },
+      {
+        "jp": "なにがたべたいですか。",
+        "romaji": "Nani ga tabetai desu ka.",
+        "vi": "Bạn muốn ăn gì?"
+      },
+      {
+        "jp": "あたらしいパソコンがほしいです。",
+        "romaji": "Atarashii pasokon ga hoshii desu.",
+        "vi": "Tôi muốn có máy tính mới."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "ラーメンがたべ＿＿です。", "options": ["たい", "ます", "ほしい", "たく"], "answer": 0 },
-      { "type": "choice", "q": "\"Tôi muốn có xe đạp\":", "options": ["じてんしゃがほしいです。", "じてんしゃがたいです。", "じてんしゃをほしいます。", "じてんしゃがほしたいです。"], "answer": 0 },
-      { "type": "order", "pieces": ["なつやすみに", "うみへ", "行きたいです。"], "vi": "Nghỉ hè tôi muốn đi biển." },
-      { "type": "translate", "vi": "Bây giờ tôi muốn ngủ.", "options": ["いまねたいです。", "いまねほしいです。", "いまねますたい。", "いまねたかったです。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "ラーメンがたべ＿＿です。",
+        "options": [
+          "たい",
+          "ます",
+          "ほしい",
+          "たく"
+        ],
+        "answer": 0,
+        "jp": "ラーメンがたべたいです。",
+        "romaji": "Raamen ga tabetai desu.",
+        "meaning": "Tôi muốn ăn ramen.",
+        "explain": "たべます bỏ ます + たい = muốn ăn."
+      },
+      {
+        "type": "choice",
+        "q": "\"Tôi muốn có xe đạp\":",
+        "options": [
+          "じてんしゃがほしいです。",
+          "じてんしゃがたいです。",
+          "じてんしゃをほしいます。",
+          "じてんしゃがほしたいです。"
+        ],
+        "answer": 0,
+        "jp": "じてんしゃがほしいです。",
+        "romaji": "Jitensha ga hoshii desu.",
+        "meaning": "Tôi muốn có xe đạp.",
+        "explain": "Muốn có đồ vật → ほしい, không dùng たい."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "なつやすみに",
+          "うみへ",
+          "行きたいです。"
+        ],
+        "vi": "Nghỉ hè tôi muốn đi biển.",
+        "romaji": "Natsuyasumi ni umi e ikitai desu.",
+        "explain": "行きます → 行きたい."
+      },
+      {
+        "type": "translate",
+        "vi": "Bây giờ tôi muốn ngủ.",
+        "options": [
+          "いまねたいです。",
+          "いまねほしいです。",
+          "いまねますたい。",
+          "いまねたかったです。"
+        ],
+        "answer": 0,
+        "romaji": "Ima netai desu.",
+        "explain": "ねます → ねたい (muốn ngủ)."
+      }
     ]
   },
   {
-    "id": "n5-masenka", "level": "n5", "title": "〜ませんか・〜ましょう", "vi": "Rủ rê, mời",
-    "situations": ["plans"],
+    "id": "n5-masenka",
+    "level": "n5",
+    "title": "〜ませんか・〜ましょう",
+    "vi": "Rủ rê, mời",
+    "situations": [
+      "plans"
+    ],
     "formulas": [
-      { "label": "Mời, rủ", "parts": [["Gốc động từ", "v"], ["ませんか", "g"]] },
-      { "label": "Cùng làm nhé", "parts": [["Gốc động từ", "v"], ["ましょう", "g"]] }
+      {
+        "label": "Mời, rủ",
+        "parts": [
+          [
+            "Gốc động từ",
+            "v"
+          ],
+          [
+            "ませんか",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Cùng làm nhé",
+        "parts": [
+          [
+            "Gốc động từ",
+            "v"
+          ],
+          [
+            "ましょう",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "〜ませんか để mời lịch sự (\"… cùng nhau không?\"), 〜ましょう để hưởng ứng hoặc đề nghị \"cùng … nào\".",
     "notes": [
@@ -369,22 +1889,100 @@
       "Hay đi với いっしょに (cùng nhau)."
     ],
     "examples": [
-      { "jp": "いっしょにえいがを見ませんか。", "romaji": "Issho ni eiga o mimasen ka.", "vi": "Cùng đi xem phim không?" },
-      { "jp": "いいですね。見ましょう。", "romaji": "Ii desu ne. Mimashou.", "vi": "Hay đấy. Cùng xem nhé." },
-      { "jp": "すこしやすみましょう。", "romaji": "Sukoshi yasumimashou.", "vi": "Nghỉ một chút nào." }
+      {
+        "jp": "いっしょにえいがを見ませんか。",
+        "romaji": "Issho ni eiga o mimasen ka.",
+        "vi": "Cùng đi xem phim không?"
+      },
+      {
+        "jp": "いいですね。見ましょう。",
+        "romaji": "Ii desu ne. Mimashou.",
+        "vi": "Hay đấy. Cùng xem nhé."
+      },
+      {
+        "jp": "すこしやすみましょう。",
+        "romaji": "Sukoshi yasumimashou.",
+        "vi": "Nghỉ một chút nào."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "Rủ bạn: いっしょにひるごはんをたべ＿＿。", "options": ["ませんか", "ません", "ました", "たいです"], "answer": 0 },
-      { "type": "choice", "q": "Từ chối khéo một lời mời:", "options": ["すみません、ちょっと…", "いいですね。", "そうしましょう。", "はい、行きましょう。"], "answer": 0 },
-      { "type": "order", "pieces": ["しゅうまつ", "テニスを", "しませんか。"], "vi": "Cuối tuần chơi tennis không?" },
-      { "type": "translate", "vi": "Cùng về thôi.", "options": ["帰りましょう。", "帰りません。", "帰りませんでした。", "帰りたいです。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "Rủ bạn: いっしょにひるごはんをたべ＿＿。",
+        "options": [
+          "ませんか",
+          "ません",
+          "ました",
+          "たいです"
+        ],
+        "answer": 0,
+        "jp": "いっしょにひるごはんをたべませんか。",
+        "romaji": "Issho ni hirugohan o tabemasen ka.",
+        "meaning": "Cùng ăn trưa không?",
+        "explain": "〜ませんか là lời mời lịch sự."
+      },
+      {
+        "type": "choice",
+        "q": "Từ chối khéo một lời mời:",
+        "options": [
+          "すみません、ちょっと…",
+          "いいですね。",
+          "そうしましょう。",
+          "はい、行きましょう。"
+        ],
+        "answer": 0,
+        "jp": "すみません、ちょっと…",
+        "romaji": "Sumimasen, chotto...",
+        "meaning": "Xin lỗi, (hôm đó) hơi…",
+        "explain": "Người Nhật từ chối khéo bằng cách bỏ lửng câu."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "しゅうまつ",
+          "テニスを",
+          "しませんか。"
+        ],
+        "vi": "Cuối tuần chơi tennis không?",
+        "romaji": "Shuumatsu tenisu o shimasen ka.",
+        "explain": "しませんか = cùng làm … không?"
+      },
+      {
+        "type": "translate",
+        "vi": "Cùng về thôi.",
+        "options": [
+          "帰りましょう。",
+          "帰りません。",
+          "帰りませんでした。",
+          "帰りたいです。"
+        ],
+        "answer": 0,
+        "romaji": "Kaerimashou.",
+        "explain": "ましょう = cùng … nào."
+      }
     ]
   },
   {
-    "id": "n5-tekudasai", "level": "n5", "title": "〜てください", "vi": "Hãy làm… (nhờ, yêu cầu)",
-    "situations": ["request"],
+    "id": "n5-tekudasai",
+    "level": "n5",
+    "title": "〜てください",
+    "vi": "Hãy làm… (nhờ, yêu cầu)",
+    "situations": [
+      "request"
+    ],
     "formulas": [
-      { "parts": [["Động từ thể て", "v"], ["ください", "g"]] }
+      {
+        "parts": [
+          [
+            "Động từ thể て",
+            "v"
+          ],
+          [
+            "ください",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Nhờ hoặc yêu cầu ai đó làm gì một cách lịch sự.",
     "notes": [
@@ -392,25 +1990,136 @@
       "Nhóm II: bỏ る thêm て (たべる→たべて). Nhóm III: する→して, くる→きて.",
       "Lịch sự hơn: 〜てくださいませんか."
     ],
-    "breakdown": [["ここに", "vào đây", "koko ni"], ["なまえを", "tên (tân ngữ)", "namae o"], ["かいて", "viết (thể て của かく)", "kaite"], ["ください", "hãy… (lịch sự)", "kudasai"]],
+    "breakdown": [
+      [
+        "ここに",
+        "vào đây",
+        "koko ni"
+      ],
+      [
+        "なまえを",
+        "tên (tân ngữ)",
+        "namae o"
+      ],
+      [
+        "かいて",
+        "viết (thể て của かく)",
+        "kaite"
+      ],
+      [
+        "ください",
+        "hãy… (lịch sự)",
+        "kudasai"
+      ]
+    ],
     "examples": [
-      { "jp": "ここになまえをかいてください。", "romaji": "Koko ni namae o kaite kudasai.", "vi": "Hãy viết tên vào đây." },
-      { "jp": "もういちどいってください。", "romaji": "Mou ichido itte kudasai.", "vi": "Xin hãy nói lại một lần nữa." },
-      { "jp": "ちょっとまってください。", "romaji": "Chotto matte kudasai.", "vi": "Xin đợi một chút." }
+      {
+        "jp": "ここになまえをかいてください。",
+        "romaji": "Koko ni namae o kaite kudasai.",
+        "vi": "Hãy viết tên vào đây."
+      },
+      {
+        "jp": "もういちどいってください。",
+        "romaji": "Mou ichido itte kudasai.",
+        "vi": "Xin hãy nói lại một lần nữa."
+      },
+      {
+        "jp": "ちょっとまってください。",
+        "romaji": "Chotto matte kudasai.",
+        "vi": "Xin đợi một chút."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "Thể て của よむ (đọc):", "options": ["よんで", "よって", "よみて", "よいで"], "answer": 0 },
-      { "type": "choice", "q": "まどをあけ＿＿ください。(mở cửa sổ)", "options": ["て", "た", "ます", "る"], "answer": 0 },
-      { "type": "order", "pieces": ["ゆっくり", "はなして", "ください。"], "vi": "Hãy nói chậm thôi." },
-      { "type": "translate", "vi": "Hãy đến đây.", "options": ["ここへきてください。", "ここへくてください。", "ここへきますください。", "ここへきたください。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "Thể て của よむ (đọc):",
+        "options": [
+          "よんで",
+          "よって",
+          "よみて",
+          "よいで"
+        ],
+        "answer": 0,
+        "jp": "よんで",
+        "romaji": "yonde",
+        "meaning": "thể て của よむ (đọc)",
+        "explain": "Động từ đuôi む → んで."
+      },
+      {
+        "type": "choice",
+        "q": "まどをあけ＿＿ください。(mở cửa sổ)",
+        "options": [
+          "て",
+          "た",
+          "ます",
+          "る"
+        ],
+        "answer": 0,
+        "jp": "まどをあけてください。",
+        "romaji": "Mado o akete kudasai.",
+        "meaning": "Hãy mở cửa sổ.",
+        "explain": "あける (nhóm II) → bỏ る + て → あけて."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "ゆっくり",
+          "はなして",
+          "ください。"
+        ],
+        "vi": "Hãy nói chậm thôi.",
+        "romaji": "Yukkuri hanashite kudasai.",
+        "explain": "はなす → はなして (đuôi す → して)."
+      },
+      {
+        "type": "translate",
+        "vi": "Hãy đến đây.",
+        "options": [
+          "ここへきてください。",
+          "ここへくてください。",
+          "ここへきますください。",
+          "ここへきたください。"
+        ],
+        "answer": 0,
+        "romaji": "Koko e kite kudasai.",
+        "explain": "くる → きて (bất quy tắc)."
+      }
     ]
   },
   {
-    "id": "n5-temoii", "level": "n5", "title": "〜てもいいですか", "vi": "Xin phép",
-    "situations": ["request"],
+    "id": "n5-temoii",
+    "level": "n5",
+    "title": "〜てもいいですか",
+    "vi": "Xin phép",
+    "situations": [
+      "request"
+    ],
     "formulas": [
-      { "parts": [["Động từ thể て", "v"], ["もいいですか", "g"]] },
-      { "label": "Cho phép", "parts": [["Động từ thể て", "v"], ["もいいです", "g"]] }
+      {
+        "parts": [
+          [
+            "Động từ thể て",
+            "v"
+          ],
+          [
+            "もいいですか",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Cho phép",
+        "parts": [
+          [
+            "Động từ thể て",
+            "v"
+          ],
+          [
+            "もいいです",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Hỏi xin phép làm gì (\"Tôi … được không?\") hoặc cho phép người khác.",
     "notes": [
@@ -419,22 +2128,100 @@
       "Rất hay dùng khi chụp ảnh, ngồi, vào phòng: 入ってもいいですか."
     ],
     "examples": [
-      { "jp": "しゃしんをとってもいいですか。", "romaji": "Shashin o totte mo ii desu ka.", "vi": "Tôi chụp ảnh được không?" },
-      { "jp": "ここにすわってもいいですか。", "romaji": "Koko ni suwatte mo ii desu ka.", "vi": "Tôi ngồi đây được không?" },
-      { "jp": "はい、どうぞ。", "romaji": "Hai, douzo.", "vi": "Vâng, xin mời." }
+      {
+        "jp": "しゃしんをとってもいいですか。",
+        "romaji": "Shashin o totte mo ii desu ka.",
+        "vi": "Tôi chụp ảnh được không?"
+      },
+      {
+        "jp": "ここにすわってもいいですか。",
+        "romaji": "Koko ni suwatte mo ii desu ka.",
+        "vi": "Tôi ngồi đây được không?"
+      },
+      {
+        "jp": "はい、どうぞ。",
+        "romaji": "Hai, douzo.",
+        "vi": "Vâng, xin mời."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "まどをあけて＿＿いいですか。", "options": ["も", "は", "を", "が"], "answer": 0 },
-      { "type": "choice", "q": "Thể て của すわる (ngồi):", "options": ["すわって", "すわりて", "すわんで", "すわいて"], "answer": 0 },
-      { "type": "order", "pieces": ["この本を", "かりても", "いいですか。"], "vi": "Tôi mượn quyển sách này được không?" },
-      { "type": "translate", "vi": "Tôi về nhà được không?", "options": ["帰ってもいいですか。", "帰ってください。", "帰ってはいけません。", "帰りたいですか。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "まどをあけて＿＿いいですか。",
+        "options": [
+          "も",
+          "は",
+          "を",
+          "が"
+        ],
+        "answer": 0,
+        "jp": "まどをあけてもいいですか。",
+        "romaji": "Mado o akete mo ii desu ka.",
+        "meaning": "Tôi mở cửa sổ được không?",
+        "explain": "Xin phép: thể て + もいいですか."
+      },
+      {
+        "type": "choice",
+        "q": "Thể て của すわる (ngồi):",
+        "options": [
+          "すわって",
+          "すわりて",
+          "すわんで",
+          "すわいて"
+        ],
+        "answer": 0,
+        "jp": "すわって",
+        "romaji": "suwatte",
+        "meaning": "thể て của すわる (ngồi)",
+        "explain": "Động từ nhóm I đuôi る → って."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "この本を",
+          "かりても",
+          "いいですか。"
+        ],
+        "vi": "Tôi mượn quyển sách này được không?",
+        "romaji": "Kono hon o karite mo ii desu ka.",
+        "explain": "かりる → かりて + もいいですか."
+      },
+      {
+        "type": "translate",
+        "vi": "Tôi về nhà được không?",
+        "options": [
+          "帰ってもいいですか。",
+          "帰ってください。",
+          "帰ってはいけません。",
+          "帰りたいですか。"
+        ],
+        "answer": 0,
+        "romaji": "Kaette mo ii desu ka.",
+        "explain": "帰る → 帰って (nhóm I dù đuôi える)."
+      }
     ]
   },
   {
-    "id": "n5-tewaikenai", "level": "n5", "title": "〜てはいけません", "vi": "Không được làm",
-    "situations": ["request"],
+    "id": "n5-tewaikenai",
+    "level": "n5",
+    "title": "〜てはいけません",
+    "vi": "Không được làm",
+    "situations": [
+      "request"
+    ],
     "formulas": [
-      { "parts": [["Động từ thể て", "v"], ["はいけません", "g"]] }
+      {
+        "parts": [
+          [
+            "Động từ thể て",
+            "v"
+          ],
+          [
+            "はいけません",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Cấm đoán, nói quy định: không được hút thuốc, không được chụp ảnh…",
     "notes": [
@@ -443,22 +2230,108 @@
       "Văn nói thân mật rút gọn: 〜ちゃだめ."
     ],
     "examples": [
-      { "jp": "ここでたばこをすってはいけません。", "romaji": "Koko de tabako o sutte wa ikemasen.", "vi": "Không được hút thuốc ở đây." },
-      { "jp": "びじゅつかんでしゃしんをとってはいけません。", "romaji": "Bijutsukan de shashin o totte wa ikemasen.", "vi": "Không được chụp ảnh trong bảo tàng mỹ thuật." },
-      { "jp": "テストのとき、じしょを見てはいけません。", "romaji": "Tesuto no toki, jisho o mite wa ikemasen.", "vi": "Khi làm bài kiểm tra không được xem từ điển." }
+      {
+        "jp": "ここでたばこをすってはいけません。",
+        "romaji": "Koko de tabako o sutte wa ikemasen.",
+        "vi": "Không được hút thuốc ở đây."
+      },
+      {
+        "jp": "びじゅつかんでしゃしんをとってはいけません。",
+        "romaji": "Bijutsukan de shashin o totte wa ikemasen.",
+        "vi": "Không được chụp ảnh trong bảo tàng mỹ thuật."
+      },
+      {
+        "jp": "テストのとき、じしょを見てはいけません。",
+        "romaji": "Tesuto no toki, jisho o mite wa ikemasen.",
+        "vi": "Khi làm bài kiểm tra không được xem từ điển."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "としょかんではなして＿＿いけません。", "options": ["は", "も", "を", "が"], "answer": 0 },
-      { "type": "choice", "q": "Biển báo \"Cấm đỗ xe\" nghĩa là:", "options": ["ここにくるまをとめてはいけません。", "ここにくるまをとめてもいいです。", "ここにくるまをとめてください。", "ここにくるまをとめましょう。"], "answer": 0 },
-      { "type": "order", "pieces": ["プールで", "はしっては", "いけません。"], "vi": "Không được chạy ở hồ bơi." },
-      { "type": "translate", "vi": "Không được ăn trong phòng học.", "options": ["きょうしつでたべてはいけません。", "きょうしつでたべてもいいです。", "きょうしつにたべてはいけません。", "きょうしつでたべません。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "としょかんではなして＿＿いけません。",
+        "options": [
+          "は",
+          "も",
+          "を",
+          "が"
+        ],
+        "answer": 0,
+        "jp": "としょかんではなしてはいけません。",
+        "romaji": "Toshokan de hanashite wa ikemasen.",
+        "meaning": "Không được nói chuyện trong thư viện.",
+        "explain": "Cấm đoán: thể て + はいけません."
+      },
+      {
+        "type": "choice",
+        "q": "Biển báo \"Cấm đỗ xe\" nghĩa là:",
+        "options": [
+          "ここにくるまをとめてはいけません。",
+          "ここにくるまをとめてもいいです。",
+          "ここにくるまをとめてください。",
+          "ここにくるまをとめましょう。"
+        ],
+        "answer": 0,
+        "jp": "ここにくるまをとめてはいけません。",
+        "romaji": "Koko ni kuruma o tomete wa ikemasen.",
+        "meaning": "Không được đỗ xe ở đây.",
+        "explain": "Biển cấm → 〜てはいけません."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "プールで",
+          "はしっては",
+          "いけません。"
+        ],
+        "vi": "Không được chạy ở hồ bơi.",
+        "romaji": "Puuru de hashitte wa ikemasen.",
+        "explain": "はしる → はしって + はいけません."
+      },
+      {
+        "type": "translate",
+        "vi": "Không được ăn trong phòng học.",
+        "options": [
+          "きょうしつでたべてはいけません。",
+          "きょうしつでたべてもいいです。",
+          "きょうしつにたべてはいけません。",
+          "きょうしつでたべません。"
+        ],
+        "answer": 0,
+        "romaji": "Kyoushitsu de tabete wa ikemasen.",
+        "explain": "Nơi hành động → で; cấm → てはいけません."
+      }
     ]
   },
   {
-    "id": "n5-kudasai", "level": "n5", "title": "〜をください", "vi": "Cho tôi… (mua, gọi món)",
-    "situations": ["shopping"],
+    "id": "n5-kudasai",
+    "level": "n5",
+    "title": "〜をください",
+    "vi": "Cho tôi… (mua, gọi món)",
+    "situations": [
+      "shopping"
+    ],
     "formulas": [
-      { "parts": [["Danh từ", "n"], ["を", "g"], ["(Số lượng)", "x"], ["ください", "g"]] }
+      {
+        "parts": [
+          [
+            "Danh từ",
+            "n"
+          ],
+          [
+            "を",
+            "g"
+          ],
+          [
+            "(Số lượng)",
+            "x"
+          ],
+          [
+            "ください",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Câu cửa miệng khi mua hàng, gọi món: \"Cho tôi cái này\".",
     "notes": [
@@ -467,23 +2340,121 @@
       "Muốn chỉ vào món: これをください (cho tôi cái này)."
     ],
     "examples": [
-      { "jp": "これをください。", "romaji": "Kore o kudasai.", "vi": "Cho tôi cái này." },
-      { "jp": "コーヒーをふたつください。", "romaji": "Koohii o futatsu kudasai.", "vi": "Cho tôi hai cà phê." },
-      { "jp": "おみずをください。", "romaji": "Omizu o kudasai.", "vi": "Cho tôi xin nước." }
+      {
+        "jp": "これをください。",
+        "romaji": "Kore o kudasai.",
+        "vi": "Cho tôi cái này."
+      },
+      {
+        "jp": "コーヒーをふたつください。",
+        "romaji": "Koohii o futatsu kudasai.",
+        "vi": "Cho tôi hai cà phê."
+      },
+      {
+        "jp": "おみずをください。",
+        "romaji": "Omizu o kudasai.",
+        "vi": "Cho tôi xin nước."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "りんごを＿＿ください。(ba quả)", "options": ["みっつ", "さん", "みっつを", "さんこを"], "answer": 0 },
-      { "type": "choice", "q": "おちゃ＿＿ください。", "options": ["を", "に", "が", "で"], "answer": 0 },
-      { "type": "order", "pieces": ["その", "あかいかさを", "ください。"], "vi": "Cho tôi cái ô màu đỏ đó." },
-      { "type": "translate", "vi": "Cho tôi một vé.", "options": ["きっぷをひとつください。", "ひとつきっぷください。", "きっぷにひとつください。", "きっぷをひとつほしいです。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "りんごを＿＿ください。(ba quả)",
+        "options": [
+          "みっつ",
+          "さん",
+          "みっつを",
+          "さんこを"
+        ],
+        "answer": 0,
+        "jp": "りんごをみっつください。",
+        "romaji": "Ringo o mittsu kudasai.",
+        "meaning": "Cho tôi ba quả táo.",
+        "explain": "Đếm đồ vật: ひとつ, ふたつ, みっつ… đứng ngay trước ください."
+      },
+      {
+        "type": "choice",
+        "q": "おちゃ＿＿ください。",
+        "options": [
+          "を",
+          "に",
+          "が",
+          "で"
+        ],
+        "answer": 0,
+        "jp": "おちゃをください。",
+        "romaji": "Ocha o kudasai.",
+        "meaning": "Cho tôi trà.",
+        "explain": "Vật muốn nhận + を + ください."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "その",
+          "あかいかさを",
+          "ください。"
+        ],
+        "vi": "Cho tôi cái ô màu đỏ đó.",
+        "romaji": "Sono akai kasa o kudasai.",
+        "explain": "その + tính từ + danh từ + を + ください."
+      },
+      {
+        "type": "translate",
+        "vi": "Cho tôi một vé.",
+        "options": [
+          "きっぷをひとつください。",
+          "ひとつきっぷください。",
+          "きっぷにひとつください。",
+          "きっぷをひとつほしいです。"
+        ],
+        "answer": 0,
+        "romaji": "Kippu o hitotsu kudasai.",
+        "explain": "Số lượng đứng sau を, trước ください."
+      }
     ]
   },
   {
-    "id": "n5-kara", "level": "n5", "title": "〜から", "vi": "Vì… nên…",
-    "situations": ["reason"],
+    "id": "n5-kara",
+    "level": "n5",
+    "title": "〜から",
+    "vi": "Vì… nên…",
+    "situations": [
+      "reason"
+    ],
     "formulas": [
-      { "parts": [["Lý do", "x"], ["から", "g"], ["、", "x"], ["Kết quả", "x"]] },
-      { "label": "Trả lời どうして", "parts": [["Lý do", "x"], ["からです", "g"]] }
+      {
+        "parts": [
+          [
+            "Lý do",
+            "x"
+          ],
+          [
+            "から",
+            "g"
+          ],
+          [
+            "、",
+            "x"
+          ],
+          [
+            "Kết quả",
+            "x"
+          ]
+        ]
+      },
+      {
+        "label": "Trả lời どうして",
+        "parts": [
+          [
+            "Lý do",
+            "x"
+          ],
+          [
+            "からです",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Nêu lý do. Vế trước から là nguyên nhân, vế sau là kết quả.",
     "notes": [
@@ -491,25 +2462,119 @@
       "Hỏi \"Tại sao?\": どうしてですか. Trả lời: 〜からです.",
       "Phân biệt: Nơi chốn/thời gian + から = \"từ\" (9時から = từ 9 giờ)."
     ],
-    "breakdown": [["じかんがありません", "không có thời gian (lý do)", "jikan ga arimasen"], ["から", "vì", "kara"], ["タクシーで行きます", "đi bằng taxi (kết quả)", "takushii de ikimasu"]],
+    "breakdown": [
+      [
+        "じかんがありません",
+        "không có thời gian (lý do)",
+        "jikan ga arimasen"
+      ],
+      [
+        "から",
+        "vì",
+        "kara"
+      ],
+      [
+        "タクシーで行きます",
+        "đi bằng taxi (kết quả)",
+        "takushii de ikimasu"
+      ]
+    ],
     "examples": [
-      { "jp": "じかんがありませんから、タクシーで行きます。", "romaji": "Jikan ga arimasen kara, takushii de ikimasu.", "vi": "Vì không có thời gian nên tôi đi taxi." },
-      { "jp": "あついですから、まどをあけましょう。", "romaji": "Atsui desu kara, mado o akemashou.", "vi": "Vì nóng nên mở cửa sổ đi." },
-      { "jp": "どうしてきのう休みましたか。…あたまがいたかったからです。", "romaji": "Doushite kinou yasumimashita ka. … Atama ga itakatta kara desu.", "vi": "Sao hôm qua bạn nghỉ? … Vì tôi bị đau đầu." }
+      {
+        "jp": "じかんがありませんから、タクシーで行きます。",
+        "romaji": "Jikan ga arimasen kara, takushii de ikimasu.",
+        "vi": "Vì không có thời gian nên tôi đi taxi."
+      },
+      {
+        "jp": "あついですから、まどをあけましょう。",
+        "romaji": "Atsui desu kara, mado o akemashou.",
+        "vi": "Vì nóng nên mở cửa sổ đi."
+      },
+      {
+        "jp": "どうしてきのう休みましたか。…あたまがいたかったからです。",
+        "romaji": "Doushite kinou yasumimashita ka. … Atama ga itakatta kara desu.",
+        "vi": "Sao hôm qua bạn nghỉ? … Vì tôi bị đau đầu."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "あめです＿＿、かさをもって行きます。", "options": ["から", "が", "を", "まで"], "answer": 0 },
-      { "type": "choice", "q": "どうして日本語をべんきょうしますか。", "options": ["アニメが好きだからです。", "アニメが好きですから行きます。", "アニメからです。", "アニメが好きでした。"], "answer": 0 },
-      { "type": "order", "pieces": ["つかれましたから、", "はやく", "ねます。"], "vi": "Vì mệt nên tôi sẽ ngủ sớm." },
-      { "type": "translate", "vi": "Vì đắt nên tôi không mua.", "options": ["たかいですから、かいません。", "かいませんから、たかいです。", "たかいですが、かいます。", "たかいから、かいました。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "あめです＿＿、かさをもって行きます。",
+        "options": [
+          "から",
+          "が",
+          "を",
+          "まで"
+        ],
+        "answer": 0,
+        "jp": "あめですから、かさをもって行きます。",
+        "romaji": "Ame desu kara, kasa o motte ikimasu.",
+        "meaning": "Vì trời mưa nên tôi mang ô đi.",
+        "explain": "から đứng sau lý do."
+      },
+      {
+        "type": "choice",
+        "q": "どうして日本語をべんきょうしますか。",
+        "options": [
+          "アニメが好きだからです。",
+          "アニメが好きですから行きます。",
+          "アニメからです。",
+          "アニメが好きでした。"
+        ],
+        "answer": 0,
+        "jp": "アニメが好きだからです。",
+        "romaji": "Anime ga suki da kara desu.",
+        "meaning": "Vì tôi thích anime.",
+        "explain": "Trả lời どうして (tại sao) bằng 〜からです."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "つかれましたから、",
+          "はやく",
+          "ねます。"
+        ],
+        "vi": "Vì mệt nên tôi sẽ ngủ sớm.",
+        "romaji": "Tsukaremashita kara, hayaku nemasu.",
+        "explain": "Lý do + から, rồi đến kết quả."
+      },
+      {
+        "type": "translate",
+        "vi": "Vì đắt nên tôi không mua.",
+        "options": [
+          "たかいですから、かいません。",
+          "かいませんから、たかいです。",
+          "たかいですが、かいます。",
+          "たかいから、かいました。"
+        ],
+        "answer": 0,
+        "romaji": "Takai desu kara, kaimasen.",
+        "explain": "Lý do (đắt) đứng trước から."
+      }
     ]
   },
-
   {
-    "id": "n4-teiru", "level": "n4", "title": "〜ています", "vi": "Đang làm / trạng thái",
-    "situations": ["daily", "describe"],
+    "id": "n4-teiru",
+    "level": "n4",
+    "title": "〜ています",
+    "vi": "Đang làm / trạng thái",
+    "situations": [
+      "daily",
+      "describe"
+    ],
     "formulas": [
-      { "parts": [["Động từ thể て", "v"], ["います", "g"]] }
+      {
+        "parts": [
+          [
+            "Động từ thể て",
+            "v"
+          ],
+          [
+            "います",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Hai nghĩa chính: hành động đang diễn ra (đang ăn), hoặc trạng thái kết quả còn kéo dài (đã kết hôn, đang sống ở…).",
     "notes": [
@@ -519,23 +2584,134 @@
       "Văn nói rút gọn: 〜てる (たべてる)."
     ],
     "examples": [
-      { "jp": "いま、あめがふっています。", "romaji": "Ima, ame ga futte imasu.", "vi": "Bây giờ trời đang mưa." },
-      { "jp": "あねはけっこんしています。", "romaji": "Ane wa kekkon shite imasu.", "vi": "Chị gái tôi đã kết hôn." },
-      { "jp": "おおさかにすんでいます。", "romaji": "Oosaka ni sunde imasu.", "vi": "Tôi đang sống ở Osaka." }
+      {
+        "jp": "いま、あめがふっています。",
+        "romaji": "Ima, ame ga futte imasu.",
+        "vi": "Bây giờ trời đang mưa."
+      },
+      {
+        "jp": "あねはけっこんしています。",
+        "romaji": "Ane wa kekkon shite imasu.",
+        "vi": "Chị gái tôi đã kết hôn."
+      },
+      {
+        "jp": "おおさかにすんでいます。",
+        "romaji": "Oosaka ni sunde imasu.",
+        "vi": "Tôi đang sống ở Osaka."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "Bố đang đọc báo: ちちはしんぶんをよんで＿＿。", "options": ["います", "あります", "ください", "もいい"], "answer": 0 },
-      { "type": "choice", "q": "\"Tôi biết anh Tanaka\" là:", "options": ["田中さんをしっています。", "田中さんをしります。", "田中さんがしっています。", "田中さんにしっています。"], "answer": 0, "explain": "\"Biết\" luôn dùng しっています." },
-      { "type": "order", "pieces": ["子どもたちは", "こうえんで", "あそんでいます。"], "vi": "Bọn trẻ đang chơi ở công viên." },
-      { "type": "translate", "vi": "Anh ấy làm việc ở công ty ô tô.", "options": ["かれはくるまの会社ではたらいています。", "かれはくるまの会社にはたらいています。", "かれはくるまの会社ではたらきています。", "かれはくるまの会社ではたらきたいです。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "Bố đang đọc báo: ちちはしんぶんをよんで＿＿。",
+        "options": [
+          "います",
+          "あります",
+          "ください",
+          "もいい"
+        ],
+        "answer": 0,
+        "jp": "ちちはしんぶんをよんでいます。",
+        "romaji": "Chichi wa shinbun o yonde imasu.",
+        "meaning": "Bố tôi đang đọc báo.",
+        "explain": "Hành động đang diễn ra: thể て + います."
+      },
+      {
+        "type": "choice",
+        "q": "\"Tôi biết anh Tanaka\" là:",
+        "options": [
+          "田中さんをしっています。",
+          "田中さんをしります。",
+          "田中さんがしっています。",
+          "田中さんにしっています。"
+        ],
+        "answer": 0,
+        "explain": "\"Biết\" luôn dùng しっています.",
+        "jp": "田中さんをしっています。",
+        "romaji": "Tanaka-san o shitte imasu.",
+        "meaning": "Tôi biết anh Tanaka."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "子どもたちは",
+          "こうえんで",
+          "あそんでいます。"
+        ],
+        "vi": "Bọn trẻ đang chơi ở công viên.",
+        "romaji": "Kodomotachi wa kouen de asonde imasu.",
+        "explain": "あそぶ → あそんで + います = đang chơi."
+      },
+      {
+        "type": "translate",
+        "vi": "Anh ấy làm việc ở công ty ô tô.",
+        "options": [
+          "かれはくるまの会社ではたらいています。",
+          "かれはくるまの会社にはたらいています。",
+          "かれはくるまの会社ではたらきています。",
+          "かれはくるまの会社ではたらきたいです。"
+        ],
+        "answer": 0,
+        "romaji": "Kare wa kuruma no kaisha de hataraite imasu.",
+        "explain": "Nghề nghiệp, nơi làm việc → 〜ています; nơi làm → で."
+      }
     ]
   },
   {
-    "id": "n4-tejoin", "level": "n4", "title": "〜て、〜て、〜", "vi": "Nối các hành động",
-    "situations": ["daily", "past"],
+    "id": "n4-tejoin",
+    "level": "n4",
+    "title": "〜て、〜て、〜",
+    "vi": "Nối các hành động",
+    "situations": [
+      "daily",
+      "past"
+    ],
     "formulas": [
-      { "parts": [["Động từ 1 thể て", "v"], ["、", "x"], ["Động từ 2 thể て", "v"], ["、", "x"], ["Động từ cuối (chia thì)", "v"]] },
-      { "label": "Sau khi…", "parts": [["Động từ thể て", "v"], ["から", "g"], ["、", "x"], ["Động từ", "v"]] }
+      {
+        "parts": [
+          [
+            "Động từ 1 thể て",
+            "v"
+          ],
+          [
+            "、",
+            "x"
+          ],
+          [
+            "Động từ 2 thể て",
+            "v"
+          ],
+          [
+            "、",
+            "x"
+          ],
+          [
+            "Động từ cuối (chia thì)",
+            "v"
+          ]
+        ]
+      },
+      {
+        "label": "Sau khi…",
+        "parts": [
+          [
+            "Động từ thể て",
+            "v"
+          ],
+          [
+            "から",
+            "g"
+          ],
+          [
+            "、",
+            "x"
+          ],
+          [
+            "Động từ",
+            "v"
+          ]
+        ]
+      }
     ],
     "purpose": "Kể nhiều hành động theo thứ tự thời gian trong một câu.",
     "notes": [
@@ -544,23 +2720,113 @@
       "Tính từ cũng nối được: やすくて、おいしい (rẻ và ngon); しずかで、きれい."
     ],
     "examples": [
-      { "jp": "あさおきて、シャワーをあびて、会社へ行きます。", "romaji": "Asa okite, shawaa o abite, kaisha e ikimasu.", "vi": "Sáng tôi dậy, tắm rồi đi làm." },
-      { "jp": "しゅくだいをしてから、テレビを見ます。", "romaji": "Shukudai o shite kara, terebi o mimasu.", "vi": "Làm bài tập xong rồi tôi mới xem tivi." },
-      { "jp": "この店はやすくて、おいしいです。", "romaji": "Kono mise wa yasukute, oishii desu.", "vi": "Quán này rẻ mà ngon." }
+      {
+        "jp": "あさおきて、シャワーをあびて、会社へ行きます。",
+        "romaji": "Asa okite, shawaa o abite, kaisha e ikimasu.",
+        "vi": "Sáng tôi dậy, tắm rồi đi làm."
+      },
+      {
+        "jp": "しゅくだいをしてから、テレビを見ます。",
+        "romaji": "Shukudai o shite kara, terebi o mimasu.",
+        "vi": "Làm bài tập xong rồi tôi mới xem tivi."
+      },
+      {
+        "jp": "この店はやすくて、おいしいです。",
+        "romaji": "Kono mise wa yasukute, oishii desu.",
+        "vi": "Quán này rẻ mà ngon."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "てをあらって＿＿、ごはんをたべます。(sau khi rửa tay)", "options": ["から", "まで", "ので", "に"], "answer": 0 },
-      { "type": "choice", "q": "Nối \"rẻ\" và \"ngon\":", "options": ["やすくて、おいしい", "やすいて、おいしい", "やすで、おいしい", "やすいから、おいしい"], "answer": 0 },
-      { "type": "order", "pieces": ["うちへ帰って、", "ばんごはんを", "たべました。"], "vi": "Tôi về nhà rồi ăn tối." },
-      { "type": "translate", "vi": "Tôi đến thư viện, mượn sách rồi về.", "options": ["としょかんへ行って、本をかりて、帰りました。", "としょかんへ行きて、本をかりて、帰りました。", "としょかんへ行って、本をかりました、帰って。", "としょかんへ行った、本をかりた、帰りました。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "てをあらって＿＿、ごはんをたべます。(sau khi rửa tay)",
+        "options": [
+          "から",
+          "まで",
+          "ので",
+          "に"
+        ],
+        "answer": 0,
+        "jp": "てをあらってから、ごはんをたべます。",
+        "romaji": "Te o aratte kara, gohan o tabemasu.",
+        "meaning": "Rửa tay xong rồi mới ăn cơm.",
+        "explain": "〜てから = sau khi làm xong việc trước."
+      },
+      {
+        "type": "choice",
+        "q": "Nối \"rẻ\" và \"ngon\":",
+        "options": [
+          "やすくて、おいしい",
+          "やすいて、おいしい",
+          "やすで、おいしい",
+          "やすいから、おいしい"
+        ],
+        "answer": 0,
+        "jp": "やすくて、おいしい",
+        "romaji": "yasukute, oishii",
+        "meaning": "rẻ và ngon",
+        "explain": "Nối tính từ い: bỏ い, thêm くて."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "うちへ帰って、",
+          "ばんごはんを",
+          "たべました。"
+        ],
+        "vi": "Tôi về nhà rồi ăn tối.",
+        "romaji": "Uchi e kaette, bangohan o tabemashita.",
+        "explain": "Thì quá khứ do động từ cuối quyết định."
+      },
+      {
+        "type": "translate",
+        "vi": "Tôi đến thư viện, mượn sách rồi về.",
+        "options": [
+          "としょかんへ行って、本をかりて、帰りました。",
+          "としょかんへ行きて、本をかりて、帰りました。",
+          "としょかんへ行って、本をかりました、帰って。",
+          "としょかんへ行った、本をかりた、帰りました。"
+        ],
+        "answer": 0,
+        "romaji": "Toshokan e itte, hon o karite, kaerimashita.",
+        "explain": "行く → 行って (ngoại lệ)."
+      }
     ]
   },
   {
-    "id": "n4-takoto", "level": "n4", "title": "〜たことがあります", "vi": "Đã từng làm",
-    "situations": ["past"],
+    "id": "n4-takoto",
+    "level": "n4",
+    "title": "〜たことがあります",
+    "vi": "Đã từng làm",
+    "situations": [
+      "past"
+    ],
     "formulas": [
-      { "parts": [["Động từ thể た", "v"], ["ことがあります", "g"]] },
-      { "label": "Chưa từng", "parts": [["Động từ thể た", "v"], ["ことがありません", "g"]] }
+      {
+        "parts": [
+          [
+            "Động từ thể た",
+            "v"
+          ],
+          [
+            "ことがあります",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Chưa từng",
+        "parts": [
+          [
+            "Động từ thể た",
+            "v"
+          ],
+          [
+            "ことがありません",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Nói kinh nghiệm đã từng trải qua (ít nhất một lần trong đời).",
     "notes": [
@@ -568,25 +2834,136 @@
       "Khác với 〜ました: きのう富士山にのぼりました (kể sự việc cụ thể) vs 富士山にのぼったことがあります (có kinh nghiệm).",
       "Không dùng cho việc làm hằng ngày (✗ ごはんをたべたことがあります)."
     ],
-    "breakdown": [["すしを", "sushi", "sushi o"], ["たべた", "đã ăn (thể た)", "tabeta"], ["ことが", "việc (danh từ hóa)", "koto ga"], ["あります", "có → \"có việc đã ăn\" = từng ăn", "arimasu"]],
+    "breakdown": [
+      [
+        "すしを",
+        "sushi",
+        "sushi o"
+      ],
+      [
+        "たべた",
+        "đã ăn (thể た)",
+        "tabeta"
+      ],
+      [
+        "ことが",
+        "việc (danh từ hóa)",
+        "koto ga"
+      ],
+      [
+        "あります",
+        "có → \"có việc đã ăn\" = từng ăn",
+        "arimasu"
+      ]
+    ],
     "examples": [
-      { "jp": "日本へ行ったことがあります。", "romaji": "Nihon e itta koto ga arimasu.", "vi": "Tôi đã từng đi Nhật." },
-      { "jp": "うまにのったことがありますか。", "romaji": "Uma ni notta koto ga arimasu ka.", "vi": "Bạn đã từng cưỡi ngựa chưa?" },
-      { "jp": "なっとうはたべたことがありません。", "romaji": "Nattou wa tabeta koto ga arimasen.", "vi": "Tôi chưa từng ăn natto." }
+      {
+        "jp": "日本へ行ったことがあります。",
+        "romaji": "Nihon e itta koto ga arimasu.",
+        "vi": "Tôi đã từng đi Nhật."
+      },
+      {
+        "jp": "うまにのったことがありますか。",
+        "romaji": "Uma ni notta koto ga arimasu ka.",
+        "vi": "Bạn đã từng cưỡi ngựa chưa?"
+      },
+      {
+        "jp": "なっとうはたべたことがありません。",
+        "romaji": "Nattou wa tabeta koto ga arimasen.",
+        "vi": "Tôi chưa từng ăn natto."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "このえいがを見た＿＿があります。", "options": ["こと", "もの", "とき", "ところ"], "answer": 0 },
-      { "type": "choice", "q": "Thể た của のむ (uống):", "options": ["のんだ", "のった", "のみた", "のいだ"], "answer": 0 },
-      { "type": "order", "pieces": ["ゆきを", "見たことが", "ありません。"], "vi": "Tôi chưa từng thấy tuyết." },
-      { "type": "translate", "vi": "Bạn đã từng hát karaoke chưa?", "options": ["カラオケでうたったことがありますか。", "カラオケでうたいましたことがありますか。", "カラオケでうたうことがありますか。", "カラオケでうたってことがありますか。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "このえいがを見た＿＿があります。",
+        "options": [
+          "こと",
+          "もの",
+          "とき",
+          "ところ"
+        ],
+        "answer": 0,
+        "jp": "このえいがを見たことがあります。",
+        "romaji": "Kono eiga o mita koto ga arimasu.",
+        "meaning": "Tôi đã từng xem bộ phim này.",
+        "explain": "Kinh nghiệm: thể た + ことがあります."
+      },
+      {
+        "type": "choice",
+        "q": "Thể た của のむ (uống):",
+        "options": [
+          "のんだ",
+          "のった",
+          "のみた",
+          "のいだ"
+        ],
+        "answer": 0,
+        "jp": "のんだ",
+        "romaji": "nonda",
+        "meaning": "thể た của のむ (uống)",
+        "explain": "Đuôi む → んだ (giống thể て → んで)."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "ゆきを",
+          "見たことが",
+          "ありません。"
+        ],
+        "vi": "Tôi chưa từng thấy tuyết.",
+        "romaji": "Yuki o mita koto ga arimasen.",
+        "explain": "Chưa từng: 〜たことがありません."
+      },
+      {
+        "type": "translate",
+        "vi": "Bạn đã từng hát karaoke chưa?",
+        "options": [
+          "カラオケでうたったことがありますか。",
+          "カラオケでうたいましたことがありますか。",
+          "カラオケでうたうことがありますか。",
+          "カラオケでうたってことがありますか。"
+        ],
+        "answer": 0,
+        "romaji": "Karaoke de utatta koto ga arimasu ka.",
+        "explain": "うたう → うたった + ことがありますか."
+      }
     ]
   },
   {
-    "id": "n4-tsumori", "level": "n4", "title": "〜つもりです", "vi": "Định / dự định",
-    "situations": ["plans"],
+    "id": "n4-tsumori",
+    "level": "n4",
+    "title": "〜つもりです",
+    "vi": "Định / dự định",
+    "situations": [
+      "plans"
+    ],
     "formulas": [
-      { "parts": [["Động từ thể từ điển", "v"], ["つもりです", "g"]] },
-      { "label": "Định không làm", "parts": [["Động từ thể ない", "v"], ["つもりです", "g"]] }
+      {
+        "parts": [
+          [
+            "Động từ thể từ điển",
+            "v"
+          ],
+          [
+            "つもりです",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Định không làm",
+        "parts": [
+          [
+            "Động từ thể ない",
+            "v"
+          ],
+          [
+            "つもりです",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Nói dự định đã suy nghĩ kỹ, quyết tâm khá chắc chắn.",
     "notes": [
@@ -595,23 +2972,114 @@
       "Không dùng つもり để hỏi kế hoạch của người trên, vì nghe như tra hỏi."
     ],
     "examples": [
-      { "jp": "らいねん、日本でしごとをするつもりです。", "romaji": "Rainen, Nihon de shigoto o suru tsumori desu.", "vi": "Năm sau tôi định làm việc ở Nhật." },
-      { "jp": "なつやすみはくににかえるつもりです。", "romaji": "Natsuyasumi wa kuni ni kaeru tsumori desu.", "vi": "Nghỉ hè tôi định về nước." },
-      { "jp": "もうたばこはすわないつもりです。", "romaji": "Mou tabako wa suwanai tsumori desu.", "vi": "Tôi định không hút thuốc nữa." }
+      {
+        "jp": "らいねん、日本でしごとをするつもりです。",
+        "romaji": "Rainen, Nihon de shigoto o suru tsumori desu.",
+        "vi": "Năm sau tôi định làm việc ở Nhật."
+      },
+      {
+        "jp": "なつやすみはくににかえるつもりです。",
+        "romaji": "Natsuyasumi wa kuni ni kaeru tsumori desu.",
+        "vi": "Nghỉ hè tôi định về nước."
+      },
+      {
+        "jp": "もうたばこはすわないつもりです。",
+        "romaji": "Mou tabako wa suwanai tsumori desu.",
+        "vi": "Tôi định không hút thuốc nữa."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "あした、えいがを見る＿＿です。", "options": ["つもり", "こと", "ため", "ほう"], "answer": 0 },
-      { "type": "choice", "q": "Thể từ điển của べんきょうします:", "options": ["べんきょうする", "べんきょうしる", "べんきょうす", "べんきょうして"], "answer": 0 },
-      { "type": "order", "pieces": ["だいがくで", "けいざいを", "べんきょうするつもりです。"], "vi": "Tôi định học kinh tế ở đại học." },
-      { "type": "translate", "vi": "Tôi định không đi dự tiệc.", "options": ["パーティーに行かないつもりです。", "パーティーに行くつもりじゃないです。", "パーティーに行きませんつもりです。", "パーティーに行かなかったつもりです。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "あした、えいがを見る＿＿です。",
+        "options": [
+          "つもり",
+          "こと",
+          "ため",
+          "ほう"
+        ],
+        "answer": 0,
+        "jp": "あした、えいがを見るつもりです。",
+        "romaji": "Ashita, eiga o miru tsumori desu.",
+        "meaning": "Ngày mai tôi định đi xem phim.",
+        "explain": "Dự định: thể từ điển + つもりです."
+      },
+      {
+        "type": "choice",
+        "q": "Thể từ điển của べんきょうします:",
+        "options": [
+          "べんきょうする",
+          "べんきょうしる",
+          "べんきょうす",
+          "べんきょうして"
+        ],
+        "answer": 0,
+        "jp": "べんきょうする",
+        "romaji": "benkyou suru",
+        "meaning": "học (thể từ điển)",
+        "explain": "します → する."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "だいがくで",
+          "けいざいを",
+          "べんきょうするつもりです。"
+        ],
+        "vi": "Tôi định học kinh tế ở đại học.",
+        "romaji": "Daigaku de keizai o benkyou suru tsumori desu.",
+        "explain": "する + つもりです."
+      },
+      {
+        "type": "translate",
+        "vi": "Tôi định không đi dự tiệc.",
+        "options": [
+          "パーティーに行かないつもりです。",
+          "パーティーに行くつもりじゃないです。",
+          "パーティーに行きませんつもりです。",
+          "パーティーに行かなかったつもりです。"
+        ],
+        "answer": 0,
+        "romaji": "Paatii ni ikanai tsumori desu.",
+        "explain": "Định không làm: thể ない + つもりです."
+      }
     ]
   },
   {
-    "id": "n4-youni", "level": "n4", "title": "〜ようになりました", "vi": "Đã có thể / đã trở nên",
-    "situations": ["describe", "daily"],
+    "id": "n4-youni",
+    "level": "n4",
+    "title": "〜ようになりました",
+    "vi": "Đã có thể / đã trở nên",
+    "situations": [
+      "describe",
+      "daily"
+    ],
     "formulas": [
-      { "parts": [["Động từ thể từ điển / thể khả năng", "v"], ["ようになりました", "g"]] },
-      { "label": "Không còn… nữa", "parts": [["Động từ thể ない (bỏ い)", "v"], ["くなりました", "g"]] }
+      {
+        "parts": [
+          [
+            "Động từ thể từ điển / thể khả năng",
+            "v"
+          ],
+          [
+            "ようになりました",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Không còn… nữa",
+        "parts": [
+          [
+            "Động từ thể ない (bỏ い)",
+            "v"
+          ],
+          [
+            "くなりました",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Diễn tả sự thay đổi dần dần về khả năng hoặc thói quen: trước không làm được/không làm, giờ đã làm được/làm.",
     "notes": [
@@ -620,23 +3088,113 @@
       "Ngược lại: 〜なくなりました = không … nữa (たべなくなりました)."
     ],
     "examples": [
-      { "jp": "日本語がはなせるようになりました。", "romaji": "Nihongo ga hanaseru you ni narimashita.", "vi": "Tôi đã nói được tiếng Nhật." },
-      { "jp": "やさいをたべるようになりました。", "romaji": "Yasai o taberu you ni narimashita.", "vi": "Tôi đã (bắt đầu) ăn rau rồi." },
-      { "jp": "かんじがよめるようになりました。", "romaji": "Kanji ga yomeru you ni narimashita.", "vi": "Tôi đã đọc được kanji." }
+      {
+        "jp": "日本語がはなせるようになりました。",
+        "romaji": "Nihongo ga hanaseru you ni narimashita.",
+        "vi": "Tôi đã nói được tiếng Nhật."
+      },
+      {
+        "jp": "やさいをたべるようになりました。",
+        "romaji": "Yasai o taberu you ni narimashita.",
+        "vi": "Tôi đã (bắt đầu) ăn rau rồi."
+      },
+      {
+        "jp": "かんじがよめるようになりました。",
+        "romaji": "Kanji ga yomeru you ni narimashita.",
+        "vi": "Tôi đã đọc được kanji."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "およげる＿＿なりました。", "options": ["ように", "ために", "ことに", "つもり"], "answer": 0 },
-      { "type": "choice", "q": "\"Tôi không còn uống cà phê nữa\":", "options": ["コーヒーをのまなくなりました。", "コーヒーをのまないようになりました。", "コーヒーをのめるようになりました。", "コーヒーをのまないつもりでした。"], "answer": 0 },
-      { "type": "order", "pieces": ["ひとりで", "でんしゃにのれるように", "なりました。"], "vi": "Tôi đã có thể tự đi tàu một mình." },
-      { "type": "translate", "vi": "Con tôi đã biết đi.", "options": ["子どもがあるけるようになりました。", "子どもがあるくつもりです。", "子どもがあるいたことがあります。", "子どもがあるけるようにしました。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "およげる＿＿なりました。",
+        "options": [
+          "ように",
+          "ために",
+          "ことに",
+          "つもり"
+        ],
+        "answer": 0,
+        "jp": "およげるようになりました。",
+        "romaji": "Oyogeru you ni narimashita.",
+        "meaning": "Tôi đã biết bơi rồi.",
+        "explain": "Thay đổi khả năng: thể khả năng + ようになりました."
+      },
+      {
+        "type": "choice",
+        "q": "\"Tôi không còn uống cà phê nữa\":",
+        "options": [
+          "コーヒーをのまなくなりました。",
+          "コーヒーをのまないようになりました。",
+          "コーヒーをのめるようになりました。",
+          "コーヒーをのまないつもりでした。"
+        ],
+        "answer": 0,
+        "jp": "コーヒーをのまなくなりました。",
+        "romaji": "Koohii o nomanaku narimashita.",
+        "meaning": "Tôi không còn uống cà phê nữa.",
+        "explain": "Không còn… nữa: thể ない bỏ い + くなりました."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "ひとりで",
+          "でんしゃにのれるように",
+          "なりました。"
+        ],
+        "vi": "Tôi đã có thể tự đi tàu một mình.",
+        "romaji": "Hitori de densha ni noreru you ni narimashita.",
+        "explain": "のる → のれる (đi được) + ようになりました."
+      },
+      {
+        "type": "translate",
+        "vi": "Con tôi đã biết đi.",
+        "options": [
+          "子どもがあるけるようになりました。",
+          "子どもがあるくつもりです。",
+          "子どもがあるいたことがあります。",
+          "子どもがあるけるようにしました。"
+        ],
+        "answer": 0,
+        "romaji": "Kodomo ga arukeru you ni narimashita.",
+        "explain": "あるく → あるける (đi được)."
+      }
     ]
   },
   {
-    "id": "n4-kamo", "level": "n4", "title": "〜かもしれません", "vi": "Có lẽ / có thể",
-    "situations": ["reason"],
+    "id": "n4-kamo",
+    "level": "n4",
+    "title": "〜かもしれません",
+    "vi": "Có lẽ / có thể",
+    "situations": [
+      "reason"
+    ],
     "formulas": [
-      { "parts": [["Động từ / tính từ い (thể thường)", "v"], ["かもしれません", "g"]] },
-      { "label": "Danh từ, tính từ な", "parts": [["Danh từ / tính từ な", "n"], ["かもしれません", "g"]] }
+      {
+        "parts": [
+          [
+            "Động từ / tính từ い (thể thường)",
+            "v"
+          ],
+          [
+            "かもしれません",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Danh từ, tính từ な",
+        "parts": [
+          [
+            "Danh từ / tính từ な",
+            "n"
+          ],
+          [
+            "かもしれません",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Phỏng đoán khả năng xảy ra khoảng 50%: \"có lẽ…, có thể…\".",
     "notes": [
@@ -645,23 +3203,114 @@
       "Văn nói thân mật: 〜かも."
     ],
     "examples": [
-      { "jp": "あしたはあめがふるかもしれません。", "romaji": "Ashita wa ame ga furu kamoshiremasen.", "vi": "Ngày mai có lẽ trời mưa." },
-      { "jp": "かれはびょうきかもしれません。", "romaji": "Kare wa byouki kamoshiremasen.", "vi": "Có thể anh ấy bị ốm." },
-      { "jp": "このしけんはむずかしいかもしれません。", "romaji": "Kono shiken wa muzukashii kamoshiremasen.", "vi": "Kỳ thi này có lẽ khó." }
+      {
+        "jp": "あしたはあめがふるかもしれません。",
+        "romaji": "Ashita wa ame ga furu kamoshiremasen.",
+        "vi": "Ngày mai có lẽ trời mưa."
+      },
+      {
+        "jp": "かれはびょうきかもしれません。",
+        "romaji": "Kare wa byouki kamoshiremasen.",
+        "vi": "Có thể anh ấy bị ốm."
+      },
+      {
+        "jp": "このしけんはむずかしいかもしれません。",
+        "romaji": "Kono shiken wa muzukashii kamoshiremasen.",
+        "vi": "Kỳ thi này có lẽ khó."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "あの人は先生＿＿かもしれません。", "options": ["(không thêm gì)", "だ", "です", "の"], "answer": 0, "explain": "Danh từ + かもしれません, không có だ." },
-      { "type": "choice", "q": "Mức chắc chắn của かもしれません khoảng:", "options": ["50%", "100%", "90%", "0%"], "answer": 0 },
-      { "type": "order", "pieces": ["みちが", "こんでいる", "かもしれません。"], "vi": "Có lẽ đường đang tắc." },
-      { "type": "translate", "vi": "Có lẽ anh ấy sẽ không đến.", "options": ["かれはこないかもしれません。", "かれはきませんかもしれません。", "かれはこないだかもしれません。", "かれはこないつもりです。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "あの人は先生＿＿かもしれません。",
+        "options": [
+          "(không thêm gì)",
+          "だ",
+          "です",
+          "の"
+        ],
+        "answer": 0,
+        "explain": "Danh từ + かもしれません, không có だ.",
+        "jp": "あの人は先生かもしれません。",
+        "romaji": "Ano hito wa sensei kamoshiremasen.",
+        "meaning": "Người kia có lẽ là giáo viên."
+      },
+      {
+        "type": "choice",
+        "q": "Mức chắc chắn của かもしれません khoảng:",
+        "options": [
+          "50%",
+          "100%",
+          "90%",
+          "0%"
+        ],
+        "answer": 0,
+        "jp": "かもしれません ≈ 50%",
+        "romaji": "kamoshiremasen",
+        "meaning": "có lẽ, có thể (khoảng 50%)",
+        "explain": "Chắc hơn thì dùng でしょう hoặc とおもいます."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "みちが",
+          "こんでいる",
+          "かもしれません。"
+        ],
+        "vi": "Có lẽ đường đang tắc.",
+        "romaji": "Michi ga konde iru kamoshiremasen.",
+        "explain": "こんでいる (đang tắc) + かもしれません."
+      },
+      {
+        "type": "translate",
+        "vi": "Có lẽ anh ấy sẽ không đến.",
+        "options": [
+          "かれはこないかもしれません。",
+          "かれはきませんかもしれません。",
+          "かれはこないだかもしれません。",
+          "かれはこないつもりです。"
+        ],
+        "answer": 0,
+        "romaji": "Kare wa konai kamoshiremasen.",
+        "explain": "Thể thường (こない), không dùng ません trước かもしれません."
+      }
     ]
   },
   {
-    "id": "n4-nakereba", "level": "n4", "title": "〜なければなりません", "vi": "Phải làm",
-    "situations": ["daily", "request"],
+    "id": "n4-nakereba",
+    "level": "n4",
+    "title": "〜なければなりません",
+    "vi": "Phải làm",
+    "situations": [
+      "daily",
+      "request"
+    ],
     "formulas": [
-      { "parts": [["Động từ thể ない bỏ い", "v"], ["ければなりません", "g"]] },
-      { "label": "Không cần", "parts": [["Động từ thể ない bỏ い", "v"], ["くてもいいです", "g"]] }
+      {
+        "parts": [
+          [
+            "Động từ thể ない bỏ い",
+            "v"
+          ],
+          [
+            "ければなりません",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Không cần",
+        "parts": [
+          [
+            "Động từ thể ない bỏ い",
+            "v"
+          ],
+          [
+            "くてもいいです",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Nói nghĩa vụ, việc bắt buộc phải làm.",
     "notes": [
@@ -669,24 +3318,126 @@
       "Văn nói thường rút gọn: 〜なきゃ (行かなきゃ).",
       "\"Không cần phải…\": 〜なくてもいいです (行かなくてもいいです)."
     ],
-    "breakdown": [["くすりを", "thuốc", "kusuri o"], ["のまなければ", "nếu không uống (thể ない → なければ)", "nomanakereba"], ["なりません", "thì không được → phải uống", "narimasen"]],
+    "breakdown": [
+      [
+        "くすりを",
+        "thuốc",
+        "kusuri o"
+      ],
+      [
+        "のまなければ",
+        "nếu không uống (thể ない → なければ)",
+        "nomanakereba"
+      ],
+      [
+        "なりません",
+        "thì không được → phải uống",
+        "narimasen"
+      ]
+    ],
     "examples": [
-      { "jp": "まいにちくすりをのまなければなりません。", "romaji": "Mainichi kusuri o nomanakereba narimasen.", "vi": "Mỗi ngày tôi phải uống thuốc." },
-      { "jp": "あしたははやくおきなければなりません。", "romaji": "Ashita wa hayaku okinakereba narimasen.", "vi": "Ngày mai tôi phải dậy sớm." },
-      { "jp": "どようびは会社へ行かなくてもいいです。", "romaji": "Doyoubi wa kaisha e ikanakute mo ii desu.", "vi": "Thứ bảy không cần đi làm." }
+      {
+        "jp": "まいにちくすりをのまなければなりません。",
+        "romaji": "Mainichi kusuri o nomanakereba narimasen.",
+        "vi": "Mỗi ngày tôi phải uống thuốc."
+      },
+      {
+        "jp": "あしたははやくおきなければなりません。",
+        "romaji": "Ashita wa hayaku okinakereba narimasen.",
+        "vi": "Ngày mai tôi phải dậy sớm."
+      },
+      {
+        "jp": "どようびは会社へ行かなくてもいいです。",
+        "romaji": "Doyoubi wa kaisha e ikanakute mo ii desu.",
+        "vi": "Thứ bảy không cần đi làm."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "しゅくだいをしな＿＿なりません。", "options": ["ければ", "くて", "いで", "かった"], "answer": 0 },
-      { "type": "choice", "q": "\"Không cần đến đâu\":", "options": ["こなくてもいいです。", "こなければなりません。", "きてはいけません。", "きてもいいです。"], "answer": 0 },
-      { "type": "order", "pieces": ["8時までに", "えきへ行かなければ", "なりません。"], "vi": "Tôi phải đến ga trước 8 giờ." },
-      { "type": "translate", "vi": "Tôi phải học tiếng Nhật.", "options": ["日本語をべんきょうしなければなりません。", "日本語をべんきょうしなくてもいいです。", "日本語をべんきょうしてはいけません。", "日本語をべんきょうしないければなりません。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "しゅくだいをしな＿＿なりません。",
+        "options": [
+          "ければ",
+          "くて",
+          "いで",
+          "かった"
+        ],
+        "answer": 0,
+        "jp": "しゅくだいをしなければなりません。",
+        "romaji": "Shukudai o shinakereba narimasen.",
+        "meaning": "Tôi phải làm bài tập.",
+        "explain": "しない bỏ い + ければなりません = phải."
+      },
+      {
+        "type": "choice",
+        "q": "\"Không cần đến đâu\":",
+        "options": [
+          "こなくてもいいです。",
+          "こなければなりません。",
+          "きてはいけません。",
+          "きてもいいです。"
+        ],
+        "answer": 0,
+        "jp": "こなくてもいいです。",
+        "romaji": "Konakute mo ii desu.",
+        "meaning": "Không cần đến đâu.",
+        "explain": "Không cần: thể ない bỏ い + くてもいいです."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "8時までに",
+          "えきへ行かなければ",
+          "なりません。"
+        ],
+        "vi": "Tôi phải đến ga trước 8 giờ.",
+        "romaji": "Hachiji made ni eki e ikanakereba narimasen.",
+        "explain": "までに = trước (hạn chót)."
+      },
+      {
+        "type": "translate",
+        "vi": "Tôi phải học tiếng Nhật.",
+        "options": [
+          "日本語をべんきょうしなければなりません。",
+          "日本語をべんきょうしなくてもいいです。",
+          "日本語をべんきょうしてはいけません。",
+          "日本語をべんきょうしないければなりません。"
+        ],
+        "answer": 0,
+        "romaji": "Nihongo o benkyou shinakereba narimasen.",
+        "explain": "しない → しなければなりません."
+      }
     ]
   },
   {
-    "id": "n4-tara", "level": "n4", "title": "〜たら", "vi": "Nếu / khi … thì",
-    "situations": ["plans"],
+    "id": "n4-tara",
+    "level": "n4",
+    "title": "〜たら",
+    "vi": "Nếu / khi … thì",
+    "situations": [
+      "plans"
+    ],
     "formulas": [
-      { "parts": [["Động từ / tính từ thể た", "v"], ["ら", "g"], ["、", "x"], ["Vế sau", "x"]] }
+      {
+        "parts": [
+          [
+            "Động từ / tính từ thể た",
+            "v"
+          ],
+          [
+            "ら",
+            "g"
+          ],
+          [
+            "、",
+            "x"
+          ],
+          [
+            "Vế sau",
+            "x"
+          ]
+        ]
+      }
     ],
     "purpose": "Điều kiện \"nếu…thì…\", hoặc \"khi (làm xong)… thì…\" cho việc chắc chắn xảy ra.",
     "notes": [
@@ -695,24 +3446,127 @@
       "\"Khi … xong\": うちへ帰ったら、でんわします (về đến nhà rồi tôi gọi)."
     ],
     "examples": [
-      { "jp": "あめがふったら、うちにいます。", "romaji": "Ame ga futtara, uchi ni imasu.", "vi": "Nếu trời mưa thì tôi ở nhà." },
-      { "jp": "ひまだったら、あそびに来てください。", "romaji": "Hima dattara, asobi ni kite kudasai.", "vi": "Nếu rảnh thì hãy đến chơi nhé." },
-      { "jp": "えきについたら、でんわします。", "romaji": "Eki ni tsuitara, denwa shimasu.", "vi": "Đến ga rồi tôi sẽ gọi điện." }
+      {
+        "jp": "あめがふったら、うちにいます。",
+        "romaji": "Ame ga futtara, uchi ni imasu.",
+        "vi": "Nếu trời mưa thì tôi ở nhà."
+      },
+      {
+        "jp": "ひまだったら、あそびに来てください。",
+        "romaji": "Hima dattara, asobi ni kite kudasai.",
+        "vi": "Nếu rảnh thì hãy đến chơi nhé."
+      },
+      {
+        "jp": "えきについたら、でんわします。",
+        "romaji": "Eki ni tsuitara, denwa shimasu.",
+        "vi": "Đến ga rồi tôi sẽ gọi điện."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "やすかっ＿＿、かいます。(nếu rẻ)", "options": ["たら", "ては", "てから", "ても"], "answer": 0 },
-      { "type": "choice", "q": "\"Nếu là ngày nghỉ\":", "options": ["休みだったら", "休みたら", "休みかったら", "休みでたら"], "answer": 0 },
-      { "type": "order", "pieces": ["しごとが", "おわったら、", "のみに行きましょう。"], "vi": "Xong việc rồi đi nhậu nhé." },
-      { "type": "translate", "vi": "Nếu có tiền tôi muốn mua nhà.", "options": ["お金があったら、いえをかいたいです。", "お金があるたら、いえをかいたいです。", "お金があって、いえをかいたいです。", "お金があったから、いえをかいたいです。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "やすかっ＿＿、かいます。(nếu rẻ)",
+        "options": [
+          "たら",
+          "ては",
+          "てから",
+          "ても"
+        ],
+        "answer": 0,
+        "jp": "やすかったら、かいます。",
+        "romaji": "Yasukattara, kaimasu.",
+        "meaning": "Nếu rẻ thì tôi mua.",
+        "explain": "Tính từ い: かった + ら."
+      },
+      {
+        "type": "choice",
+        "q": "\"Nếu là ngày nghỉ\":",
+        "options": [
+          "休みだったら",
+          "休みたら",
+          "休みかったら",
+          "休みでたら"
+        ],
+        "answer": 0,
+        "jp": "休みだったら",
+        "romaji": "yasumi dattara",
+        "meaning": "nếu là ngày nghỉ",
+        "explain": "Danh từ: だった + ら."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "しごとが",
+          "おわったら、",
+          "のみに行きましょう。"
+        ],
+        "vi": "Xong việc rồi đi nhậu nhé.",
+        "romaji": "Shigoto ga owattara, nomi ni ikimashou.",
+        "explain": "おわる → おわったら (khi xong việc)."
+      },
+      {
+        "type": "translate",
+        "vi": "Nếu có tiền tôi muốn mua nhà.",
+        "options": [
+          "お金があったら、いえをかいたいです。",
+          "お金があるたら、いえをかいたいです。",
+          "お金があって、いえをかいたいです。",
+          "お金があったから、いえをかいたいです。"
+        ],
+        "answer": 0,
+        "romaji": "Okane ga attara, ie o kaitai desu.",
+        "explain": "ある → あったら (nếu có)."
+      }
     ]
   },
   {
-    "id": "n4-sou", "level": "n4", "title": "〜そうです (trông có vẻ)", "vi": "Trông có vẻ…",
-    "situations": ["describe"],
+    "id": "n4-sou",
+    "level": "n4",
+    "title": "〜そうです (trông có vẻ)",
+    "vi": "Trông có vẻ…",
+    "situations": [
+      "describe"
+    ],
     "formulas": [
-      { "label": "Tính từ い", "parts": [["Tính từ い bỏ い", "a"], ["そうです", "g"]] },
-      { "label": "Tính từ な", "parts": [["Tính từ な", "a"], ["そうです", "g"]] },
-      { "label": "Động từ (sắp…)", "parts": [["Gốc động từ (bỏ ます)", "v"], ["そうです", "g"]] }
+      {
+        "label": "Tính từ い",
+        "parts": [
+          [
+            "Tính từ い bỏ い",
+            "a"
+          ],
+          [
+            "そうです",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Tính từ な",
+        "parts": [
+          [
+            "Tính từ な",
+            "a"
+          ],
+          [
+            "そうです",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Động từ (sắp…)",
+        "parts": [
+          [
+            "Gốc động từ (bỏ ます)",
+            "v"
+          ],
+          [
+            "そうです",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Phán đoán dựa trên những gì nhìn thấy: \"trông ngon quá\", \"có vẻ sắp mưa\".",
     "notes": [
@@ -721,23 +3575,115 @@
       "Khác với 〜そうです \"nghe nói\" (thể thường + そうです): あめがふるそうです = nghe nói trời sẽ mưa."
     ],
     "examples": [
-      { "jp": "このケーキはおいしそうですね。", "romaji": "Kono keeki wa oishisou desu ne.", "vi": "Cái bánh này trông ngon nhỉ." },
-      { "jp": "あめがふりそうです。", "romaji": "Ame ga furisou desu.", "vi": "Trời có vẻ sắp mưa." },
-      { "jp": "かれはげんきそうです。", "romaji": "Kare wa genkisou desu.", "vi": "Anh ấy trông khỏe khoắn." }
+      {
+        "jp": "このケーキはおいしそうですね。",
+        "romaji": "Kono keeki wa oishisou desu ne.",
+        "vi": "Cái bánh này trông ngon nhỉ."
+      },
+      {
+        "jp": "あめがふりそうです。",
+        "romaji": "Ame ga furisou desu.",
+        "vi": "Trời có vẻ sắp mưa."
+      },
+      {
+        "jp": "かれはげんきそうです。",
+        "romaji": "Kare wa genkisou desu.",
+        "vi": "Anh ấy trông khỏe khoắn."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "Trông có vẻ đắt: たか＿＿です。", "options": ["そう", "いそう", "くそう", "かったそう"], "answer": 0 },
-      { "type": "choice", "q": "\"Trông có vẻ tốt\":", "options": ["よさそうです", "いいそうです", "いそうです", "よそうです"], "answer": 0 },
-      { "type": "order", "pieces": ["にもつが", "おちそう", "ですよ。"], "vi": "Hành lý có vẻ sắp rơi kìa." },
-      { "type": "translate", "vi": "Trông bạn có vẻ mệt.", "options": ["つかれていそうですね。", "つかれるそうですね。", "つかれたそうです。", "つかれていますそうです。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "Trông có vẻ đắt: たか＿＿です。",
+        "options": [
+          "そう",
+          "いそう",
+          "くそう",
+          "かったそう"
+        ],
+        "answer": 0,
+        "jp": "たかそうです。",
+        "romaji": "Takasou desu.",
+        "meaning": "Trông có vẻ đắt.",
+        "explain": "Tính từ い bỏ い + そう."
+      },
+      {
+        "type": "choice",
+        "q": "\"Trông có vẻ tốt\":",
+        "options": [
+          "よさそうです",
+          "いいそうです",
+          "いそうです",
+          "よそうです"
+        ],
+        "answer": 0,
+        "jp": "よさそうです",
+        "romaji": "yosasou desu",
+        "meaning": "trông có vẻ tốt",
+        "explain": "Ngoại lệ: いい → よさそう."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "にもつが",
+          "おちそう",
+          "ですよ。"
+        ],
+        "vi": "Hành lý có vẻ sắp rơi kìa.",
+        "romaji": "Nimotsu ga ochisou desu yo.",
+        "explain": "おちます bỏ ます + そう = sắp rơi."
+      },
+      {
+        "type": "translate",
+        "vi": "Trông bạn có vẻ mệt.",
+        "options": [
+          "つかれていそうですね。",
+          "つかれるそうですね。",
+          "つかれたそうです。",
+          "つかれていますそうです。"
+        ],
+        "answer": 0,
+        "romaji": "Tsukarete isou desu ne.",
+        "explain": "つかれている bỏ る + そう = trông có vẻ mệt."
+      }
     ]
   },
   {
-    "id": "n4-hougaii", "level": "n4", "title": "〜たほうがいいです", "vi": "Nên làm (lời khuyên)",
-    "situations": ["reason", "request"],
+    "id": "n4-hougaii",
+    "level": "n4",
+    "title": "〜たほうがいいです",
+    "vi": "Nên làm (lời khuyên)",
+    "situations": [
+      "reason",
+      "request"
+    ],
     "formulas": [
-      { "label": "Nên", "parts": [["Động từ thể た", "v"], ["ほうがいいです", "g"]] },
-      { "label": "Không nên", "parts": [["Động từ thể ない", "v"], ["ほうがいいです", "g"]] }
+      {
+        "label": "Nên",
+        "parts": [
+          [
+            "Động từ thể た",
+            "v"
+          ],
+          [
+            "ほうがいいです",
+            "g"
+          ]
+        ]
+      },
+      {
+        "label": "Không nên",
+        "parts": [
+          [
+            "Động từ thể ない",
+            "v"
+          ],
+          [
+            "ほうがいいです",
+            "g"
+          ]
+        ]
+      }
     ],
     "purpose": "Đưa ra lời khuyên: \"bạn nên…\", \"tốt hơn là đừng…\".",
     "notes": [
@@ -745,17 +3691,100 @@
       "Phủ định dùng thể ない (không phải なかった): のまないほうがいいです.",
       "Khá thẳng thắn; với người trên nên làm mềm: 〜たほうがいいとおもいます."
     ],
-    "breakdown": [["はやく", "sớm", "hayaku"], ["ねた", "ngủ (thể た)", "neta"], ["ほうが", "phía, lựa chọn", "hou ga"], ["いいです", "tốt → lựa chọn ngủ sớm thì tốt hơn", "ii desu"]],
+    "breakdown": [
+      [
+        "はやく",
+        "sớm",
+        "hayaku"
+      ],
+      [
+        "ねた",
+        "ngủ (thể た)",
+        "neta"
+      ],
+      [
+        "ほうが",
+        "phía, lựa chọn",
+        "hou ga"
+      ],
+      [
+        "いいです",
+        "tốt → lựa chọn ngủ sớm thì tốt hơn",
+        "ii desu"
+      ]
+    ],
     "examples": [
-      { "jp": "かぜですね。はやくねたほうがいいですよ。", "romaji": "Kaze desu ne. Hayaku neta hou ga ii desu yo.", "vi": "Bị cảm à. Bạn nên ngủ sớm đi." },
-      { "jp": "よるはひとりで出かけないほうがいいです。", "romaji": "Yoru wa hitori de dekakenai hou ga ii desu.", "vi": "Buổi tối không nên ra ngoài một mình." },
-      { "jp": "びょういんへ行ったほうがいいとおもいます。", "romaji": "Byouin e itta hou ga ii to omoimasu.", "vi": "Tôi nghĩ bạn nên đi bệnh viện." }
+      {
+        "jp": "かぜですね。はやくねたほうがいいですよ。",
+        "romaji": "Kaze desu ne. Hayaku neta hou ga ii desu yo.",
+        "vi": "Bị cảm à. Bạn nên ngủ sớm đi."
+      },
+      {
+        "jp": "よるはひとりで出かけないほうがいいです。",
+        "romaji": "Yoru wa hitori de dekakenai hou ga ii desu.",
+        "vi": "Buổi tối không nên ra ngoài một mình."
+      },
+      {
+        "jp": "びょういんへ行ったほうがいいとおもいます。",
+        "romaji": "Byouin e itta hou ga ii to omoimasu.",
+        "vi": "Tôi nghĩ bạn nên đi bệnh viện."
+      }
     ],
     "practice": [
-      { "type": "choice", "q": "くすりをのんだ＿＿いいです。", "options": ["ほうが", "ことが", "ように", "つもり"], "answer": 0 },
-      { "type": "choice", "q": "\"Không nên ăn quá nhiều\":", "options": ["たべすぎないほうがいいです。", "たべすぎなかったほうがいいです。", "たべすぎたほうがいいです。", "たべすぎないほうがわるいです。"], "answer": 0 },
-      { "type": "order", "pieces": ["かさを", "もって行った", "ほうがいいですよ。"], "vi": "Bạn nên mang ô theo đấy." },
-      { "type": "translate", "vi": "Bạn nên học kanji mỗi ngày.", "options": ["まいにちかんじをべんきょうしたほうがいいです。", "まいにちかんじをべんきょうするほうがいいでした。", "まいにちかんじをべんきょうしないほうがいいです。", "まいにちかんじをべんきょうしたことがあります。"], "answer": 0 }
+      {
+        "type": "choice",
+        "q": "くすりをのんだ＿＿いいです。",
+        "options": [
+          "ほうが",
+          "ことが",
+          "ように",
+          "つもり"
+        ],
+        "answer": 0,
+        "jp": "くすりをのんだほうがいいです。",
+        "romaji": "Kusuri o nonda hou ga ii desu.",
+        "meaning": "Bạn nên uống thuốc.",
+        "explain": "Lời khuyên: thể た + ほうがいいです."
+      },
+      {
+        "type": "choice",
+        "q": "\"Không nên ăn quá nhiều\":",
+        "options": [
+          "たべすぎないほうがいいです。",
+          "たべすぎなかったほうがいいです。",
+          "たべすぎたほうがいいです。",
+          "たべすぎないほうがわるいです。"
+        ],
+        "answer": 0,
+        "jp": "たべすぎないほうがいいです。",
+        "romaji": "Tabesuginai hou ga ii desu.",
+        "meaning": "Không nên ăn quá nhiều.",
+        "explain": "Khuyên không nên: thể ない + ほうがいいです."
+      },
+      {
+        "type": "order",
+        "pieces": [
+          "かさを",
+          "もって行った",
+          "ほうがいいですよ。"
+        ],
+        "vi": "Bạn nên mang ô theo đấy.",
+        "romaji": "Kasa o motte itta hou ga ii desu yo.",
+        "explain": "Lời khuyên: thể た + ほうがいい."
+      },
+      {
+        "type": "translate",
+        "vi": "Bạn nên học kanji mỗi ngày.",
+        "options": [
+          "まいにちかんじをべんきょうしたほうがいいです。",
+          "まいにちかんじをべんきょうするほうがいいでした。",
+          "まいにちかんじをべんきょうしないほうがいいです。",
+          "まいにちかんじをべんきょうしたことがあります。"
+        ],
+        "answer": 0,
+        "romaji": "Mainichi kanji o benkyou shita hou ga ii desu.",
+        "explain": "した + ほうがいいです = nên học."
+      }
     ]
   }
 ]

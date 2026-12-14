@@ -7,9 +7,10 @@ export type PartKind = 'n' | 'v' | 'a' | 'g' | 'x'; // noun, verb, adjective, gr
 export interface Formula { label?: string; parts: [string, PartKind][] }
 export interface Example { jp: string; romaji: string; vi: string }
 export type Practice =
-  | { type: 'choice'; q: string; options: string[]; answer: number; explain?: string }
-  | { type: 'translate'; vi: string; options: string[]; answer: number; explain?: string }
-  | { type: 'order'; pieces: string[]; vi: string; explain?: string };
+  // jp/romaji/meaning: the full correct sentence and what it means, shown after answering
+  | { type: 'choice'; q: string; options: string[]; answer: number; jp: string; romaji: string; meaning: string; explain?: string }
+  | { type: 'translate'; vi: string; options: string[]; answer: number; romaji: string; explain?: string }
+  | { type: 'order'; pieces: string[]; vi: string; romaji: string; explain?: string };
 export interface GrammarPoint {
   id: string; level: ExamLevel; title: string; vi: string; situations: string[];
   formulas: Formula[]; purpose: string; notes: string[]; breakdown?: [string, string, string?][]; // [part, meaning, romaji ('-' prefix = joined to the part before)]

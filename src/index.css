@@ -594,3 +594,15 @@ h1, h2, h3, p { margin: 0; }
   box-shadow: 0 6px 20px -8px rgba(0,0,0,.35);
 }
 .screen.with-modes { padding-bottom: calc(env(safe-area-inset-bottom) + 150px); }
+
+/* grammar practice page */
+.gp-prompt { min-height: 150px; }
+.gpractice .gp-q { font-size: 24px; }
+.gpractice .prompt-vi { font-size: 24px; line-height: 1.35; }
+.gpractice .g-options .opt { min-height: 60px; font-size: 18px; }
+.gp-order { display: flex; flex-direction: column; gap: 16px; }
+.gp-solution { background: var(--surface); border-radius: 16px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+.gp-sol-jp { font-size: 20px; font-weight: 800; line-height: 1.4; }
+.gp-sol-romaji { color: var(--muted); font-size: 14px; }
+.gp-sol-vi { font-size: 15px; margin-top: 4px; }
+.gp-sol-why { font-size: 14px; line-height: 1.45; margin-top: 6px; padding-top: 8px; border-top: 1px dashed var(--line); }
