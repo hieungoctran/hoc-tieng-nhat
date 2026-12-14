@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { DECKS } from '../data/decks';
-import { XpBar } from '../components/Gamify';
+import { StreakGrid, XpBar } from '../components/Gamify';
 import { actions, deckProgress, go, levelInfo, useStore } from '../lib/store';
 
 // Rank title shown next to the level; the last one repeats past its level.
@@ -29,6 +29,8 @@ export default function Home() {
           <XpBar />
         </div>
       </section>
+
+      <StreakGrid />
 
       <section className="summary">
         <div className="summary-ring" style={{ ['--p' as string]: knownWords / totalWords }}>

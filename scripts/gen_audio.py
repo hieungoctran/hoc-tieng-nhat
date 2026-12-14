@@ -9,7 +9,7 @@ OUT = ROOT / "public" / "audio"
 VOICE = "ja-JP-NanamiNeural"
 RATE = "-10%"
 # Kanji words with more than one common reading (明日 = ashita / asu): speak the kana so TTS says the taught one.
-SPEAK_KANA = {"time-kyou", "time-kinou", "time-ashita"}
+SPEAK_KANA = {"time-kyou", "time-kinou", "time-ashita", "emotions-ikari"}
 ROW = re.compile(r"w\('([^']+)',\s*'[^']*',\s*'([^']+)',\s*'([^']+)'")
 
 def words():

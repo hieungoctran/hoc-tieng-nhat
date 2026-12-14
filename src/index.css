@@ -345,3 +345,30 @@ h1, h2, h3, p { margin: 0; }
 .segmented { display: flex; gap: 2px; padding: 3px; border-radius: 12px; background: var(--line); }
 .segmented button { padding: 7px 10px; border-radius: 9px; font-size: 13px; font-weight: 700; color: var(--muted); transition: background .2s, color .2s; }
 .segmented button.on { background: var(--red); color: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+
+/* ---------- daily streak grid ---------- */
+.streak { padding: 14px 16px; margin-bottom: 12px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px; }
+.streak-head { display: flex; align-items: center; gap: 12px; }
+.streak-head b { display: block; font-size: 16px; }
+.streak-head small { color: var(--muted); font-size: 13px; }
+.flame { font-size: 30px; filter: grayscale(1); opacity: .45; }
+.flame.lit { filter: none; opacity: 1; animation: flicker 1.6s ease-in-out infinite; }
+@keyframes flicker { 50% { transform: scale(1.1) rotate(-4deg); } }
+.streak-best { margin-left: auto; text-align: center; font-size: 11px; color: var(--muted); line-height: 1.2; }
+.streak-best b { font-size: 18px; color: var(--ink); }
+.grid-wrap { display: flex; gap: 6px; }
+.grid-days { display: grid; grid-template-rows: 14px repeat(7, 1fr); gap: 3px; font-size: 9px; color: var(--muted); }
+.grid-days::before { content: ''; }
+.grid-days span { display: flex; align-items: center; height: 100%; }
+.grid-cols { flex: 1; min-width: 0; display: grid; grid-template-columns: repeat(15, minmax(0, 1fr)); gap: 3px; }
+.grid-col { display: grid; grid-template-rows: 14px repeat(7, auto); gap: 3px; }
+.grid-month { font-size: 9px; color: var(--muted); white-space: nowrap; width: 0; overflow: visible; }
+.cell { display: block; aspect-ratio: 1; border-radius: 4px; background: var(--line); }
+.cell.l1 { background: #ffd2a8; }
+.cell.l2 { background: #ffa75e; }
+.cell.l3 { background: #f77a1f; }
+.cell.l4 { background: #d9480f; }
+.cell.future { background: transparent; outline: 1px dashed var(--line); outline-offset: -1px; }
+.cell.today { outline: 2px solid var(--ink); outline-offset: -1px; }
+.grid-legend { display: flex; align-items: center; justify-content: flex-end; gap: 3px; font-size: 11px; color: var(--muted); }
+.grid-legend .cell { width: 11px; }
