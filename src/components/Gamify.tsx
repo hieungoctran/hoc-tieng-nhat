@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { fanfare } from '../lib/audio';
-import { dayKey, levelInfo, onXp, streakInfo, useStore, type XpEvent } from '../lib/store';
+import { dayKey, levelInfo, onXp, streakInfo, useStore, xpForLevel, type XpEvent } from '../lib/store';
 
 // Martial-arts power-up ranks: a small fighter whose aura changes colour as they level up.
 // The last rank repeats past its level.
@@ -105,5 +105,33 @@ export function StreakGrid() {
         })}
       </div>
     </section>
+  );
+}
+
+// Total XP needed to reach a level (level 1 = 0).
+const xpToReach = (level: number) => { let t = 0; for (let l = 1; l < level; l++) t += xpForLevel(l); return t; };
+
+// The whole rank ladder: passed ranks ticked, the current one highlighted with its progress, later ones locked.
+export function RankPath({ xp }: { xp: number }) {
+  const { level, into, need } = levelInfo(xp);
+  return (
+    <ol className="rank-path">
+      {RANKS.map((r, i) => {
+        const lv = i + 1;
+        const state = lv < level ? 'done' : lv === level ? 'current' : 'locked';
+        return (
+          <li key={r.name} className={state}>
+            <RankAvatar level={lv} size={40} />
+            <div className="rp-main">
+              <b>{r.name}</b>
+              {state === 'current'
+                ? <span className="rp-bar"><i style={{ width: `${(into / need) * 100}%` }} /></span>
+                : <small>Lv {lv}{i === RANKS.length - 1 ? '+' : ''} · {xpToReach(lv)} XP</small>}
+            </div>
+            <span className="rp-state">{state === 'done' ? '✓' : state === 'current' ? 'Bạn ở đây' : '🔒'}</span>
+          </li>
+        );
+      })}
+    </ol>
   );
 }

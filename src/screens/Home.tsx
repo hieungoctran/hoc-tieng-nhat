@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { DECKS } from '../data/decks';
-import { RankAvatar, rankFor, StreakGrid, XpBar } from '../components/Gamify';
+import { RankAvatar, rankFor, RankPath, StreakGrid, XpBar } from '../components/Gamify';
 import { actions, deckProgress, go, levelInfo, useStore } from '../lib/store';
 
 // Rank title shown next to the level; the last one repeats past its level.
@@ -8,6 +8,7 @@ import { actions, deckProgress, go, levelInfo, useStore } from '../lib/store';
 export default function Home() {
   const s = useStore();
   const [showSettings, setShowSettings] = useState(false);
+  const [showRanks, setShowRanks] = useState(false);
   const totalWords = DECKS.reduce((n, d) => n + d.words.length, 0);
   const knownWords = DECKS.reduce((n, d) => n + deckProgress(s, d.id).known.length, 0);
 
@@ -21,12 +22,16 @@ export default function Home() {
         <button className="icon-btn" aria-label="Cài đặt" onClick={() => setShowSettings(true)}>⚙️</button>
       </header>
 
-      <section className="player">
-        <RankAvatar level={levelInfo(s.xp).level} />
-        <div className="player-main">
-          <div className="player-title">{rankFor(levelInfo(s.xp).level).name}<span className="muted"> · tổng {s.xp} XP</span></div>
-          <XpBar />
-        </div>
+      <section className={`player-card ${showRanks ? 'open' : ''}`}>
+        <button className="player" aria-expanded={showRanks} onClick={() => setShowRanks((v) => !v)}>
+          <RankAvatar level={levelInfo(s.xp).level} />
+          <div className="player-main">
+            <div className="player-title">{rankFor(levelInfo(s.xp).level).name}<span className="muted"> · tổng {s.xp} XP</span></div>
+            <XpBar />
+          </div>
+          <span className="chev">▾</span>
+        </button>
+        {showRanks && <RankPath xp={s.xp} />}
       </section>
 
       <StreakGrid />

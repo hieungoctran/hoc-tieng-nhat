@@ -309,7 +309,25 @@ h1, h2, h3, p { margin: 0; }
 .xpbar.compact .xp-track { height: 8px; }
 .xpbar.compact .lv-badge { font-size: 12px; padding: 3px 8px; }
 
-.player { display: flex; align-items: center; gap: 14px; padding: 14px 16px; margin-bottom: 12px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); }
+.player-card { margin-bottom: 12px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+.player { width: 100%; text-align: left; display: flex; align-items: center; gap: 14px; padding: 14px 16px; }
+.chev { color: var(--muted); font-size: 14px; transition: transform .25s; }
+.player-card.open .chev { transform: rotate(180deg); }
+.rank-path { list-style: none; margin: 0; padding: 4px 16px 14px; display: flex; flex-direction: column; animation: fade .25s; }
+.rank-path li { position: relative; display: flex; align-items: center; gap: 12px; padding: 8px 0 8px 2px; }
+.rank-path li:not(:last-child)::after { content: ''; position: absolute; left: 21px; top: 46px; height: 18px; width: 2px; background: var(--line); }
+.rank-path li.done:not(:last-child)::after { background: #f5a700; }
+.rank-path li.locked { opacity: .45; }
+.rank-path li.locked .rank-avatar { filter: grayscale(1); animation: none; }
+.rank-path li.current { background: color-mix(in srgb, #ffb800 14%, transparent); border-radius: 14px; margin: 0 -8px; padding: 8px 8px 8px 10px; }
+.rp-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.rp-main b { font-size: 15px; }
+.rp-main small { color: var(--muted); font-size: 12px; }
+.rp-bar { height: 6px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.rp-bar i { display: block; height: 100%; background: linear-gradient(90deg, #ffb800, #ffd84d); }
+.rp-state { font-size: 12px; font-weight: 800; color: var(--muted); }
+.rank-path li.done .rp-state { color: #f5a700; font-size: 16px; }
+.rank-path li.current .rp-state { color: #b07800; }
 .player-avatar { flex: none; width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; font-size: 28px; background: color-mix(in srgb, #ffb800 22%, var(--surface)); }
 .player-main { flex: 1; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .player-title { font-weight: 800; font-size: 16px; }
