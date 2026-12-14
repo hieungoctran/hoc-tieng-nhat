@@ -29,14 +29,14 @@ export default function DeckScreen({ deck }: { deck: Deck }) {
       <h2 className="section-title">Danh sách từ</h2>
       <ul className="word-list">
         {deck.words.map((w) => (
-          <li key={w.id}>
+          <li key={w.id} className="tap-speak" onClick={() => speak(w)}>
             {w.emoji && <span className="wl-emoji">{w.emoji}</span>}
             <span className="wl-main">
               <span className="jp">{w.jp}</span>
               <small>{w.romaji} · {w.vi}{w.hanviet && ` · ${w.hanviet}`}</small>
             </span>
             {p.known.includes(w.id) && <span className="wl-known" title="Đã nhớ">✓</span>}
-            <button className="icon-btn small" aria-label={`Nghe ${w.jp}`} onClick={() => speak(w)}>🔊</button>
+            <button className="icon-btn small" aria-label={`Nghe ${w.jp}`} onClick={(e) => { e.stopPropagation(); speak(w); }}>🔊</button>
           </li>
         ))}
       </ul>

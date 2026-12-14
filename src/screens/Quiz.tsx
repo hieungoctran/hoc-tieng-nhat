@@ -158,10 +158,10 @@ export default function Quiz({ deck }: { deck: Deck }) {
             <h2 className="section-title">Từ cần ôn lại</h2>
             <ul className="word-list">
               {wrong.map((w) => (
-                <li key={w.id}>
+                <li key={w.id} className="tap-speak" onClick={() => speak(w)}>
                   {w.emoji && <span className="wl-emoji">{w.emoji}</span>}
                   <span className="wl-main"><span className="jp">{w.jp}</span><small>{w.romaji} · {w.vi}</small></span>
-                  <button className="icon-btn small" aria-label={`Nghe ${w.jp}`} onClick={() => speak(w)}>🔊</button>
+                  <button className="icon-btn small" aria-label={`Nghe ${w.jp}`} onClick={(e) => { e.stopPropagation(); speak(w); }}>🔊</button>
                 </li>
               ))}
             </ul>
