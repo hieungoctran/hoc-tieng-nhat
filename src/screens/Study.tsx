@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Deck, Word } from '../data/decks';
 import { speak } from '../lib/audio';
+import { TIPS } from '../data/tips';
 import { actions, go, hashParam, useStore, XP } from '../lib/store';
 
 export default function Study({ deck }: { deck: Deck }) {
@@ -150,7 +151,11 @@ export default function Study({ deck }: { deck: Deck }) {
                 <div><dt>Romaji</dt><dd>{card.romaji}</dd></div>
                 {card.hanviet && <div><dt>Hán Việt</dt><dd>{card.hanviet}</dd></div>}
               </dl>
-              <div className={`back-jp ${card.jp.length > 6 ? 'long' : ''}`}>{card.jp}</div>
+              {TIPS[card.id] ? (
+                <div className="tip"><b>💡 Mẹo nhớ</b><p>{TIPS[card.id]}</p></div>
+              ) : (
+                <div className={`back-jp ${card.jp.length > 6 ? 'long' : ''}`}>{card.jp}</div>
+              )}
             </div>
           </div>
         </div>

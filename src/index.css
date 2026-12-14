@@ -495,3 +495,13 @@ h1, h2, h3, p { margin: 0; }
 /* whole word row plays its audio */
 .word-list li.tap-speak { cursor: pointer; transition: background .15s; -webkit-tap-highlight-color: transparent; user-select: none; }
 .word-list li.tap-speak:active { background: color-mix(in srgb, var(--red) 10%, var(--surface)); }
+
+/* memory tip on the back of a card (replaces the big word at the bottom) */
+.back { overflow-y: auto; }
+.tip {
+  margin-top: auto; margin-bottom: 52px; padding: 12px 14px; border-radius: 16px;
+  background: color-mix(in srgb, var(--c) 12%, var(--surface));
+  border: 1.5px dashed color-mix(in srgb, var(--c) 45%, transparent);
+}
+.tip b { display: block; font-size: 13px; color: var(--c); text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; }
+.tip p { font-size: 15px; line-height: 1.45; }
