@@ -6,13 +6,14 @@ export interface DeckProgress {
   studied: boolean;     // finished a full study pass -> quiz unlocked
   bestQuiz?: number;    // best quiz score, 0..100
 }
-export interface Settings { autoplay: boolean }
+export type Theme = 'auto' | 'light' | 'dark';
+export interface Settings { autoplay: boolean; theme: Theme }
 // XP rewards are paid once: each deck once for a full study pass, each word once for its first correct quiz answer.
 interface Rewards { study: string[]; quiz: string[] }
 export interface State { decks: Record<string, DeckProgress>; settings: Settings; xp: number; rewards: Rewards }
 
 const KEY = 'nihongo-flashcards-v1';
-const initial: State = { decks: {}, settings: { autoplay: true }, xp: 0, rewards: { study: [], quiz: [] } };
+const initial: State = { decks: {}, settings: { autoplay: true, theme: 'auto' }, xp: 0, rewards: { study: [], quiz: [] } };
 
 export const XP = { study: 10, quizWord: 3 };
 
@@ -39,6 +40,12 @@ function load(): State {
 }
 
 let state = load();
+
+function applyTheme(theme: Theme) {
+  const root = document.documentElement;
+  if (theme === 'auto') delete root.dataset.theme; else root.dataset.theme = theme;
+}
+applyTheme(state.settings.theme);
 const listeners = new Set<() => void>();
 function set(next: State) {
   state = next;
@@ -69,6 +76,7 @@ export const actions = {
   },
   setSetting<K extends keyof Settings>(k: K, v: Settings[K]) {
     set({ ...state, settings: { ...state.settings, [k]: v } });
+    if (k === 'theme') applyTheme(v as Theme);
   },
   reset() { set(initial); },
   // Returns the XP paid (0 when this reward was already claimed).

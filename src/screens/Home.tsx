@@ -69,6 +69,15 @@ export default function Home() {
               <span>Tự phát âm khi mở thẻ</span>
               <input type="checkbox" checked={s.settings.autoplay} onChange={(e) => actions.setSetting('autoplay', e.target.checked)} />
             </label>
+            <div className="toggle-row">
+              <span>Giao diện</span>
+              <div className="segmented" role="radiogroup" aria-label="Giao diện">
+                {([['auto', 'Tự động'], ['light', '☀️ Sáng'], ['dark', '🌙 Tối']] as const).map(([v, label]) => (
+                  <button key={v} role="radio" aria-checked={s.settings.theme === v}
+                    className={s.settings.theme === v ? 'on' : ''} onClick={() => actions.setSetting('theme', v)}>{label}</button>
+                ))}
+              </div>
+            </div>
             <button className="btn ghost danger" onClick={() => { if (confirm('Xoá toàn bộ tiến độ học?')) actions.reset(); }}>
               Xoá tiến độ học
             </button>

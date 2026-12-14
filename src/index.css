@@ -10,16 +10,23 @@
   --c: #e5484d;
   --radius: 22px;
   --jp: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif;
-  color-scheme: light dark;
+  color-scheme: light;
   font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   color: var(--ink);
   background: var(--bg);
   -webkit-tap-highlight-color: transparent;
 }
+/* Theme: "auto" follows the device; Cài đặt can force light or dark via <html data-theme>. */
+:root[data-theme='dark'] {
+  --bg: #17161c; --surface: #23222b; --ink: #f3f0ea; --muted: #a29dab; --line: #33313c;
+  --shadow: 0 10px 30px -12px rgba(0, 0, 0, .6);
+  color-scheme: dark;
+}
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme='light']) {
     --bg: #17161c; --surface: #23222b; --ink: #f3f0ea; --muted: #a29dab; --line: #33313c;
     --shadow: 0 10px 30px -12px rgba(0, 0, 0, .6);
+    color-scheme: dark;
   }
 }
 
@@ -334,3 +341,7 @@ h1, h2, h3, p { margin: 0; }
 .lu-title { font-weight: 900; font-size: 26px; letter-spacing: .1em; color: #f0a500; }
 .lu-level { font-weight: 900; font-size: 48px; line-height: 1; }
 .levelup p { margin: 6px 0 10px; line-height: 1.45; }
+
+.segmented { display: flex; gap: 2px; padding: 3px; border-radius: 12px; background: var(--line); }
+.segmented button { padding: 7px 10px; border-radius: 9px; font-size: 13px; font-weight: 700; color: var(--muted); transition: background .2s, color .2s; }
+.segmented button.on { background: var(--red); color: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.15); }
