@@ -1,11 +1,11 @@
-import { go, lastExamLevel } from '../lib/store';
+import { examPath, go } from '../lib/store';
 
 export type Tab = 'home' | 'topics' | 'exam' | 'profile';
 
 const TABS: { id: Tab; icon: string; label: string; path: () => string }[] = [
   { id: 'home', icon: '🏠', label: 'Trang chủ', path: () => '/' },
   { id: 'topics', icon: '📚', label: 'Chủ đề', path: () => '/topics' },
-  { id: 'exam', icon: '🎯', label: 'Luyện thi', path: () => `/exam/${lastExamLevel()}` },
+  { id: 'exam', icon: '🎯', label: 'Luyện thi', path: () => examPath() },
   { id: 'profile', icon: '🏆', label: 'Hồ sơ', path: () => '/profile' },
 ];
 

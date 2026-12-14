@@ -1,7 +1,8 @@
 import DeckCard from '../components/DeckCard';
-import { DECKS, deckById } from '../data/decks';
+import { DECKS, deckById, EXAM_LEVELS } from '../data/decks';
+import { GRAMMAR, grammarKey } from '../data/grammar';
 import { RankAvatar, rankFor, StreakGrid, XpBar } from '../components/Gamify';
-import { deckProgress, go, levelInfo, useStore } from '../lib/store';
+import { deckProgress, examPath, go, levelInfo, useStore } from '../lib/store';
 
 // Trang chủ tab: level, streak, "Học tiếp" and a few suggested topics.
 export default function Home() {
@@ -14,6 +15,8 @@ export default function Home() {
   // Suggest topics not studied yet; once all are done, just the first few.
   const fresh = DECKS.filter((d) => !deckProgress(s, d.id).studied && d.id !== last?.id);
   const suggested = (fresh.length ? fresh : DECKS).slice(0, 4);
+  // Next two grammar points not practised yet, N5 before N4.
+  const grammarNext = GRAMMAR.filter((g) => !deckProgress(s, grammarKey(g.id)).studied).slice(0, 2);
 
   return (
     <div className="screen with-tabs">
@@ -58,6 +61,24 @@ export default function Home() {
           <p>Học hết một bộ để mở Quiz. Luyện thi N5/N4 ở tab 🎯.</p>
         </div>
       </section>
+
+      {grammarNext.length > 0 && (
+        <>
+          <div className="section-head">
+            <h2 className="section-title">Ngữ pháp hôm nay</h2>
+            <button className="see-all" onClick={() => go(examPath(undefined, 'grammar'))}>Tất cả →</button>
+          </div>
+          <div className="g-today">
+            {grammarNext.map((g) => (
+              <button key={g.id} style={{ ['--c' as string]: EXAM_LEVELS.find((l) => l.id === g.level)!.color }} onClick={() => go(`/grammar/${g.id}`)}>
+                <span className="g-today-lv">{g.level.toUpperCase()}</span>
+                <b className="jp">{g.title}</b>
+                <small>{g.vi}</small>
+              </button>
+            ))}
+          </div>
+        </>
+      )}
 
       <div className="section-head">
         <h2 className="section-title">Gợi ý cho bạn</h2>

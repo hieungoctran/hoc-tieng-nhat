@@ -103,9 +103,9 @@ export const actions = {
   },
   reset() { set(initial); },
   // One answered card or quiz question today.
-  logActivity(deckId: string) {
+  logActivity(deckId?: string) {
     const k = dayKey(new Date());
-    set({ ...state, last: deckId, activity: { ...state.activity, [k]: (state.activity[k] ?? 0) + 1 } });
+    set({ ...state, last: deckId ?? state.last, activity: { ...state.activity, [k]: (state.activity[k] ?? 0) + 1 } });
   },
   // Returns the XP paid (0 when this reward was already claimed).
   claim(kind: keyof Rewards, key: string): number {
@@ -136,8 +136,13 @@ export const go = (path: string) => { location.hash = path; };
 
 // Last JLPT level opened in the Luyện thi tab, so the tab reopens where you left it.
 const EXAM_KEY = 'nihongo-exam-level';
+const EXAM_MODE_KEY = 'nihongo-exam-mode';
 export const lastExamLevel = () => (localStorage.getItem(EXAM_KEY) === 'n4' ? 'n4' : 'n5');
 export const rememberExamLevel = (l: string) => localStorage.setItem(EXAM_KEY, l);
+// 'vocab' or 'grammar': which half of the Luyện thi tab was open last
+export const lastExamMode = () => (localStorage.getItem(EXAM_MODE_KEY) === 'grammar' ? 'grammar' : 'vocab');
+export const rememberExamMode = (m: string) => localStorage.setItem(EXAM_MODE_KEY, m);
+export const examPath = (level = lastExamLevel(), mode = lastExamMode()) => `/exam/${level}${mode === 'grammar' ? '/grammar' : ''}`;
 
 // Query value from the hash, e.g. #/study/family?review=a,b -> hashParam('review') = 'a,b'
 export const hashParam = (k: string) => new URLSearchParams(location.hash.split('?')[1] ?? '').get(k);

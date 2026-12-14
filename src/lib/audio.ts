@@ -28,15 +28,18 @@ if (typeof window !== 'undefined') {
 }
 
 // Plays the word's mp3; falls back to the browser's Japanese voice if the file can't play.
-export function speak(word: Word) {
+export const speak = (word: Word) => speakClip(word.id, word.kana);
+
+// Plays audio/<id>.mp3, or reads `text` with the browser's Japanese voice when the file can't play.
+export function speakClip(id: string, text: string) {
   if (!player) return;
   player.pause();
-  player.src = `${import.meta.env.BASE_URL}audio/${word.id}.mp3`;
+  player.src = `${import.meta.env.BASE_URL}audio/${id}.mp3`;
   const src = player.src;
   player.play().catch((e: DOMException) => {
     if (player.src !== src || e.name === 'AbortError') return;
     if (!('speechSynthesis' in window)) return;
-    const u = new SpeechSynthesisUtterance(word.kana);
+    const u = new SpeechSynthesisUtterance(text);
     u.lang = 'ja-JP';
     u.rate = 0.9;
     speechSynthesis.cancel();

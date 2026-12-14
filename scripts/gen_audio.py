@@ -1,6 +1,6 @@
 # Generate one Japanese mp3 per word with edge-tts (ja-JP-NanamiNeural).
 # Usage: E:\tools\pyenv\Scripts\python.exe scripts\gen_audio.py [--force]
-# Reads src/data/decks.ts and src/data/exam.json, writes public/audio/<id>.mp3, skips files that exist unless --force.
+# Reads src/data/decks.ts, exam.json and grammar.json, writes public/audio/<id>.mp3, skips files that exist unless --force.
 import asyncio, pathlib, re, sys
 import edge_tts
 
@@ -23,6 +23,10 @@ def words():
     for lesson in json.loads((ROOT / "src" / "data" / "exam.json").read_text(encoding="utf-8")):
         for w in lesson["words"]:
             yield w["id"], w["kana"]
+    # grammar example sentences: g-<point id>-<n>.mp3, n from 1
+    for g in json.loads((ROOT / "src" / "data" / "grammar.json").read_text(encoding="utf-8")):
+        for n, ex in enumerate(g["examples"], 1):
+            yield f"g-{g['id']}-{n}", ex["jp"].replace("…", "、")
 
 async def one(wid, text, sem):
     out = OUT / f"{wid}.mp3"
