@@ -617,3 +617,5 @@ h1, h2, h3, p { margin: 0; }
 .cloud-err { color: #e5484d; font-weight: 700; }
 .btn.google { display: flex; align-items: center; justify-content: center; gap: 10px; background: #fff; color: #1f1f1f; border: 1px solid #dadce0; font-weight: 700; }
 .btn.small { padding: 8px 12px; font-size: 13px; flex: none; }
+.gpractice button.gp-sol-jp { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; text-align: left; background: none; border: 0; padding: 0; color: inherit; font-family: var(--jp); font-size: 20px; font-weight: 800; line-height: 1.4; cursor: pointer; }
+.gpractice button.gp-sol-jp .mini-speak { flex: none; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--bg); font-size: 16px; }

@@ -27,6 +27,10 @@ def words():
     for g in json.loads((ROOT / "src" / "data" / "grammar.json").read_text(encoding="utf-8")):
         for n, ex in enumerate(g["examples"], 1):
             yield f"g-{g['id']}-{n}", ex["jp"].replace("…", "、")
+        # grammar practice answers: g-<point id>-p<n>.mp3, n from 1 (the full correct sentence of each question)
+        for n, q in enumerate(g["practice"], 1):
+            jp = q["jp"] if q["type"] == "choice" else q["options"][q["answer"]] if q["type"] == "translate" else "".join(q["pieces"])
+            yield f"g-{g['id']}-p{n}", jp.split("≈")[0].strip().replace("…", "、")
 
 async def one(wid, text, sem):
     out = OUT / f"{wid}.mp3"

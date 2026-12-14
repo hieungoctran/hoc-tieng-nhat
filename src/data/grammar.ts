@@ -36,6 +36,8 @@ export const grammarById = (id: string) => GRAMMAR.find((g) => g.id === id);
 // Progress is stored like a deck's, under this key: studied = practice finished, bestQuiz = best score.
 export const grammarKey = (id: string) => `g:${id}`;
 export const exampleAudioId = (id: string, n: number) => `g-${id}-${n + 1}`;
+// Spoken answer sentence of practice question i (0-based): g-<id>-p<i+1>.mp3
+export const practiceAudioId = (id: string, i: number) => `g-${id}-p${i + 1}`;
 
 // Romaji shown under the Japanese blocks of a formula (written by hand: particles are read wa/e/o,
 // and words are spaced). Blocks with Vietnamese text get none.

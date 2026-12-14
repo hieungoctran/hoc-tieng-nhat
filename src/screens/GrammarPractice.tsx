@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { EXAM_LEVELS } from '../data/decks';
-import { grammarFor, grammarKey, type GrammarPoint, type Practice } from '../data/grammar';
-import { blip } from '../lib/audio';
+import { grammarFor, grammarKey, practiceAudioId, type GrammarPoint, type Practice } from '../data/grammar';
+import { blip, speakClip } from '../lib/audio';
 import { actions, go, shuffle } from '../lib/store';
 
 const LABEL: Record<Practice['type'], string> = {
@@ -53,8 +53,10 @@ export default function GrammarPractice({ point }: { point: GrammarPoint }) {
   const correct = q.type === 'order' ? orderOk === true : picked === q.answer;
   const back = () => go(`/grammar/${point.id}`);
 
+  const say = () => speakClip(practiceAudioId(point.id, i), solution(q).jp.split('≈')[0]);
   function settle(ok: boolean) {
     blip(ok ? 'good' : 'bad');
+    if (ok) window.setTimeout(say, 450);   // read the right answer aloud once, after the chime
     actions.logActivity();
     if (!ok) { setLastXp(0); return; }
     const gained = actions.claim('quiz', `${grammarKey(point.id)}#${i}`);
@@ -149,7 +151,9 @@ export default function GrammarPractice({ point }: { point: GrammarPoint }) {
             {correct && lastXp > 0 && <span className="fb-xp">+{lastXp} XP</span>}
           </div>
           <div className="gp-solution">
-            <div className="jp gp-sol-jp">{sol.jp}</div>
+            <button className="gp-sol-jp tap-speak jp" onClick={say} aria-label="Nghe câu đáp án">
+              <span>{sol.jp}</span><span className="mini-speak">🔊</span>
+            </button>
             <div className="gp-sol-romaji">{sol.romaji}</div>
             <div className="gp-sol-vi"><b>Nghĩa:</b> {sol.meaning}</div>
             {q.explain && <div className="gp-sol-why">💡 {q.explain}</div>}
