@@ -10,6 +10,7 @@ export default function Study({ deck }: { deck: Deck }) {
   const [queue, setQueue] = useState<Word[]>(words);
   const [flipped, setFlipped] = useState(false);
   const [doneCount, setDoneCount] = useState(0);
+  const [turn, setTurn] = useState(0); // +1 per answer, so a card that comes back still counts as new
   const [dx, setDx] = useState(0);
   const [leaving, setLeaving] = useState<0 | 1 | -1>(0);
   const drag = useRef<{ x: number; moved: boolean } | null>(null);
@@ -23,7 +24,7 @@ export default function Study({ deck }: { deck: Deck }) {
     if (card && s.settings.autoplay) speak(card);
     setFlipped(false);
     flippedOnce.current = false;
-  }, [card?.id, queue.length]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [card?.id, turn]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (card) return;
@@ -51,6 +52,7 @@ export default function Study({ deck }: { deck: Deck }) {
     setTimeout(() => {
       setQueue((q) => (known ? q.slice(1) : [...q.slice(1), q[0]]));
       if (known) setDoneCount((n) => n + 1);
+      setTurn((t) => t + 1);
       setLeaving(0);
       setDx(0);
     }, 220);

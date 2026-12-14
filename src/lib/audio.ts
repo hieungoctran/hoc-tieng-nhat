@@ -1,14 +1,40 @@
 import type { Word } from '../data/decks';
 
-let current: HTMLAudioElement | null = null;
+// One shared <audio> element. iOS Safari only lets a page play sound from inside a tap, unless the element
+// was already played once during a tap; a new card's sound plays after the swipe animation (outside the
+// tap), so the element is unlocked with a silent clip on the first touch and reused for every word.
+const player = typeof Audio !== 'undefined' ? new Audio() : null;
+let unlocked = false;
+
+function silentWav() {
+  const b = new DataView(new ArrayBuffer(46));
+  const str = (o: number, t: string) => [...t].forEach((c, i) => b.setUint8(o + i, c.charCodeAt(0)));
+  str(0, 'RIFF'); b.setUint32(4, 38, true); str(8, 'WAVE'); str(12, 'fmt ');
+  b.setUint32(16, 16, true); b.setUint16(20, 1, true); b.setUint16(22, 1, true);
+  b.setUint32(24, 8000, true); b.setUint32(28, 16000, true); b.setUint16(32, 2, true); b.setUint16(34, 16, true);
+  str(36, 'data'); b.setUint32(40, 2, true); b.setInt16(44, 0, true);
+  return URL.createObjectURL(new Blob([b], { type: 'audio/wav' }));
+}
+
+function unlock() {
+  if (unlocked || !player) return;
+  unlocked = true;
+  // a word already playing means this element is unlocked; otherwise play the silent clip inside this tap
+  if (player.paused) { player.src = silentWav(); player.play().catch(() => { unlocked = false; }); }
+  if ('speechSynthesis' in window) speechSynthesis.speak(new SpeechSynthesisUtterance(''));
+}
+if (typeof window !== 'undefined') {
+  for (const ev of ['touchend', 'pointerdown', 'keydown']) window.addEventListener(ev, unlock, { capture: true, passive: true });
+}
 
 // Plays the word's mp3; falls back to the browser's Japanese voice if the file can't play.
 export function speak(word: Word) {
-  current?.pause();
-  const a = new Audio(`${import.meta.env.BASE_URL}audio/${word.id}.mp3`);
-  current = a;
-  a.play().catch(() => {
-    if (current !== a) return;
+  if (!player) return;
+  player.pause();
+  player.src = `${import.meta.env.BASE_URL}audio/${word.id}.mp3`;
+  const src = player.src;
+  player.play().catch((e: DOMException) => {
+    if (player.src !== src || e.name === 'AbortError') return;
     if (!('speechSynthesis' in window)) return;
     const u = new SpeechSynthesisUtterance(word.kana);
     u.lang = 'ja-JP';
