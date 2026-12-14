@@ -25,16 +25,6 @@ export default function DeckScreen({ deck }: { deck: Deck }) {
         </div>
       </section>
 
-      <div className="mode-row">
-        <button className="mode-btn study" onClick={() => go(`/study/${deck.id}`)}>
-          <span className="mode-icon">🃏</span>
-          <span><b>Study</b><small>Lật thẻ, nghe phát âm</small></span>
-        </button>
-        <button className={`mode-btn quiz ${p.studied ? '' : 'locked'}`} disabled={!p.studied} onClick={() => go(`/quiz/${deck.id}`)}>
-          <span className="mode-icon">{p.studied ? '🎯' : '🔒'}</span>
-          <span><b>Quiz</b><small>{p.studied ? 'Kiểm tra trí nhớ' : 'Học hết bộ để mở'}</small></span>
-        </button>
-      </div>
 
       <h2 className="section-title">Danh sách từ</h2>
       <ul className="word-list">
@@ -50,6 +40,17 @@ export default function DeckScreen({ deck }: { deck: Deck }) {
           </li>
         ))}
       </ul>
+
+      <div className="mode-row bottom-bar">
+        <button className="mode-btn study" onClick={() => go(`/study/${deck.id}`)}>
+          <span className="mode-icon">🃏</span>
+          <span><b>Study</b><small>Lật thẻ, nghe phát âm</small></span>
+        </button>
+        <button className={`mode-btn quiz ${p.studied ? '' : 'locked'}`} disabled={!p.studied} onClick={() => go(`/quiz/${deck.id}`)}>
+          <span className="mode-icon">{p.studied ? '🎯' : '🔒'}</span>
+          <span><b>Quiz</b><small>{p.studied ? 'Kiểm tra trí nhớ' : 'Học hết bộ để mở'}</small></span>
+        </button>
+      </div>
     </div>
   );
 }
