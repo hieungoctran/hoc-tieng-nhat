@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { EXAM_LEVELS } from '../data/decks';
-import { exampleAudioId, grammarFor, grammarKey, SITUATIONS, type GrammarPoint, type Practice } from '../data/grammar';
+import { exampleAudioId, formulaRomaji, grammarFor, grammarKey, SITUATIONS, type GrammarPoint, type Practice } from '../data/grammar';
 import { blip, speakClip } from '../lib/audio';
 import { actions, deckProgress, examPath, go, shuffle, useStore, XP } from '../lib/store';
 
@@ -42,7 +42,10 @@ export default function GrammarScreen({ point }: { point: GrammarPoint }) {
             {f.label && <small>{f.label}</small>}
             <div className="formula-row">
               {f.parts.map(([t, k], j) => (
-                <span key={j} className={`fp ${k}`} title={KIND_LABEL[k]}>{t}</span>
+                <span key={j} className="fp-cell">
+                  <span className={`fp ${k}`} title={KIND_LABEL[k]}>{t}</span>
+                  {formulaRomaji(t) && <small className="fp-romaji">{formulaRomaji(t)}</small>}
+                </span>
               ))}
             </div>
           </div>

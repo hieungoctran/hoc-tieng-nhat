@@ -35,3 +35,24 @@ export const grammarById = (id: string) => GRAMMAR.find((g) => g.id === id);
 // Progress is stored like a deck's, under this key: studied = practice finished, bestQuiz = best score.
 export const grammarKey = (id: string) => `g:${id}`;
 export const exampleAudioId = (id: string, n: number) => `g-${id}-${n + 1}`;
+
+// Romaji shown under the Japanese blocks of a formula (written by hand: particles are read wa/e/o,
+// and words are spaced). Blocks with Vietnamese text get none.
+const FORMULA_ROMAJI: Record<string, string> = {
+  'は': 'wa', 'です': 'desu', 'じゃありません': 'ja arimasen', 'か': 'ka',
+  'はい、そうです': 'hai, sou desu', 'いいえ、ちがいます': 'iie, chigaimasu', 'の': 'no',
+  'これ / それ / あれ': 'kore / sore / are', 'この / その / あの': 'kono / sono / ano', 'が': 'ga',
+  '好きです / きらいです': 'suki desu / kirai desu', '上手です / 下手です': 'jouzu desu / heta desu',
+  'に': 'ni', 'あります': 'arimasu', 'います': 'imasu', 'ます': 'masu', 'ません': 'masen',
+  'ました': 'mashita', 'ませんでした': 'masen deshita', 'を': 'o', 'へ / に': 'e / ni',
+  '行きます / 来ます / 帰ります': 'ikimasu / kimasu / kaerimasu', 'で': 'de', 'へ': 'e',
+  '行きます': 'ikimasu', 'かったです': 'katta desu', 'でした': 'deshita', 'たいです': 'tai desu',
+  'ほしいです': 'hoshii desu', 'ませんか': 'masen ka', 'ましょう': 'mashou', 'ください': 'kudasai',
+  'もいいですか': 'mo ii desu ka', 'もいいです': 'mo ii desu', 'はいけません': 'wa ikemasen',
+  'から': 'kara', 'からです': 'kara desu', 'ことがあります': 'koto ga arimasu',
+  'ことがありません': 'koto ga arimasen', 'つもりです': 'tsumori desu',
+  'ようになりました': 'you ni narimashita', 'くなりました': 'ku narimashita',
+  'かもしれません': 'kamoshiremasen', 'ければなりません': 'kereba narimasen',
+  'くてもいいです': 'kute mo ii desu', 'ら': 'ra', 'そうです': 'sou desu', 'ほうがいいです': 'hou ga ii desu',
+};
+export const formulaRomaji = (t: string) => FORMULA_ROMAJI[t];
