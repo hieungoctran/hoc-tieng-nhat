@@ -6,11 +6,11 @@ export interface DeckProgress {
   studied: boolean;     // finished a full study pass -> quiz unlocked
   bestQuiz?: number;    // best quiz score, 0..100
 }
-export interface Settings { autoplay: boolean; romajiOnFront: boolean }
+export interface Settings { autoplay: boolean }
 interface State { decks: Record<string, DeckProgress>; settings: Settings }
 
 const KEY = 'nihongo-flashcards-v1';
-const initial: State = { decks: {}, settings: { autoplay: true, romajiOnFront: false } };
+const initial: State = { decks: {}, settings: { autoplay: true } };
 
 function load(): State {
   try {

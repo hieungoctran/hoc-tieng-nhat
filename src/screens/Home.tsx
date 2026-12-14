@@ -57,10 +57,6 @@ export default function Home() {
               <span>Tự phát âm khi mở thẻ</span>
               <input type="checkbox" checked={s.settings.autoplay} onChange={(e) => actions.setSetting('autoplay', e.target.checked)} />
             </label>
-            <label className="toggle-row">
-              <span>Hiện romaji ở mặt trước thẻ</span>
-              <input type="checkbox" checked={s.settings.romajiOnFront} onChange={(e) => actions.setSetting('romajiOnFront', e.target.checked)} />
-            </label>
             <button className="btn ghost danger" onClick={() => { if (confirm('Xoá toàn bộ tiến độ học?')) actions.reset(); }}>
               Xoá tiến độ học
             </button>

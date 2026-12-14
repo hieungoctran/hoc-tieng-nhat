@@ -24,6 +24,12 @@ export default function Study({ deck }: { deck: Deck }) {
 
   useEffect(() => { if (!card) actions.finishStudy(deck.id); }, [card, deck.id]);
 
+  // every flip (front -> back and back) replays the word
+  function flip() {
+    setFlipped((f) => !f);
+    if (card) speak(card);
+  }
+
   function answer(known: boolean) {
     if (!card || leaving) return;
     actions.markKnown(deck.id, card.id, known);
@@ -39,7 +45,7 @@ export default function Study({ deck }: { deck: Deck }) {
   // keyboard: space flips, arrows answer
   useEffect(() => {
     const on = (e: KeyboardEvent) => {
-      if (e.key === ' ') { e.preventDefault(); setFlipped((f) => !f); }
+      if (e.key === ' ') { e.preventDefault(); flip(); }
       if (e.key === 'ArrowRight') answer(true);
       if (e.key === 'ArrowLeft') answer(false);
     };
@@ -92,7 +98,7 @@ export default function Study({ deck }: { deck: Deck }) {
           onPointerUp={() => {
             const d = drag.current; drag.current = null;
             if (!d) return;
-            if (!d.moved) { setFlipped((f) => !f); setDx(0); return; }
+            if (!d.moved) { flip(); setDx(0); return; }
             if (dx > 90) answer(true); else if (dx < -90) answer(false); else setDx(0);
           }}
           onPointerCancel={() => { drag.current = null; setDx(0); }}
@@ -103,7 +109,7 @@ export default function Study({ deck }: { deck: Deck }) {
             <div className="face front">
               <div className="card-emoji">{card.emoji}</div>
               <div className="card-jp">{card.jp}</div>
-              {s.settings.romajiOnFront && <div className="card-romaji">{card.romaji}</div>}
+              <div className="card-romaji">{card.romaji}</div>
               <div className="hint">Chạm để lật thẻ</div>
             </div>
             <div className="face back">

@@ -184,6 +184,7 @@ h1, h2, h3, p { margin: 0; }
 .card-emoji.small { font-size: 64px; }
 .card-jp { font-family: var(--jp); font-size: 48px; font-weight: 700; margin-top: 18px; text-align: center; }
 .card-romaji { color: var(--muted); font-size: 18px; margin-top: 4px; letter-spacing: .03em; }
+.front .card-romaji { font-size: 24px; font-weight: 600; color: var(--c); margin-top: 6px; }
 .hint { position: absolute; bottom: 18px; font-size: 13px; color: var(--muted); }
 .back-top { display: flex; align-items: center; gap: 14px; }
 .card-vi { font-size: 26px; font-weight: 800; }
