@@ -12,7 +12,7 @@ export type Practice =
   | { type: 'order'; pieces: string[]; vi: string; explain?: string };
 export interface GrammarPoint {
   id: string; level: ExamLevel; title: string; vi: string; situations: string[];
-  formulas: Formula[]; purpose: string; notes: string[]; breakdown?: [string, string][];
+  formulas: Formula[]; purpose: string; notes: string[]; breakdown?: [string, string, string?][]; // [part, meaning, romaji ('-' prefix = joined to the part before)]
   examples: Example[]; practice: Practice[];
 }
 

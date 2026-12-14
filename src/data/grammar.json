@@ -12,7 +12,7 @@
       "です làm câu lịch sự, dùng với người lạ, thầy cô, đồng nghiệp.",
       "Phủ định trang trọng hơn: ではありません."
     ],
-    "breakdown": [["わたし", "tôi (chủ đề của câu)"], ["は", "trợ từ đánh dấu chủ đề – \"về phần…\""], ["学生", "học sinh"], ["です", "là (lịch sự)"]],
+    "breakdown": [["わたし", "tôi (chủ đề của câu)", "watashi"], ["は", "trợ từ đánh dấu chủ đề – \"về phần…\"", "wa"], ["学生", "học sinh", "gakusei"], ["です", "là (lịch sự)", "desu"]],
     "examples": [
       { "jp": "わたしは学生です。", "romaji": "Watashi wa gakusei desu.", "vi": "Tôi là học sinh." },
       { "jp": "田中さんは先生です。", "romaji": "Tanaka-san wa sensei desu.", "vi": "Anh Tanaka là giáo viên." },
@@ -62,7 +62,7 @@
       "Có thể bỏ danh từ 2 khi đã rõ: この本はわたしのです = quyển sách này là của tôi.",
       "Còn dùng cho nguồn gốc/loại: 日本の車 = xe của Nhật, 日本語の本 = sách tiếng Nhật."
     ],
-    "breakdown": [["わたし", "tôi"], ["の", "của (nối 2 danh từ)"], ["かばん", "cái cặp → \"cặp của tôi\""]],
+    "breakdown": [["わたし", "tôi", "watashi"], ["の", "của (nối 2 danh từ)", "no"], ["かばん", "cái cặp → \"cặp của tôi\"", "kaban"]],
     "examples": [
       { "jp": "これはわたしのかばんです。", "romaji": "Kore wa watashi no kaban desu.", "vi": "Đây là cặp của tôi." },
       { "jp": "ハノイ大学の学生です。", "romaji": "Hanoi daigaku no gakusei desu.", "vi": "Tôi là sinh viên Đại học Hà Nội." },
@@ -113,7 +113,7 @@
       "大好き = rất thích, 大きらい = rất ghét.",
       "上手 (giỏi) không dùng để khen chính mình, nói về mình dùng とくい (sở trường)."
     ],
-    "breakdown": [["わたしは", "tôi (chủ đề)"], ["ねこが", "con mèo (đối tượng của sở thích)"], ["好きです", "thích"]],
+    "breakdown": [["わたしは", "tôi (chủ đề)", "watashi wa"], ["ねこが", "con mèo (đối tượng của sở thích)", "neko ga"], ["好きです", "thích", "suki desu"]],
     "examples": [
       { "jp": "わたしはねこが好きです。", "romaji": "Watashi wa neko ga suki desu.", "vi": "Tôi thích mèo." },
       { "jp": "兄はサッカーが上手です。", "romaji": "Ani wa sakkaa ga jouzu desu.", "vi": "Anh trai tôi đá bóng giỏi." },
@@ -139,7 +139,7 @@
       "Đảo lại để nói vị trí của vật đã biết: 本はつくえの上にあります (Quyển sách ở trên bàn).",
       "Phủ định: ありません / いません."
     ],
-    "breakdown": [["へやに", "trong phòng (に = ở)"], ["ねこが", "con mèo (chủ thể)"], ["います", "có (vật sống)"]],
+    "breakdown": [["へやに", "trong phòng (に = ở)", "heya ni"], ["ねこが", "con mèo (chủ thể)", "neko ga"], ["います", "có (vật sống)", "imasu"]],
     "examples": [
       { "jp": "へやにねこがいます。", "romaji": "Heya ni neko ga imasu.", "vi": "Trong phòng có con mèo." },
       { "jp": "えきの前にコンビニがあります。", "romaji": "Eki no mae ni konbini ga arimasu.", "vi": "Trước nhà ga có cửa hàng tiện lợi." },
@@ -165,7 +165,7 @@
       "Cùng một dạng cho hiện tại và tương lai: あした行きます = mai tôi sẽ đi.",
       "Động từ luôn đứng cuối câu."
     ],
-    "breakdown": [["まいにち", "mỗi ngày"], ["コーヒーを", "cà phê (tân ngữ)"], ["のみます", "uống (のみ + ます)"]],
+    "breakdown": [["まいにち", "mỗi ngày", "mainichi"], ["コーヒーを", "cà phê (tân ngữ)", "koohii o"], ["のみます", "uống (のみ + ます)", "nomimasu"]],
     "examples": [
       { "jp": "まいにちコーヒーをのみます。", "romaji": "Mainichi koohii o nomimasu.", "vi": "Mỗi ngày tôi uống cà phê." },
       { "jp": "あした学校へ行きます。", "romaji": "Ashita gakkou e ikimasu.", "vi": "Ngày mai tôi sẽ đến trường." },
@@ -215,7 +215,7 @@
       "Không dùng を với 好き, わかる, ある/いる (những từ này đi với が).",
       "Hỏi \"làm gì?\": なにをしますか."
     ],
-    "breakdown": [["パンを", "bánh mì (đối tượng của hành động)"], ["かいます", "mua"]],
+    "breakdown": [["パンを", "bánh mì (đối tượng của hành động)", "pan o"], ["かいます", "mua", "kaimasu"]],
     "examples": [
       { "jp": "パンをかいます。", "romaji": "Pan o kaimasu.", "vi": "Tôi mua bánh mì." },
       { "jp": "日本語をべんきょうします。", "romaji": "Nihongo o benkyou shimasu.", "vi": "Tôi học tiếng Nhật." },
@@ -342,7 +342,7 @@
       "Chỉ dùng cho mong muốn của mình (hoặc hỏi người nghe), không nói thẳng mong muốn của người khác.",
       "Muốn một đồ vật thì dùng ほしい: 新しいくつがほしいです."
     ],
-    "breakdown": [["日本へ", "đến Nhật"], ["行き", "đi (gốc của 行きます)"], ["たいです", "muốn"]],
+    "breakdown": [["日本へ", "đến Nhật", "Nihon e"], ["行き", "đi (gốc của 行きます)", "iki"], ["たいです", "muốn", "-tai desu"]],
     "examples": [
       { "jp": "日本へ行きたいです。", "romaji": "Nihon e ikitai desu.", "vi": "Tôi muốn đi Nhật." },
       { "jp": "なにがたべたいですか。", "romaji": "Nani ga tabetai desu ka.", "vi": "Bạn muốn ăn gì?" },
@@ -392,7 +392,7 @@
       "Nhóm II: bỏ る thêm て (たべる→たべて). Nhóm III: する→して, くる→きて.",
       "Lịch sự hơn: 〜てくださいませんか."
     ],
-    "breakdown": [["ここに", "vào đây"], ["なまえを", "tên (tân ngữ)"], ["かいて", "viết (thể て của かく)"], ["ください", "hãy… (lịch sự)"]],
+    "breakdown": [["ここに", "vào đây", "koko ni"], ["なまえを", "tên (tân ngữ)", "namae o"], ["かいて", "viết (thể て của かく)", "kaite"], ["ください", "hãy… (lịch sự)", "kudasai"]],
     "examples": [
       { "jp": "ここになまえをかいてください。", "romaji": "Koko ni namae o kaite kudasai.", "vi": "Hãy viết tên vào đây." },
       { "jp": "もういちどいってください。", "romaji": "Mou ichido itte kudasai.", "vi": "Xin hãy nói lại một lần nữa." },
@@ -491,7 +491,7 @@
       "Hỏi \"Tại sao?\": どうしてですか. Trả lời: 〜からです.",
       "Phân biệt: Nơi chốn/thời gian + から = \"từ\" (9時から = từ 9 giờ)."
     ],
-    "breakdown": [["じかんがありません", "không có thời gian (lý do)"], ["から", "vì"], ["タクシーで行きます", "đi bằng taxi (kết quả)"]],
+    "breakdown": [["じかんがありません", "không có thời gian (lý do)", "jikan ga arimasen"], ["から", "vì", "kara"], ["タクシーで行きます", "đi bằng taxi (kết quả)", "takushii de ikimasu"]],
     "examples": [
       { "jp": "じかんがありませんから、タクシーで行きます。", "romaji": "Jikan ga arimasen kara, takushii de ikimasu.", "vi": "Vì không có thời gian nên tôi đi taxi." },
       { "jp": "あついですから、まどをあけましょう。", "romaji": "Atsui desu kara, mado o akemashou.", "vi": "Vì nóng nên mở cửa sổ đi." },
@@ -568,7 +568,7 @@
       "Khác với 〜ました: きのう富士山にのぼりました (kể sự việc cụ thể) vs 富士山にのぼったことがあります (có kinh nghiệm).",
       "Không dùng cho việc làm hằng ngày (✗ ごはんをたべたことがあります)."
     ],
-    "breakdown": [["すしを", "sushi"], ["たべた", "đã ăn (thể た)"], ["ことが", "việc (danh từ hóa)"], ["あります", "có → \"có việc đã ăn\" = từng ăn"]],
+    "breakdown": [["すしを", "sushi", "sushi o"], ["たべた", "đã ăn (thể た)", "tabeta"], ["ことが", "việc (danh từ hóa)", "koto ga"], ["あります", "có → \"có việc đã ăn\" = từng ăn", "arimasu"]],
     "examples": [
       { "jp": "日本へ行ったことがあります。", "romaji": "Nihon e itta koto ga arimasu.", "vi": "Tôi đã từng đi Nhật." },
       { "jp": "うまにのったことがありますか。", "romaji": "Uma ni notta koto ga arimasu ka.", "vi": "Bạn đã từng cưỡi ngựa chưa?" },
@@ -669,7 +669,7 @@
       "Văn nói thường rút gọn: 〜なきゃ (行かなきゃ).",
       "\"Không cần phải…\": 〜なくてもいいです (行かなくてもいいです)."
     ],
-    "breakdown": [["くすりを", "thuốc"], ["のまなければ", "nếu không uống (thể ない → なければ)"], ["なりません", "thì không được → phải uống"]],
+    "breakdown": [["くすりを", "thuốc", "kusuri o"], ["のまなければ", "nếu không uống (thể ない → なければ)", "nomanakereba"], ["なりません", "thì không được → phải uống", "narimasen"]],
     "examples": [
       { "jp": "まいにちくすりをのまなければなりません。", "romaji": "Mainichi kusuri o nomanakereba narimasen.", "vi": "Mỗi ngày tôi phải uống thuốc." },
       { "jp": "あしたははやくおきなければなりません。", "romaji": "Ashita wa hayaku okinakereba narimasen.", "vi": "Ngày mai tôi phải dậy sớm." },
@@ -745,7 +745,7 @@
       "Phủ định dùng thể ない (không phải なかった): のまないほうがいいです.",
       "Khá thẳng thắn; với người trên nên làm mềm: 〜たほうがいいとおもいます."
     ],
-    "breakdown": [["はやく", "sớm"], ["ねた", "ngủ (thể た)"], ["ほうが", "phía, lựa chọn"], ["いいです", "tốt → lựa chọn ngủ sớm thì tốt hơn"]],
+    "breakdown": [["はやく", "sớm", "hayaku"], ["ねた", "ngủ (thể た)", "neta"], ["ほうが", "phía, lựa chọn", "hou ga"], ["いいです", "tốt → lựa chọn ngủ sớm thì tốt hơn", "ii desu"]],
     "examples": [
       { "jp": "かぜですね。はやくねたほうがいいですよ。", "romaji": "Kaze desu ne. Hayaku neta hou ga ii desu yo.", "vi": "Bị cảm à. Bạn nên ngủ sớm đi." },
       { "jp": "よるはひとりで出かけないほうがいいです。", "romaji": "Yoru wa hitori de dekakenai hou ga ii desu.", "vi": "Buổi tối không nên ra ngoài một mình." },

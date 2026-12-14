@@ -69,9 +69,17 @@ export default function GrammarScreen({ point }: { point: GrammarPoint }) {
         <>
           <h2 className="section-title">🔍 Phân tích câu</h2>
           <section className="g-card breakdown">
-            <div className="bd-sentence jp">{point.breakdown.map(([t]) => t).join('')}</div>
-            {point.breakdown.map(([t, ex], i) => (
-              <div key={i} className="bd-row"><span className="jp">{t}</span><span>{ex}</span></div>
+            <div className="bd-sentence">
+              <div className="jp">{point.breakdown.map(([t]) => t).join('')}</div>
+              {point.breakdown.every((b) => b[2]) && (
+                <small>{point.breakdown.map((b) => b[2]!).join(' ').replace(/ -/g, '')}</small>
+              )}
+            </div>
+            {point.breakdown.map(([t, ex, ro], i) => (
+              <div key={i} className="bd-row">
+                <span className="bd-part"><span className="jp">{t}</span>{ro && <small>{ro.replace(/^-/, '')}</small>}</span>
+                <span>{ex}</span>
+              </div>
             ))}
           </section>
         </>
