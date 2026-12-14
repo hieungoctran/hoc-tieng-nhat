@@ -13,7 +13,7 @@ export default function ExamScreen({ level, mode }: { level: ExamLevel; mode: Mo
   useEffect(() => { rememberExamLevel(level); rememberExamMode(mode); }, [level, mode]);
 
   return (
-    <div className="screen with-tabs" style={{ ['--c' as string]: info.color }}>
+    <div className="screen with-tabs with-modes" style={{ ['--c' as string]: info.color }}>
       <header className="tab-head">
         <h1>Luyện thi</h1>
         <div className="segmented level-switch" role="tablist" aria-label="Cấp độ JLPT">
@@ -24,14 +24,15 @@ export default function ExamScreen({ level, mode }: { level: ExamLevel; mode: Mo
         </div>
       </header>
 
+      {mode === 'vocab' ? <VocabList s={s} level={level} /> : <GrammarList s={s} level={level} />}
+
+      {/* fixed just above the tab bar, within thumb reach */}
       <div className="mode-switch" role="tablist" aria-label="Từ vựng hoặc ngữ pháp">
         {([['vocab', '📇 Từ vựng'], ['grammar', '📖 Ngữ pháp']] as const).map(([m, label]) => (
           <button key={m} role="tab" aria-selected={m === mode} className={m === mode ? 'on' : ''}
             onClick={() => { rememberExamMode(m); go(examPath(level, m)); }}>{label}</button>
         ))}
       </div>
-
-      {mode === 'vocab' ? <VocabList s={s} level={level} /> : <GrammarList s={s} level={level} />}
     </div>
   );
 }

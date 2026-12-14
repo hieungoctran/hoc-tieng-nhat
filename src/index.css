@@ -586,3 +586,11 @@ h1, h2, h3, p { margin: 0; }
 .bd-sentence small { font-size: 14px; font-weight: 600; color: var(--muted); }
 .bd-part { display: flex; flex-direction: column; }
 .bd-part small { font-size: 12px; font-weight: 600; color: var(--muted); }
+/* Từ vựng / Ngữ pháp switch: pinned above the tab bar */
+.mode-switch {
+  position: fixed; z-index: 14; left: 50%; transform: translateX(-50%);
+  bottom: calc(env(safe-area-inset-bottom) + 76px); width: calc(min(100vw, 520px) - 36px); margin: 0;
+  background: var(--line); border: 1px solid color-mix(in srgb, var(--ink) 8%, transparent);
+  box-shadow: 0 6px 20px -8px rgba(0,0,0,.35);
+}
+.screen.with-modes { padding-bottom: calc(env(safe-area-inset-bottom) + 150px); }
