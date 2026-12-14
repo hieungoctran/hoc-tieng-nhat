@@ -7,15 +7,33 @@ export interface DeckProgress {
   bestQuiz?: number;    // best quiz score, 0..100
 }
 export interface Settings { autoplay: boolean }
-interface State { decks: Record<string, DeckProgress>; settings: Settings }
+// XP rewards are paid once: each deck once for a full study pass, each word once for its first correct quiz answer.
+interface Rewards { study: string[]; quiz: string[] }
+export interface State { decks: Record<string, DeckProgress>; settings: Settings; xp: number; rewards: Rewards }
 
 const KEY = 'nihongo-flashcards-v1';
-const initial: State = { decks: {}, settings: { autoplay: true } };
+const initial: State = { decks: {}, settings: { autoplay: true }, xp: 0, rewards: { study: [], quiz: [] } };
+
+export const XP = { study: 10, quizWord: 3 };
+
+// Level 1 -> 2 needs 20 XP, and every level after needs 10 more than the one before (20, 30, 40, ...).
+export const xpForLevel = (level: number) => 20 + (level - 1) * 10;
+export function levelInfo(xp: number) {
+  let level = 1, rest = xp;
+  while (rest >= xpForLevel(level)) { rest -= xpForLevel(level); level++; }
+  return { level, into: rest, need: xpForLevel(level) };
+}
+
+// One XP gain, for the toast and the level-up popup.
+export interface XpEvent { amount: number; from: number; to: number; id: number }
+const xpListeners = new Set<(e: XpEvent) => void>();
+export const onXp = (l: (e: XpEvent) => void) => { xpListeners.add(l); return () => { xpListeners.delete(l); }; };
+let xpEventId = 0;
 
 function load(): State {
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) { const s = JSON.parse(raw); return { ...initial, ...s, settings: { ...initial.settings, ...s.settings } }; }
+    if (raw) { const s = JSON.parse(raw); return { ...initial, ...s, settings: { ...initial.settings, ...s.settings }, rewards: { ...initial.rewards, ...s.rewards } }; }
   } catch { /* ignore */ }
   return initial;
 }
@@ -53,6 +71,16 @@ export const actions = {
     set({ ...state, settings: { ...state.settings, [k]: v } });
   },
   reset() { set(initial); },
+  // Returns the XP paid (0 when this reward was already claimed).
+  claim(kind: keyof Rewards, key: string): number {
+    if (state.rewards[kind].includes(key)) return 0;
+    const amount = kind === 'study' ? XP.study : XP.quizWord;
+    const from = state.xp;
+    set({ ...state, xp: from + amount, rewards: { ...state.rewards, [kind]: [...state.rewards[kind], key] } });
+    const e = { amount, from, to: from + amount, id: ++xpEventId };
+    xpListeners.forEach((l) => l(e));
+    return amount;
+  },
 };
 
 // ---------- hash router: #/  #/deck/:id  #/study/:id  #/quiz/:id ----------

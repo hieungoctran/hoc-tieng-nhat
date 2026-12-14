@@ -3,7 +3,7 @@ import type { Deck, Word } from '../data/decks';
 import { blip, speak } from '../lib/audio';
 import { toHira } from '../lib/kana';
 import { checkRomaji, type RomajiResult } from '../lib/romaji';
-import { actions, deckProgress, go, shuffle, useStore } from '../lib/store';
+import { actions, deckProgress, go, shuffle, useStore, XP } from '../lib/store';
 
 type QType = 'pic-word' | 'word-pic' | 'listen' | 'kanji-kana' | 'vi-word' | 'type';
 
@@ -42,6 +42,8 @@ export default function Quiz({ deck }: { deck: Deck }) {
   const [typed, setTyped] = useState('');
   const [typedResult, setTypedResult] = useState<RomajiResult | null>(null);
   const [wrong, setWrong] = useState<Word[]>([]);
+  const [lastXp, setLastXp] = useState(0);   // XP paid for the current answer
+  const [quizXp, setQuizXp] = useState(0);   // XP paid in this quiz run
   const [finished, setFinished] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -72,7 +74,11 @@ export default function Quiz({ deck }: { deck: Deck }) {
   function settle(ok: boolean) {
     blip(ok ? 'good' : 'bad');
     speak(q.word);
-    if (!ok) { setWrong((w) => [...w, q.word]); actions.markKnown(deck.id, q.word.id, false); }
+    if (!ok) { setWrong((w) => [...w, q.word]); actions.markKnown(deck.id, q.word.id, false); setLastXp(0); return; }
+    // +3 XP the first time ever this word is answered right
+    const gained = actions.claim('quiz', q.word.id);
+    setLastXp(gained);
+    setQuizXp((x) => x + gained);
   }
 
   function pick(id: string) {
@@ -100,7 +106,7 @@ export default function Quiz({ deck }: { deck: Deck }) {
 
   function restart() {
     setQuestions(buildQuiz(deck.words));
-    setI(0); setPicked(null); setTyped(''); setTypedResult(null); setWrong([]); setFinished(false);
+    setI(0); setPicked(null); setTyped(''); setTypedResult(null); setWrong([]); setFinished(false); setQuizXp(0); setLastXp(0);
   }
 
   if (finished) {
@@ -114,6 +120,10 @@ export default function Quiz({ deck }: { deck: Deck }) {
           <div className="score">{score}<small>%</small></div>
           <div className="msg">{msg}</div>
           <p className="muted">Đúng {questions.length - wrong.length}/{questions.length} câu · {deck.title}</p>
+          <div className="reward-box flat">
+            {quizXp > 0 ? <div className="reward-xp">+{quizXp} XP</div>
+              : <div className="reward-note">Không có XP mới. Mỗi từ chỉ thưởng {XP.quizWord} XP ở lần đúng đầu tiên.</div>}
+          </div>
         </div>
 
         <div className="stack">
@@ -203,6 +213,7 @@ export default function Quiz({ deck }: { deck: Deck }) {
         <div className={`feedback ${correct ? 'ok' : 'no'}`}>
           <div className="fb-head">
             {correct ? (typedResult === 'long-vowel' ? '👍 Gần đúng! Chú ý trường âm' : '🎉 Chính xác!') : '😅 Chưa đúng'}
+            {correct && lastXp > 0 && <span className="fb-xp">+{lastXp} XP</span>}
           </div>
           <div className="fb-word">
             <span className="fb-emoji">{q.word.emoji}</span>

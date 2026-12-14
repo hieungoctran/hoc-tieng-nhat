@@ -289,3 +289,48 @@ h1, h2, h3, p { margin: 0; }
 .score small { font-size: 28px; }
 .msg { font-size: 19px; font-weight: 800; margin: 8px 0 4px; font-family: var(--jp), sans-serif; }
 .bottom-stack { margin-top: auto; padding-top: 24px; }
+
+/* ---------- gamification ---------- */
+.xpbar { display: flex; align-items: center; gap: 10px; width: 100%; }
+.lv-badge {
+  flex: none; padding: 4px 10px; border-radius: 10px; font-weight: 900; font-size: 13px; color: #5a3b00;
+  background: linear-gradient(180deg, #ffd34d, #f5a700); box-shadow: 0 2px 0 #c98400; animation: pop .45s cubic-bezier(.3,1.6,.5,1);
+}
+.xp-track { flex: 1; height: 12px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.xp-track i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #ffb800, #ffd84d); transition: width .8s cubic-bezier(.3,.9,.3,1); }
+.xp-num { flex: none; font-size: 12px; font-weight: 700; color: var(--muted); min-width: 64px; text-align: right; }
+.xpbar.compact .xp-track { height: 8px; }
+.xpbar.compact .lv-badge { font-size: 12px; padding: 3px 8px; }
+
+.player { display: flex; align-items: center; gap: 14px; padding: 14px 16px; margin-bottom: 12px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); }
+.player-avatar { flex: none; width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; font-size: 28px; background: color-mix(in srgb, #ffb800 22%, var(--surface)); }
+.player-main { flex: 1; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.player-title { font-weight: 800; font-size: 16px; }
+.player-title .muted { font-weight: 500; font-size: 13px; }
+
+.study-progress { display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; margin-top: 6px; background: var(--surface); border-radius: 18px; box-shadow: var(--shadow); }
+.sp-row { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); font-weight: 600; }
+.sp-row b { margin-left: auto; color: var(--ink); font-size: 14px; }
+.sp-gift { font-size: 12px; color: #b07800; background: color-mix(in srgb, #ffb800 18%, transparent); padding: 2px 8px; border-radius: 99px; }
+.study-progress .bar { height: 10px; }
+.card-stage { margin-bottom: 26px; }
+
+.reward-box { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 18px; padding: 16px; background: var(--surface); border-radius: 20px; box-shadow: var(--shadow); }
+.reward-box.flat { box-shadow: none; background: var(--bg); margin-top: 16px; }
+.reward-xp { font-size: 34px; font-weight: 900; color: #f0a500; animation: pop .55s cubic-bezier(.3,1.6,.5,1); text-shadow: 0 3px 0 rgba(200,130,0,.25); }
+.reward-note { font-size: 14px; color: var(--muted); }
+.fb-xp { margin-left: 10px; font-size: 14px; font-weight: 900; color: #5a3b00; background: linear-gradient(180deg, #ffd34d, #f5a700); padding: 3px 9px; border-radius: 99px; display: inline-block; animation: pop .45s cubic-bezier(.3,1.6,.5,1); }
+
+.xp-toasts { position: fixed; top: calc(env(safe-area-inset-top) + 70px); left: 0; right: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; pointer-events: none; z-index: 30; }
+.xp-toast { padding: 8px 18px; border-radius: 99px; font-weight: 900; font-size: 18px; color: #5a3b00; background: linear-gradient(180deg, #ffd34d, #f5a700); box-shadow: 0 8px 20px -6px rgba(200,130,0,.6); animation: xpfloat 1.6s ease forwards; }
+@keyframes xpfloat { 0% { opacity: 0; transform: translateY(16px) scale(.8); } 15% { opacity: 1; transform: translateY(0) scale(1.08); } 25% { transform: scale(1); } 75% { opacity: 1; } 100% { opacity: 0; transform: translateY(-30px); } }
+
+.sheet-backdrop.center { align-items: center; padding: 24px; }
+.levelup { position: relative; overflow: hidden; width: 100%; max-width: 360px; text-align: center; background: var(--surface); border-radius: 28px; padding: 30px 22px 22px; display: flex; flex-direction: column; gap: 8px; animation: pop .5s cubic-bezier(.3,1.6,.5,1); }
+.lu-rays { position: absolute; inset: -60%; background: repeating-conic-gradient(from 0deg, color-mix(in srgb, #ffb800 20%, transparent) 0 10deg, transparent 10deg 20deg); animation: spin 14s linear infinite; pointer-events: none; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.levelup > * { position: relative; }
+.lu-emoji { font-size: 72px; }
+.lu-title { font-weight: 900; font-size: 26px; letter-spacing: .1em; color: #f0a500; }
+.lu-level { font-weight: 900; font-size: 48px; line-height: 1; }
+.levelup p { margin: 6px 0 10px; line-height: 1.45; }

@@ -1,3 +1,4 @@
+import { XpLayer } from './components/Gamify';
 import { deckById } from './data/decks';
 import { useRoute } from './lib/store';
 import Home from './screens/Home';
@@ -9,8 +10,10 @@ export default function App() {
   const [page, id] = useRoute();
   const deck = id ? deckById(id) : undefined;
 
-  if (deck && page === 'deck') return <DeckScreen deck={deck} />;
-  if (deck && page === 'study') return <Study key={location.hash} deck={deck} />;
-  if (deck && page === 'quiz') return <Quiz key={location.hash} deck={deck} />;
-  return <Home />;
+  const screen =
+    deck && page === 'deck' ? <DeckScreen deck={deck} />
+    : deck && page === 'study' ? <Study key={location.hash} deck={deck} />
+    : deck && page === 'quiz' ? <Quiz key={location.hash} deck={deck} />
+    : <Home />;
+  return <>{screen}<XpLayer /></>;
 }

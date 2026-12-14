@@ -20,6 +20,27 @@ export function speak(word: Word) {
 
 // Short UI sounds made with WebAudio so there are no extra files.
 let ctx: AudioContext | null = null;
+
+// Rising arpeggio for a level-up.
+export function fanfare() {
+  try {
+    ctx ??= new AudioContext();
+    const t = ctx.currentTime;
+    [523, 659, 784, 1047].forEach((f, i) => {
+      const o = ctx!.createOscillator();
+      const g = ctx!.createGain();
+      o.type = 'triangle';
+      o.frequency.value = f;
+      const s = t + i * 0.11;
+      g.gain.setValueAtTime(0.0001, s);
+      g.gain.exponentialRampToValueAtTime(0.2, s + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, s + (i === 3 ? 0.6 : 0.2));
+      o.connect(g).connect(ctx!.destination);
+      o.start(s);
+      o.stop(s + 0.65);
+    });
+  } catch { /* audio not available */ }
+}
 export function blip(kind: 'good' | 'bad') {
   try {
     ctx ??= new AudioContext();

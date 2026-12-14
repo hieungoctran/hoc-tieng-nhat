@@ -1,6 +1,10 @@
 import { useState } from 'react';
 import { DECKS } from '../data/decks';
-import { actions, deckProgress, go, useStore } from '../lib/store';
+import { XpBar } from '../components/Gamify';
+import { actions, deckProgress, go, levelInfo, useStore } from '../lib/store';
+
+// Rank title shown next to the level; the last one repeats past its level.
+const RANKS = ['Mới bắt đầu', 'Học trò', 'Chăm chỉ', 'Tiến bộ', 'Thành thạo', 'Cao thủ', 'Bậc thầy'];
 
 export default function Home() {
   const s = useStore();
@@ -17,6 +21,14 @@ export default function Home() {
         </div>
         <button className="icon-btn" aria-label="Cài đặt" onClick={() => setShowSettings(true)}>⚙️</button>
       </header>
+
+      <section className="player">
+        <div className="player-avatar">🎌</div>
+        <div className="player-main">
+          <div className="player-title">{RANKS[Math.min(levelInfo(s.xp).level, RANKS.length) - 1]}<span className="muted"> · tổng {s.xp} XP</span></div>
+          <XpBar />
+        </div>
+      </section>
 
       <section className="summary">
         <div className="summary-ring" style={{ ['--p' as string]: knownWords / totalWords }}>

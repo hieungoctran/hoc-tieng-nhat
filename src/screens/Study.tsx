@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Deck, Word } from '../data/decks';
 import { speak } from '../lib/audio';
-import { actions, go, hashParam, useStore } from '../lib/store';
+import { actions, go, hashParam, useStore, XP } from '../lib/store';
 
 export default function Study({ deck }: { deck: Deck }) {
   const s = useStore();
@@ -13,20 +13,34 @@ export default function Study({ deck }: { deck: Deck }) {
   const [dx, setDx] = useState(0);
   const [leaving, setLeaving] = useState<0 | 1 | -1>(0);
   const drag = useRef<{ x: number; moved: boolean } | null>(null);
+  // XP paid when this pass ended: null = not ended yet, 0 = deck reward already claimed before
+  const [studyXp, setStudyXp] = useState<number | null>(null);
+  const alreadyClaimed = s.rewards.study.includes(deck.id);
 
   const card = queue[0];
 
   useEffect(() => {
     if (card && s.settings.autoplay) speak(card);
     setFlipped(false);
+    flippedOnce.current = false;
   }, [card?.id, queue.length]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  useEffect(() => { if (!card) actions.finishStudy(deck.id); }, [card, deck.id]);
+  useEffect(() => {
+    if (card) return;
+    actions.finishStudy(deck.id);
+    // only a full pass of the deck pays, a "review the wrong words" round does not
+    if (!review) {
+      const gained = actions.claim('study', deck.id);
+      setStudyXp((prev) => prev || gained);
+    }
+  }, [card, deck.id, review]);
 
-  // every flip (front -> back and back) replays the word
+  // the word plays when the card appears and on its first flip only; after that the 🔊 button replays it
+  const flippedOnce = useRef(false);
   function flip() {
     setFlipped((f) => !f);
-    if (card) speak(card);
+    if (card && !flippedOnce.current) speak(card);
+    flippedOnce.current = true;
   }
 
   function answer(known: boolean) {
@@ -58,9 +72,14 @@ export default function Study({ deck }: { deck: Deck }) {
         <div className="done-burst">🎉</div>
         <h1>{review ? 'Ôn xong rồi!' : 'Học hết bộ rồi!'}</h1>
         <p className="muted">Bạn đã đi qua {words.length} từ của chủ đề <b>{deck.title}</b>.<br />Quiz đã được mở, thử kiểm tra trí nhớ nhé.</p>
+        <div className="reward-box">
+          {!review && studyXp ? <div className="reward-xp">+{studyXp} XP</div>
+            : !review ? <div className="reward-note">Bộ này đã nhận thưởng {XP.study} XP rồi</div>
+            : <div className="reward-note">Học hết cả bộ để nhận {XP.study} XP</div>}
+        </div>
         <div className="stack">
           <button className="btn primary big" onClick={() => go(`/quiz/${deck.id}`)}>🎯 Làm Quiz</button>
-          <button className="btn ghost" onClick={() => { setQueue(words); setDoneCount(0); }}>Học lại từ đầu</button>
+          <button className="btn ghost" onClick={() => { setQueue(words); setDoneCount(0); setStudyXp(null); }}>Học lại từ đầu</button>
           <button className="btn ghost" onClick={() => go(`/deck/${deck.id}`)}>Về chủ đề</button>
         </div>
       </div>
@@ -76,8 +95,8 @@ export default function Study({ deck }: { deck: Deck }) {
     <div className="screen study" style={{ ['--c' as string]: deck.color }}>
       <header className="topbar">
         <button className="icon-btn" aria-label="Đóng" onClick={() => go(`/deck/${deck.id}`)}>✕</button>
-        <span className="bar grow"><i style={{ width: `${progress * 100}%` }} /></span>
-        <span className="count">{doneCount}/{words.length}</span>
+        <span className="topbar-title">{deck.emoji} {deck.title}{review && ' · ôn lại'}</span>
+        <span className="icon-btn placeholder" />
       </header>
 
       <div className="card-stage">
@@ -133,6 +152,15 @@ export default function Study({ deck }: { deck: Deck }) {
         </div>
         <button className="speak-fab" aria-label="Nghe phát âm" onClick={() => speak(card)}>🔊</button>
       </div>
+
+      <section className="study-progress">
+        <div className="sp-row">
+          <span>Tiến độ bộ thẻ</span>
+          {!review && !alreadyClaimed && <span className="sp-gift">🎁 Học hết +{XP.study} XP</span>}
+          <b>{doneCount}/{words.length}</b>
+        </div>
+        <span className="bar"><i style={{ width: `${progress * 100}%` }} /></span>
+      </section>
 
       <footer className="study-actions">
         <button className="btn again" onClick={() => answer(false)}>↺ Chưa nhớ</button>
