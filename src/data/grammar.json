@@ -890,9 +890,13 @@
         ]
       }
     ],
-    "purpose": "Nói sở thích, điểm mạnh, điểm yếu. Đối tượng của cảm xúc dùng trợ từ が, không phải を.",
+    "purpose": "Nói mình thích/ghét gì, giỏi/kém gì. Cái được thích luôn đi với が (ga), không dùng を (o).",
     "notes": [
+      "Vì sao? を (o) chỉ đi với ĐỘNG TỪ hành động: ăn, uống, xem, mua… Còn 好き, きらい, 上手, 下手 không phải động từ mà là TÍNH TỪ (giống \"đẹp\", \"ngon\"), nên không dùng を được.",
+      "Mẹo nhớ: nghĩ 好き là \"đáng yêu thích\". すしが好きです (sushi ga suki desu) ≈ \"Sushi thì (là món) tôi thích\" — sushi đứng làm chủ ngữ nên dùng が.",
+      "So sánh: すしを食べます (sushi o tabemasu) = tôi ĂN sushi → động từ → を. すしが好きです (sushi ga suki desu) = tôi THÍCH sushi → tính từ → が.",
       "Sai thường gặp: ✗ すしを好きです → ✓ すしが好きです.",
+      "Các từ cũng đi với が giống vậy: きらい (ghét), 上手 (giỏi), 下手 (kém), ほしい (muốn có).",
       "大好き = rất thích, 大きらい = rất ghét.",
       "上手 (giỏi) không dùng để khen chính mình, nói về mình dùng とくい (sở trường)."
     ],
