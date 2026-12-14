@@ -1,10 +1,9 @@
 import { useState } from 'react';
 import { DECKS } from '../data/decks';
-import { StreakGrid, XpBar } from '../components/Gamify';
+import { RankAvatar, rankFor, StreakGrid, XpBar } from '../components/Gamify';
 import { actions, deckProgress, go, levelInfo, useStore } from '../lib/store';
 
 // Rank title shown next to the level; the last one repeats past its level.
-const RANKS = ['Mới bắt đầu', 'Học trò', 'Chăm chỉ', 'Tiến bộ', 'Thành thạo', 'Cao thủ', 'Bậc thầy'];
 
 export default function Home() {
   const s = useStore();
@@ -23,9 +22,9 @@ export default function Home() {
       </header>
 
       <section className="player">
-        <div className="player-avatar">🎌</div>
+        <RankAvatar level={levelInfo(s.xp).level} />
         <div className="player-main">
-          <div className="player-title">{RANKS[Math.min(levelInfo(s.xp).level, RANKS.length) - 1]}<span className="muted"> · tổng {s.xp} XP</span></div>
+          <div className="player-title">{rankFor(levelInfo(s.xp).level).name}<span className="muted"> · tổng {s.xp} XP</span></div>
           <XpBar />
         </div>
       </section>

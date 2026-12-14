@@ -2,6 +2,32 @@ import { useEffect, useState } from 'react';
 import { fanfare } from '../lib/audio';
 import { dayKey, levelInfo, onXp, streakInfo, useStore, type XpEvent } from '../lib/store';
 
+// Martial-arts power-up ranks: a small fighter whose aura changes colour as they level up.
+// The last rank repeats past its level.
+export interface Rank { name: string; avatar: string; aura: string; flash?: boolean }
+export const RANKS: Rank[] = [
+  { name: 'Nhóc võ sĩ', avatar: '🧒', aura: 'transparent' },
+  { name: 'Võ sinh', avatar: '🥋', aura: '#e9e4da' },
+  { name: 'Võ sĩ trẻ', avatar: '👊', aura: '#8fd3ff' },
+  { name: 'Chiến binh', avatar: '💪', aura: '#ffa94d' },
+  { name: 'Chiến binh Vàng', avatar: '⚡', aura: '#ffd43b', flash: true },
+  { name: 'Chiến binh Vàng II', avatar: '🌩️', aura: '#fcc419', flash: true },
+  { name: 'Chiến binh Rồng', avatar: '🐉', aura: '#ff6b6b', flash: true },
+  { name: 'Thần lực Lam', avatar: '💠', aura: '#4dabf7', flash: true },
+  { name: 'Bản năng Bạc', avatar: '🌌', aura: '#dee2e6', flash: true },
+  { name: 'Huyền thoại', avatar: '👑', aura: '#e599f7', flash: true },
+];
+export const rankFor = (level: number) => RANKS[Math.min(level, RANKS.length) - 1];
+
+export function RankAvatar({ level, size = 52 }: { level: number; size?: number }) {
+  const r = rankFor(level);
+  return (
+    <span className={`rank-avatar ${r.flash ? 'flash' : ''}`} style={{ ['--aura' as string]: r.aura, width: size, height: size, fontSize: size * 0.54 }}>
+      {r.avatar}
+    </span>
+  );
+}
+
 // Level badge + XP bar for the player's current total.
 export function XpBar({ compact = false }: { compact?: boolean }) {
   const { xp } = useStore();
@@ -36,10 +62,11 @@ export function XpLayer() {
         <div className="sheet-backdrop center" onClick={() => setLevelUp(null)}>
           <div className="levelup" onClick={(e) => e.stopPropagation()}>
             <div className="lu-rays" />
-            <div className="lu-emoji">🏆</div>
+            <div className="lu-emoji"><RankAvatar level={levelUp} size={104} /></div>
             <div className="lu-title">LEVEL UP!</div>
             <div className="lu-level">Lv {levelUp}</div>
-            <p className="muted">Bạn đã lên cấp {levelUp}. Tiếp tục học để lên cấp tiếp nhé! レベルアップ！</p>
+            <div className="lu-rank">{rankFor(levelUp).name}</div>
+            <p className="muted">Sức mạnh của bạn đã tăng lên! Tiếp tục luyện tập để đạt cảnh giới tiếp theo. レベルアップ！</p>
             <button className="btn primary big" onClick={() => setLevelUp(null)}>Tuyệt vời!</button>
           </div>
         </div>
@@ -48,10 +75,10 @@ export function XpLayer() {
   );
 }
 
-const WEEKS = 15;
+const WEEKS = 10;
 const level = (n: number) => (n === 0 ? 0 : n < 10 ? 1 : n < 25 ? 2 : n < 50 ? 3 : 4);
 
-// GitHub-style grid of the last WEEKS weeks: one column per week (Mon..Sun), darker = more practice that day.
+// Compact GitHub-style grid of the last WEEKS weeks: one column per week (Mon..Sun), darker = more practice.
 export function StreakGrid() {
   const { activity } = useStore();
   const { current, best, today } = streakInfo(activity);
@@ -59,44 +86,24 @@ export function StreakGrid() {
   const monday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - ((now.getDay() + 6) % 7));
   const start = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() - (WEEKS - 1) * 7);
   const todayKey = dayKey(now);
-
-  const columns = Array.from({ length: WEEKS }, (_, w) =>
-    Array.from({ length: 7 }, (_, d) => new Date(start.getFullYear(), start.getMonth(), start.getDate() + w * 7 + d)));
+  const days = Array.from({ length: WEEKS * 7 }, (_, i) => new Date(start.getFullYear(), start.getMonth(), start.getDate() + i));
 
   return (
     <section className="streak">
-      <div className="streak-head">
-        <span className={`flame ${current ? 'lit' : ''}`}>🔥</span>
-        <div>
-          <b>{current} ngày liên tiếp</b>
-          <small>{today ? `Hôm nay đã học ${today} lượt` : current ? 'Học hôm nay để giữ chuỗi nhé!' : 'Học hôm nay để bắt đầu chuỗi'}</small>
-        </div>
-        <span className="streak-best">Kỷ lục<br /><b>{best}</b></span>
+      <span className={`flame ${current ? 'lit' : ''}`}>🔥</span>
+      <div className="streak-text">
+        <b>{current} ngày</b>
+        <small>{today ? `Hôm nay ${today} lượt` : current ? 'Học để giữ chuỗi' : 'Bắt đầu chuỗi'} · Kỷ lục {best}</small>
       </div>
-      <div className="grid-wrap">
-        <div className="grid-days"><span>T2</span><span /><span>T4</span><span /><span>T6</span><span /><span>CN</span></div>
-        <div className="grid-cols">
-          {columns.map((days, w) => {
-            const first = days[0];
-            const label = w === 0 || first.getDate() <= 7 ? `Th${first.getMonth() + 1}` : '';
-            return (
-              <div key={w} className="grid-col">
-                <span className="grid-month">{label}</span>
-                {days.map((d) => {
-                  const k = dayKey(d);
-                  const future = d > now && k !== todayKey;
-                  const n = activity[k] ?? 0;
-                  return (
-                    <i key={k} title={`${d.getDate()}/${d.getMonth() + 1}: ${n} lượt`}
-                      className={`cell l${level(n)} ${future ? 'future' : ''} ${k === todayKey ? 'today' : ''}`} />
-                  );
-                })}
-              </div>
-            );
-          })}
-        </div>
+      <div className="streak-grid">
+        {days.map((d) => {
+          const k = dayKey(d);
+          const n = activity[k] ?? 0;
+          const future = d > now && k !== todayKey;
+          return <i key={k} title={`${d.getDate()}/${d.getMonth() + 1}: ${n} lượt`}
+            className={`cell l${level(n)} ${future ? 'future' : ''} ${k === todayKey ? 'today' : ''}`} />;
+        })}
       </div>
-      <div className="grid-legend">Ít <i className="cell l0" /><i className="cell l1" /><i className="cell l2" /><i className="cell l3" /><i className="cell l4" /> Nhiều</div>
     </section>
   );
 }
