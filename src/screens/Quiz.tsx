@@ -5,7 +5,7 @@ import { toHira } from '../lib/kana';
 import { checkRomaji, type RomajiResult } from '../lib/romaji';
 import { actions, deckProgress, go, shuffle, useStore, XP } from '../lib/store';
 
-type QType = 'pic-word' | 'word-pic' | 'listen' | 'kanji-kana' | 'vi-word' | 'word-vi' | 'type';
+type QType = 'pic-word' | 'word-pic' | 'listen' | 'kana-kanji' | 'vi-word' | 'word-vi' | 'type';
 
 interface Question { type: QType; word: Word; options: Word[] }
 
@@ -13,28 +13,39 @@ const TYPE_LABEL: Record<QType, string> = {
   'pic-word': 'Hình này là từ nào?',
   'word-pic': 'Chọn hình đúng với từ',
   listen: 'Nghe và chọn từ đúng',
-  'kanji-kana': 'Chữ kanji này đọc là gì?',
+  'kana-kanji': 'Chọn cách viết kanji đúng',
   'vi-word': 'Chọn từ tiếng Nhật đúng nghĩa',
   'word-vi': 'Từ này nghĩa là gì?',
   type: 'Gõ romaji của từ này',
 };
 
+// Shared leading + trailing characters and similar length: how alike two spellings look.
+function likeness(a: string, b: string) {
+  let pre = 0, suf = 0;
+  while (pre < Math.min(a.length, b.length) && a[pre] === b[pre]) pre++;
+  while (suf < Math.min(a.length, b.length) - pre && a[a.length - 1 - suf] === b[b.length - 1 - suf]) suf++;
+  return (pre + suf) * 2 - Math.abs(a.length - b.length);
+}
+
 function buildQuiz(words: Word[]): Question[] {
   // picture questions only for decks whose words have an emoji (JLPT lessons have none)
   const hasPics = words.every((w) => w.emoji);
   const types: QType[] = hasPics
-    ? ['pic-word', 'word-pic', 'listen', 'kanji-kana', 'vi-word', 'word-vi', 'type']
-    : ['listen', 'kanji-kana', 'vi-word', 'word-vi', 'type'];
+    ? ['pic-word', 'word-pic', 'listen', 'kana-kanji', 'vi-word', 'word-vi', 'type']
+    : ['listen', 'kana-kanji', 'vi-word', 'word-vi', 'type'];
   const fallback: QType = hasPics ? 'pic-word' : 'word-vi';
   let bag: QType[] = [];
   return shuffle(words).map((word) => {
     if (!bag.length) bag = shuffle(types);
     let type = bag.pop()!;
     // kanji question only makes sense when the word has a kanji spelling different from its kana
-    if (type === 'kanji-kana' && (!word.kanji || word.kanji === word.kana || words.filter((x) => x.kanji).length < 4)) type = fallback;
-    // for the kanji question, wrong options are readings of other kanji words (so no katakana gives it away)
-    const pool = words.filter((x) => x.id !== word.id && x.kana !== word.kana && x.vi !== word.vi && (type !== 'kanji-kana' || x.kanji));
-    const others = shuffle(pool).slice(0, 3);
+    if (type === 'kana-kanji' && (!word.kanji || word.kanji === word.kana || words.filter((x) => x.kanji).length < 4)) type = fallback;
+    // for the kanji question, wrong options are other kanji spellings, the ones sharing the most kana around
+    // the kanji first (お兄さん, お母さん for お姉さん), so the kana alone does not give the answer away
+    const pool = words.filter((x) => x.id !== word.id && x.kana !== word.kana && x.vi !== word.vi && (type !== 'kana-kanji' || x.kanji));
+    const others = type === 'kana-kanji'
+      ? shuffle(pool).sort((a, b) => likeness(b.kanji!, word.kanji!) - likeness(a.kanji!, word.kanji!)).slice(0, 3)
+      : shuffle(pool).slice(0, 3);
     return { type, word, options: shuffle([word, ...others]) };
   });
 }
@@ -180,7 +191,9 @@ export default function Quiz({ deck }: { deck: Deck }) {
           <button className="prompt-jp tappable" onClick={() => speak(q.word)}>{q.word.jp} <span className="mini-speak">🔊</span></button>
         )}
         {q.type === 'listen' && <button className="listen-btn" onClick={() => speak(q.word)} aria-label="Nghe lại">🔊</button>}
-        {q.type === 'kanji-kana' && <div className={`prompt-jp ${q.word.kanji!.length > 6 ? 'long' : q.word.kanji!.length > 3 ? '' : 'big'}`}>{q.word.kanji}</div>}
+        {q.type === 'kana-kanji' && (
+          <button className={`prompt-jp tappable ${q.word.kana.length > 6 ? 'long' : ''}`} onClick={() => speak(q.word)}>{toHira(q.word.kana)} <span className="mini-speak">🔊</span></button>
+        )}
         {q.type === 'vi-word' && <div className="prompt-vi">“{q.word.vi}”</div>}
         {q.type === 'word-vi' && (
           <button className={`prompt-jp tappable ${q.word.jp.length > 6 ? 'long' : ''}`} onClick={() => speak(q.word)}>{q.word.jp} <span className="mini-speak">🔊</span></button>
@@ -212,7 +225,7 @@ export default function Quiz({ deck }: { deck: Deck }) {
           {q.options.map((o) => (
             <button key={o.id} className={`opt ${optClass(o)}`} onClick={() => pick(o.id)}>
               {q.type === 'word-pic' ? <span className="opt-emoji">{o.emoji}</span>
-                : q.type === 'kanji-kana' ? <span className="jp">{toHira(o.kana)}</span>
+                : q.type === 'kana-kanji' ? <span className="jp">{o.kanji}</span>
                 : q.type === 'word-vi' ? <span>{o.vi}</span>
                 : <span className="jp">{o.jp}</span>}
             </button>
