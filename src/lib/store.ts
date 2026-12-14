@@ -79,6 +79,33 @@ const subscribe = (l: () => void) => { listeners.add(l); return () => { listener
 
 export const useStore = () => useSyncExternalStore(subscribe, () => state);
 
+// ---------- cloud sync hooks (see lib/cloud.ts) ----------
+export const getState = () => state;
+export const subscribeStore = subscribe;
+export const replaceState = (next: State) => set(next);
+const resetListeners = new Set<() => void>();
+export const onReset = (l: () => void) => { resetListeners.add(l); return () => { resetListeners.delete(l); }; };
+
+// Combines progress from two devices without losing any: union of known words and rewards,
+// best quiz score, busiest count per day. XP is recomputed from the rewards it was paid for.
+export function mergeStates(a: State, b: State): State {
+  const decks: Record<string, DeckProgress> = { ...b.decks };
+  for (const [id, p] of Object.entries(a.decks)) {
+    const q = b.decks[id];
+    if (!q) { decks[id] = p; continue; }
+    const best = Math.max(p.bestQuiz ?? -1, q.bestQuiz ?? -1);
+    decks[id] = { known: [...new Set([...p.known, ...q.known])], studied: p.studied || q.studied, ...(best >= 0 ? { bestQuiz: best } : {}) };
+  }
+  const activity = { ...b.activity };
+  for (const [k, n] of Object.entries(a.activity)) activity[k] = Math.max(n, activity[k] ?? 0);
+  const rewards = {
+    study: [...new Set([...a.rewards.study, ...b.rewards.study])],
+    quiz: [...new Set([...a.rewards.quiz, ...b.rewards.quiz])],
+  };
+  const xp = Math.max(a.xp, b.xp, rewards.study.length * XP.study + rewards.quiz.length * XP.quizWord);
+  return { decks, settings: a.settings, xp, rewards, activity, last: a.last ?? b.last };
+}
+
 export const emptyProgress: DeckProgress = { known: [], studied: false };
 export const deckProgress = (s: State, id: string) => s.decks[id] ?? emptyProgress;
 
@@ -101,7 +128,7 @@ export const actions = {
     set({ ...state, settings: { ...state.settings, [k]: v } });
     if (k === 'theme') applyTheme(v as Theme);
   },
-  reset() { set(initial); },
+  reset() { set(initial); resetListeners.forEach((l) => l()); },
   // One answered card or quiz question today.
   logActivity(deckId?: string) {
     const k = dayKey(new Date());
