@@ -56,9 +56,6 @@ export default function ProfileScreen() {
             ))}
           </div>
         </div>
-        <button className="btn ghost danger" onClick={() => { if (confirm('Xoá toàn bộ tiến độ học?')) actions.reset(); }}>
-          Xoá tiến độ học
-        </button>
       </section>
     </div>
   );
