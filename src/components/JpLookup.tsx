@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { sayText } from '../lib/audio';
 import type { Lookup } from '../lib/jpText';
 
-type Result = Lookup & { meaning?: string; meaningError?: boolean; wordMeanings: Record<string, string> };
+type Result = Lookup & { meaning?: string; meaningError?: string; wordMeanings: Record<string, string> };
 
 // Home-screen box: type or paste a Japanese sentence, get its romaji, meaning and a word-by-word breakdown.
 export default function JpLookup() {
@@ -23,18 +23,30 @@ export default function JpLookup() {
       const look = await analyze(q);
       setRes({ ...look, wordMeanings: {} });
       setBusy('meaning');
-      try {
-        const tr = await translate(look);
-        setRes({ ...look, meaning: tr.sentence, wordMeanings: tr.words });
-      } catch {
-        setRes({ ...look, meaningError: true, wordMeanings: {} });
-      }
+      await fetchMeaning(look, translate);
     } catch (err) {
       console.error('lookup failed', err);
       setError('Chưa tải được từ điển. Kiểm tra mạng rồi thử lại.');
     } finally {
       setBusy('');
     }
+  };
+
+  const fetchMeaning = async (look: Lookup, translate: typeof import('../lib/jpText').translate) => {
+    try {
+      const tr = await translate(look);
+      setRes({ ...look, meaning: tr.sentence, wordMeanings: tr.words });
+    } catch (err) {
+      setRes({ ...look, meaningError: err instanceof Error && !/fetch|network|load/i.test(err.message) ? err.message : 'dịch vụ dịch miễn phí đang chặn hoặc mất mạng', wordMeanings: {} });
+    }
+  };
+
+  const retryMeaning = async () => {
+    if (!res || busy) return;
+    setBusy('meaning');
+    const { translate } = await import('../lib/jpText');
+    await fetchMeaning(res, translate);
+    setBusy('');
   };
 
   return (
@@ -66,7 +78,12 @@ export default function JpLookup() {
           <div className="lookup-romaji">{res.romaji}</div>
           {res.reading !== res.text && <div className="lookup-reading jp">{res.reading}</div>}
           <div className="lookup-meaning">
-            {busy === 'meaning' ? '⏳ Đang dịch…' : res.meaningError ? '⚠️ Chưa dịch được (cần mạng).' : <>Nghĩa: <b>{res.meaning}</b></>}
+            {busy === 'meaning' ? '⏳ Đang dịch…' : res.meaningError ? (
+              <>
+                ⚠️ Chưa dịch được cả câu ({res.meaningError}). Xem nghĩa từng từ bên dưới.
+                <button type="button" className="btn small lookup-retry" onClick={retryMeaning}>↻ Thử lại</button>
+              </>
+            ) : <>Nghĩa: <b>{res.meaning}</b></>}
           </div>
 
           <ul className="lookup-words">
@@ -79,7 +96,7 @@ export default function JpLookup() {
                 </button>
                 <span className="lw-info">
                   <small>{w.pos}{w.base !== w.surface ? ` · gốc ${w.base}` : ''}</small>
-                  {res.wordMeanings[w.base] && <span>{res.wordMeanings[w.base]}</span>}
+                  {(w.meaning ?? res.wordMeanings[w.base]) && <span>{w.meaning ?? res.wordMeanings[w.base]}</span>}
                 </span>
               </li>
             ))}

@@ -1,6 +1,25 @@
 // Japanese sentence lookup: split a sentence into words with kuromoji (dictionary in public/dict,
 // downloaded on first use and cached), turn readings into romaji, and fetch a Vietnamese translation.
+import { DECKS, EXAM_DECKS } from '../data/decks';
 import { toHira } from './kana';
+
+// Vietnamese meanings from the app's own vocabulary (topic + JLPT words), keyed by kanji, written form and kana.
+let vocab: Map<string, string> | null = null;
+function localMeaning(...keys: string[]): string | undefined {
+  if (!vocab) {
+    vocab = new Map();
+    for (const d of [...DECKS, ...EXAM_DECKS]) {
+      for (const w of d.words) {
+        for (const k of [w.kanji, w.jp, w.kana]) if (k && !vocab.has(k)) vocab.set(k, w.vi);
+      }
+    }
+  }
+  for (const k of keys) {
+    const v = vocab.get(k) ?? vocab.get(toHira(k));
+    if (v) return v;
+  }
+  return undefined;
+}
 
 type Token = {
   surface_form: string;
@@ -151,6 +170,7 @@ export async function analyze(text: string): Promise<Lookup> {
       base: t.basic_form && t.basic_form !== '*' ? t.basic_form : t.surface_form,
       pos: t.pos === '名詞' && t.pos_detail_1 === '固有名詞' ? 'Tên riêng' : t.pos === '名詞' && t.pos_detail_1 === '形容動詞語幹' ? 'Tính từ đuôi na' : POS_VI[t.pos] ?? t.pos,
       content,
+      meaning: content ? localMeaning(t.basic_form, t.surface_form) : undefined,
     });
   }
   for (const w of words) w.romaji = fixSokuon(w.romaji);
@@ -163,18 +183,20 @@ export async function analyze(text: string): Promise<Lookup> {
 async function googleTranslate(lines: string[]): Promise<string[]> {
   const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=ja&tl=vi&dt=t&q=${encodeURIComponent(lines.join('\n'))}`;
   const res = await fetch(url);
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  if (!res.ok) throw new Error(`Google HTTP ${res.status}`);
   const data = (await res.json()) as [[string, string][]];
+  if (!Array.isArray(data?.[0])) throw new Error('Google trả về dữ liệu lạ');
   const joined = data[0].map((seg) => seg[0]).join('');
   return joined.split('\n').map((l) => l.trim());
 }
 
 async function myMemory(text: string): Promise<string> {
   const res = await fetch(`https://api.mymemory.translated.net/get?langpair=ja|vi&q=${encodeURIComponent(text)}`);
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const data = (await res.json()) as { responseData?: { translatedText?: string } };
+  if (res.status === 429) throw new Error('dịch vụ dịch miễn phí đã hết lượt hôm nay');
+  if (!res.ok) throw new Error(`MyMemory HTTP ${res.status}`);
+  const data = (await res.json()) as { responseStatus?: number; responseData?: { translatedText?: string } };
   const t = data.responseData?.translatedText;
-  if (!t) throw new Error('empty');
+  if (!t || data.responseStatus !== 200 || /MYMEMORY WARNING/i.test(t)) throw new Error('MyMemory hết lượt dịch miễn phí');
   return t;
 }
 
@@ -187,6 +209,7 @@ export async function translate(look: Lookup): Promise<{ sentence: string; words
     if (lines.length === bases.length + 1) bases.forEach((b, i) => { words[b] = lines[i + 1]; });
     return { sentence: lines[0], words };
   } catch {
+    // Google blocks some networks (it asks for a captcha); try MyMemory, which has a daily limit per network.
     return { sentence: await myMemory(look.text), words: {} };
   }
 }
