@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url'
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
@@ -5,6 +6,13 @@ import { VitePWA } from 'vite-plugin-pwa'
 // Served from https://<user>.github.io/hoc-tieng-nhat/
 export default defineConfig({
   base: '/hoc-tieng-nhat/',
+  resolve: {
+    alias: [
+      // kuromoji (Home lookup box) is written for Node: give it a browser "path" and a sturdier dictionary loader
+      { find: /^path$/, replacement: fileURLToPath(new URL('./src/lib/kuromoji-shims/path.cjs', import.meta.url)) },
+      { find: /^\.\/loader\/(Node|Browser)DictionaryLoader(\.js)?$/, replacement: fileURLToPath(new URL('./src/lib/kuromoji-shims/DictionaryFileLoader.cjs', import.meta.url)) },
+    ],
+  },
   plugins: [
     react(),
     VitePWA({
@@ -35,6 +43,12 @@ export default defineConfig({
             urlPattern: /\/audio\/(n[45]-\d+|g-[\w-]+)\.mp3$/,
             handler: 'CacheFirst',
             options: { cacheName: 'jlpt-audio', expiration: { maxEntries: 1000 }, rangeRequests: true },
+          },
+          {
+            // kuromoji dictionary for the Home lookup box (~17 MB): downloaded on first lookup, then offline
+            urlPattern: /\/dict\/[\w.]+\.dat\.gz$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'jp-dict', expiration: { maxEntries: 20 } },
           },
           {
             urlPattern: /^https:\/\/fonts\.(googleapis|gstatic)\.com\//,

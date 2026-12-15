@@ -1,4 +1,5 @@
 import DeckCard from '../components/DeckCard';
+import JpLookup from '../components/JpLookup';
 import { DECKS, deckById, EXAM_LEVELS } from '../data/decks';
 import { GRAMMAR, grammarKey } from '../data/grammar';
 import { RankAvatar, rankFor, StreakGrid, XpBar } from '../components/Gamify';
@@ -26,6 +27,8 @@ export default function Home() {
           <h1>Học tiếng Nhật</h1>
         </div>
       </header>
+
+      <JpLookup />
 
       <section className="player-card">
         <button className="player" onClick={() => go('/profile')}>

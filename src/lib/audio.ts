@@ -47,6 +47,17 @@ export function speakClip(id: string, text: string) {
   });
 }
 
+// Reads any Japanese text with the browser's Japanese voice (for text with no mp3, like a typed sentence).
+export function sayText(text: string) {
+  if (!('speechSynthesis' in window)) return;
+  player?.pause();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'ja-JP';
+  u.rate = 0.9;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(u);
+}
+
 // Short UI sounds made with WebAudio so there are no extra files.
 let ctx: AudioContext | null = null;
 
