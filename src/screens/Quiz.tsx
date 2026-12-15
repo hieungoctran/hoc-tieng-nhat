@@ -3,7 +3,7 @@ import type { Deck, Word } from '../data/decks';
 import { blip, speak } from '../lib/audio';
 import { toHira } from '../lib/kana';
 import { checkRomaji, type RomajiResult } from '../lib/romaji';
-import { actions, deckProgress, go, shuffle, useStore, XP } from '../lib/store';
+import { actions, go, shuffle, XP } from '../lib/store';
 
 type QType = 'pic-word' | 'word-pic' | 'listen' | 'kana-kanji' | 'vi-word' | 'word-vi' | 'type';
 
@@ -51,8 +51,6 @@ function buildQuiz(words: Word[]): Question[] {
 }
 
 export default function Quiz({ deck }: { deck: Deck }) {
-  const s = useStore();
-  const unlocked = deckProgress(s, deck.id).studied;
   const [questions, setQuestions] = useState(() => buildQuiz(deck.words));
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
@@ -74,19 +72,6 @@ export default function Quiz({ deck }: { deck: Deck }) {
     if (q.type === 'type') setTimeout(() => inputRef.current?.focus(), 250);
   }, [i, finished]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  if (!unlocked) {
-    return (
-      <div className="screen center-screen">
-        <div className="done-burst">🔒</div>
-        <h1>Quiz chưa mở</h1>
-        <p className="muted">Học hết các thẻ của chủ đề <b>{deck.title}</b> trong chế độ Study để mở Quiz.</p>
-        <div className="stack">
-          <button className="btn primary big" onClick={() => go(`/study/${deck.id}`)}>🃏 Vào Study</button>
-          <button className="btn ghost" onClick={() => go(`/deck/${deck.id}`)}>Về chủ đề</button>
-        </div>
-      </div>
-    );
-  }
 
   function settle(ok: boolean) {
     blip(ok ? 'good' : 'bad');

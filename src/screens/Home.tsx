@@ -61,7 +61,7 @@ export default function Home() {
         </div>
         <div>
           <b>{knownWords} / {totalWords} từ chủ đề đã nhớ</b>
-          <p>Học hết một bộ để mở Quiz. Luyện thi N5/N4 ở tab 🎯.</p>
+          <p>Học thẻ hoặc làm Quiz bất cứ lúc nào. Luyện thi N5/N4 ở tab 🎯.</p>
         </div>
       </section>
 

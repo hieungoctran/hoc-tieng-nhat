@@ -46,9 +46,9 @@ export default function DeckScreen({ deck }: { deck: Deck }) {
           <span className="mode-icon">🃏</span>
           <span><b>Study</b><small>Lật thẻ, nghe phát âm</small></span>
         </button>
-        <button className={`mode-btn quiz ${p.studied ? '' : 'locked'}`} disabled={!p.studied} onClick={() => go(`/quiz/${deck.id}`)}>
-          <span className="mode-icon">{p.studied ? '🎯' : '🔒'}</span>
-          <span><b>Quiz</b><small>{p.studied ? 'Kiểm tra trí nhớ' : 'Học hết bộ để mở'}</small></span>
+        <button className="mode-btn quiz" onClick={() => go(`/quiz/${deck.id}`)}>
+          <span className="mode-icon">🎯</span>
+          <span><b>Quiz</b><small>Kiểm tra trí nhớ</small></span>
         </button>
       </div>
     </div>
