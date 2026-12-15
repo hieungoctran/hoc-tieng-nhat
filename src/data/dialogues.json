@@ -1,0 +1,1180 @@
+[
+ {
+  "id": "cafe",
+  "emoji": "☕",
+  "title": "Quán cà phê",
+  "vi": "Bạn vào quán và gọi một ly cà phê.",
+  "npc": {
+   "name": "Nhân viên",
+   "emoji": "🧑‍🍳",
+   "voice": "ja-JP-NanamiNeural"
+  },
+  "turns": [
+   {
+    "who": "npc",
+    "jp": "いらっしゃいませ。ご注文は？",
+    "romaji": "Irasshaimase. Go chuumon wa?",
+    "vi": "Xin chào quý khách. Quý khách gọi gì ạ?"
+   },
+   {
+    "who": "me",
+    "prompt": "Gọi một ly cà phê.",
+    "options": [
+     {
+      "jp": "コーヒーを一つおねがいします。",
+      "romaji": "Koohii o hitotsu onegai shimasu.",
+      "vi": "Cho tôi một ly cà phê.",
+      "ok": true,
+      "explain": "〜をおねがいします là cách gọi món lịch sự."
+     },
+     {
+      "jp": "コーヒーを食べます。",
+      "romaji": "Koohii o tabemasu.",
+      "vi": "Tôi ăn cà phê.",
+      "ok": false,
+      "react": {
+       "jp": "えっ、食べますか？",
+       "romaji": "Ett, tabemasu ka?",
+       "vi": "Hả, ăn ạ?"
+      },
+      "explain": "Đồ uống dùng 飲みます (nomimasu), không dùng 食べます (ăn). Khi gọi món thì nói 〜をおねがいします."
+     },
+     {
+      "jp": "いただきます。",
+      "romaji": "Itadakimasu.",
+      "vi": "Tôi xin phép ăn.",
+      "ok": false,
+      "react": {
+       "jp": "…まだですよ。",
+       "romaji": "…Mada desu yo.",
+       "vi": "…Chưa có đồ mà."
+      },
+      "explain": "いただきます nói ngay trước khi ăn, không dùng để gọi món."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "ホットとアイス、どちらにしますか？",
+    "romaji": "Hotto to aisu, dochira ni shimasu ka?",
+    "vi": "Nóng hay đá ạ?"
+   },
+   {
+    "who": "me",
+    "prompt": "Chọn cà phê đá.",
+    "options": [
+     {
+      "jp": "アイスでおねがいします。",
+      "romaji": "Aisu de onegai shimasu.",
+      "vi": "Cho tôi ly đá.",
+      "ok": true,
+      "explain": "Chọn một trong hai: tên thứ bạn chọn + でおねがいします."
+     },
+     {
+      "jp": "ホットとアイスです。",
+      "romaji": "Hotto to aisu desu.",
+      "vi": "Nóng và đá.",
+      "ok": false,
+      "react": {
+       "jp": "りょうほうですか？",
+       "romaji": "Ryouhou desu ka?",
+       "vi": "Cả hai ạ?"
+      },
+      "explain": "と nghĩa là \"và\", nói vậy là bạn lấy cả hai ly."
+     },
+     {
+      "jp": "はい、どちらです。",
+      "romaji": "Hai, dochira desu.",
+      "vi": "Vâng, là cái nào.",
+      "ok": false,
+      "react": {
+       "jp": "え？どちら…？",
+       "romaji": "E? Dochira…?",
+       "vi": "Hả? Cái nào…?"
+      },
+      "explain": "どちら là từ để hỏi \"cái nào\". Trả lời bằng tên thứ bạn chọn."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "四百円です。",
+    "romaji": "Yonhyaku en desu.",
+    "vi": "Của quý khách 400 yên."
+   },
+   {
+    "who": "me",
+    "prompt": "Trả tiền.",
+    "options": [
+     {
+      "jp": "はい、これでおねがいします。",
+      "romaji": "Hai, kore de onegai shimasu.",
+      "vi": "Vâng, tôi trả bằng cái này.",
+      "ok": true,
+      "explain": "Đưa tiền hoặc thẻ và nói これでおねがいします."
+     },
+     {
+      "jp": "いくらですか。",
+      "romaji": "Ikura desu ka.",
+      "vi": "Bao nhiêu tiền?",
+      "ok": false,
+      "react": {
+       "jp": "四百円ですよ！",
+       "romaji": "Yonhyaku en desu yo!",
+       "vi": "400 yên mà!"
+      },
+      "explain": "Nhân viên vừa nói giá rồi: 四百円 = 400 yên."
+     },
+     {
+      "jp": "ごちそうさまでした。",
+      "romaji": "Gochisousama deshita.",
+      "vi": "Cảm ơn vì bữa ăn.",
+      "ok": false,
+      "react": {
+       "jp": "まだ飲んでいませんよ。",
+       "romaji": "Mada nonde imasen yo.",
+       "vi": "Quý khách còn chưa uống mà."
+      },
+      "explain": "ごちそうさまでした nói sau khi ăn uống xong."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "ありがとうございました。どうぞ！",
+    "romaji": "Arigatou gozaimashita. Douzo!",
+    "vi": "Cảm ơn quý khách. Của quý khách đây!"
+   }
+  ]
+ },
+ {
+  "id": "konbini",
+  "emoji": "🏪",
+  "title": "Cửa hàng tiện lợi",
+  "vi": "Bạn mua cơm hộp ở konbini.",
+  "npc": {
+   "name": "Nhân viên",
+   "emoji": "🧑‍💼",
+   "voice": "ja-JP-KeitaNeural"
+  },
+  "turns": [
+   {
+    "who": "npc",
+    "jp": "いらっしゃいませ。こちらのお弁当、あたためますか？",
+    "romaji": "Irasshaimase. Kochira no obentou, atatamemasu ka?",
+    "vi": "Xin chào. Hộp cơm này anh/chị có muốn hâm nóng không?"
+   },
+   {
+    "who": "me",
+    "prompt": "Nhờ hâm nóng.",
+    "options": [
+     {
+      "jp": "はい、おねがいします。",
+      "romaji": "Hai, onegai shimasu.",
+      "vi": "Vâng, nhờ anh.",
+      "ok": true,
+      "explain": "はい、おねがいします là câu nhận lời đề nghị rất hay dùng."
+     },
+     {
+      "jp": "はい、あたたかいです。",
+      "romaji": "Hai, atatakai desu.",
+      "vi": "Vâng, nó ấm.",
+      "ok": false,
+      "react": {
+       "jp": "え、もうあたたかいですか？",
+       "romaji": "E, mou atatakai desu ka?",
+       "vi": "Ơ, nó ấm sẵn rồi à?"
+      },
+      "explain": "あたたかい là tính từ \"ấm\". Muốn nhận lời thì nói はい、おねがいします."
+     },
+     {
+      "jp": "いいえ、おべんとうです。",
+      "romaji": "Iie, obentou desu.",
+      "vi": "Không, là cơm hộp.",
+      "ok": false,
+      "react": {
+       "jp": "…はい、おべんとうですね。",
+       "romaji": "…Hai, obentou desu ne.",
+       "vi": "…Vâng, đúng là cơm hộp ạ."
+      },
+      "explain": "Nhân viên hỏi có hâm nóng không, không hỏi đây là cái gì."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "ふくろはいりますか？",
+    "romaji": "Fukuro wa irimasu ka?",
+    "vi": "Anh/chị có cần túi không?"
+   },
+   {
+    "who": "me",
+    "prompt": "Từ chối túi.",
+    "options": [
+     {
+      "jp": "いいえ、だいじょうぶです。",
+      "romaji": "Iie, daijoubu desu.",
+      "vi": "Không, không cần đâu.",
+      "ok": true,
+      "explain": "だいじょうぶです dùng để từ chối nhẹ nhàng: \"không sao, không cần\"."
+     },
+     {
+      "jp": "はい、いりません。",
+      "romaji": "Hai, irimasen.",
+      "vi": "Vâng, không cần.",
+      "ok": false,
+      "react": {
+       "jp": "はい？いりますか？",
+       "romaji": "Hai? Irimasu ka?",
+       "vi": "Dạ? Cần hay không ạ?"
+      },
+      "explain": "はい + いりません nghe mâu thuẫn. Từ chối thì bắt đầu bằng いいえ."
+     },
+     {
+      "jp": "ふくろです。",
+      "romaji": "Fukuro desu.",
+      "vi": "Là cái túi.",
+      "ok": false,
+      "react": {
+       "jp": "…ええと、いりますか？",
+       "romaji": "…Eeto, irimasu ka?",
+       "vi": "…Ờ, vậy có cần không ạ?"
+      },
+      "explain": "Câu hỏi có/không: trả lời はい hoặc いいえ."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "五百五十円です。",
+    "romaji": "Gohyaku gojuu en desu.",
+    "vi": "Của anh/chị 550 yên."
+   },
+   {
+    "who": "me",
+    "prompt": "Hỏi có trả bằng thẻ được không.",
+    "options": [
+     {
+      "jp": "カードでいいですか。",
+      "romaji": "Kaado de ii desu ka.",
+      "vi": "Trả bằng thẻ được không?",
+      "ok": true,
+      "explain": "〜でいいですか = \"bằng ... có được không?\"."
+     },
+     {
+      "jp": "カードがすきです。",
+      "romaji": "Kaado ga suki desu.",
+      "vi": "Tôi thích thẻ.",
+      "ok": false,
+      "react": {
+       "jp": "そ、そうですか…。",
+       "romaji": "So, sou desu ka….",
+       "vi": "Thế, thế ạ…"
+      },
+      "explain": "好き là \"thích\". Muốn hỏi xin phép dùng 〜でいいですか."
+     },
+     {
+      "jp": "カードをください。",
+      "romaji": "Kaado o kudasai.",
+      "vi": "Cho tôi cái thẻ.",
+      "ok": false,
+      "react": {
+       "jp": "え、カードをあげますか？",
+       "romaji": "E, kaado o agemasu ka?",
+       "vi": "Ơ, tôi đưa thẻ cho anh/chị à?"
+      },
+      "explain": "〜をください là xin người khác đưa cho mình."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "はい、どうぞ。ありがとうございました！",
+    "romaji": "Hai, douzo. Arigatou gozaimashita!",
+    "vi": "Vâng, mời. Cảm ơn quý khách!"
+   }
+  ]
+ },
+ {
+  "id": "station",
+  "emoji": "🚉",
+  "title": "Nhà ga mua vé",
+  "vi": "Bạn muốn đi Kyoto bằng tàu.",
+  "npc": {
+   "name": "Nhân viên ga",
+   "emoji": "👮",
+   "voice": "ja-JP-KeitaNeural"
+  },
+  "turns": [
+   {
+    "who": "npc",
+    "jp": "こんにちは。どちらまでですか？",
+    "romaji": "Konnichiwa. Dochira made desu ka?",
+    "vi": "Xin chào. Anh/chị đi đến đâu ạ?"
+   },
+   {
+    "who": "me",
+    "prompt": "Nói muốn đi Kyoto.",
+    "options": [
+     {
+      "jp": "京都までおねがいします。",
+      "romaji": "Kyouto made onegai shimasu.",
+      "vi": "Cho tôi đến Kyoto.",
+      "ok": true,
+      "explain": "まで = \"đến\". 〜までおねがいします dùng khi mua vé hoặc đi taxi."
+     },
+     {
+      "jp": "京都からです。",
+      "romaji": "Kyouto kara desu.",
+      "vi": "Từ Kyoto.",
+      "ok": false,
+      "react": {
+       "jp": "ここは東京ですよ？",
+       "romaji": "Koko wa Toukyou desu yo?",
+       "vi": "Đây là Tokyo mà?"
+      },
+      "explain": "から = \"từ\", まで = \"đến\". Bạn muốn ĐẾN Kyoto."
+     },
+     {
+      "jp": "京都がすきです。",
+      "romaji": "Kyouto ga suki desu.",
+      "vi": "Tôi thích Kyoto.",
+      "ok": false,
+      "react": {
+       "jp": "いいですね。でも、きっぷは？",
+       "romaji": "Ii desu ne. Demo, kippu wa?",
+       "vi": "Hay đấy. Nhưng còn vé thì sao?"
+      },
+      "explain": "Nhân viên hỏi đi đâu, hãy dùng 〜までおねがいします."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "かたみちですか、おうふくですか？",
+    "romaji": "Katamichi desu ka, oufuku desu ka?",
+    "vi": "Một chiều hay khứ hồi ạ?"
+   },
+   {
+    "who": "me",
+    "prompt": "Chọn vé khứ hồi.",
+    "options": [
+     {
+      "jp": "おうふくでおねがいします。",
+      "romaji": "Oufuku de onegai shimasu.",
+      "vi": "Cho tôi vé khứ hồi.",
+      "ok": true,
+      "explain": "おうふく = khứ hồi, かたみち = một chiều."
+     },
+     {
+      "jp": "かたみちでおねがいします。",
+      "romaji": "Katamichi de onegai shimasu.",
+      "vi": "Cho tôi vé một chiều.",
+      "ok": false,
+      "react": {
+       "jp": "かたみちですね。…あれ、かえりませんか？",
+       "romaji": "Katamichi desu ne. …Are, kaerimasen ka?",
+       "vi": "Một chiều nhé. …Ơ, không về à?"
+      },
+      "explain": "かたみち là một chiều. Khứ hồi là おうふく."
+     },
+     {
+      "jp": "はい、そうです。",
+      "romaji": "Hai, sou desu.",
+      "vi": "Vâng, đúng vậy.",
+      "ok": false,
+      "react": {
+       "jp": "ええと、どちらですか？",
+       "romaji": "Eeto, dochira desu ka?",
+       "vi": "Ờ, vậy là loại nào ạ?"
+      },
+      "explain": "Câu hỏi \"A hay B\" không trả lời bằng はい. Nói thẳng loại bạn chọn."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "十時の電車でいいですか？",
+    "romaji": "Juuji no densha de ii desu ka?",
+    "vi": "Chuyến tàu 10 giờ được không ạ?"
+   },
+   {
+    "who": "me",
+    "prompt": "Hỏi tàu chạy từ sân ga số mấy.",
+    "options": [
+     {
+      "jp": "はい。何番線ですか。",
+      "romaji": "Hai. Nanbansen desu ka.",
+      "vi": "Vâng. Sân ga số mấy ạ?",
+      "ok": true,
+      "explain": "何番線 (nanbansen) = sân ga số mấy."
+     },
+     {
+      "jp": "はい。何時ですか。",
+      "romaji": "Hai. Nanji desu ka.",
+      "vi": "Vâng. Mấy giờ ạ?",
+      "ok": false,
+      "react": {
+       "jp": "十時ですよ。",
+       "romaji": "Juuji desu yo.",
+       "vi": "10 giờ mà."
+      },
+      "explain": "Nhân viên vừa nói 十時 (10 giờ). Hỏi sân ga thì dùng 何番線."
+     },
+     {
+      "jp": "はい。だれですか。",
+      "romaji": "Hai. Dare desu ka.",
+      "vi": "Vâng. Ai vậy?",
+      "ok": false,
+      "react": {
+       "jp": "え？わたしですか？",
+       "romaji": "E? Watashi desu ka?",
+       "vi": "Hả? Tôi á?"
+      },
+      "explain": "だれ = ai. Hỏi sân ga số mấy là 何番線ですか."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "三番線です。いってらっしゃい！",
+    "romaji": "Sanbansen desu. Itterasshai!",
+    "vi": "Sân ga số 3. Chúc đi vui vẻ!"
+   }
+  ]
+ },
+ {
+  "id": "directions",
+  "emoji": "🗺️",
+  "title": "Hỏi đường",
+  "vi": "Bạn bị lạc và muốn tìm nhà vệ sinh.",
+  "npc": {
+   "name": "Người đi đường",
+   "emoji": "👵",
+   "voice": "ja-JP-NanamiNeural"
+  },
+  "turns": [
+   {
+    "who": "me",
+    "prompt": "Gọi người đi đường lại.",
+    "options": [
+     {
+      "jp": "すみません。",
+      "romaji": "Sumimasen.",
+      "vi": "Xin lỗi (cho tôi hỏi).",
+      "ok": true,
+      "explain": "すみません dùng để bắt chuyện với người lạ."
+     },
+     {
+      "jp": "さようなら。",
+      "romaji": "Sayounara.",
+      "vi": "Tạm biệt.",
+      "ok": false,
+      "react": {
+       "jp": "え、もうさようなら？",
+       "romaji": "E, mou sayounara?",
+       "vi": "Ơ, tạm biệt luôn à?"
+      },
+      "explain": "さようなら là chào tạm biệt, không dùng để bắt chuyện."
+     },
+     {
+      "jp": "おやすみなさい。",
+      "romaji": "Oyasuminasai.",
+      "vi": "Chúc ngủ ngon.",
+      "ok": false,
+      "react": {
+       "jp": "まだひるですよ。",
+       "romaji": "Mada hiru desu yo.",
+       "vi": "Đang buổi trưa mà."
+      },
+      "explain": "おやすみなさい nói trước khi đi ngủ."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "はい、なんですか？",
+    "romaji": "Hai, nan desu ka?",
+    "vi": "Vâng, có chuyện gì vậy?"
+   },
+   {
+    "who": "me",
+    "prompt": "Hỏi nhà vệ sinh ở đâu.",
+    "options": [
+     {
+      "jp": "トイレはどこですか。",
+      "romaji": "Toire wa doko desu ka.",
+      "vi": "Nhà vệ sinh ở đâu ạ?",
+      "ok": true,
+      "explain": "〜はどこですか = \"... ở đâu?\"."
+     },
+     {
+      "jp": "トイレはなんですか。",
+      "romaji": "Toire wa nan desu ka.",
+      "vi": "Nhà vệ sinh là cái gì?",
+      "ok": false,
+      "react": {
+       "jp": "トイレは…トイレですよ。",
+       "romaji": "Toire wa… toire desu yo.",
+       "vi": "Nhà vệ sinh thì… là nhà vệ sinh thôi."
+      },
+      "explain": "なん = cái gì, どこ = ở đâu."
+     },
+     {
+      "jp": "トイレはいつですか。",
+      "romaji": "Toire wa itsu desu ka.",
+      "vi": "Nhà vệ sinh là khi nào?",
+      "ok": false,
+      "react": {
+       "jp": "い、いつ？",
+       "romaji": "I, itsu?",
+       "vi": "Khi… khi nào á?"
+      },
+      "explain": "いつ = khi nào. Hỏi chỗ thì dùng どこ."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "あのコンビニのとなりですよ。",
+    "romaji": "Ano konbini no tonari desu yo.",
+    "vi": "Ở bên cạnh cửa hàng tiện lợi kia đấy."
+   },
+   {
+    "who": "me",
+    "prompt": "Cảm ơn bà.",
+    "options": [
+     {
+      "jp": "ありがとうございます。",
+      "romaji": "Arigatou gozaimasu.",
+      "vi": "Cảm ơn bà ạ.",
+      "ok": true,
+      "explain": "ありがとうございます là cách cảm ơn lịch sự."
+     },
+     {
+      "jp": "いただきます。",
+      "romaji": "Itadakimasu.",
+      "vi": "Tôi xin phép ăn.",
+      "ok": false,
+      "react": {
+       "jp": "トイレで？",
+       "romaji": "Toire de?",
+       "vi": "Ở nhà vệ sinh á?"
+      },
+      "explain": "いただきます nói trước bữa ăn."
+     },
+     {
+      "jp": "ごめんなさい。",
+      "romaji": "Gomen nasai.",
+      "vi": "Tôi xin lỗi.",
+      "ok": false,
+      "react": {
+       "jp": "いえいえ、どうして？",
+       "romaji": "Ie ie, doushite?",
+       "vi": "Không không, sao lại xin lỗi?"
+      },
+      "explain": "Người ta giúp mình thì nói ありがとうございます."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "どういたしまして。",
+    "romaji": "Dou itashimashite.",
+    "vi": "Không có gì."
+   }
+  ]
+ },
+ {
+  "id": "intro",
+  "emoji": "🙋",
+  "title": "Tự giới thiệu",
+  "vi": "Ngày đầu ở lớp tiếng Nhật, cô giáo hỏi về bạn.",
+  "npc": {
+   "name": "Cô giáo",
+   "emoji": "👩‍🏫",
+   "voice": "ja-JP-NanamiNeural"
+  },
+  "turns": [
+   {
+    "who": "npc",
+    "jp": "はじめまして。わたしは田中です。",
+    "romaji": "Hajimemashite. Watashi wa Tanaka desu.",
+    "vi": "Rất vui được gặp. Tôi là Tanaka."
+   },
+   {
+    "who": "me",
+    "prompt": "Giới thiệu tên mình là Lan.",
+    "options": [
+     {
+      "jp": "はじめまして。ランです。どうぞよろしく。",
+      "romaji": "Hajimemashite. Ran desu. Douzo yoroshiku.",
+      "vi": "Rất vui được gặp cô. Em là Lan. Mong được giúp đỡ.",
+      "ok": true,
+      "explain": "Bộ ba khi tự giới thiệu: はじめまして → tên + です → どうぞよろしく."
+     },
+     {
+      "jp": "はじめまして。田中です。",
+      "romaji": "Hajimemashite. Tanaka desu.",
+      "vi": "Rất vui được gặp. Em là Tanaka.",
+      "ok": false,
+      "react": {
+       "jp": "え？わたしも田中ですよ！",
+       "romaji": "E? Watashi mo Tanaka desu yo!",
+       "vi": "Hả? Cô cũng là Tanaka đấy!"
+      },
+      "explain": "Tanaka là tên cô giáo. Nói tên của bạn: ランです."
+     },
+     {
+      "jp": "ランさんです。",
+      "romaji": "Ran-san desu.",
+      "vi": "Em là bạn Lan.",
+      "ok": false,
+      "react": {
+       "jp": "ランさん…ですね。",
+       "romaji": "Ran-san… desu ne.",
+       "vi": "Bạn Lan… ạ."
+      },
+      "explain": "Không tự thêm さん vào tên của chính mình."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "ランさんはどこから来ましたか？",
+    "romaji": "Ran-san wa doko kara kimashita ka?",
+    "vi": "Em từ đâu đến?"
+   },
+   {
+    "who": "me",
+    "prompt": "Nói mình đến từ Việt Nam.",
+    "options": [
+     {
+      "jp": "ベトナムから来ました。",
+      "romaji": "Betonamu kara kimashita.",
+      "vi": "Em đến từ Việt Nam.",
+      "ok": true,
+      "explain": "〜から来ました = \"đến từ ...\"."
+     },
+     {
+      "jp": "ベトナムへ行きます。",
+      "romaji": "Betonamu e ikimasu.",
+      "vi": "Em sẽ đi Việt Nam.",
+      "ok": false,
+      "react": {
+       "jp": "え、もうかえりますか？",
+       "romaji": "E, mou kaerimasu ka?",
+       "vi": "Ơ, em về nước luôn à?"
+      },
+      "explain": "行きます = sẽ đi. Nói nơi mình đến từ: 〜から来ました."
+     },
+     {
+      "jp": "ベトナムです。どうぞ。",
+      "romaji": "Betonamu desu. Douzo.",
+      "vi": "Là Việt Nam. Mời cô.",
+      "ok": false,
+      "react": {
+       "jp": "…ありがとう？",
+       "romaji": "…Arigatou?",
+       "vi": "…Cảm ơn?"
+      },
+      "explain": "どうぞ dùng khi mời/đưa đồ cho người khác."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "しごとはなんですか？",
+    "romaji": "Shigoto wa nan desu ka?",
+    "vi": "Em làm nghề gì?"
+   },
+   {
+    "who": "me",
+    "prompt": "Nói mình là sinh viên.",
+    "options": [
+     {
+      "jp": "がくせいです。",
+      "romaji": "Gakusei desu.",
+      "vi": "Em là sinh viên.",
+      "ok": true,
+      "explain": "がくせい = học sinh, sinh viên."
+     },
+     {
+      "jp": "せんせいです。",
+      "romaji": "Sensei desu.",
+      "vi": "Em là giáo viên.",
+      "ok": false,
+      "react": {
+       "jp": "えっ、わたしと同じですね！",
+       "romaji": "Ett, watashi to onaji desu ne!",
+       "vi": "Ồ, giống cô rồi!"
+      },
+      "explain": "せんせい = giáo viên. Sinh viên là がくせい."
+     },
+     {
+      "jp": "しごとがすきです。",
+      "romaji": "Shigoto ga suki desu.",
+      "vi": "Em thích công việc.",
+      "ok": false,
+      "react": {
+       "jp": "いいですね。で、なんですか？",
+       "romaji": "Ii desu ne. De, nan desu ka?",
+       "vi": "Hay đấy. Thế là việc gì?"
+      },
+      "explain": "Câu hỏi là \"nghề gì\", trả lời bằng tên nghề + です."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "そうですか。これからよろしくね。",
+    "romaji": "Sou desu ka. Korekara yoroshiku ne.",
+    "vi": "Vậy à. Từ giờ cùng học nhé."
+   }
+  ]
+ },
+ {
+  "id": "restaurant",
+  "emoji": "🍜",
+  "title": "Nhà hàng",
+  "vi": "Bạn và một người bạn đi ăn ramen.",
+  "npc": {
+   "name": "Phục vụ",
+   "emoji": "🧑‍🍳",
+   "voice": "ja-JP-KeitaNeural"
+  },
+  "turns": [
+   {
+    "who": "npc",
+    "jp": "いらっしゃいませ。何名さまですか？",
+    "romaji": "Irasshaimase. Nanmei-sama desu ka?",
+    "vi": "Xin chào. Quý khách đi mấy người ạ?"
+   },
+   {
+    "who": "me",
+    "prompt": "Nói có hai người.",
+    "options": [
+     {
+      "jp": "二人です。",
+      "romaji": "Futari desu.",
+      "vi": "Hai người.",
+      "ok": true,
+      "explain": "Đếm người: ひとり, ふたり, さんにん…"
+     },
+     {
+      "jp": "二つです。",
+      "romaji": "Futatsu desu.",
+      "vi": "Hai cái.",
+      "ok": false,
+      "react": {
+       "jp": "ふたつ…？人ですよね？",
+       "romaji": "Futatsu…? Hito desu yo ne?",
+       "vi": "Hai cái…? Là người đúng không ạ?"
+      },
+      "explain": "二つ dùng đếm đồ vật. Đếm người là 二人 (futari)."
+     },
+     {
+      "jp": "二時です。",
+      "romaji": "Niji desu.",
+      "vi": "Hai giờ.",
+      "ok": false,
+      "react": {
+       "jp": "いまは七時ですよ。",
+       "romaji": "Ima wa shichiji desu yo.",
+       "vi": "Bây giờ là 7 giờ mà."
+      },
+      "explain": "二時 = hai giờ. Hai người là 二人."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "こちらへどうぞ。ご注文は？",
+    "romaji": "Kochira e douzo. Go chuumon wa?",
+    "vi": "Mời đi lối này. Quý khách gọi gì ạ?"
+   },
+   {
+    "who": "me",
+    "prompt": "Gọi hai bát ramen.",
+    "options": [
+     {
+      "jp": "ラーメンを二つください。",
+      "romaji": "Raamen o futatsu kudasai.",
+      "vi": "Cho tôi hai bát ramen.",
+      "ok": true,
+      "explain": "Món ăn + を + số lượng + ください."
+     },
+     {
+      "jp": "ラーメンを二人ください。",
+      "romaji": "Raamen o futari kudasai.",
+      "vi": "Cho tôi hai người ramen.",
+      "ok": false,
+      "react": {
+       "jp": "ふたり…？",
+       "romaji": "Futari…?",
+       "vi": "Hai… người?"
+      },
+      "explain": "Đếm món ăn dùng 一つ, 二つ…, không dùng 二人."
+     },
+     {
+      "jp": "ラーメンはおいしいですか。",
+      "romaji": "Raamen wa oishii desu ka.",
+      "vi": "Ramen có ngon không?",
+      "ok": false,
+      "react": {
+       "jp": "もちろん！で、ご注文は？",
+       "romaji": "Mochiron! De, go chuumon wa?",
+       "vi": "Tất nhiên! Vậy quý khách gọi gì ạ?"
+      },
+      "explain": "Câu hỏi hay nhưng phục vụ đang chờ bạn gọi món."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "お待たせしました。どうぞ。",
+    "romaji": "Omatase shimashita. Douzo.",
+    "vi": "Xin lỗi đã để chờ. Mời quý khách."
+   },
+   {
+    "who": "me",
+    "prompt": "Nói trước khi ăn.",
+    "options": [
+     {
+      "jp": "いただきます！",
+      "romaji": "Itadakimasu!",
+      "vi": "Mời cả nhà, tôi ăn đây!",
+      "ok": true,
+      "explain": "いただきます luôn nói trước khi bắt đầu ăn."
+     },
+     {
+      "jp": "ごちそうさまでした！",
+      "romaji": "Gochisousama deshita!",
+      "vi": "Cảm ơn vì bữa ăn!",
+      "ok": false,
+      "react": {
+       "jp": "えっ、もう？まだ食べていませんよ！",
+       "romaji": "Ett, mou? Mada tabete imasen yo!",
+       "vi": "Hả, xong rồi à? Còn chưa ăn mà!"
+      },
+      "explain": "ごちそうさまでした nói SAU khi ăn xong."
+     },
+     {
+      "jp": "おかえりなさい！",
+      "romaji": "Okaerinasai!",
+      "vi": "Mừng bạn về nhà!",
+      "ok": false,
+      "react": {
+       "jp": "ここはお店ですよ。",
+       "romaji": "Koko wa omise desu yo.",
+       "vi": "Đây là quán mà."
+      },
+      "explain": "おかえりなさい nói khi người nhà về."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "ごゆっくりどうぞ。",
+    "romaji": "Goyukkuri douzo.",
+    "vi": "Chúc quý khách ngon miệng."
+   }
+  ]
+ },
+ {
+  "id": "hotel",
+  "emoji": "🏨",
+  "title": "Khách sạn nhận phòng",
+  "vi": "Bạn đến khách sạn đã đặt trước.",
+  "npc": {
+   "name": "Lễ tân",
+   "emoji": "🛎️",
+   "voice": "ja-JP-NanamiNeural"
+  },
+  "turns": [
+   {
+    "who": "npc",
+    "jp": "いらっしゃいませ。",
+    "romaji": "Irasshaimase.",
+    "vi": "Xin chào quý khách."
+   },
+   {
+    "who": "me",
+    "prompt": "Nói mình đã đặt phòng, tên Nam.",
+    "options": [
+     {
+      "jp": "よやくしたナムです。",
+      "romaji": "Yoyaku shita Namu desu.",
+      "vi": "Tôi là Nam, đã đặt phòng.",
+      "ok": true,
+      "explain": "よやく = đặt trước. よやくした + tên = \"tôi là ..., đã đặt\"."
+     },
+     {
+      "jp": "ナムさんですか。",
+      "romaji": "Namu-san desu ka.",
+      "vi": "Có phải anh Nam không?",
+      "ok": false,
+      "react": {
+       "jp": "え？あなたがナムさんですよね？",
+       "romaji": "E? Anata ga Namu-san desu yo ne?",
+       "vi": "Hả? Anh mới là Nam chứ?"
+      },
+      "explain": "Đây là câu hỏi người khác. Tự giới thiệu: ナムです."
+     },
+     {
+      "jp": "へやがほしいです。",
+      "romaji": "Heya ga hoshii desu.",
+      "vi": "Tôi muốn có phòng.",
+      "ok": false,
+      "react": {
+       "jp": "よやくはありますか？",
+       "romaji": "Yoyaku wa arimasu ka?",
+       "vi": "Anh có đặt trước không ạ?"
+      },
+      "explain": "Bạn đã đặt rồi, hãy nói よやくした + tên."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "ナムさまですね。パスポートをおねがいします。",
+    "romaji": "Namu-sama desu ne. Pasupooto o onegai shimasu.",
+    "vi": "Anh Nam đúng không ạ. Cho tôi xem hộ chiếu."
+   },
+   {
+    "who": "me",
+    "prompt": "Đưa hộ chiếu.",
+    "options": [
+     {
+      "jp": "はい、どうぞ。",
+      "romaji": "Hai, douzo.",
+      "vi": "Vâng, đây ạ.",
+      "ok": true,
+      "explain": "はい、どうぞ dùng khi đưa đồ cho người khác."
+     },
+     {
+      "jp": "はい、いただきます。",
+      "romaji": "Hai, itadakimasu.",
+      "vi": "Vâng, tôi xin nhận.",
+      "ok": false,
+      "react": {
+       "jp": "…いいえ、ください。",
+       "romaji": "…Iie, kudasai.",
+       "vi": "…Không, anh đưa cho tôi ạ."
+      },
+      "explain": "いただきます là mình NHẬN. Khi ĐƯA thì nói どうぞ."
+     },
+     {
+      "jp": "パスポートはありません。",
+      "romaji": "Pasupooto wa arimasen.",
+      "vi": "Tôi không có hộ chiếu.",
+      "ok": false,
+      "react": {
+       "jp": "えっ、こまりましたね…。",
+       "romaji": "Ett, komarimashita ne….",
+       "vi": "Ôi, vậy thì khó rồi…"
+      },
+      "explain": "Bạn có hộ chiếu, hãy đưa và nói はい、どうぞ."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "おへやは五階です。朝ごはんは七時からです。",
+    "romaji": "Oheya wa gokai desu. Asagohan wa shichiji kara desu.",
+    "vi": "Phòng ở tầng 5. Bữa sáng từ 7 giờ."
+   },
+   {
+    "who": "me",
+    "prompt": "Hỏi bữa sáng ở đâu.",
+    "options": [
+     {
+      "jp": "朝ごはんはどこですか。",
+      "romaji": "Asagohan wa doko desu ka.",
+      "vi": "Bữa sáng ở đâu ạ?",
+      "ok": true,
+      "explain": "〜はどこですか hỏi địa điểm."
+     },
+     {
+      "jp": "朝ごはんは何時ですか。",
+      "romaji": "Asagohan wa nanji desu ka.",
+      "vi": "Bữa sáng lúc mấy giờ?",
+      "ok": false,
+      "react": {
+       "jp": "七時からですよ。",
+       "romaji": "Shichiji kara desu yo.",
+       "vi": "Từ 7 giờ ạ."
+      },
+      "explain": "Lễ tân vừa nói giờ rồi. Hỏi nơi ăn thì dùng どこ."
+     },
+     {
+      "jp": "朝ごはんをください。",
+      "romaji": "Asagohan o kudasai.",
+      "vi": "Cho tôi bữa sáng.",
+      "ok": false,
+      "react": {
+       "jp": "い、いまですか？",
+       "romaji": "I, ima desu ka?",
+       "vi": "Ngay… bây giờ ạ?"
+      },
+      "explain": "Bạn muốn biết chỗ ăn, không phải gọi đồ ăn."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "一階のレストランです。ごゆっくり。",
+    "romaji": "Ikkai no resutoran desu. Goyukkuri.",
+    "vi": "Ở nhà hàng tầng 1. Chúc quý khách nghỉ ngơi thoải mái."
+   }
+  ]
+ },
+ {
+  "id": "friend",
+  "emoji": "👋",
+  "title": "Gặp bạn cuối tuần",
+  "vi": "Bạn gặp Kenta và rủ đi xem phim.",
+  "npc": {
+   "name": "Kenta",
+   "emoji": "🧑",
+   "voice": "ja-JP-KeitaNeural"
+  },
+  "turns": [
+   {
+    "who": "npc",
+    "jp": "あ、おはよう！げんき？",
+    "romaji": "A, ohayou! Genki?",
+    "vi": "A, chào buổi sáng! Khỏe không?"
+   },
+   {
+    "who": "me",
+    "prompt": "Trả lời mình khỏe.",
+    "options": [
+     {
+      "jp": "うん、げんきだよ。ケンタは？",
+      "romaji": "Un, genki da yo. Kenta wa?",
+      "vi": "Ừ, khỏe. Còn Kenta?",
+      "ok": true,
+      "explain": "Với bạn bè nói thể thường: うん, げんきだよ."
+     },
+     {
+      "jp": "はじめまして。",
+      "romaji": "Hajimemashite.",
+      "vi": "Rất vui được gặp lần đầu.",
+      "ok": false,
+      "react": {
+       "jp": "え？きのうも会ったよ！",
+       "romaji": "E? Kinou mo atta yo!",
+       "vi": "Hả? Hôm qua mới gặp mà!"
+      },
+      "explain": "はじめまして chỉ dùng lần đầu gặp ai đó."
+     },
+     {
+      "jp": "おやすみ。",
+      "romaji": "Oyasumi.",
+      "vi": "Ngủ ngon.",
+      "ok": false,
+      "react": {
+       "jp": "まだ朝だよ！",
+       "romaji": "Mada asa da yo!",
+       "vi": "Mới sáng mà!"
+      },
+      "explain": "おやすみ nói trước khi đi ngủ."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "げんきだよ。日曜日、ひま？",
+    "romaji": "Genki da yo. Nichiyoubi, hima?",
+    "vi": "Khỏe. Chủ nhật rảnh không?"
+   },
+   {
+    "who": "me",
+    "prompt": "Rủ Kenta đi xem phim.",
+    "options": [
+     {
+      "jp": "うん。いっしょにえいがを見ない？",
+      "romaji": "Un. Issho ni eiga o minai?",
+      "vi": "Ừ. Đi xem phim cùng nhau không?",
+      "ok": true,
+      "explain": "〜ない？(hoặc 〜ませんか) dùng để rủ rê."
+     },
+     {
+      "jp": "うん。えいがを見ました。",
+      "romaji": "Un. Eiga o mimashita.",
+      "vi": "Ừ. Tôi đã xem phim rồi.",
+      "ok": false,
+      "react": {
+       "jp": "そう…よかったね。",
+       "romaji": "Sou… yokatta ne.",
+       "vi": "Vậy à… tốt quá nhỉ."
+      },
+      "explain": "見ました là thì quá khứ (đã xem). Rủ thì dùng 見ない？/ 見ませんか."
+     },
+     {
+      "jp": "うん。えいがはきらい。",
+      "romaji": "Un. Eiga wa kirai.",
+      "vi": "Ừ. Tôi ghét phim.",
+      "ok": false,
+      "react": {
+       "jp": "えっ、そうなの？",
+       "romaji": "Ett, sou nano?",
+       "vi": "Hả, thật á?"
+      },
+      "explain": "きらい = ghét. Bạn muốn rủ đi xem cơ mà."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "いいね！何時にする？",
+    "romaji": "Ii ne! Nanji ni suru?",
+    "vi": "Hay đó! Mấy giờ?"
+   },
+   {
+    "who": "me",
+    "prompt": "Hẹn lúc 2 giờ ở nhà ga.",
+    "options": [
+     {
+      "jp": "二時に駅で会おう。",
+      "romaji": "Niji ni eki de aou.",
+      "vi": "Gặp nhau ở ga lúc 2 giờ nhé.",
+      "ok": true,
+      "explain": "Giờ + に, địa điểm + で, 会おう = \"gặp nhau nhé\"."
+     },
+     {
+      "jp": "二時に駅を会おう。",
+      "romaji": "Niji ni eki o aou.",
+      "vi": "Gặp cái ga lúc 2 giờ.",
+      "ok": false,
+      "react": {
+       "jp": "駅に会うの？",
+       "romaji": "Eki ni au no?",
+       "vi": "Gặp… cái ga á?"
+      },
+      "explain": "Nơi diễn ra hành động dùng で: 駅で会おう."
+     },
+     {
+      "jp": "二人で駅へ行った。",
+      "romaji": "Futari de eki e itta.",
+      "vi": "Hai đứa đã đi ga rồi.",
+      "ok": false,
+      "react": {
+       "jp": "え、いつ？",
+       "romaji": "E, itsu?",
+       "vi": "Hả, khi nào?"
+      },
+      "explain": "行った là quá khứ. Hẹn gặp thì dùng 会おう."
+     }
+    ]
+   },
+   {
+    "who": "npc",
+    "jp": "オッケー！じゃ、日曜日に！",
+    "romaji": "Okkee! Ja, nichiyoubi ni!",
+    "vi": "Ok! Vậy hẹn chủ nhật nhé!"
+   }
+  ]
+ }
+]

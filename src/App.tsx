@@ -12,6 +12,9 @@ import ExamScreen from './screens/ExamScreen';
 import ProfileScreen from './screens/ProfileScreen';
 import GrammarScreen from './screens/GrammarScreen';
 import GrammarPractice from './screens/GrammarPractice';
+import DialogueList from './screens/DialogueList';
+import DialogueScene from './screens/DialogueScene';
+import { dialogueById } from './data/dialogues';
 
 export default function App() {
   const [page, id, sub] = useRoute();
@@ -25,6 +28,8 @@ export default function App() {
   else if (deck && page === 'quiz') screen = <Quiz key={location.hash} deck={deck} />;
   else if (point && sub === 'practice') screen = <GrammarPractice key={location.hash} point={point} />;
   else if (point) screen = <GrammarScreen key={point.id} point={point} />;
+  else if (page === 'talk' && id && dialogueById(id)) screen = <DialogueScene key={location.hash} scene={dialogueById(id)!} />;
+  else if (page === 'talk') screen = <DialogueList />;
   else if (page === 'topics') { tab = 'topics'; screen = <TopicsScreen />; }
   else if (page === 'exam') {
     tab = 'exam';

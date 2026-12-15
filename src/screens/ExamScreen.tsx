@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { EXAM_LEVELS, examDecks, type ExamLevel } from '../data/decks';
 import { grammarFor, grammarKey, SITUATIONS, type GrammarPoint } from '../data/grammar';
+import { TalkEntry } from './DialogueList';
 import { deckProgress, examPath, go, rememberExamLevel, rememberExamMode, useStore, type State } from '../lib/store';
 
 type Mode = 'vocab' | 'grammar';
@@ -55,6 +56,8 @@ function VocabList({ s, level }: { s: State; level: ExamLevel }) {
           <span><b>{known}/{total}</b> từ nhớ</span>
         </div>
       </section>
+
+      <TalkEntry />
 
       <h2 className="section-title">Bài học</h2>
       <ul className="lesson-list">

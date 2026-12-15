@@ -31,20 +31,35 @@ def words():
         for n, q in enumerate(g["practice"], 1):
             jp = q["jp"] if q["type"] == "choice" else q["options"][q["answer"]] if q["type"] == "translate" else "".join(q["pieces"])
             yield f"g-{g['id']}-p{n}", jp.split("≈")[0].strip().replace("…", "、")
+    # dialogue scenes: d-<scene>-<turn>.mp3 for each character line and correct reply,
+    # d-<scene>-<turn>r<option>.mp3 for the character's reaction to a wrong reply.
+    # The character speaks with the scene's voice, the learner's reply with the other one.
+    for d in json.loads((ROOT / "src" / "data" / "dialogues.json").read_text(encoding="utf-8")):
+        npc = d["npc"]["voice"]
+        me = "ja-JP-KeitaNeural" if npc == VOICE else VOICE
+        for t, turn in enumerate(d["turns"]):
+            if turn["who"] == "npc":
+                yield f"d-{d['id']}-{t}", turn["jp"], npc
+                continue
+            for k, o in enumerate(turn["options"]):
+                if o["ok"]:
+                    yield f"d-{d['id']}-{t}", o["jp"], me
+                else:
+                    yield f"d-{d['id']}-{t}r{k}", o["react"]["jp"], npc
 
-async def one(wid, text, sem):
+async def one(wid, text, sem, voice=VOICE):
     out = OUT / f"{wid}.mp3"
     if out.exists() and "--force" not in sys.argv:
         return
     async with sem:
-        await edge_tts.Communicate(text, VOICE, rate=RATE).save(str(out))
+        await edge_tts.Communicate(text, voice, rate=RATE).save(str(out))
         print("ok", wid, text)
 
 async def main():
     OUT.mkdir(parents=True, exist_ok=True)
     sem = asyncio.Semaphore(8)
     items = list(words())
-    await asyncio.gather(*(one(w, t, sem) for w, t in items))
+    await asyncio.gather(*(one(*item[:2], sem, *item[2:]) for item in items))
     print(len(items), "words")
 
 asyncio.run(main())
