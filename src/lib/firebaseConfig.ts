@@ -10,3 +10,8 @@ export const firebaseConfig = {
 };
 
 export const cloudConfigured = !firebaseConfig.apiKey.startsWith('YOUR_') && !firebaseConfig.appId.startsWith('YOUR_');
+
+// Google Cloud Translation API key for the Home lookup box (same learnjp project). Restricted in Google Cloud
+// to the Cloud Translation API and to requests from hieungoctran.github.io, so it is safe to ship in the page.
+// Empty: the box falls back to the free translation services.
+export const translateApiKey = '';

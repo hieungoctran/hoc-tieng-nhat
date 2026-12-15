@@ -1,6 +1,7 @@
 // Japanese sentence lookup: split a sentence into words with kuromoji (dictionary in public/dict,
 // downloaded on first use and cached), turn readings into romaji, and fetch a Vietnamese translation.
 import { DECKS, EXAM_DECKS } from '../data/decks';
+import { translateApiKey } from './firebaseConfig';
 import { toHira } from './kana';
 
 // Vietnamese meanings from the app's own vocabulary (topic + JLPT words), keyed by kanji, written form and kana.
@@ -179,7 +180,36 @@ export async function analyze(text: string): Promise<Lookup> {
   return { text: text.trim(), romaji, reading, words };
 }
 
-// ---- Vietnamese meaning (free Google Translate endpoint, MyMemory as a fallback) ----
+// ---- Vietnamese meaning: official Cloud Translation API when a key is set, else the free services ----
+async function cloudTranslate(lines: string[]): Promise<string[]> {
+  const res = await fetch(`https://translation.googleapis.com/language/translate/v2?key=${translateApiKey}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ q: lines, source: 'ja', target: 'vi', format: 'text' }),
+  });
+  const data = (await res.json().catch(() => ({}))) as {
+    data?: { translations?: { translatedText: string }[] };
+    error?: { message?: string };
+  };
+  if (!res.ok || !data.data?.translations) throw new Error(`Google Cloud: ${data.error?.message ?? 'HTTP ' + res.status}`);
+  return data.data.translations.map((t) => t.translatedText.trim());
+}
+
+// Recent results, so looking up the same sentence again costs nothing.
+const CACHE_KEY = 'nihongo-lookup-cache';
+type Cached = { sentence: string; words: Record<string, string> };
+function readCache(): Record<string, Cached> {
+  try { return JSON.parse(localStorage.getItem(CACHE_KEY) ?? '{}'); } catch { return {}; }
+}
+function writeCache(text: string, value: Cached) {
+  const all = readCache();
+  delete all[text];
+  all[text] = value;
+  const keys = Object.keys(all);
+  for (const k of keys.slice(0, Math.max(0, keys.length - 200))) delete all[k];
+  try { localStorage.setItem(CACHE_KEY, JSON.stringify(all)); } catch { /* storage full: skip caching */ }
+}
+
 async function googleTranslate(lines: string[]): Promise<string[]> {
   const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=ja&tl=vi&dt=t&q=${encodeURIComponent(lines.join('\n'))}`;
   const res = await fetch(url);
@@ -201,8 +231,20 @@ async function myMemory(text: string): Promise<string> {
 }
 
 // Translates the sentence and, in the same request, each content word's dictionary form.
-export async function translate(look: Lookup): Promise<{ sentence: string; words: Record<string, string> }> {
+export async function translate(look: Lookup): Promise<Cached> {
+  const cached = readCache()[look.text];
+  if (cached) return cached;
   const bases = [...new Set(look.words.filter((w) => w.content).map((w) => w.base))].slice(0, 30);
+  if (translateApiKey) {
+    try {
+      const lines = await cloudTranslate([look.text, ...bases]);
+      const result: Cached = { sentence: lines[0], words: Object.fromEntries(bases.map((b, i) => [b, lines[i + 1]])) };
+      writeCache(look.text, result);
+      return result;
+    } catch (err) {
+      console.warn('Cloud Translation failed, trying the free services', err);
+    }
+  }
   try {
     const lines = await googleTranslate([look.text.replace(/\n/g, ' '), ...bases]);
     const words: Record<string, string> = {};
