@@ -1,4 +1,5 @@
 import { EXAM_LEVELS } from '../data/decks';
+import { RichLine, RichNote } from '../components/RichText';
 import { exampleAudioId, formulaRomaji, grammarKey, SITUATIONS, type GrammarPoint } from '../data/grammar';
 import { speakClip } from '../lib/audio';
 import { deckProgress, examPath, go, useStore, XP } from '../lib/store';
@@ -54,10 +55,10 @@ export default function GrammarScreen({ point }: { point: GrammarPoint }) {
 
       <h2 className="section-title">🎯 Dùng khi nào</h2>
       <section className="g-card">
-        <p className="g-purpose">{point.purpose}</p>
+        <p className="g-purpose"><RichLine text={point.purpose} /></p>
         <div className="g-notes">
           <b>⚠️ Lưu ý</b>
-          <ul>{point.notes.map((n, i) => <li key={i}>{n}</li>)}</ul>
+          <ul>{point.notes.map((n, i) => <li key={i}><RichNote text={n} /></li>)}</ul>
         </div>
       </section>
 

@@ -540,7 +540,17 @@ h1, h2, h3, p { margin: 0; }
 .g-purpose { font-size: 16px; line-height: 1.5; font-weight: 600; }
 .g-notes { background: color-mix(in srgb, #ffb800 12%, var(--surface)); border-radius: 14px; padding: 12px 14px; }
 .g-notes b { font-size: 14px; }
-.g-notes ul { margin: 6px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.45; }
+.g-notes ul { margin: 8px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 12px; font-size: 14px; line-height: 1.5; }
+.g-notes li::marker { color: #d99a00; }
+.note-head { font-weight: 600; }
+.note-sub { margin-top: 5px; padding-left: 10px; border-left: 2px solid color-mix(in srgb, #ffb800 45%, transparent); }
+.note-sub.bad { border-left-color: var(--red); }
+.note-sub.good { border-left-color: var(--green); }
+/* [日本語|romaji]: Japanese with its romaji underneath */
+.rj { display: inline-flex; flex-direction: column; align-items: center; vertical-align: top; margin: 0 2px; line-height: 1.25; }
+.rj .jp { font-weight: 700; }
+.rj small { font-size: 11px; font-weight: 500; color: var(--muted); font-family: inherit; }
+.g-purpose .rj small { font-size: 11.5px; }
 .breakdown { gap: 8px; }
 .bd-sentence { font-size: 20px; font-weight: 700; text-align: center; padding-bottom: 6px; }
 .bd-row { display: grid; grid-template-columns: minmax(84px, auto) 1fr; gap: 12px; align-items: center; background: var(--bg); border-radius: 12px; padding: 8px 12px; font-size: 14px; }

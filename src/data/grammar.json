@@ -50,11 +50,11 @@
         ]
       }
     ],
-    "purpose": "Câu cơ bản nhất để nói \"A là B\": giới thiệu tên, nghề nghiệp, quốc tịch.",
+    "purpose": "Mẫu câu cơ bản nhất để nói \"A là B\": giới thiệu tên, nghề nghiệp, quốc tịch.",
     "notes": [
-      "は là trợ từ chủ đề, viết は nhưng đọc là \"wa\".",
-      "です làm câu lịch sự, dùng với người lạ, thầy cô, đồng nghiệp.",
-      "Phủ định trang trọng hơn: ではありません."
+      "[は|wa] là trợ từ chủ đề, đánh dấu \"điều mình đang nói tới\".\nViết là は nhưng đọc là \"wa\", không đọc \"ha\".",
+      "[です|desu] đặt cuối câu để câu lịch sự.\nDùng với người lạ, thầy cô, đồng nghiệp.",
+      "Phủ định (\"không phải là\"): [じゃありません|ja arimasen]\nTrang trọng hơn: [ではありません|dewa arimasen]"
     ],
     "breakdown": [
       [
@@ -271,11 +271,11 @@
         ]
       }
     ],
-    "purpose": "Thêm か vào cuối câu để biến câu thành câu hỏi, không cần đảo trật tự từ.",
+    "purpose": "Thêm [か|ka] vào cuối câu là thành câu hỏi. Không cần đảo trật tự từ như tiếng Anh.",
     "notes": [
-      "Câu hỏi tiếng Nhật thường không dùng dấu \"?\", chỉ cần か và lên giọng ở cuối.",
-      "Dùng với từ để hỏi: なん (cái gì), だれ (ai), どこ (đâu): これはなんですか。",
-      "はい = vâng/đúng, いいえ = không. ちがいます = không phải."
+      "Không cần dấu \"?\": chỉ cần か và lên giọng ở cuối câu.",
+      "Ghép với từ để hỏi:\n[なん|nan] = cái gì · [だれ|dare] = ai · [どこ|doko] = ở đâu\nVí dụ: [これはなんですか。|Kore wa nan desu ka.] = Đây là cái gì?",
+      "Trả lời:\n[はい|hai] = vâng, đúng\n[いいえ|iie] = không\n[ちがいます|chigaimasu] = không phải (sai rồi)"
     ],
     "examples": [
       {
@@ -458,11 +458,11 @@
         ]
       }
     ],
-    "purpose": "Nối hai danh từ: danh từ 1 bổ nghĩa cho danh từ 2 (sở hữu, nguồn gốc, loại).",
+    "purpose": "[の|no] nối hai danh từ: danh từ đứng trước bổ nghĩa cho danh từ đứng sau (của ai, từ đâu, loại gì).",
     "notes": [
-      "Thứ tự ngược với tiếng Việt: わたしの本 = sách của tôi (\"tôi – của – sách\").",
-      "Có thể bỏ danh từ 2 khi đã rõ: この本はわたしのです = quyển sách này là của tôi.",
-      "Còn dùng cho nguồn gốc/loại: 日本の車 = xe của Nhật, 日本語の本 = sách tiếng Nhật."
+      "Thứ tự NGƯỢC với tiếng Việt:\n[わたしの本|watashi no hon] = sách của tôi (từng chữ: tôi – của – sách)",
+      "Bỏ được danh từ sau khi đã rõ:\n[この本はわたしのです。|Kono hon wa watashi no desu.] = Quyển sách này là của tôi.",
+      "Còn dùng để nói nguồn gốc, loại:\n[日本の車|nihon no kuruma] = xe (của) Nhật\n[日本語の本|nihongo no hon] = sách tiếng Nhật"
     ],
     "breakdown": [
       [
@@ -678,11 +678,11 @@
         ]
       }
     ],
-    "purpose": "Chỉ đồ vật theo khoảng cách: これ gần người nói, それ gần người nghe, あれ xa cả hai.",
+    "purpose": "Chỉ đồ vật theo khoảng cách: [これ|kore] gần người nói, [それ|sore] gần người nghe, [あれ|are] xa cả hai.",
     "notes": [
-      "これ/それ/あれ đứng một mình. Muốn đi kèm danh từ thì dùng この/その/あの: この本 (quyển sách này).",
-      "Hỏi \"cái nào?\": どれ; \"… nào?\": どの + danh từ.",
-      "Cách nhớ: こ = gần tôi, そ = gần bạn, あ = xa, ど = hỏi."
+      "Cách nhớ theo chữ đầu:\nこ = gần tôi · そ = gần bạn · あ = xa cả hai · ど = hỏi",
+      "これ / それ / あれ đứng MỘT MÌNH.\nMuốn đi kèm danh từ thì đổi sang [この|kono] / [その|sono] / [あの|ano]\nVí dụ: [この本|kono hon] = quyển sách này",
+      "Hỏi \"cái nào?\": [どれ|dore]\nHỏi \"… nào?\" (có danh từ): [どの|dono] + danh từ"
     ],
     "examples": [
       {
@@ -890,15 +890,14 @@
         ]
       }
     ],
-    "purpose": "Nói mình thích/ghét gì, giỏi/kém gì. Cái được thích luôn đi với が (ga), không dùng を (o).",
+    "purpose": "Nói mình thích/ghét gì, giỏi/kém gì. Cái được thích luôn đi với [が|ga], không dùng [を|o].",
     "notes": [
-      "Vì sao? を (o) chỉ đi với ĐỘNG TỪ hành động: ăn, uống, xem, mua… Còn 好き, きらい, 上手, 下手 không phải động từ mà là TÍNH TỪ (giống \"đẹp\", \"ngon\"), nên không dùng を được.",
-      "Mẹo nhớ: nghĩ 好き là \"đáng yêu thích\". すしが好きです (sushi ga suki desu) ≈ \"Sushi thì (là món) tôi thích\" — sushi đứng làm chủ ngữ nên dùng が.",
-      "So sánh: すしを食べます (sushi o tabemasu) = tôi ĂN sushi → động từ → を. すしが好きです (sushi ga suki desu) = tôi THÍCH sushi → tính từ → が.",
-      "Sai thường gặp: ✗ すしを好きです → ✓ すしが好きです.",
-      "Các từ cũng đi với が giống vậy: きらい (ghét), 上手 (giỏi), 下手 (kém), ほしい (muốn có).",
-      "大好き = rất thích, 大きらい = rất ghét.",
-      "上手 (giỏi) không dùng để khen chính mình, nói về mình dùng とくい (sở trường)."
+      "Vì sao không dùng を?\nを chỉ đi với ĐỘNG TỪ hành động: ăn, uống, xem, mua…\n好き, きらい, 上手, 下手 là TÍNH TỪ (giống \"đẹp\", \"ngon\") nên đi với が.",
+      "So sánh hai câu:\n[すしを食べます|sushi o tabemasu] = tôi ĂN sushi → động từ → を\n[すしが好きです|sushi ga suki desu] = tôi THÍCH sushi → tính từ → が",
+      "Mẹo nhớ: nghĩ 好き là \"đáng yêu thích\".\nすしが好きです ≈ \"Sushi là món (tôi) thích\" → sushi làm chủ ngữ nên dùng が.",
+      "Sai thường gặp:\n✗ すしを好きです\n✓ すしが好きです",
+      "Các từ cũng đi với が:\n[きらい|kirai] ghét · [上手|jouzu] giỏi · [下手|heta] kém · [ほしい|hoshii] muốn có\n[大好き|daisuki] = rất thích · [大きらい|daikirai] = rất ghét",
+      "上手 dùng để khen NGƯỜI KHÁC.\nNói về mình thì dùng [とくい|tokui] (sở trường), cho khiêm tốn."
     ],
     "breakdown": [
       [
@@ -1131,11 +1130,12 @@
         ]
       }
     ],
-    "purpose": "Nói sự tồn tại: ở đâu có cái gì / có ai.",
+    "purpose": "Nói ở đâu có cái gì / có ai. Đồ vật dùng [あります|arimasu], người và con vật dùng [います|imasu].",
     "notes": [
-      "Vật không cử động (đồ vật, cây, nhà) → あります. Người và con vật → います.",
-      "Đảo lại để nói vị trí của vật đã biết: 本はつくえの上にあります (Quyển sách ở trên bàn).",
-      "Phủ định: ありません / いません."
+      "Chọn あります hay います:\nKhông tự cử động (đồ vật, cây, nhà) → あります\nNgười, con vật → います",
+      "Thứ tự: nơi chốn + に + vật + が + あります\n[つくえの上に本があります。|Tsukue no ue ni hon ga arimasu.] = Trên bàn có quyển sách.",
+      "Nói vị trí của vật đã biết thì đảo lại, dùng は:\n[本はつくえの上にあります。|Hon wa tsukue no ue ni arimasu.] = Quyển sách ở trên bàn.",
+      "Phủ định: [ありません|arimasen] / [いません|imasen]"
     ],
     "breakdown": [
       [
@@ -1343,11 +1343,12 @@
         ]
       }
     ],
-    "purpose": "Dạng lịch sự của động từ, dùng cho thói quen, việc ở hiện tại và cả tương lai.",
+    "purpose": "Dạng lịch sự của động từ. Dùng cho thói quen, việc ở hiện tại và cả tương lai.",
     "notes": [
-      "Tiếng Nhật không chia ngôi: わたし/かれ/みんな đều dùng たべます.",
-      "Cùng một dạng cho hiện tại và tương lai: あした行きます = mai tôi sẽ đi.",
-      "Động từ luôn đứng cuối câu."
+      "Không chia theo ngôi: tôi, anh ấy, mọi người đều dùng [たべます|tabemasu].",
+      "Hiện tại và tương lai cùng một dạng:\n[あした行きます。|Ashita ikimasu.] = Mai tôi sẽ đi.",
+      "Phủ định: ます → [ません|masen]\n[たべません|tabemasen] = không ăn",
+      "Động từ luôn đứng CUỐI câu."
     ],
     "breakdown": [
       [
@@ -1557,9 +1558,9 @@
     ],
     "purpose": "Kể việc đã làm hoặc không làm trong quá khứ.",
     "notes": [
-      "Chỉ cần đổi đuôi: ます → ました, ません → ませんでした.",
-      "Hay đi với từ chỉ thời gian quá khứ: きのう (hôm qua), せんしゅう (tuần trước).",
-      "Hỏi \"đã … chưa?\" thì dùng もう〜ましたか."
+      "Chỉ cần đổi đuôi:\nます → [ました|mashita] (đã làm)\nません → [ませんでした|masen deshita] (đã không làm)",
+      "Hay đi với từ chỉ thời gian quá khứ:\n[きのう|kinou] hôm qua · [せんしゅう|senshuu] tuần trước · [きょねん|kyonen] năm ngoái",
+      "Hỏi \"đã … chưa?\": [もう〜ましたか|mou ~mashita ka]\n[もうたべましたか。|Mou tabemashita ka.] = Ăn rồi chưa?"
     ],
     "examples": [
       {
@@ -1742,11 +1743,12 @@
         ]
       }
     ],
-    "purpose": "を đánh dấu đối tượng chịu tác động của hành động: ăn cái gì, uống gì, mua gì.",
+    "purpose": "[を|o] đánh dấu đối tượng chịu tác động của hành động: ăn cái gì, uống gì, mua gì.",
     "notes": [
-      "を đọc là \"o\", không phải \"wo\".",
-      "Không dùng を với 好き, わかる, ある/いる (những từ này đi với が).",
-      "Hỏi \"làm gì?\": なにをしますか."
+      "を đọc là \"o\", không đọc \"wo\".",
+      "Thứ tự: đối tượng + を + động từ\n[みずをのみます。|Mizu o nomimasu.] = Tôi uống nước.",
+      "Không dùng を với: [好き|suki], [わかる|wakaru], [ある|aru] / [いる|iru]\nNhững từ này đi với が.",
+      "Hỏi \"làm gì?\": [なにをしますか。|Nani o shimasu ka.]"
     ],
     "breakdown": [
       [
@@ -1966,11 +1968,11 @@
         ]
       }
     ],
-    "purpose": "Chỉ hướng di chuyển: đi đâu, đến đâu, về đâu.",
+    "purpose": "Chỉ hướng di chuyển: đi đâu, đến đâu, về đâu. Nơi đến + [へ|e] hoặc [に|ni].",
     "notes": [
-      "へ đọc là \"e\". へ nhấn mạnh hướng, に nhấn mạnh điểm đến – ở trình độ N5 dùng cái nào cũng được.",
-      "行きます = đi, 来ます = đến (về phía người nói), 帰ります = về (nhà, nước mình).",
-      "\"Đi bộ\" là あるいて, không dùng で: あるいて行きます."
+      "へ đọc là \"e\", không đọc \"he\".\nへ nhấn mạnh hướng đi, に nhấn mạnh điểm đến. Ở N5 dùng cái nào cũng được.",
+      "Ba động từ di chuyển:\n[行きます|ikimasu] = đi\n[来ます|kimasu] = đến (về phía người nói)\n[帰ります|kaerimasu] = về (nhà, nước mình)",
+      "Phương tiện dùng で, nhưng đi bộ thì KHÔNG:\n[バスで行きます|basu de ikimasu] = đi bằng xe buýt\n[あるいて行きます|aruite ikimasu] = đi bộ"
     ],
     "examples": [
       {
@@ -2172,11 +2174,11 @@
         ]
       }
     ],
-    "purpose": "で chỉ nơi một hành động diễn ra, hoặc công cụ/phương tiện để làm việc đó.",
+    "purpose": "[で|de] chỉ NƠI một hành động diễn ra, hoặc CÔNG CỤ / phương tiện dùng để làm việc đó.",
     "notes": [
-      "Phân biệt: で cho nơi LÀM việc gì đó (としょかんでべんきょうします); に cho nơi TỒN TẠI (としょかんにいます).",
-      "Ngôn ngữ cũng dùng で: 日本語ではなします (nói bằng tiếng Nhật).",
-      "Đũa, bút, máy tính… đều dùng で: はしでたべます."
+      "Nơi LÀM việc gì → で:\n[としょかんでべんきょうします。|Toshokan de benkyou shimasu.] = Học ở thư viện.\nNơi Ở / TỒN TẠI → に:\n[としょかんにいます。|Toshokan ni imasu.] = Đang ở thư viện.",
+      "Công cụ: đũa, bút, máy tính…\n[はしでたべます。|Hashi de tabemasu.] = Ăn bằng đũa.",
+      "Ngôn ngữ cũng dùng で:\n[日本語ではなします。|Nihongo de hanashimasu.] = Nói bằng tiếng Nhật."
     ],
     "examples": [
       {
@@ -2397,11 +2399,12 @@
         ]
       }
     ],
-    "purpose": "Miêu tả tính chất: to, nhỏ, đẹp, yên tĩnh…",
+    "purpose": "Miêu tả tính chất của người, vật: to, nhỏ, đẹp, yên tĩnh… Có hai loại: tính từ い và tính từ な.",
     "notes": [
-      "Tính từ い kết thúc bằng い: たかい, おいしい. Tính từ な thì không: しずか, きれい (きれい là tính từ な dù có い ở cuối!).",
-      "Phủ định: い → くない (たかくないです); な → じゃありません (しずかじゃありません).",
-      "Trước danh từ: たかいやま (núi cao), しずかなまち (thị trấn yên tĩnh)."
+      "Tính từ い: kết thúc bằng い\n[たかい|takai] cao, đắt · [おいしい|oishii] ngon\nTính từ な: không kết thúc bằng い\n[しずか|shizuka] yên tĩnh · [げんき|genki] khỏe",
+      "Bẫy: [きれい|kirei] (đẹp) là tính từ な dù có い ở cuối!\nGiống vậy: [ゆうめい|yuumei] (nổi tiếng)",
+      "Phủ định:\nい → [くない|kunai]: [たかくないです|takaku nai desu] = không đắt\nな → [じゃありません|ja arimasen]: [しずかじゃありません|shizuka ja arimasen] = không yên tĩnh",
+      "Đứng trước danh từ:\nい giữ nguyên: [たかいやま|takai yama] = núi cao\nな thêm な: [しずかなまち|shizuka na machi] = thị trấn yên tĩnh"
     ],
     "examples": [
       {
@@ -2596,9 +2599,11 @@
     ],
     "purpose": "Miêu tả cảm nhận về việc đã qua: chuyến đi vui, món ăn ngon, thời tiết nóng.",
     "notes": [
-      "Sai thường gặp: ✗ おいしいでした → ✓ おいしかったです.",
-      "Ngoại lệ: いい (tốt) → よかったです.",
-      "Phủ định quá khứ: たかくなかったです / しずかじゃありませんでした."
+      "Tính từ い: bỏ い, thêm [かったです|katta desu]\n[おいしい|oishii] → [おいしかったです|oishikatta desu] = (đã) ngon",
+      "Tính từ な và danh từ: thêm [でした|deshita]\n[しずか|shizuka] → [しずかでした|shizuka deshita] = (đã) yên tĩnh",
+      "Sai thường gặp:\n✗ おいしいでした\n✓ おいしかったです",
+      "Ngoại lệ: [いい|ii] (tốt) → [よかったです|yokatta desu]",
+      "Phủ định quá khứ:\n[たかくなかったです|takaku nakatta desu] = (đã) không đắt\n[しずかじゃありませんでした|shizuka ja arimasen deshita] = (đã) không yên tĩnh"
     ],
     "examples": [
       {
@@ -2793,11 +2798,11 @@
         ]
       }
     ],
-    "purpose": "Nói mong muốn của bản thân: muốn ăn, muốn đi, muốn mua.",
+    "purpose": "Nói mong muốn của bản thân: muốn ăn, muốn đi, muốn mua. Bỏ ます, thêm [たいです|tai desu].",
     "notes": [
-      "Cách chia: たべます → たべたいです, 行きます → 行きたいです.",
-      "Chỉ dùng cho mong muốn của mình (hoặc hỏi người nghe), không nói thẳng mong muốn của người khác.",
-      "Muốn một đồ vật thì dùng ほしい: 新しいくつがほしいです."
+      "Cách chia:\n[たべます|tabemasu] → [たべたいです|tabetai desu] = muốn ăn\n[行きます|ikimasu] → [行きたいです|ikitai desu] = muốn đi",
+      "Chỉ dùng cho mong muốn của MÌNH, hoặc để hỏi người nghe.\nKhông nói thẳng mong muốn của người khác.",
+      "Muốn một ĐỒ VẬT (không phải hành động) thì dùng [ほしい|hoshii]:\n[新しいくつがほしいです。|Atarashii kutsu ga hoshii desu.] = Tôi muốn có đôi giày mới."
     ],
     "breakdown": [
       [
@@ -3006,11 +3011,12 @@
         ]
       }
     ],
-    "purpose": "〜ませんか để mời lịch sự (\"… cùng nhau không?\"), 〜ましょう để hưởng ứng hoặc đề nghị \"cùng … nào\".",
+    "purpose": "[〜ませんか|~masen ka] để mời lịch sự (\"… cùng nhau không?\"). [〜ましょう|~mashou] để hưởng ứng hoặc rủ \"cùng … nào\".",
     "notes": [
-      "〜ませんか dù có ません nhưng KHÔNG phải câu phủ định, mà là lời mời nhẹ nhàng.",
-      "Đồng ý: いいですね。〜ましょう。 Từ chối khéo: すみません、ちょっと… (không cần nói hết câu).",
-      "Hay đi với いっしょに (cùng nhau)."
+      "〜ませんか có ません nhưng KHÔNG phải câu phủ định.\nĐây là lời mời nhẹ nhàng: [いっしょに行きませんか。|Issho ni ikimasen ka.] = Đi cùng không?",
+      "Đồng ý: [いいですね。行きましょう。|Ii desu ne. Ikimashou.] = Hay đấy. Đi thôi.",
+      "Từ chối khéo: [すみません、ちょっと…|Sumimasen, chotto…]\nKhông cần nói hết câu, người Nhật sẽ hiểu.",
+      "Hay đi với [いっしょに|issho ni] (cùng nhau)."
     ],
     "examples": [
       {
@@ -3188,11 +3194,13 @@
         ]
       }
     ],
-    "purpose": "Nhờ hoặc yêu cầu ai đó làm gì một cách lịch sự.",
+    "purpose": "Nhờ hoặc yêu cầu ai đó làm gì một cách lịch sự: thể て + [ください|kudasai].",
     "notes": [
-      "Cách làm thể て (nhóm I theo đuôi): う・つ・る → って (かう→かって), む・ぶ・ぬ → んで (よむ→よんで), く → いて (かく→かいて), ぐ → いで, す → して. Ngoại lệ: 行く → 行って.",
-      "Nhóm II: bỏ る thêm て (たべる→たべて). Nhóm III: する→して, くる→きて.",
-      "Lịch sự hơn: 〜てくださいませんか."
+      "Nhóm I (đổi theo đuôi động từ):\nう・つ・る → って: [かう|kau] → [かって|katte]\nむ・ぶ・ぬ → んで: [よむ|yomu] → [よんで|yonde]\nく → いて: [かく|kaku] → [かいて|kaite] · ぐ → いで · す → して",
+      "Ngoại lệ: [行く|iku] → [行って|itte] (không phải 行いて)",
+      "Nhóm II: bỏ る, thêm て\n[たべる|taberu] → [たべて|tabete]",
+      "Nhóm III:\n[する|suru] → [して|shite] · [くる|kuru] → [きて|kite]",
+      "Lịch sự hơn nữa: [〜てくださいませんか|~te kudasaimasen ka]"
     ],
     "breakdown": [
       [
@@ -3405,11 +3413,11 @@
         ]
       }
     ],
-    "purpose": "Hỏi xin phép làm gì (\"Tôi … được không?\") hoặc cho phép người khác.",
+    "purpose": "Hỏi xin phép (\"Tôi … được không?\") hoặc cho phép người khác: thể て + [もいいですか|mo ii desu ka].",
     "notes": [
-      "Đồng ý: はい、いいですよ / どうぞ. Từ chối: すみません、ちょっと…",
-      "Từ chối mạnh, kiểu quy định: 〜てはいけません (xem bài sau).",
-      "Rất hay dùng khi chụp ảnh, ngồi, vào phòng: 入ってもいいですか."
+      "Rất hay dùng khi chụp ảnh, ngồi, vào phòng:\n[入ってもいいですか。|Haitte mo ii desu ka.] = Tôi vào được không?",
+      "Đồng ý: [はい、いいですよ|hai, ii desu yo] / [どうぞ|douzo]\nTừ chối nhẹ: [すみません、ちょっと…|sumimasen, chotto…]",
+      "Cấm hẳn (kiểu quy định) thì dùng [〜てはいけません|~te wa ikemasen] (bài sau)."
     ],
     "examples": [
       {
@@ -3587,11 +3595,11 @@
         ]
       }
     ],
-    "purpose": "Cấm đoán, nói quy định: không được hút thuốc, không được chụp ảnh…",
+    "purpose": "Cấm đoán, nói quy định: không được hút thuốc, không được chụp ảnh… Thể て + [はいけません|wa ikemasen].",
     "notes": [
-      "は ở đây đọc là \"wa\": てはいけません = \"te wa ikemasen\".",
-      "Nghe khá nặng, thường dùng cho luật lệ, biển báo, cha mẹ nói với con. Với người trên, từ chối mềm hơn bằng ちょっと…",
-      "Văn nói thân mật rút gọn: 〜ちゃだめ."
+      "は ở đây đọc là \"wa\":\n[てはいけません|te wa ikemasen]",
+      "Nghe khá NẶNG: dùng cho luật lệ, biển báo, cha mẹ nói với con.\nVới người trên, từ chối mềm hơn bằng [ちょっと…|chotto…]",
+      "Văn nói thân mật rút gọn: [〜ちゃだめ|~cha dame]\n[たべちゃだめ|tabecha dame] = không được ăn"
     ],
     "examples": [
       {
@@ -3777,11 +3785,11 @@
         ]
       }
     ],
-    "purpose": "Câu cửa miệng khi mua hàng, gọi món: \"Cho tôi cái này\".",
+    "purpose": "Câu cửa miệng khi mua hàng, gọi món: \"Cho tôi …\". Món + [を|o] + [ください|kudasai].",
     "notes": [
-      "Số lượng đứng sau を, ngay trước ください: コーヒーを二つください.",
-      "Đếm đồ vật chung: ひとつ, ふたつ, みっつ, よっつ…",
-      "Muốn chỉ vào món: これをください (cho tôi cái này)."
+      "Số lượng đứng sau を, ngay trước ください:\n[コーヒーを二つください。|Koohii o futatsu kudasai.] = Cho tôi hai ly cà phê.",
+      "Đếm đồ vật chung:\n[ひとつ|hitotsu] 1 · [ふたつ|futatsu] 2 · [みっつ|mittsu] 3 · [よっつ|yottsu] 4 · [いつつ|itsutsu] 5",
+      "Chỉ tay vào món: [これをください。|Kore o kudasai.] = Cho tôi cái này."
     ],
     "examples": [
       {
@@ -3980,11 +3988,11 @@
         ]
       }
     ],
-    "purpose": "Nêu lý do. Vế trước から là nguyên nhân, vế sau là kết quả.",
+    "purpose": "Nêu lý do: vế trước [から|kara] là nguyên nhân, vế sau là kết quả.",
     "notes": [
-      "Thứ tự ngược tiếng Việt: \"Vì mưa nên…\" → あめですから、… (lý do đứng trước).",
-      "Hỏi \"Tại sao?\": どうしてですか. Trả lời: 〜からです.",
-      "Phân biệt: Nơi chốn/thời gian + から = \"từ\" (9時から = từ 9 giờ)."
+      "Lý do đứng TRƯỚC から:\n[あめですから、行きません。|Ame desu kara, ikimasen.] = Vì trời mưa nên tôi không đi.",
+      "Hỏi \"Tại sao?\": [どうしてですか。|Doushite desu ka.]\nTrả lời: … + [からです|kara desu]",
+      "Đừng nhầm: nơi chốn / thời gian + から = \"từ\"\n[9時から|kuji kara] = từ 9 giờ"
     ],
     "breakdown": [
       [
@@ -4180,12 +4188,12 @@
         ]
       }
     ],
-    "purpose": "Hai nghĩa chính: hành động đang diễn ra (đang ăn), hoặc trạng thái kết quả còn kéo dài (đã kết hôn, đang sống ở…).",
+    "purpose": "Thể て + [います|imasu] có hai nghĩa chính: hành động ĐANG diễn ra, hoặc TRẠNG THÁI kéo dài.",
     "notes": [
-      "Đang diễn ra: いまごはんをたべています = bây giờ tôi đang ăn cơm.",
-      "Trạng thái: けっこんしています = đã kết hôn (và vẫn đang); 東京にすんでいます = đang sống ở Tokyo.",
-      "Thói quen, nghề nghiệp: ぎんこうではたらいています = làm việc ở ngân hàng.",
-      "Văn nói rút gọn: 〜てる (たべてる)."
+      "Đang diễn ra:\n[いまごはんをたべています。|Ima gohan o tabete imasu.] = Bây giờ tôi đang ăn cơm.",
+      "Trạng thái kéo dài:\n[けっこんしています|kekkon shite imasu] = đã kết hôn (và vẫn đang)\n[東京にすんでいます|Toukyou ni sunde imasu] = đang sống ở Tokyo",
+      "Thói quen, nghề nghiệp:\n[ぎんこうではたらいています|ginkou de hataraite imasu] = làm việc ở ngân hàng",
+      "Văn nói rút gọn: [〜てる|~teru] ([たべてる|tabeteru])"
     ],
     "examples": [
       {
@@ -4397,11 +4405,11 @@
         ]
       }
     ],
-    "purpose": "Kể nhiều hành động theo thứ tự thời gian trong một câu.",
+    "purpose": "Kể nhiều hành động theo thứ tự thời gian trong một câu: A て、B て、C.",
     "notes": [
-      "Thì của cả câu do động từ cuối quyết định: おきて、たべて、出かけました = (đã) dậy, ăn rồi đi ra ngoài.",
-      "〜てから nhấn mạnh \"sau khi làm xong A mới làm B\".",
-      "Tính từ cũng nối được: やすくて、おいしい (rẻ và ngon); しずかで、きれい."
+      "Thì của cả câu do động từ CUỐI quyết định:\n[おきて、たべて、出かけました。|Okite, tabete, dekakemashita.] = (Đã) dậy, ăn rồi đi ra ngoài.",
+      "Nhấn mạnh \"làm xong A rồi mới B\": [〜てから|~te kara]\n[しゅくだいをしてから、あそびます。|Shukudai o shite kara, asobimasu.]",
+      "Tính từ cũng nối được:\n[やすくて、おいしい|yasukute, oishii] = rẻ và ngon\n[しずかで、きれい|shizuka de, kirei] = yên tĩnh và đẹp"
     ],
     "examples": [
       {
@@ -4592,11 +4600,12 @@
         ]
       }
     ],
-    "purpose": "Nói kinh nghiệm đã từng trải qua (ít nhất một lần trong đời).",
+    "purpose": "Nói kinh nghiệm đã từng trải qua (ít nhất một lần trong đời): thể た + [ことがあります|koto ga arimasu].",
     "notes": [
-      "Thể た = thể て đổi て→た, で→だ: 行って→行った, よんで→よんだ.",
-      "Khác với 〜ました: きのう富士山にのぼりました (kể sự việc cụ thể) vs 富士山にのぼったことがあります (có kinh nghiệm).",
-      "Không dùng cho việc làm hằng ngày (✗ ごはんをたべたことがあります)."
+      "Thể た = thể て đổi て→た, で→だ:\n[行って|itte] → [行った|itta] · [よんで|yonde] → [よんだ|yonda]",
+      "Khác với 〜ました:\n[きのう富士山にのぼりました|kinou Fujisan ni noborimashita] = kể một việc cụ thể\n[富士山にのぼったことがあります|Fujisan ni nobotta koto ga arimasu] = có kinh nghiệm leo núi Phú Sĩ",
+      "Không dùng cho việc làm hằng ngày:\n✗ ごはんをたべたことがあります",
+      "Chưa từng: [〜たことがありません|~ta koto ga arimasen]"
     ],
     "breakdown": [
       [
@@ -4809,10 +4818,11 @@
         ]
       }
     ],
-    "purpose": "Nói dự định đã suy nghĩ kỹ, quyết tâm khá chắc chắn.",
+    "purpose": "Nói dự định đã suy nghĩ kỹ, khá chắc chắn: thể từ điển + [つもりです|tsumori desu].",
     "notes": [
-      "Thể từ điển là dạng gốc: 行きます→行く, たべます→たべる, します→する.",
-      "Nhẹ hơn, chưa chắc chắn: 〜(よ)うとおもっています.",
+      "Thể từ điển là dạng gốc của động từ:\n[行きます|ikimasu] → [行く|iku] · [たべます|tabemasu] → [たべる|taberu] · [します|shimasu] → [する|suru]",
+      "Định KHÔNG làm: thể ない + つもりです\n[行かないつもりです|ikanai tsumori desu]",
+      "Nhẹ hơn, chưa chắc chắn: [〜(よ)うとおもっています|~(y)ou to omotte imasu]",
       "Không dùng つもり để hỏi kế hoạch của người trên, vì nghe như tra hỏi."
     ],
     "examples": [
@@ -5005,11 +5015,11 @@
         ]
       }
     ],
-    "purpose": "Diễn tả sự thay đổi dần dần về khả năng hoặc thói quen: trước không làm được/không làm, giờ đã làm được/làm.",
+    "purpose": "Diễn tả sự thay đổi dần dần: trước không làm được / không làm, giờ đã làm được / có thói quen làm. … + [ようになりました|you ni narimashita].",
     "notes": [
-      "Hay đi với thể khả năng: およげる (bơi được), はなせる (nói được), よめる (đọc được).",
-      "Thói quen mới: まいあさはしるようになりました = (giờ) tôi đã chạy bộ mỗi sáng.",
-      "Ngược lại: 〜なくなりました = không … nữa (たべなくなりました)."
+      "Hay đi với thể khả năng:\n[およげる|oyogeru] bơi được · [はなせる|hanaseru] nói được · [よめる|yomeru] đọc được\n[日本語がはなせるようになりました。|Nihongo ga hanaseru you ni narimashita.]",
+      "Thói quen mới:\n[まいあさはしるようになりました。|Maiasa hashiru you ni narimashita.] = (Giờ) tôi đã chạy bộ mỗi sáng.",
+      "Ngược lại, \"không … nữa\": [〜なくなりました|~naku narimashita]\n[たべなくなりました|tabenaku narimashita] = không ăn nữa"
     ],
     "examples": [
       {
@@ -5200,11 +5210,11 @@
         ]
       }
     ],
-    "purpose": "Phỏng đoán khả năng xảy ra khoảng 50%: \"có lẽ…, có thể…\".",
+    "purpose": "Phỏng đoán khoảng 50%: \"có lẽ…, có thể…\". … + [かもしれません|kamo shiremasen].",
     "notes": [
-      "Danh từ và tính từ な đi thẳng, KHÔNG thêm だ: ✓ あめかもしれません, ✗ あめだかもしれません.",
-      "Chắc chắn hơn (khoảng 80%): 〜でしょう / 〜とおもいます.",
-      "Văn nói thân mật: 〜かも."
+      "Danh từ và tính từ な đi thẳng, KHÔNG thêm だ:\n✓ あめかもしれません\n✗ あめだかもしれません",
+      "Chắc chắn hơn (khoảng 80%): [〜でしょう|~deshou] / [〜とおもいます|~to omoimasu]",
+      "Văn nói thân mật: [〜かも|~kamo]"
     ],
     "examples": [
       {
@@ -5396,11 +5406,11 @@
         ]
       }
     ],
-    "purpose": "Nói nghĩa vụ, việc bắt buộc phải làm.",
+    "purpose": "Nói nghĩa vụ, việc bắt buộc phải làm: thể ない bỏ い + [ければなりません|kereba narimasen].",
     "notes": [
-      "Cách làm: 行かない → 行かなければなりません; たべない → たべなければなりません.",
-      "Văn nói thường rút gọn: 〜なきゃ (行かなきゃ).",
-      "\"Không cần phải…\": 〜なくてもいいです (行かなくてもいいです)."
+      "Cách làm:\n[行かない|ikanai] → [行かなければなりません|ikanakereba narimasen] = phải đi\n[たべない|tabenai] → [たべなければなりません|tabenakereba narimasen] = phải ăn",
+      "Văn nói thường rút gọn: [〜なきゃ|~nakya] ([行かなきゃ|ikanakya])",
+      "\"Không cần phải…\": [〜なくてもいいです|~nakute mo ii desu]\n[行かなくてもいいです|ikanakute mo ii desu] = không cần đi"
     ],
     "breakdown": [
       [
@@ -5603,11 +5613,11 @@
         ]
       }
     ],
-    "purpose": "Điều kiện \"nếu…thì…\", hoặc \"khi (làm xong)… thì…\" cho việc chắc chắn xảy ra.",
+    "purpose": "Điều kiện \"nếu … thì …\", hoặc \"khi (làm xong) … thì …\" cho việc chắc chắn sẽ xảy ra. Thể た + [ら|ra].",
     "notes": [
-      "Cách làm: thể た + ら: 行ったら, たべたら, たかかったら, ひまだったら, あめだったら.",
-      "Vế sau có thể là ý định, lời nhờ, lời rủ – điều mà と / ば thường không làm được.",
-      "\"Khi … xong\": うちへ帰ったら、でんわします (về đến nhà rồi tôi gọi)."
+      "Cách làm (thể た + ら):\n[行ったら|ittara] · [たべたら|tabetara] · [たかかったら|takakattara] · [ひまだったら|hima dattara] · [あめだったら|ame dattara]",
+      "Vế sau có thể là ý định, lời nhờ, lời rủ.\nĐây là điểm mà と / ば thường không làm được.",
+      "Nghĩa \"khi … xong\":\n[うちへ帰ったら、でんわします。|Uchi e kaettara, denwa shimasu.] = Về đến nhà rồi tôi sẽ gọi."
     ],
     "examples": [
       {
@@ -5812,11 +5822,12 @@
         ]
       }
     ],
-    "purpose": "Phán đoán dựa trên những gì nhìn thấy: \"trông ngon quá\", \"có vẻ sắp mưa\".",
+    "purpose": "Phán đoán dựa trên những gì NHÌN THẤY: \"trông ngon quá\", \"có vẻ sắp mưa\". Bỏ đuôi + [そうです|sou desu].",
     "notes": [
-      "Ngoại lệ: いい → よさそう, ない → なさそう.",
-      "Không dùng cho thứ nhìn là biết ngay như màu sắc, độ đẹp (✗ きれいそう khi đang nhìn người đẹp).",
-      "Khác với 〜そうです \"nghe nói\" (thể thường + そうです): あめがふるそうです = nghe nói trời sẽ mưa."
+      "Cách làm:\nい bỏ い: [おいしい|oishii] → [おいしそう|oishisou]\nな giữ nguyên: [げんき|genki] → [げんきそう|genkisou]\nĐộng từ bỏ ます: [ふります|furimasu] → [ふりそう|furisou] (sắp mưa)",
+      "Ngoại lệ: [いい|ii] → [よさそう|yosasou] · [ない|nai] → [なさそう|nasasou]",
+      "Không dùng cho thứ nhìn là biết ngay (màu sắc, đẹp xấu):\n✗ きれいそう (khi đang nhìn một người đẹp)",
+      "Đừng nhầm với そうです \"nghe nói\" (thể thường + そうです):\n[あめがふるそうです|ame ga furu sou desu] = nghe nói trời sẽ mưa"
     ],
     "examples": [
       {
@@ -6009,11 +6020,11 @@
         ]
       }
     ],
-    "purpose": "Đưa ra lời khuyên: \"bạn nên…\", \"tốt hơn là đừng…\".",
+    "purpose": "Đưa ra lời khuyên: \"bạn nên …\", \"tốt hơn là đừng …\". … + [ほうがいいです|hou ga ii desu].",
     "notes": [
-      "Khẳng định dùng thể た (dù nói về tương lai): やすんだほうがいいです.",
-      "Phủ định dùng thể ない (không phải なかった): のまないほうがいいです.",
-      "Khá thẳng thắn; với người trên nên làm mềm: 〜たほうがいいとおもいます."
+      "Nên làm: dùng thể た (dù nói về tương lai)\n[やすんだほうがいいです|yasunda hou ga ii desu] = bạn nên nghỉ ngơi",
+      "Không nên làm: dùng thể ない (không phải なかった)\n[のまないほうがいいです|nomanai hou ga ii desu] = bạn không nên uống",
+      "Câu này khá thẳng thắn. Với người trên nên làm mềm:\n[〜たほうがいいとおもいます|~ta hou ga ii to omoimasu]"
     ],
     "breakdown": [
       [
