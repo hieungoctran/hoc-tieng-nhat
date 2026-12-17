@@ -1,0 +1,422 @@
+[
+ {
+  "id": "q-1",
+  "jp": "おはようございます",
+  "romaji": "Ohayou gozaimasu",
+  "vi": "Chào buổi sáng",
+  "note": "Chào ai đó vào buổi sáng (đến khoảng 10 giờ). Với bạn bè chỉ cần nói おはよう."
+ },
+ {
+  "id": "q-2",
+  "jp": "お疲れさまです",
+  "romaji": "Otsukaresama desu",
+  "vi": "Anh/chị vất vả rồi",
+  "note": "Câu chào quen thuộc ở chỗ làm: khi gặp đồng nghiệp, khi ai đó làm xong việc, khi ra về."
+ },
+ {
+  "id": "q-3",
+  "jp": "いただきます",
+  "romaji": "Itadakimasu",
+  "vi": "Mời cả nhà, tôi xin phép ăn",
+  "note": "Nói trước khi bắt đầu ăn, thường chắp tay lại."
+ },
+ {
+  "id": "q-4",
+  "jp": "ごちそうさまでした",
+  "romaji": "Gochisousama deshita",
+  "vi": "Cảm ơn vì bữa ăn",
+  "note": "Nói sau khi ăn xong, với người nấu hoặc người mời, cả khi rời quán ăn."
+ },
+ {
+  "id": "q-5",
+  "jp": "いってきます",
+  "romaji": "Ittekimasu",
+  "vi": "Con/tôi đi đây",
+  "note": "Nói khi ra khỏi nhà. Người ở nhà đáp lại いってらっしゃい (đi cẩn thận nhé)."
+ },
+ {
+  "id": "q-6",
+  "jp": "ただいま",
+  "romaji": "Tadaima",
+  "vi": "Con/tôi về rồi",
+  "note": "Nói khi về đến nhà. Người ở nhà đáp おかえりなさい (mừng về nhà)."
+ },
+ {
+  "id": "q-7",
+  "jp": "すみません",
+  "romaji": "Sumimasen",
+  "vi": "Xin lỗi / cho tôi hỏi",
+  "note": "Câu đa năng: xin lỗi nhẹ, gọi nhân viên quán, bắt chuyện với người lạ, cả cảm ơn khi làm phiền ai."
+ },
+ {
+  "id": "q-8",
+  "jp": "ちょっと待ってください",
+  "romaji": "Chotto matte kudasai",
+  "vi": "Xin chờ một chút",
+  "note": "Nhờ ai đó đợi mình. Với bạn bè nói ngắn: ちょっと待って."
+ },
+ {
+  "id": "q-9",
+  "jp": "もう一度お願いします",
+  "romaji": "Mou ichido onegai shimasu",
+  "vi": "Xin nói lại một lần nữa",
+  "note": "Cứu cánh khi bạn nghe không kịp. Người Nhật sẽ nói chậm lại."
+ },
+ {
+  "id": "q-10",
+  "jp": "ゆっくり話してください",
+  "romaji": "Yukkuri hanashite kudasai",
+  "vi": "Xin hãy nói chậm thôi",
+  "note": "Dùng khi người kia nói quá nhanh."
+ },
+ {
+  "id": "q-11",
+  "jp": "日本語はまだ下手です",
+  "romaji": "Nihongo wa mada heta desu",
+  "vi": "Tiếng Nhật của tôi còn kém",
+  "note": "Câu khiêm tốn quen thuộc khi được khen 日本語が上手ですね."
+ },
+ {
+  "id": "q-12",
+  "jp": "どういう意味ですか",
+  "romaji": "Dou iu imi desu ka",
+  "vi": "Nghĩa là gì vậy?",
+  "note": "Hỏi nghĩa một từ hay câu bạn không hiểu."
+ },
+ {
+  "id": "q-13",
+  "jp": "これはいくらですか",
+  "romaji": "Kore wa ikura desu ka",
+  "vi": "Cái này bao nhiêu tiền?",
+  "note": "Hỏi giá khi mua sắm. Chỉ vào món đồ là người bán hiểu."
+ },
+ {
+  "id": "q-14",
+  "jp": "これをください",
+  "romaji": "Kore o kudasai",
+  "vi": "Cho tôi cái này",
+  "note": "Mua hàng hoặc gọi món chỉ bằng cách chỉ tay."
+ },
+ {
+  "id": "q-15",
+  "jp": "お会計お願いします",
+  "romaji": "Okaikei onegai shimasu",
+  "vi": "Cho tôi thanh toán",
+  "note": "Gọi tính tiền ở nhà hàng, quán cà phê."
+ },
+ {
+  "id": "q-16",
+  "jp": "カードで払えますか",
+  "romaji": "Kaado de haraemasu ka",
+  "vi": "Trả bằng thẻ được không?",
+  "note": "Hỏi trước khi thanh toán, vì nhiều quán nhỏ ở Nhật chỉ nhận tiền mặt."
+ },
+ {
+  "id": "q-17",
+  "jp": "トイレはどこですか",
+  "romaji": "Toire wa doko desu ka",
+  "vi": "Nhà vệ sinh ở đâu?",
+  "note": "Thay トイレ bằng chỗ bạn muốn tìm: 駅 (eki, nhà ga), 出口 (deguchi, lối ra)…"
+ },
+ {
+  "id": "q-18",
+  "jp": "駅はどこですか",
+  "romaji": "Eki wa doko desu ka",
+  "vi": "Nhà ga ở đâu?",
+  "note": "Hỏi đường. Mở đầu bằng すみません cho lịch sự."
+ },
+ {
+  "id": "q-19",
+  "jp": "ここに座ってもいいですか",
+  "romaji": "Koko ni suwatte mo ii desu ka",
+  "vi": "Tôi ngồi đây được không?",
+  "note": "Xin phép ngồi chỗ trống trên tàu, ở quán đông người."
+ },
+ {
+  "id": "q-20",
+  "jp": "写真を撮ってもいいですか",
+  "romaji": "Shashin o totte mo ii desu ka",
+  "vi": "Tôi chụp ảnh được không?",
+  "note": "Hỏi trước khi chụp ảnh trong cửa hàng, đền chùa hoặc chụp người khác."
+ },
+ {
+  "id": "q-21",
+  "jp": "大丈夫です",
+  "romaji": "Daijoubu desu",
+  "vi": "Không sao đâu / không cần đâu",
+  "note": "Vừa để trấn an (\"tôi ổn\"), vừa để từ chối nhẹ (\"không cần túi đâu\")."
+ },
+ {
+  "id": "q-22",
+  "jp": "よろしくお願いします",
+  "romaji": "Yoroshiku onegai shimasu",
+  "vi": "Mong được giúp đỡ",
+  "note": "Nói sau khi tự giới thiệu, khi nhờ ai việc gì hoặc bắt đầu làm việc cùng nhau."
+ },
+ {
+  "id": "q-23",
+  "jp": "はじめまして",
+  "romaji": "Hajimemashite",
+  "vi": "Rất vui được gặp (lần đầu)",
+  "note": "Chỉ nói ở lần gặp đầu tiên, trước khi giới thiệu tên."
+ },
+ {
+  "id": "q-24",
+  "jp": "お元気ですか",
+  "romaji": "Ogenki desu ka",
+  "vi": "Bạn có khỏe không?",
+  "note": "Hỏi thăm người lâu ngày không gặp. Trả lời: はい、元気です."
+ },
+ {
+  "id": "q-25",
+  "jp": "お久しぶりです",
+  "romaji": "Ohisashiburi desu",
+  "vi": "Lâu rồi không gặp",
+  "note": "Chào người đã lâu không gặp. Với bạn thân: 久しぶり!"
+ },
+ {
+  "id": "q-26",
+  "jp": "また明日",
+  "romaji": "Mata ashita",
+  "vi": "Mai gặp lại nhé",
+  "note": "Chào tạm biệt bạn bè, đồng nghiệp sẽ gặp lại ngày mai. Đổi 明日 thành 来週 (raishuu) = tuần sau."
+ },
+ {
+  "id": "q-27",
+  "jp": "気をつけて",
+  "romaji": "Ki o tsukete",
+  "vi": "Đi cẩn thận nhé",
+  "note": "Nói khi tiễn ai đó về hoặc đi xa."
+ },
+ {
+  "id": "q-28",
+  "jp": "お先に失礼します",
+  "romaji": "Osaki ni shitsurei shimasu",
+  "vi": "Tôi xin phép về trước",
+  "note": "Nói khi rời chỗ làm trước đồng nghiệp. Họ sẽ đáp お疲れさまでした."
+ },
+ {
+  "id": "q-29",
+  "jp": "おめでとうございます",
+  "romaji": "Omedetou gozaimasu",
+  "vi": "Chúc mừng",
+  "note": "Chúc mừng sinh nhật, thi đỗ, kết hôn… Sinh nhật: お誕生日おめでとう (otanjoubi omedetou)."
+ },
+ {
+  "id": "q-30",
+  "jp": "ありがとうございます",
+  "romaji": "Arigatou gozaimasu",
+  "vi": "Cảm ơn",
+  "note": "Cảm ơn lịch sự. Với bạn bè chỉ cần ありがとう."
+ },
+ {
+  "id": "q-31",
+  "jp": "どういたしまして",
+  "romaji": "Dou itashimashite",
+  "vi": "Không có gì",
+  "note": "Đáp lại lời cảm ơn. Người Nhật cũng hay nói いいえ (không có gì đâu)."
+ },
+ {
+  "id": "q-32",
+  "jp": "ごめんなさい",
+  "romaji": "Gomen nasai",
+  "vi": "Xin lỗi",
+  "note": "Xin lỗi thật lòng khi mình làm sai. Với bạn bè: ごめん."
+ },
+ {
+  "id": "q-33",
+  "jp": "わかりました",
+  "romaji": "Wakarimashita",
+  "vi": "Tôi hiểu rồi / vâng ạ",
+  "note": "Xác nhận đã hiểu hoặc đồng ý làm theo. Lịch sự hơn ở chỗ làm: かしこまりました."
+ },
+ {
+  "id": "q-34",
+  "jp": "わかりません",
+  "romaji": "Wakarimasen",
+  "vi": "Tôi không hiểu / không biết",
+  "note": "Nói khi không hiểu câu hỏi. Có thể nối thêm もう一度お願いします."
+ },
+ {
+  "id": "q-35",
+  "jp": "ちょっと…",
+  "romaji": "Chotto…",
+  "vi": "Hơi… (từ chối khéo)",
+  "note": "Cách từ chối rất Nhật: nói ちょっと… rồi bỏ lửng, người nghe sẽ hiểu là \"không được\"."
+ },
+ {
+  "id": "q-36",
+  "jp": "いいですね",
+  "romaji": "Ii desu ne",
+  "vi": "Hay quá / được đấy",
+  "note": "Hưởng ứng khi ai đó rủ đi đâu hoặc kể chuyện vui."
+ },
+ {
+  "id": "q-37",
+  "jp": "そうですね",
+  "romaji": "Sou desu ne",
+  "vi": "Đúng vậy nhỉ / để tôi nghĩ xem",
+  "note": "Đồng tình với người nói, hoặc kéo dài thời gian khi đang nghĩ câu trả lời."
+ },
+ {
+  "id": "q-38",
+  "jp": "本当ですか",
+  "romaji": "Hontou desu ka",
+  "vi": "Thật vậy sao?",
+  "note": "Tỏ ra ngạc nhiên khi nghe tin. Với bạn bè: 本当?"
+ },
+ {
+  "id": "q-39",
+  "jp": "すごいですね",
+  "romaji": "Sugoi desu ne",
+  "vi": "Giỏi quá / tuyệt quá",
+  "note": "Khen ngợi, tỏ ra thán phục. Với bạn bè: すごい!"
+ },
+ {
+  "id": "q-40",
+  "jp": "おいしいです",
+  "romaji": "Oishii desu",
+  "vi": "Ngon quá",
+  "note": "Khen món ăn. Người nấu sẽ rất vui."
+ },
+ {
+  "id": "q-41",
+  "jp": "お腹がすきました",
+  "romaji": "Onaka ga sukimashita",
+  "vi": "Tôi đói rồi",
+  "note": "Nói mình đói. Với bạn bè: お腹すいた (onaka suita)."
+ },
+ {
+  "id": "q-42",
+  "jp": "喉がかわきました",
+  "romaji": "Nodo ga kawakimashita",
+  "vi": "Tôi khát nước",
+  "note": "Nói mình khát."
+ },
+ {
+  "id": "q-43",
+  "jp": "疲れました",
+  "romaji": "Tsukaremashita",
+  "vi": "Mệt quá",
+  "note": "Than mệt sau một ngày dài. Với bạn bè: 疲れた."
+ },
+ {
+  "id": "q-44",
+  "jp": "頑張ってください",
+  "romaji": "Ganbatte kudasai",
+  "vi": "Cố lên nhé",
+  "note": "Động viên ai đó trước kỳ thi, buổi phỏng vấn. Với bạn bè: 頑張って!"
+ },
+ {
+  "id": "q-45",
+  "jp": "頑張ります",
+  "romaji": "Ganbarimasu",
+  "vi": "Tôi sẽ cố gắng",
+  "note": "Đáp lại lời động viên, hoặc tự hứa sẽ cố."
+ },
+ {
+  "id": "q-46",
+  "jp": "おやすみなさい",
+  "romaji": "Oyasuminasai",
+  "vi": "Chúc ngủ ngon",
+  "note": "Nói trước khi đi ngủ hoặc khi chia tay buổi tối muộn."
+ },
+ {
+  "id": "q-47",
+  "jp": "今、何時ですか",
+  "romaji": "Ima, nanji desu ka",
+  "vi": "Bây giờ là mấy giờ?",
+  "note": "Hỏi giờ. Trả lời: 三時です (sanji desu) = 3 giờ."
+ },
+ {
+  "id": "q-48",
+  "jp": "どうしましたか",
+  "romaji": "Dou shimashita ka",
+  "vi": "Có chuyện gì vậy?",
+  "note": "Hỏi han khi thấy ai đó có vẻ gặp vấn đề."
+ },
+ {
+  "id": "q-49",
+  "jp": "道に迷いました",
+  "romaji": "Michi ni mayoimashita",
+  "vi": "Tôi bị lạc đường",
+  "note": "Nhờ người khác giúp khi bị lạc."
+ },
+ {
+  "id": "q-50",
+  "jp": "助けてください",
+  "romaji": "Tasukete kudasai",
+  "vi": "Xin hãy giúp tôi",
+  "note": "Nhờ giúp đỡ khi gặp chuyện gấp."
+ },
+ {
+  "id": "q-51",
+  "jp": "英語のメニューはありますか",
+  "romaji": "Eigo no menyuu wa arimasu ka",
+  "vi": "Có thực đơn tiếng Anh không?",
+  "note": "Hỏi ở nhà hàng. Đổi 英語 thành ベトナム語 (betonamugo) = tiếng Việt."
+ },
+ {
+  "id": "q-52",
+  "jp": "おすすめは何ですか",
+  "romaji": "Osusume wa nan desu ka",
+  "vi": "Món nào nên thử?",
+  "note": "Hỏi nhân viên gợi ý món ngon nhất của quán."
+ },
+ {
+  "id": "q-53",
+  "jp": "お水をください",
+  "romaji": "Omizu o kudasai",
+  "vi": "Cho tôi xin nước",
+  "note": "Xin nước lọc ở quán ăn. Ở Nhật nước lọc thường miễn phí."
+ },
+ {
+  "id": "q-54",
+  "jp": "袋はいりません",
+  "romaji": "Fukuro wa irimasen",
+  "vi": "Tôi không cần túi",
+  "note": "Từ chối túi nilon ở cửa hàng (túi thường tính phí)."
+ },
+ {
+  "id": "q-55",
+  "jp": "試着してもいいですか",
+  "romaji": "Shichaku shite mo ii desu ka",
+  "vi": "Tôi thử đồ được không?",
+  "note": "Xin thử quần áo ở cửa hàng."
+ },
+ {
+  "id": "q-56",
+  "jp": "少し安くなりませんか",
+  "romaji": "Sukoshi yasuku narimasen ka",
+  "vi": "Bớt một chút được không?",
+  "note": "Mặc cả nhẹ nhàng (ở chợ, cửa hàng đồ cũ; siêu thị thì không mặc cả)."
+ },
+ {
+  "id": "q-57",
+  "jp": "お名前は何ですか",
+  "romaji": "Onamae wa nan desu ka",
+  "vi": "Bạn tên là gì?",
+  "note": "Hỏi tên lịch sự. Trả lời: ランです (Ran desu) = tôi là Lan."
+ },
+ {
+  "id": "q-58",
+  "jp": "どこから来ましたか",
+  "romaji": "Doko kara kimashita ka",
+  "vi": "Bạn đến từ đâu?",
+  "note": "Câu hỏi quen thuộc với người nước ngoài. Trả lời: ベトナムから来ました."
+ },
+ {
+  "id": "q-59",
+  "jp": "趣味は何ですか",
+  "romaji": "Shumi wa nan desu ka",
+  "vi": "Sở thích của bạn là gì?",
+  "note": "Bắt chuyện, làm quen. Trả lời: 趣味は音楽です (shumi wa ongaku desu) = sở thích là âm nhạc."
+ },
+ {
+  "id": "q-60",
+  "jp": "また会いましょう",
+  "romaji": "Mata aimashou",
+  "vi": "Hẹn gặp lại nhé",
+  "note": "Chào tạm biệt, mong có dịp gặp lại."
+ }
+]

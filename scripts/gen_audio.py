@@ -31,6 +31,9 @@ def words():
         for n, q in enumerate(g["practice"], 1):
             jp = q["jp"] if q["type"] == "choice" else q["options"][q["answer"]] if q["type"] == "translate" else "".join(q["pieces"])
             yield f"g-{g['id']}-p{n}", jp.split("≈")[0].strip().replace("…", "、")
+    # phrase of the day on the home screen: q-<n>.mp3
+    for q in json.loads((ROOT / "src" / "data" / "daily.json").read_text(encoding="utf-8")):
+        yield q["id"], q["jp"].replace("…", "")
     # dialogue scenes: d-<scene>-<turn>.mp3 for each character line and correct reply,
     # d-<scene>-<turn>r<option>.mp3 for the character's reaction to a wrong reply.
     # The character speaks with the scene's voice, the learner's reply with the other one.
