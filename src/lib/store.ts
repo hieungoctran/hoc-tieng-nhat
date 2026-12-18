@@ -40,8 +40,8 @@ export function streakInfo(activity: Record<string, number>, today = new Date())
   return { current, best, today: activity[dayKey(today)] ?? 0 };
 }
 
-// Level 1 -> 2 needs 20 XP, and every level after needs 10 more than the one before (20, 30, 40, ...).
-export const xpForLevel = (level: number) => 20 + (level - 1) * 10;
+// Level 1 -> 2 needs 100 XP, and every level after needs 50 more than the one before (100, 150, 200, ...).
+export const xpForLevel = (level: number) => 100 + (level - 1) * 50;
 export function levelInfo(xp: number) {
   let level = 1, rest = xp;
   while (rest >= xpForLevel(level)) { rest -= xpForLevel(level); level++; }
