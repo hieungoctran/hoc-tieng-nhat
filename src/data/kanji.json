@@ -1,0 +1,6162 @@
+[
+ {
+  "id": "kanji-n5-1",
+  "level": "n5",
+  "emoji": "🔢",
+  "title": "Số đếm 1–8",
+  "chars": [
+   {
+    "c": "一",
+    "hv": "NHẤT",
+    "vi": "một",
+    "on": [
+     "イチ",
+     "イツ"
+    ],
+    "kun": [
+     "ひと(つ)"
+    ],
+    "tip": "Một nét ngang là số một.",
+    "words": [
+     {
+      "jp": "一つ",
+      "kana": "ひとつ",
+      "vi": "một cái"
+     },
+     {
+      "jp": "一月",
+      "kana": "いちがつ",
+      "vi": "tháng Một"
+     }
+    ]
+   },
+   {
+    "c": "二",
+    "hv": "NHỊ",
+    "vi": "hai",
+    "on": [
+     "ニ"
+    ],
+    "kun": [
+     "ふた(つ)"
+    ],
+    "tip": "Hai nét ngang: nét trên ngắn, nét dưới dài.",
+    "words": [
+     {
+      "jp": "二つ",
+      "kana": "ふたつ",
+      "vi": "hai cái"
+     },
+     {
+      "jp": "二月",
+      "kana": "にがつ",
+      "vi": "tháng Hai"
+     }
+    ]
+   },
+   {
+    "c": "三",
+    "hv": "TAM",
+    "vi": "ba",
+    "on": [
+     "サン"
+    ],
+    "kun": [
+     "み(つ)",
+     "みっ(つ)"
+    ],
+    "tip": "Ba nét ngang xếp chồng, nét giữa ngắn nhất.",
+    "words": [
+     {
+      "jp": "三つ",
+      "kana": "みっつ",
+      "vi": "ba cái"
+     },
+     {
+      "jp": "三月",
+      "kana": "さんがつ",
+      "vi": "tháng Ba"
+     }
+    ]
+   },
+   {
+    "c": "四",
+    "hv": "TỨ",
+    "vi": "bốn",
+    "on": [
+     "シ"
+    ],
+    "kun": [
+     "よん",
+     "よっ(つ)"
+    ],
+    "tip": "Khung cửa sổ bốn cạnh, bên trong có rèm kéo sang hai bên.",
+    "words": [
+     {
+      "jp": "四つ",
+      "kana": "よっつ",
+      "vi": "bốn cái"
+     },
+     {
+      "jp": "四月",
+      "kana": "しがつ",
+      "vi": "tháng Tư"
+     }
+    ]
+   },
+   {
+    "c": "五",
+    "hv": "NGŨ",
+    "vi": "năm",
+    "on": [
+     "ゴ"
+    ],
+    "kun": [
+     "いつ(つ)"
+    ],
+    "tip": "Nhìn giống số 5 viết vuông vức.",
+    "words": [
+     {
+      "jp": "五つ",
+      "kana": "いつつ",
+      "vi": "năm cái"
+     },
+     {
+      "jp": "五月",
+      "kana": "ごがつ",
+      "vi": "tháng Năm"
+     }
+    ]
+   },
+   {
+    "c": "六",
+    "hv": "LỤC",
+    "vi": "sáu",
+    "on": [
+     "ロク"
+    ],
+    "kun": [
+     "むっ(つ)"
+    ],
+    "tip": "Mái nhà nhỏ ở trên, hai chân dang ra ở dưới.",
+    "words": [
+     {
+      "jp": "六つ",
+      "kana": "むっつ",
+      "vi": "sáu cái"
+     },
+     {
+      "jp": "六月",
+      "kana": "ろくがつ",
+      "vi": "tháng Sáu"
+     }
+    ]
+   },
+   {
+    "c": "七",
+    "hv": "THẤT",
+    "vi": "bảy",
+    "on": [
+     "シチ"
+    ],
+    "kun": [
+     "なな",
+     "なな(つ)"
+    ],
+    "tip": "Giống số 7 lật ngược, có gạch ngang ở giữa.",
+    "words": [
+     {
+      "jp": "七つ",
+      "kana": "ななつ",
+      "vi": "bảy cái"
+     },
+     {
+      "jp": "七月",
+      "kana": "しちがつ",
+      "vi": "tháng Bảy"
+     }
+    ]
+   },
+   {
+    "c": "八",
+    "hv": "BÁT",
+    "vi": "tám",
+    "on": [
+     "ハチ"
+    ],
+    "kun": [
+     "やっ(つ)"
+    ],
+    "tip": "Hai nét tách ra hai bên, như chia đôi một vật.",
+    "words": [
+     {
+      "jp": "八つ",
+      "kana": "やっつ",
+      "vi": "tám cái"
+     },
+     {
+      "jp": "八月",
+      "kana": "はちがつ",
+      "vi": "tháng Tám"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n5-2",
+  "level": "n5",
+  "emoji": "💴",
+  "title": "Số lớn và tiền",
+  "chars": [
+   {
+    "c": "九",
+    "hv": "CỬU",
+    "vi": "chín",
+    "on": [
+     "キュウ",
+     "ク"
+    ],
+    "kun": [
+     "ここの(つ)"
+    ],
+    "tip": "Gần giống chữ lực 力, nhưng nét móc vểnh ra ngoài.",
+    "words": [
+     {
+      "jp": "九つ",
+      "kana": "ここのつ",
+      "vi": "chín cái"
+     },
+     {
+      "jp": "九月",
+      "kana": "くがつ",
+      "vi": "tháng Chín"
+     }
+    ]
+   },
+   {
+    "c": "十",
+    "hv": "THẬP",
+    "vi": "mười",
+    "on": [
+     "ジュウ"
+    ],
+    "kun": [
+     "とお"
+    ],
+    "tip": "Dấu cộng: đủ mười ngón tay.",
+    "words": [
+     {
+      "jp": "十",
+      "kana": "とお",
+      "vi": "mười cái"
+     },
+     {
+      "jp": "十月",
+      "kana": "じゅうがつ",
+      "vi": "tháng Mười"
+     }
+    ]
+   },
+   {
+    "c": "百",
+    "hv": "BÁCH",
+    "vi": "một trăm",
+    "on": [
+     "ヒャク"
+    ],
+    "kun": [],
+    "tip": "Nét ngang 一 nằm trên chữ trắng 白.",
+    "words": [
+     {
+      "jp": "百円",
+      "kana": "ひゃくえん",
+      "vi": "100 yên"
+     },
+     {
+      "jp": "三百",
+      "kana": "さんびゃく",
+      "vi": "ba trăm"
+     }
+    ]
+   },
+   {
+    "c": "千",
+    "hv": "THIÊN",
+    "vi": "một nghìn",
+    "on": [
+     "セン"
+    ],
+    "kun": [
+     "ち"
+    ],
+    "tip": "Chữ mười 十 đội thêm một nét phẩy ở trên.",
+    "words": [
+     {
+      "jp": "千円",
+      "kana": "せんえん",
+      "vi": "1.000 yên"
+     },
+     {
+      "jp": "三千",
+      "kana": "さんぜん",
+      "vi": "ba nghìn"
+     }
+    ]
+   },
+   {
+    "c": "万",
+    "hv": "VẠN",
+    "vi": "mười nghìn",
+    "on": [
+     "マン",
+     "バン"
+    ],
+    "kun": [],
+    "tip": "Tiếng Nhật đếm theo vạn: 一万 = 10.000.",
+    "words": [
+     {
+      "jp": "一万円",
+      "kana": "いちまんえん",
+      "vi": "10.000 yên"
+     },
+     {
+      "jp": "万年筆",
+      "kana": "まんねんひつ",
+      "vi": "bút máy"
+     }
+    ]
+   },
+   {
+    "c": "円",
+    "hv": "VIÊN",
+    "vi": "yên Nhật; tròn",
+    "on": [
+     "エン"
+    ],
+    "kun": [
+     "まる(い)"
+    ],
+    "tip": "Khung quầy thu ngân, nơi trả tiền yên.",
+    "words": [
+     {
+      "jp": "十円",
+      "kana": "じゅうえん",
+      "vi": "10 yên"
+     },
+     {
+      "jp": "円い",
+      "kana": "まるい",
+      "vi": "tròn"
+     }
+    ]
+   },
+   {
+    "c": "日",
+    "hv": "NHẬT",
+    "vi": "ngày; mặt trời",
+    "on": [
+     "ニチ",
+     "ジツ"
+    ],
+    "kun": [
+     "ひ",
+     "か"
+    ],
+    "tip": "Mặt trời vẽ vuông lại, vạch giữa là ánh sáng.",
+    "words": [
+     {
+      "jp": "日曜日",
+      "kana": "にちようび",
+      "vi": "Chủ nhật"
+     },
+     {
+      "jp": "三日",
+      "kana": "みっか",
+      "vi": "ngày mồng 3"
+     }
+    ]
+   },
+   {
+    "c": "月",
+    "hv": "NGUYỆT",
+    "vi": "tháng; mặt trăng",
+    "on": [
+     "ゲツ",
+     "ガツ"
+    ],
+    "kun": [
+     "つき"
+    ],
+    "tip": "Trăng lưỡi liềm có hai vệt mây ngang.",
+    "words": [
+     {
+      "jp": "月曜日",
+      "kana": "げつようび",
+      "vi": "thứ Hai"
+     },
+     {
+      "jp": "月",
+      "kana": "つき",
+      "vi": "mặt trăng"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n5-3",
+  "level": "n5",
+  "emoji": "🔥",
+  "title": "Ngày trong tuần và giờ",
+  "chars": [
+   {
+    "c": "火",
+    "hv": "HỎA",
+    "vi": "lửa",
+    "on": [
+     "カ"
+    ],
+    "kun": [
+     "ひ"
+    ],
+    "tip": "Đống lửa: ngọn ở giữa, tia lửa bắn hai bên.",
+    "words": [
+     {
+      "jp": "火曜日",
+      "kana": "かようび",
+      "vi": "thứ Ba"
+     },
+     {
+      "jp": "火",
+      "kana": "ひ",
+      "vi": "lửa"
+     }
+    ]
+   },
+   {
+    "c": "水",
+    "hv": "THỦY",
+    "vi": "nước",
+    "on": [
+     "スイ"
+    ],
+    "kun": [
+     "みず"
+    ],
+    "tip": "Dòng nước ở giữa, nước bắn ra hai bên.",
+    "words": [
+     {
+      "jp": "水曜日",
+      "kana": "すいようび",
+      "vi": "thứ Tư"
+     },
+     {
+      "jp": "水",
+      "kana": "みず",
+      "vi": "nước"
+     }
+    ]
+   },
+   {
+    "c": "木",
+    "hv": "MỘC",
+    "vi": "cây; gỗ",
+    "on": [
+     "モク",
+     "ボク"
+    ],
+    "kun": [
+     "き"
+    ],
+    "tip": "Thân cây, cành ngang và rễ xòe ra.",
+    "words": [
+     {
+      "jp": "木曜日",
+      "kana": "もくようび",
+      "vi": "thứ Năm"
+     },
+     {
+      "jp": "木",
+      "kana": "き",
+      "vi": "cái cây"
+     }
+    ]
+   },
+   {
+    "c": "金",
+    "hv": "KIM",
+    "vi": "vàng; tiền",
+    "on": [
+     "キン"
+    ],
+    "kun": [
+     "かね"
+    ],
+    "tip": "Dưới mái nhà có đất, trong đất lấp lánh hạt vàng.",
+    "words": [
+     {
+      "jp": "金曜日",
+      "kana": "きんようび",
+      "vi": "thứ Sáu"
+     },
+     {
+      "jp": "お金",
+      "kana": "おかね",
+      "vi": "tiền"
+     }
+    ]
+   },
+   {
+    "c": "土",
+    "hv": "THỔ",
+    "vi": "đất",
+    "on": [
+     "ド",
+     "ト"
+    ],
+    "kun": [
+     "つち"
+    ],
+    "tip": "Mầm cây 十 mọc lên từ mặt đất 一.",
+    "words": [
+     {
+      "jp": "土曜日",
+      "kana": "どようび",
+      "vi": "thứ Bảy"
+     },
+     {
+      "jp": "土",
+      "kana": "つち",
+      "vi": "đất"
+     }
+    ]
+   },
+   {
+    "c": "年",
+    "hv": "NIÊN",
+    "vi": "năm",
+    "on": [
+     "ネン"
+    ],
+    "kun": [
+     "とし"
+    ],
+    "tip": "Mỗi năm một mùa gặt, chữ này vốn vẽ người gánh lúa.",
+    "words": [
+     {
+      "jp": "今年",
+      "kana": "ことし",
+      "vi": "năm nay"
+     },
+     {
+      "jp": "来年",
+      "kana": "らいねん",
+      "vi": "năm sau"
+     }
+    ]
+   },
+   {
+    "c": "時",
+    "hv": "THỜI",
+    "vi": "giờ; thời gian",
+    "on": [
+     "ジ"
+    ],
+    "kun": [
+     "とき"
+    ],
+    "tip": "Mặt trời 日 bên ngôi chùa 寺: chùa đánh chuông báo giờ.",
+    "words": [
+     {
+      "jp": "三時",
+      "kana": "さんじ",
+      "vi": "3 giờ"
+     },
+     {
+      "jp": "時計",
+      "kana": "とけい",
+      "vi": "đồng hồ"
+     }
+    ]
+   },
+   {
+    "c": "分",
+    "hv": "PHÂN",
+    "vi": "phút; chia; hiểu",
+    "on": [
+     "フン",
+     "ブン"
+    ],
+    "kun": [
+     "わ(ける)",
+     "わ(かる)"
+    ],
+    "tip": "Con dao 刀 chẻ vật làm đôi 八: phân chia.",
+    "words": [
+     {
+      "jp": "五分",
+      "kana": "ごふん",
+      "vi": "5 phút"
+     },
+     {
+      "jp": "分かる",
+      "kana": "わかる",
+      "vi": "hiểu"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n5-4",
+  "level": "n5",
+  "emoji": "⏰",
+  "title": "Thời gian",
+  "chars": [
+   {
+    "c": "午",
+    "hv": "NGỌ",
+    "vi": "buổi trưa",
+    "on": [
+     "ゴ"
+    ],
+    "kun": [],
+    "tip": "Giống con bò 牛 nhưng không ló đầu.",
+    "words": [
+     {
+      "jp": "午前",
+      "kana": "ごぜん",
+      "vi": "buổi sáng (trước 12 giờ)"
+     },
+     {
+      "jp": "午後",
+      "kana": "ごご",
+      "vi": "buổi chiều"
+     }
+    ]
+   },
+   {
+    "c": "前",
+    "hv": "TIỀN",
+    "vi": "trước",
+    "on": [
+     "ゼン"
+    ],
+    "kun": [
+     "まえ"
+    ],
+    "tip": "Đứng trước cửa: trên có hai chấm, dưới có trăng 月 và dao 刂.",
+    "words": [
+     {
+      "jp": "名前",
+      "kana": "なまえ",
+      "vi": "tên"
+     },
+     {
+      "jp": "駅前",
+      "kana": "えきまえ",
+      "vi": "trước nhà ga"
+     }
+    ]
+   },
+   {
+    "c": "後",
+    "hv": "HẬU",
+    "vi": "sau",
+    "on": [
+     "ゴ",
+     "コウ"
+    ],
+    "kun": [
+     "うし(ろ)",
+     "あと"
+    ],
+    "tip": "Chân đi 彳 bị sợi chỉ 幺 vướng nên tụt lại phía sau.",
+    "words": [
+     {
+      "jp": "後ろ",
+      "kana": "うしろ",
+      "vi": "phía sau"
+     },
+     {
+      "jp": "後で",
+      "kana": "あとで",
+      "vi": "để sau"
+     }
+    ]
+   },
+   {
+    "c": "今",
+    "hv": "KIM",
+    "vi": "bây giờ",
+    "on": [
+     "コン"
+    ],
+    "kun": [
+     "いま"
+    ],
+    "tip": "Mọi thứ tụ dưới một mái nhà ngay lúc này.",
+    "words": [
+     {
+      "jp": "今",
+      "kana": "いま",
+      "vi": "bây giờ"
+     },
+     {
+      "jp": "今週",
+      "kana": "こんしゅう",
+      "vi": "tuần này"
+     }
+    ]
+   },
+   {
+    "c": "半",
+    "hv": "BÁN",
+    "vi": "một nửa",
+    "on": [
+     "ハン"
+    ],
+    "kun": [
+     "なか(ば)"
+    ],
+    "tip": "Nét dọc chẻ đôi hai nét ngang thành hai nửa.",
+    "words": [
+     {
+      "jp": "半分",
+      "kana": "はんぶん",
+      "vi": "một nửa"
+     },
+     {
+      "jp": "三時半",
+      "kana": "さんじはん",
+      "vi": "3 giờ rưỡi"
+     }
+    ]
+   },
+   {
+    "c": "間",
+    "hv": "GIAN",
+    "vi": "khoảng giữa",
+    "on": [
+     "カン"
+    ],
+    "kun": [
+     "あいだ",
+     "ま"
+    ],
+    "tip": "Ánh mặt trời 日 lọt qua khe cửa 門.",
+    "words": [
+     {
+      "jp": "時間",
+      "kana": "じかん",
+      "vi": "thời gian"
+     },
+     {
+      "jp": "間",
+      "kana": "あいだ",
+      "vi": "khoảng giữa"
+     }
+    ]
+   },
+   {
+    "c": "毎",
+    "hv": "MỖI",
+    "vi": "mỗi, hằng",
+    "on": [
+     "マイ"
+    ],
+    "kun": [],
+    "tip": "Người đội nón nhớ mẹ 母 mỗi ngày.",
+    "words": [
+     {
+      "jp": "毎日",
+      "kana": "まいにち",
+      "vi": "mỗi ngày"
+     },
+     {
+      "jp": "毎朝",
+      "kana": "まいあさ",
+      "vi": "mỗi sáng"
+     }
+    ]
+   },
+   {
+    "c": "何",
+    "hv": "HÀ",
+    "vi": "cái gì",
+    "on": [
+     "カ"
+    ],
+    "kun": [
+     "なに",
+     "なん"
+    ],
+    "tip": "Người 亻 mở miệng 口 hỏi: cái gì?",
+    "words": [
+     {
+      "jp": "何",
+      "kana": "なに",
+      "vi": "cái gì"
+     },
+     {
+      "jp": "何時",
+      "kana": "なんじ",
+      "vi": "mấy giờ"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n5-5",
+  "level": "n5",
+  "emoji": "👨‍👩‍👧",
+  "title": "Con người",
+  "chars": [
+   {
+    "c": "人",
+    "hv": "NHÂN",
+    "vi": "người",
+    "on": [
+     "ジン",
+     "ニン"
+    ],
+    "kun": [
+     "ひと"
+    ],
+    "tip": "Một người đang đứng dang hai chân.",
+    "words": [
+     {
+      "jp": "人",
+      "kana": "ひと",
+      "vi": "người"
+     },
+     {
+      "jp": "日本人",
+      "kana": "にほんじん",
+      "vi": "người Nhật"
+     }
+    ]
+   },
+   {
+    "c": "女",
+    "hv": "NỮ",
+    "vi": "phụ nữ",
+    "on": [
+     "ジョ"
+    ],
+    "kun": [
+     "おんな"
+    ],
+    "tip": "Người phụ nữ ngồi bắt chéo chân.",
+    "words": [
+     {
+      "jp": "女の人",
+      "kana": "おんなのひと",
+      "vi": "người phụ nữ"
+     },
+     {
+      "jp": "女性",
+      "kana": "じょせい",
+      "vi": "nữ giới"
+     }
+    ]
+   },
+   {
+    "c": "男",
+    "hv": "NAM",
+    "vi": "đàn ông",
+    "on": [
+     "ダン",
+     "ナン"
+    ],
+    "kun": [
+     "おとこ"
+    ],
+    "tip": "Người dùng sức 力 làm ruộng 田.",
+    "words": [
+     {
+      "jp": "男の人",
+      "kana": "おとこのひと",
+      "vi": "người đàn ông"
+     },
+     {
+      "jp": "男性",
+      "kana": "だんせい",
+      "vi": "nam giới"
+     }
+    ]
+   },
+   {
+    "c": "子",
+    "hv": "TỬ",
+    "vi": "đứa trẻ",
+    "on": [
+     "シ"
+    ],
+    "kun": [
+     "こ"
+    ],
+    "tip": "Em bé quấn tã, hai tay dang ra.",
+    "words": [
+     {
+      "jp": "子ども",
+      "kana": "こども",
+      "vi": "trẻ con"
+     },
+     {
+      "jp": "女の子",
+      "kana": "おんなのこ",
+      "vi": "bé gái"
+     }
+    ]
+   },
+   {
+    "c": "父",
+    "hv": "PHỤ",
+    "vi": "bố",
+    "on": [
+     "フ"
+    ],
+    "kun": [
+     "ちち"
+    ],
+    "tip": "Hai hàng lông mày và bộ râu bắt chéo của bố.",
+    "words": [
+     {
+      "jp": "父",
+      "kana": "ちち",
+      "vi": "bố (của mình)"
+     },
+     {
+      "jp": "お父さん",
+      "kana": "おとうさん",
+      "vi": "bố"
+     }
+    ]
+   },
+   {
+    "c": "母",
+    "hv": "MẪU",
+    "vi": "mẹ",
+    "on": [
+     "ボ"
+    ],
+    "kun": [
+     "はは"
+    ],
+    "tip": "Hai chấm bên trong là bầu sữa mẹ.",
+    "words": [
+     {
+      "jp": "母",
+      "kana": "はは",
+      "vi": "mẹ (của mình)"
+     },
+     {
+      "jp": "お母さん",
+      "kana": "おかあさん",
+      "vi": "mẹ"
+     }
+    ]
+   },
+   {
+    "c": "友",
+    "hv": "HỮU",
+    "vi": "bạn bè",
+    "on": [
+     "ユウ"
+    ],
+    "kun": [
+     "とも"
+    ],
+    "tip": "Hai bàn tay nắm lấy nhau.",
+    "words": [
+     {
+      "jp": "友達",
+      "kana": "ともだち",
+      "vi": "bạn bè"
+     },
+     {
+      "jp": "友人",
+      "kana": "ゆうじん",
+      "vi": "người bạn"
+     }
+    ]
+   },
+   {
+    "c": "先",
+    "hv": "TIÊN",
+    "vi": "trước; đầu tiên",
+    "on": [
+     "セン"
+    ],
+    "kun": [
+     "さき"
+    ],
+    "tip": "Đôi chân 儿 bước lên trước mọi người.",
+    "words": [
+     {
+      "jp": "先生",
+      "kana": "せんせい",
+      "vi": "thầy cô giáo"
+     },
+     {
+      "jp": "先週",
+      "kana": "せんしゅう",
+      "vi": "tuần trước"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n5-6",
+  "level": "n5",
+  "emoji": "📏",
+  "title": "To nhỏ, trong ngoài",
+  "chars": [
+   {
+    "c": "大",
+    "hv": "ĐẠI",
+    "vi": "to, lớn",
+    "on": [
+     "ダイ",
+     "タイ"
+    ],
+    "kun": [
+     "おお(きい)"
+    ],
+    "tip": "Người 人 dang rộng tay: to thế này!",
+    "words": [
+     {
+      "jp": "大きい",
+      "kana": "おおきい",
+      "vi": "to"
+     },
+     {
+      "jp": "大学",
+      "kana": "だいがく",
+      "vi": "đại học"
+     }
+    ]
+   },
+   {
+    "c": "小",
+    "hv": "TIỂU",
+    "vi": "nhỏ",
+    "on": [
+     "ショウ"
+    ],
+    "kun": [
+     "ちい(さい)",
+     "こ"
+    ],
+    "tip": "Nét giữa đứng khép nép, hai chấm nhỏ hai bên.",
+    "words": [
+     {
+      "jp": "小さい",
+      "kana": "ちいさい",
+      "vi": "nhỏ"
+     },
+     {
+      "jp": "小学校",
+      "kana": "しょうがっこう",
+      "vi": "trường tiểu học"
+     }
+    ]
+   },
+   {
+    "c": "高",
+    "hv": "CAO",
+    "vi": "cao; đắt",
+    "on": [
+     "コウ"
+    ],
+    "kun": [
+     "たか(い)"
+    ],
+    "tip": "Tòa lầu nhiều tầng, có mái ở trên.",
+    "words": [
+     {
+      "jp": "高い",
+      "kana": "たかい",
+      "vi": "cao; đắt"
+     },
+     {
+      "jp": "高校",
+      "kana": "こうこう",
+      "vi": "trường cấp ba"
+     }
+    ]
+   },
+   {
+    "c": "長",
+    "hv": "TRƯỜNG",
+    "vi": "dài; người đứng đầu",
+    "on": [
+     "チョウ"
+    ],
+    "kun": [
+     "なが(い)"
+    ],
+    "tip": "Cụ già có mái tóc dài bay trong gió.",
+    "words": [
+     {
+      "jp": "長い",
+      "kana": "ながい",
+      "vi": "dài"
+     },
+     {
+      "jp": "社長",
+      "kana": "しゃちょう",
+      "vi": "giám đốc"
+     }
+    ]
+   },
+   {
+    "c": "白",
+    "hv": "BẠCH",
+    "vi": "trắng",
+    "on": [
+     "ハク"
+    ],
+    "kun": [
+     "しろ(い)"
+    ],
+    "tip": "Mặt trời 日 thêm một tia sáng nên trắng lóa.",
+    "words": [
+     {
+      "jp": "白い",
+      "kana": "しろい",
+      "vi": "trắng"
+     },
+     {
+      "jp": "白",
+      "kana": "しろ",
+      "vi": "màu trắng"
+     }
+    ]
+   },
+   {
+    "c": "中",
+    "hv": "TRUNG",
+    "vi": "trong, giữa",
+    "on": [
+     "チュウ"
+    ],
+    "kun": [
+     "なか"
+    ],
+    "tip": "Nét dọc xuyên qua chính giữa cái hộp.",
+    "words": [
+     {
+      "jp": "中",
+      "kana": "なか",
+      "vi": "bên trong"
+     },
+     {
+      "jp": "中国",
+      "kana": "ちゅうごく",
+      "vi": "Trung Quốc"
+     }
+    ]
+   },
+   {
+    "c": "外",
+    "hv": "NGOẠI",
+    "vi": "bên ngoài",
+    "on": [
+     "ガイ"
+    ],
+    "kun": [
+     "そと",
+     "ほか"
+    ],
+    "tip": "Chiều tối 夕 ra ngoài xem bói 卜.",
+    "words": [
+     {
+      "jp": "外",
+      "kana": "そと",
+      "vi": "bên ngoài"
+     },
+     {
+      "jp": "外国",
+      "kana": "がいこく",
+      "vi": "nước ngoài"
+     }
+    ]
+   },
+   {
+    "c": "上",
+    "hv": "THƯỢNG",
+    "vi": "trên",
+    "on": [
+     "ジョウ"
+    ],
+    "kun": [
+     "うえ",
+     "あ(がる)"
+    ],
+    "tip": "Vật nằm phía trên đường kẻ.",
+    "words": [
+     {
+      "jp": "上",
+      "kana": "うえ",
+      "vi": "phía trên"
+     },
+     {
+      "jp": "上手",
+      "kana": "じょうず",
+      "vi": "giỏi"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n5-7",
+  "level": "n5",
+  "emoji": "🧭",
+  "title": "Phương hướng",
+  "chars": [
+   {
+    "c": "下",
+    "hv": "HẠ",
+    "vi": "dưới",
+    "on": [
+     "カ",
+     "ゲ"
+    ],
+    "kun": [
+     "した",
+     "さ(がる)"
+    ],
+    "tip": "Vật nằm phía dưới đường kẻ.",
+    "words": [
+     {
+      "jp": "下",
+      "kana": "した",
+      "vi": "phía dưới"
+     },
+     {
+      "jp": "地下鉄",
+      "kana": "ちかてつ",
+      "vi": "tàu điện ngầm"
+     }
+    ]
+   },
+   {
+    "c": "左",
+    "hv": "TẢ",
+    "vi": "bên trái",
+    "on": [
+     "サ"
+    ],
+    "kun": [
+     "ひだり"
+    ],
+    "tip": "Tay trái cầm thước thợ 工.",
+    "words": [
+     {
+      "jp": "左",
+      "kana": "ひだり",
+      "vi": "bên trái"
+     },
+     {
+      "jp": "左手",
+      "kana": "ひだりて",
+      "vi": "tay trái"
+     }
+    ]
+   },
+   {
+    "c": "右",
+    "hv": "HỮU",
+    "vi": "bên phải",
+    "on": [
+     "ウ",
+     "ユウ"
+    ],
+    "kun": [
+     "みぎ"
+    ],
+    "tip": "Tay phải đưa đồ ăn lên miệng 口.",
+    "words": [
+     {
+      "jp": "右",
+      "kana": "みぎ",
+      "vi": "bên phải"
+     },
+     {
+      "jp": "右手",
+      "kana": "みぎて",
+      "vi": "tay phải"
+     }
+    ]
+   },
+   {
+    "c": "東",
+    "hv": "ĐÔNG",
+    "vi": "phía đông",
+    "on": [
+     "トウ"
+    ],
+    "kun": [
+     "ひがし"
+    ],
+    "tip": "Mặt trời 日 mọc sau thân cây 木 ở phía đông.",
+    "words": [
+     {
+      "jp": "東",
+      "kana": "ひがし",
+      "vi": "phía đông"
+     },
+     {
+      "jp": "東京",
+      "kana": "とうきょう",
+      "vi": "Tokyo"
+     }
+    ]
+   },
+   {
+    "c": "西",
+    "hv": "TÂY",
+    "vi": "phía tây",
+    "on": [
+     "セイ",
+     "サイ"
+    ],
+    "kun": [
+     "にし"
+    ],
+    "tip": "Chim về tổ khi mặt trời lặn ở phía tây.",
+    "words": [
+     {
+      "jp": "西",
+      "kana": "にし",
+      "vi": "phía tây"
+     },
+     {
+      "jp": "西口",
+      "kana": "にしぐち",
+      "vi": "cửa tây (nhà ga)"
+     }
+    ]
+   },
+   {
+    "c": "南",
+    "hv": "NAM",
+    "vi": "phía nam",
+    "on": [
+     "ナン"
+    ],
+    "kun": [
+     "みなみ"
+    ],
+    "tip": "Khu vườn ấm có hàng rào, cây mọc tốt ở phía nam.",
+    "words": [
+     {
+      "jp": "南",
+      "kana": "みなみ",
+      "vi": "phía nam"
+     },
+     {
+      "jp": "南口",
+      "kana": "みなみぐち",
+      "vi": "cửa nam (nhà ga)"
+     }
+    ]
+   },
+   {
+    "c": "北",
+    "hv": "BẮC",
+    "vi": "phía bắc",
+    "on": [
+     "ホク"
+    ],
+    "kun": [
+     "きた"
+    ],
+    "tip": "Hai người quay lưng vào nhau tránh gió bắc lạnh.",
+    "words": [
+     {
+      "jp": "北",
+      "kana": "きた",
+      "vi": "phía bắc"
+     },
+     {
+      "jp": "北海道",
+      "kana": "ほっかいどう",
+      "vi": "Hokkaido"
+     }
+    ]
+   },
+   {
+    "c": "本",
+    "hv": "BẢN",
+    "vi": "sách; gốc",
+    "on": [
+     "ホン"
+    ],
+    "kun": [
+     "もと"
+    ],
+    "tip": "Cây 木 có vạch đánh dấu ở gốc rễ.",
+    "words": [
+     {
+      "jp": "本",
+      "kana": "ほん",
+      "vi": "sách"
+     },
+     {
+      "jp": "日本",
+      "kana": "にほん",
+      "vi": "Nhật Bản"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n5-8",
+  "level": "n5",
+  "emoji": "⛰️",
+  "title": "Thiên nhiên và đi lại",
+  "chars": [
+   {
+    "c": "山",
+    "hv": "SƠN",
+    "vi": "núi",
+    "on": [
+     "サン"
+    ],
+    "kun": [
+     "やま"
+    ],
+    "tip": "Ba đỉnh núi, đỉnh giữa cao nhất.",
+    "words": [
+     {
+      "jp": "山",
+      "kana": "やま",
+      "vi": "núi"
+     },
+     {
+      "jp": "富士山",
+      "kana": "ふじさん",
+      "vi": "núi Phú Sĩ"
+     }
+    ]
+   },
+   {
+    "c": "川",
+    "hv": "XUYÊN",
+    "vi": "sông",
+    "on": [
+     "セン"
+    ],
+    "kun": [
+     "かわ"
+    ],
+    "tip": "Ba dòng nước chảy xuôi.",
+    "words": [
+     {
+      "jp": "川",
+      "kana": "かわ",
+      "vi": "sông"
+     },
+     {
+      "jp": "小川",
+      "kana": "おがわ",
+      "vi": "suối nhỏ"
+     }
+    ]
+   },
+   {
+    "c": "天",
+    "hv": "THIÊN",
+    "vi": "trời",
+    "on": [
+     "テン"
+    ],
+    "kun": [
+     "あま"
+    ],
+    "tip": "Khoảng trời 一 nằm trên đầu người dang tay 大.",
+    "words": [
+     {
+      "jp": "天気",
+      "kana": "てんき",
+      "vi": "thời tiết"
+     },
+     {
+      "jp": "天の川",
+      "kana": "あまのがわ",
+      "vi": "dải Ngân Hà"
+     }
+    ]
+   },
+   {
+    "c": "雨",
+    "hv": "VŨ",
+    "vi": "mưa",
+    "on": [
+     "ウ"
+    ],
+    "kun": [
+     "あめ"
+    ],
+    "tip": "Nhìn qua cửa sổ thấy bốn giọt mưa rơi.",
+    "words": [
+     {
+      "jp": "雨",
+      "kana": "あめ",
+      "vi": "mưa"
+     },
+     {
+      "jp": "大雨",
+      "kana": "おおあめ",
+      "vi": "mưa to"
+     }
+    ]
+   },
+   {
+    "c": "気",
+    "hv": "KHÍ",
+    "vi": "khí; tinh thần",
+    "on": [
+     "キ",
+     "ケ"
+    ],
+    "kun": [],
+    "tip": "Hơi nước bay lên từ nồi cơm.",
+    "words": [
+     {
+      "jp": "元気",
+      "kana": "げんき",
+      "vi": "khỏe mạnh"
+     },
+     {
+      "jp": "気をつけて",
+      "kana": "きをつけて",
+      "vi": "cẩn thận nhé"
+     }
+    ]
+   },
+   {
+    "c": "電",
+    "hv": "ĐIỆN",
+    "vi": "điện",
+    "on": [
+     "デン"
+    ],
+    "kun": [],
+    "tip": "Mưa 雨 kéo theo tia sét đánh xuống ruộng.",
+    "words": [
+     {
+      "jp": "電話",
+      "kana": "でんわ",
+      "vi": "điện thoại"
+     },
+     {
+      "jp": "電気",
+      "kana": "でんき",
+      "vi": "điện, đèn"
+     }
+    ]
+   },
+   {
+    "c": "車",
+    "hv": "XA",
+    "vi": "xe",
+    "on": [
+     "シャ"
+    ],
+    "kun": [
+     "くるま"
+    ],
+    "tip": "Chiếc xe nhìn từ trên xuống: thân xe, trục và hai bánh.",
+    "words": [
+     {
+      "jp": "車",
+      "kana": "くるま",
+      "vi": "ô tô"
+     },
+     {
+      "jp": "電車",
+      "kana": "でんしゃ",
+      "vi": "tàu điện"
+     }
+    ]
+   },
+   {
+    "c": "国",
+    "hv": "QUỐC",
+    "vi": "đất nước",
+    "on": [
+     "コク"
+    ],
+    "kun": [
+     "くに"
+    ],
+    "tip": "Viên ngọc 玉 được giữ trong bờ cõi 囗.",
+    "words": [
+     {
+      "jp": "国",
+      "kana": "くに",
+      "vi": "đất nước"
+     },
+     {
+      "jp": "外国人",
+      "kana": "がいこくじん",
+      "vi": "người nước ngoài"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n5-9",
+  "level": "n5",
+  "emoji": "🏫",
+  "title": "Trường học",
+  "chars": [
+   {
+    "c": "学",
+    "hv": "HỌC",
+    "vi": "học",
+    "on": [
+     "ガク"
+    ],
+    "kun": [
+     "まな(ぶ)"
+    ],
+    "tip": "Đứa trẻ 子 dưới mái trường.",
+    "words": [
+     {
+      "jp": "学生",
+      "kana": "がくせい",
+      "vi": "học sinh, sinh viên"
+     },
+     {
+      "jp": "学ぶ",
+      "kana": "まなぶ",
+      "vi": "học"
+     }
+    ]
+   },
+   {
+    "c": "校",
+    "hv": "HIỆU",
+    "vi": "trường học",
+    "on": [
+     "コウ"
+    ],
+    "kun": [],
+    "tip": "Trường làm bằng gỗ 木, nơi mọi người giao 交 lưu.",
+    "words": [
+     {
+      "jp": "学校",
+      "kana": "がっこう",
+      "vi": "trường học"
+     },
+     {
+      "jp": "高校生",
+      "kana": "こうこうせい",
+      "vi": "học sinh cấp ba"
+     }
+    ]
+   },
+   {
+    "c": "生",
+    "hv": "SINH",
+    "vi": "sống; sinh ra",
+    "on": [
+     "セイ",
+     "ショウ"
+    ],
+    "kun": [
+     "い(きる)",
+     "う(まれる)"
+    ],
+    "tip": "Mầm cây nhú lên khỏi mặt đất 土.",
+    "words": [
+     {
+      "jp": "学生",
+      "kana": "がくせい",
+      "vi": "học sinh, sinh viên"
+     },
+     {
+      "jp": "生まれる",
+      "kana": "うまれる",
+      "vi": "được sinh ra"
+     }
+    ]
+   },
+   {
+    "c": "名",
+    "hv": "DANH",
+    "vi": "tên",
+    "on": [
+     "メイ",
+     "ミョウ"
+    ],
+    "kun": [
+     "な"
+    ],
+    "tip": "Chiều tối 夕 không thấy mặt, phải dùng miệng 口 gọi tên.",
+    "words": [
+     {
+      "jp": "名前",
+      "kana": "なまえ",
+      "vi": "tên"
+     },
+     {
+      "jp": "有名",
+      "kana": "ゆうめい",
+      "vi": "nổi tiếng"
+     }
+    ]
+   },
+   {
+    "c": "語",
+    "hv": "NGỮ",
+    "vi": "ngôn ngữ",
+    "on": [
+     "ゴ"
+    ],
+    "kun": [
+     "かた(る)"
+    ],
+    "tip": "Lời nói 言 của tôi 吾.",
+    "words": [
+     {
+      "jp": "日本語",
+      "kana": "にほんご",
+      "vi": "tiếng Nhật"
+     },
+     {
+      "jp": "英語",
+      "kana": "えいご",
+      "vi": "tiếng Anh"
+     }
+    ]
+   },
+   {
+    "c": "話",
+    "hv": "THOẠI",
+    "vi": "nói chuyện",
+    "on": [
+     "ワ"
+    ],
+    "kun": [
+     "はな(す)",
+     "はなし"
+    ],
+    "tip": "Lời 言 phát ra từ cái lưỡi 舌.",
+    "words": [
+     {
+      "jp": "話す",
+      "kana": "はなす",
+      "vi": "nói chuyện"
+     },
+     {
+      "jp": "会話",
+      "kana": "かいわ",
+      "vi": "hội thoại"
+     }
+    ]
+   },
+   {
+    "c": "読",
+    "hv": "ĐỘC",
+    "vi": "đọc",
+    "on": [
+     "ドク"
+    ],
+    "kun": [
+     "よ(む)"
+    ],
+    "tip": "Người bán 売 rao lời 言, như đang đọc to.",
+    "words": [
+     {
+      "jp": "読む",
+      "kana": "よむ",
+      "vi": "đọc"
+     },
+     {
+      "jp": "読書",
+      "kana": "どくしょ",
+      "vi": "việc đọc sách"
+     }
+    ]
+   },
+   {
+    "c": "書",
+    "hv": "THƯ",
+    "vi": "viết; sách",
+    "on": [
+     "ショ"
+    ],
+    "kun": [
+     "か(く)"
+    ],
+    "tip": "Bàn tay cầm bút lông viết lên giấy.",
+    "words": [
+     {
+      "jp": "書く",
+      "kana": "かく",
+      "vi": "viết"
+     },
+     {
+      "jp": "図書館",
+      "kana": "としょかん",
+      "vi": "thư viện"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n5-10",
+  "level": "n5",
+  "emoji": "🏃",
+  "title": "Hành động",
+  "chars": [
+   {
+    "c": "見",
+    "hv": "KIẾN",
+    "vi": "nhìn, xem",
+    "on": [
+     "ケン"
+    ],
+    "kun": [
+     "み(る)"
+    ],
+    "tip": "Con mắt 目 mọc thêm chân 儿 để đi xem.",
+    "words": [
+     {
+      "jp": "見る",
+      "kana": "みる",
+      "vi": "nhìn, xem"
+     },
+     {
+      "jp": "見せる",
+      "kana": "みせる",
+      "vi": "cho xem"
+     }
+    ]
+   },
+   {
+    "c": "聞",
+    "hv": "VĂN",
+    "vi": "nghe; hỏi",
+    "on": [
+     "ブン"
+    ],
+    "kun": [
+     "き(く)"
+    ],
+    "tip": "Ghé tai 耳 vào cửa 門 để nghe.",
+    "words": [
+     {
+      "jp": "聞く",
+      "kana": "きく",
+      "vi": "nghe; hỏi"
+     },
+     {
+      "jp": "新聞",
+      "kana": "しんぶん",
+      "vi": "báo"
+     }
+    ]
+   },
+   {
+    "c": "食",
+    "hv": "THỰC",
+    "vi": "ăn",
+    "on": [
+     "ショク"
+    ],
+    "kun": [
+     "た(べる)"
+    ],
+    "tip": "Món ngon 良 đậy dưới nắp vung.",
+    "words": [
+     {
+      "jp": "食べる",
+      "kana": "たべる",
+      "vi": "ăn"
+     },
+     {
+      "jp": "食事",
+      "kana": "しょくじ",
+      "vi": "bữa ăn"
+     }
+    ]
+   },
+   {
+    "c": "行",
+    "hv": "HÀNH",
+    "vi": "đi",
+    "on": [
+     "コウ",
+     "ギョウ"
+    ],
+    "kun": [
+     "い(く)"
+    ],
+    "tip": "Hình ngã tư đường: đi thôi.",
+    "words": [
+     {
+      "jp": "行く",
+      "kana": "いく",
+      "vi": "đi"
+     },
+     {
+      "jp": "銀行",
+      "kana": "ぎんこう",
+      "vi": "ngân hàng"
+     }
+    ]
+   },
+   {
+    "c": "来",
+    "hv": "LAI",
+    "vi": "đến",
+    "on": [
+     "ライ"
+    ],
+    "kun": [
+     "く(る)"
+    ],
+    "tip": "Hạt gạo 米 đội thêm nét ngang: mùa lúa đang đến.",
+    "words": [
+     {
+      "jp": "来る",
+      "kana": "くる",
+      "vi": "đến"
+     },
+     {
+      "jp": "来週",
+      "kana": "らいしゅう",
+      "vi": "tuần sau"
+     }
+    ]
+   },
+   {
+    "c": "出",
+    "hv": "XUẤT",
+    "vi": "ra ngoài",
+    "on": [
+     "シュツ"
+    ],
+    "kun": [
+     "で(る)",
+     "だ(す)"
+    ],
+    "tip": "Mầm cây đâm ra khỏi hố đất.",
+    "words": [
+     {
+      "jp": "出る",
+      "kana": "でる",
+      "vi": "đi ra"
+     },
+     {
+      "jp": "出口",
+      "kana": "でぐち",
+      "vi": "lối ra"
+     }
+    ]
+   },
+   {
+    "c": "入",
+    "hv": "NHẬP",
+    "vi": "vào",
+    "on": [
+     "ニュウ"
+    ],
+    "kun": [
+     "はい(る)",
+     "い(れる)"
+    ],
+    "tip": "Giống chữ nhân 人 nhưng nét phải dài hơn, như cúi đầu bước vào.",
+    "words": [
+     {
+      "jp": "入る",
+      "kana": "はいる",
+      "vi": "đi vào"
+     },
+     {
+      "jp": "入口",
+      "kana": "いりぐち",
+      "vi": "lối vào"
+     }
+    ]
+   },
+   {
+    "c": "休",
+    "hv": "HƯU",
+    "vi": "nghỉ",
+    "on": [
+     "キュウ"
+    ],
+    "kun": [
+     "やす(む)"
+    ],
+    "tip": "Người 亻 tựa vào gốc cây 木 để nghỉ.",
+    "words": [
+     {
+      "jp": "休む",
+      "kana": "やすむ",
+      "vi": "nghỉ"
+     },
+     {
+      "jp": "休み",
+      "kana": "やすみ",
+      "vi": "ngày nghỉ"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-1",
+  "level": "n4",
+  "emoji": "👪",
+  "title": "Gia đình",
+  "chars": [
+   {
+    "c": "兄",
+    "hv": "HUYNH",
+    "vi": "anh trai",
+    "on": [
+     "キョウ",
+     "ケイ"
+    ],
+    "kun": [
+     "あに"
+    ],
+    "tip": "Cái miệng 口 có chân 儿: anh cả hay sai bảo.",
+    "words": [
+     {
+      "jp": "兄",
+      "kana": "あに",
+      "vi": "anh trai (của mình)"
+     },
+     {
+      "jp": "兄弟",
+      "kana": "きょうだい",
+      "vi": "anh chị em"
+     }
+    ]
+   },
+   {
+    "c": "弟",
+    "hv": "ĐỆ",
+    "vi": "em trai",
+    "on": [
+     "ダイ",
+     "テイ"
+    ],
+    "kun": [
+     "おとうと"
+    ],
+    "tip": "Em trai buộc tóc hai chỏm, tay cầm cung 弓 chơi.",
+    "words": [
+     {
+      "jp": "弟",
+      "kana": "おとうと",
+      "vi": "em trai"
+     },
+     {
+      "jp": "兄弟",
+      "kana": "きょうだい",
+      "vi": "anh chị em"
+     }
+    ]
+   },
+   {
+    "c": "姉",
+    "hv": "TỶ",
+    "vi": "chị gái",
+    "on": [
+     "シ"
+    ],
+    "kun": [
+     "あね"
+    ],
+    "tip": "Người nữ 女 đi chợ 市 giúp mẹ là chị gái.",
+    "words": [
+     {
+      "jp": "姉",
+      "kana": "あね",
+      "vi": "chị gái (của mình)"
+     },
+     {
+      "jp": "お姉さん",
+      "kana": "おねえさん",
+      "vi": "chị gái"
+     }
+    ]
+   },
+   {
+    "c": "妹",
+    "hv": "MUỘI",
+    "vi": "em gái",
+    "on": [
+     "マイ"
+    ],
+    "kun": [
+     "いもうと"
+    ],
+    "tip": "Người nữ 女 chưa 未 lớn là em gái.",
+    "words": [
+     {
+      "jp": "妹",
+      "kana": "いもうと",
+      "vi": "em gái"
+     },
+     {
+      "jp": "姉妹",
+      "kana": "しまい",
+      "vi": "chị em gái"
+     }
+    ]
+   },
+   {
+    "c": "親",
+    "hv": "THÂN",
+    "vi": "bố mẹ; thân thiết",
+    "on": [
+     "シン"
+    ],
+    "kun": [
+     "おや",
+     "した(しい)"
+    ],
+    "tip": "Đứng 立 trên cây 木 nhìn 見 con: đó là bố mẹ.",
+    "words": [
+     {
+      "jp": "両親",
+      "kana": "りょうしん",
+      "vi": "bố mẹ"
+     },
+     {
+      "jp": "親切",
+      "kana": "しんせつ",
+      "vi": "tốt bụng"
+     }
+    ]
+   },
+   {
+    "c": "家",
+    "hv": "GIA",
+    "vi": "nhà",
+    "on": [
+     "カ"
+    ],
+    "kun": [
+     "いえ",
+     "うち"
+    ],
+    "tip": "Dưới mái nhà 宀 có nuôi lợn 豕.",
+    "words": [
+     {
+      "jp": "家",
+      "kana": "いえ",
+      "vi": "ngôi nhà"
+     },
+     {
+      "jp": "家族",
+      "kana": "かぞく",
+      "vi": "gia đình"
+     }
+    ]
+   },
+   {
+    "c": "族",
+    "hv": "TỘC",
+    "vi": "gia tộc, họ",
+    "on": [
+     "ゾク"
+    ],
+    "kun": [],
+    "tip": "Cả nhà đứng chung dưới lá cờ, cầm mũi tên 矢.",
+    "words": [
+     {
+      "jp": "家族",
+      "kana": "かぞく",
+      "vi": "gia đình"
+     },
+     {
+      "jp": "水族館",
+      "kana": "すいぞくかん",
+      "vi": "thủy cung"
+     }
+    ]
+   },
+   {
+    "c": "主",
+    "hv": "CHỦ",
+    "vi": "chủ",
+    "on": [
+     "シュ"
+    ],
+    "kun": [
+     "おも(な)",
+     "ぬし"
+    ],
+    "tip": "Vua 王 thêm một chấm trên đầu là người làm chủ.",
+    "words": [
+     {
+      "jp": "ご主人",
+      "kana": "ごしゅじん",
+      "vi": "chồng (của người khác)"
+     },
+     {
+      "jp": "主な",
+      "kana": "おもな",
+      "vi": "chính, chủ yếu"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-2",
+  "level": "n4",
+  "emoji": "🧍",
+  "title": "Cơ thể",
+  "chars": [
+   {
+    "c": "体",
+    "hv": "THỂ",
+    "vi": "cơ thể",
+    "on": [
+     "タイ"
+    ],
+    "kun": [
+     "からだ"
+    ],
+    "tip": "Gốc 本 của con người 亻 là cơ thể.",
+    "words": [
+     {
+      "jp": "体",
+      "kana": "からだ",
+      "vi": "cơ thể"
+     },
+     {
+      "jp": "体重",
+      "kana": "たいじゅう",
+      "vi": "cân nặng"
+     }
+    ]
+   },
+   {
+    "c": "目",
+    "hv": "MỤC",
+    "vi": "mắt",
+    "on": [
+     "モク"
+    ],
+    "kun": [
+     "め"
+    ],
+    "tip": "Con mắt dựng đứng, hai vạch là con ngươi.",
+    "words": [
+     {
+      "jp": "目",
+      "kana": "め",
+      "vi": "mắt"
+     },
+     {
+      "jp": "目的",
+      "kana": "もくてき",
+      "vi": "mục đích"
+     }
+    ]
+   },
+   {
+    "c": "口",
+    "hv": "KHẨU",
+    "vi": "miệng; cửa",
+    "on": [
+     "コウ"
+    ],
+    "kun": [
+     "くち"
+    ],
+    "tip": "Cái miệng đang mở to.",
+    "words": [
+     {
+      "jp": "口",
+      "kana": "くち",
+      "vi": "miệng"
+     },
+     {
+      "jp": "人口",
+      "kana": "じんこう",
+      "vi": "dân số"
+     }
+    ]
+   },
+   {
+    "c": "手",
+    "hv": "THỦ",
+    "vi": "tay",
+    "on": [
+     "シュ"
+    ],
+    "kun": [
+     "て"
+    ],
+    "tip": "Bàn tay với các ngón xòe ra.",
+    "words": [
+     {
+      "jp": "手",
+      "kana": "て",
+      "vi": "tay"
+     },
+     {
+      "jp": "歌手",
+      "kana": "かしゅ",
+      "vi": "ca sĩ"
+     }
+    ]
+   },
+   {
+    "c": "足",
+    "hv": "TÚC",
+    "vi": "chân; đủ",
+    "on": [
+     "ソク"
+    ],
+    "kun": [
+     "あし",
+     "た(りる)"
+    ],
+    "tip": "Đầu gối 口 ở trên, bàn chân bước ở dưới.",
+    "words": [
+     {
+      "jp": "足",
+      "kana": "あし",
+      "vi": "chân"
+     },
+     {
+      "jp": "足りる",
+      "kana": "たりる",
+      "vi": "đủ"
+     }
+    ]
+   },
+   {
+    "c": "心",
+    "hv": "TÂM",
+    "vi": "trái tim, tấm lòng",
+    "on": [
+     "シン"
+    ],
+    "kun": [
+     "こころ"
+    ],
+    "tip": "Trái tim với những giọt máu bắn quanh.",
+    "words": [
+     {
+      "jp": "心",
+      "kana": "こころ",
+      "vi": "tấm lòng"
+     },
+     {
+      "jp": "安心",
+      "kana": "あんしん",
+      "vi": "yên tâm"
+     }
+    ]
+   },
+   {
+    "c": "力",
+    "hv": "LỰC",
+    "vi": "sức lực",
+    "on": [
+     "リョク",
+     "リキ"
+    ],
+    "kun": [
+     "ちから"
+    ],
+    "tip": "Cánh tay gập lại khoe bắp.",
+    "words": [
+     {
+      "jp": "力",
+      "kana": "ちから",
+      "vi": "sức mạnh"
+     },
+     {
+      "jp": "協力",
+      "kana": "きょうりょく",
+      "vi": "hợp tác"
+     }
+    ]
+   },
+   {
+    "c": "病",
+    "hv": "BỆNH",
+    "vi": "bệnh",
+    "on": [
+     "ビョウ"
+    ],
+    "kun": [
+     "やまい"
+    ],
+    "tip": "Bộ nạch 疒 là giường bệnh, có người nằm bên trong.",
+    "words": [
+     {
+      "jp": "病気",
+      "kana": "びょうき",
+      "vi": "bệnh"
+     },
+     {
+      "jp": "病院",
+      "kana": "びょういん",
+      "vi": "bệnh viện"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-3",
+  "level": "n4",
+  "emoji": "🏥",
+  "title": "Sức khỏe và trạng thái",
+  "chars": [
+   {
+    "c": "医",
+    "hv": "Y",
+    "vi": "y, chữa bệnh",
+    "on": [
+     "イ"
+    ],
+    "kun": [],
+    "tip": "Mũi tên 矢 cất trong hộp: lấy tên ra, chữa vết thương.",
+    "words": [
+     {
+      "jp": "医者",
+      "kana": "いしゃ",
+      "vi": "bác sĩ"
+     },
+     {
+      "jp": "医学",
+      "kana": "いがく",
+      "vi": "y học"
+     }
+    ]
+   },
+   {
+    "c": "院",
+    "hv": "VIỆN",
+    "vi": "viện",
+    "on": [
+     "イン"
+    ],
+    "kun": [],
+    "tip": "Tòa nhà hoàn 完 chỉnh nằm bên gò đất ⻖.",
+    "words": [
+     {
+      "jp": "病院",
+      "kana": "びょういん",
+      "vi": "bệnh viện"
+     },
+     {
+      "jp": "大学院",
+      "kana": "だいがくいん",
+      "vi": "cao học"
+     }
+    ]
+   },
+   {
+    "c": "死",
+    "hv": "TỬ",
+    "vi": "chết",
+    "on": [
+     "シ"
+    ],
+    "kun": [
+     "し(ぬ)"
+    ],
+    "tip": "Bộ xương 歹 và một người gục xuống 匕.",
+    "words": [
+     {
+      "jp": "死ぬ",
+      "kana": "しぬ",
+      "vi": "chết"
+     },
+     {
+      "jp": "必死",
+      "kana": "ひっし",
+      "vi": "liều mình, hết sức"
+     }
+    ]
+   },
+   {
+    "c": "元",
+    "hv": "NGUYÊN",
+    "vi": "gốc; ban đầu",
+    "on": [
+     "ゲン",
+     "ガン"
+    ],
+    "kun": [
+     "もと"
+    ],
+    "tip": "Số hai 二 có đôi chân 儿, trở về chỗ ban đầu.",
+    "words": [
+     {
+      "jp": "元気",
+      "kana": "げんき",
+      "vi": "khỏe mạnh"
+     },
+     {
+      "jp": "元",
+      "kana": "もと",
+      "vi": "ban đầu, vốn là"
+     }
+    ]
+   },
+   {
+    "c": "急",
+    "hv": "CẤP",
+    "vi": "gấp, vội",
+    "on": [
+     "キュウ"
+    ],
+    "kun": [
+     "いそ(ぐ)"
+    ],
+    "tip": "Tay với theo, tim 心 đập nhanh vì vội.",
+    "words": [
+     {
+      "jp": "急ぐ",
+      "kana": "いそぐ",
+      "vi": "vội, gấp"
+     },
+     {
+      "jp": "急行",
+      "kana": "きゅうこう",
+      "vi": "tàu tốc hành"
+     }
+    ]
+   },
+   {
+    "c": "安",
+    "hv": "AN",
+    "vi": "rẻ; yên ổn",
+    "on": [
+     "アン"
+    ],
+    "kun": [
+     "やす(い)"
+    ],
+    "tip": "Người phụ nữ 女 dưới mái nhà 宀: yên ổn.",
+    "words": [
+     {
+      "jp": "安い",
+      "kana": "やすい",
+      "vi": "rẻ"
+     },
+     {
+      "jp": "安全",
+      "kana": "あんぜん",
+      "vi": "an toàn"
+     }
+    ]
+   },
+   {
+    "c": "不",
+    "hv": "BẤT",
+    "vi": "không",
+    "on": [
+     "フ",
+     "ブ"
+    ],
+    "kun": [],
+    "tip": "Con chim bay chạm trần 一, không lên được nữa.",
+    "words": [
+     {
+      "jp": "不便",
+      "kana": "ふべん",
+      "vi": "bất tiện"
+     },
+     {
+      "jp": "不安",
+      "kana": "ふあん",
+      "vi": "bất an"
+     }
+    ]
+   },
+   {
+    "c": "無",
+    "hv": "VÔ",
+    "vi": "không có",
+    "on": [
+     "ム",
+     "ブ"
+    ],
+    "kun": [
+     "な(い)"
+    ],
+    "tip": "Lửa 灬 đốt sạch bên dưới nên chẳng còn gì.",
+    "words": [
+     {
+      "jp": "無料",
+      "kana": "むりょう",
+      "vi": "miễn phí"
+     },
+     {
+      "jp": "無理",
+      "kana": "むり",
+      "vi": "quá sức, không thể"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-4",
+  "level": "n4",
+  "emoji": "🎨",
+  "title": "Màu sắc, cũ mới",
+  "chars": [
+   {
+    "c": "青",
+    "hv": "THANH",
+    "vi": "xanh dương",
+    "on": [
+     "セイ"
+    ],
+    "kun": [
+     "あお(い)"
+    ],
+    "tip": "Cây mới mọc ở trên, ánh trăng 月 xanh ở dưới.",
+    "words": [
+     {
+      "jp": "青い",
+      "kana": "あおい",
+      "vi": "xanh dương"
+     },
+     {
+      "jp": "青年",
+      "kana": "せいねん",
+      "vi": "thanh niên"
+     }
+    ]
+   },
+   {
+    "c": "赤",
+    "hv": "XÍCH",
+    "vi": "đỏ",
+    "on": [
+     "セキ"
+    ],
+    "kun": [
+     "あか(い)"
+    ],
+    "tip": "Đất 土 trên, ngọn lửa đỏ rực dưới.",
+    "words": [
+     {
+      "jp": "赤い",
+      "kana": "あかい",
+      "vi": "đỏ"
+     },
+     {
+      "jp": "赤ちゃん",
+      "kana": "あかちゃん",
+      "vi": "em bé"
+     }
+    ]
+   },
+   {
+    "c": "黒",
+    "hv": "HẮC",
+    "vi": "đen",
+    "on": [
+     "コク"
+    ],
+    "kun": [
+     "くろ(い)"
+    ],
+    "tip": "Lửa 灬 bốc khói làm mọi thứ ở trên đen sì.",
+    "words": [
+     {
+      "jp": "黒い",
+      "kana": "くろい",
+      "vi": "đen"
+     },
+     {
+      "jp": "黒板",
+      "kana": "こくばん",
+      "vi": "bảng đen"
+     }
+    ]
+   },
+   {
+    "c": "色",
+    "hv": "SẮC",
+    "vi": "màu sắc",
+    "on": [
+     "ショク",
+     "シキ"
+    ],
+    "kun": [
+     "いろ"
+    ],
+    "tip": "Nhớ phần dưới giống 巴, uốn cong như dải màu.",
+    "words": [
+     {
+      "jp": "色",
+      "kana": "いろ",
+      "vi": "màu sắc"
+     },
+     {
+      "jp": "景色",
+      "kana": "けしき",
+      "vi": "phong cảnh"
+     }
+    ]
+   },
+   {
+    "c": "銀",
+    "hv": "NGÂN",
+    "vi": "bạc",
+    "on": [
+     "ギン"
+    ],
+    "kun": [],
+    "tip": "Kim loại 金 xếp sau vàng là bạc.",
+    "words": [
+     {
+      "jp": "銀行",
+      "kana": "ぎんこう",
+      "vi": "ngân hàng"
+     },
+     {
+      "jp": "銀",
+      "kana": "ぎん",
+      "vi": "bạc"
+     }
+    ]
+   },
+   {
+    "c": "明",
+    "hv": "MINH",
+    "vi": "sáng",
+    "on": [
+     "メイ"
+    ],
+    "kun": [
+     "あか(るい)",
+     "あ(ける)"
+    ],
+    "tip": "Mặt trời 日 cạnh mặt trăng 月: sáng quá!",
+    "words": [
+     {
+      "jp": "明るい",
+      "kana": "あかるい",
+      "vi": "sáng"
+     },
+     {
+      "jp": "説明",
+      "kana": "せつめい",
+      "vi": "giải thích"
+     }
+    ]
+   },
+   {
+    "c": "古",
+    "hv": "CỔ",
+    "vi": "cũ",
+    "on": [
+     "コ"
+    ],
+    "kun": [
+     "ふる(い)"
+    ],
+    "tip": "Chuyện truyền qua mười 十 cái miệng 口 là chuyện cũ.",
+    "words": [
+     {
+      "jp": "古い",
+      "kana": "ふるい",
+      "vi": "cũ"
+     },
+     {
+      "jp": "中古",
+      "kana": "ちゅうこ",
+      "vi": "đồ cũ"
+     }
+    ]
+   },
+   {
+    "c": "新",
+    "hv": "TÂN",
+    "vi": "mới",
+    "on": [
+     "シン"
+    ],
+    "kun": [
+     "あたら(しい)"
+    ],
+    "tip": "Rìu 斤 vừa đốn cây 木, vết chặt còn mới.",
+    "words": [
+     {
+      "jp": "新しい",
+      "kana": "あたらしい",
+      "vi": "mới"
+     },
+     {
+      "jp": "新聞",
+      "kana": "しんぶん",
+      "vi": "báo"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-5",
+  "level": "n4",
+  "emoji": "🌸",
+  "title": "Bốn mùa",
+  "chars": [
+   {
+    "c": "春",
+    "hv": "XUÂN",
+    "vi": "mùa xuân",
+    "on": [
+     "シュン"
+    ],
+    "kun": [
+     "はる"
+    ],
+    "tip": "Ba 三 người 人 đi chơi dưới nắng 日 xuân.",
+    "words": [
+     {
+      "jp": "春",
+      "kana": "はる",
+      "vi": "mùa xuân"
+     },
+     {
+      "jp": "春休み",
+      "kana": "はるやすみ",
+      "vi": "kỳ nghỉ xuân"
+     }
+    ]
+   },
+   {
+    "c": "夏",
+    "hv": "HẠ",
+    "vi": "mùa hè",
+    "on": [
+     "カ"
+    ],
+    "kun": [
+     "なつ"
+    ],
+    "tip": "Mùa hè nóng, chân 夂 bước chậm chạp.",
+    "words": [
+     {
+      "jp": "夏",
+      "kana": "なつ",
+      "vi": "mùa hè"
+     },
+     {
+      "jp": "夏休み",
+      "kana": "なつやすみ",
+      "vi": "kỳ nghỉ hè"
+     }
+    ]
+   },
+   {
+    "c": "秋",
+    "hv": "THU",
+    "vi": "mùa thu",
+    "on": [
+     "シュウ"
+    ],
+    "kun": [
+     "あき"
+    ],
+    "tip": "Lúa 禾 chín vàng như lửa 火 là mùa thu.",
+    "words": [
+     {
+      "jp": "秋",
+      "kana": "あき",
+      "vi": "mùa thu"
+     },
+     {
+      "jp": "秋分",
+      "kana": "しゅうぶん",
+      "vi": "thu phân"
+     }
+    ]
+   },
+   {
+    "c": "冬",
+    "hv": "ĐÔNG",
+    "vi": "mùa đông",
+    "on": [
+     "トウ"
+    ],
+    "kun": [
+     "ふゆ"
+    ],
+    "tip": "Hai chấm ở dưới là băng đọng.",
+    "words": [
+     {
+      "jp": "冬",
+      "kana": "ふゆ",
+      "vi": "mùa đông"
+     },
+     {
+      "jp": "冬休み",
+      "kana": "ふゆやすみ",
+      "vi": "kỳ nghỉ đông"
+     }
+    ]
+   },
+   {
+    "c": "風",
+    "hv": "PHONG",
+    "vi": "gió; kiểu",
+    "on": [
+     "フウ"
+    ],
+    "kun": [
+     "かぜ"
+    ],
+    "tip": "Con sâu 虫 nấp trong khung để tránh gió.",
+    "words": [
+     {
+      "jp": "風",
+      "kana": "かぜ",
+      "vi": "gió"
+     },
+     {
+      "jp": "台風",
+      "kana": "たいふう",
+      "vi": "bão"
+     }
+    ]
+   },
+   {
+    "c": "空",
+    "hv": "KHÔNG",
+    "vi": "bầu trời; trống",
+    "on": [
+     "クウ"
+    ],
+    "kun": [
+     "そら",
+     "あ(く)"
+    ],
+    "tip": "Người thợ 工 khoét hang 穴: bên trong trống không.",
+    "words": [
+     {
+      "jp": "空",
+      "kana": "そら",
+      "vi": "bầu trời"
+     },
+     {
+      "jp": "空港",
+      "kana": "くうこう",
+      "vi": "sân bay"
+     }
+    ]
+   },
+   {
+    "c": "花",
+    "hv": "HOA",
+    "vi": "hoa",
+    "on": [
+     "カ"
+    ],
+    "kun": [
+     "はな"
+    ],
+    "tip": "Cỏ 艹 biến hóa 化 thành hoa.",
+    "words": [
+     {
+      "jp": "花",
+      "kana": "はな",
+      "vi": "hoa"
+     },
+     {
+      "jp": "花見",
+      "kana": "はなみ",
+      "vi": "ngắm hoa anh đào"
+     }
+    ]
+   },
+   {
+    "c": "海",
+    "hv": "HẢI",
+    "vi": "biển",
+    "on": [
+     "カイ"
+    ],
+    "kun": [
+     "うみ"
+    ],
+    "tip": "Nước 氵 mỗi 毎 ngày đều đổ về biển.",
+    "words": [
+     {
+      "jp": "海",
+      "kana": "うみ",
+      "vi": "biển"
+     },
+     {
+      "jp": "海外",
+      "kana": "かいがい",
+      "vi": "nước ngoài"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-6",
+  "level": "n4",
+  "emoji": "🍚",
+  "title": "Động vật và món ăn",
+  "chars": [
+   {
+    "c": "犬",
+    "hv": "KHUYỂN",
+    "vi": "chó",
+    "on": [
+     "ケン"
+    ],
+    "kun": [
+     "いぬ"
+    ],
+    "tip": "Chữ to 大 thêm một chấm là cái tai chó vểnh.",
+    "words": [
+     {
+      "jp": "犬",
+      "kana": "いぬ",
+      "vi": "con chó"
+     },
+     {
+      "jp": "子犬",
+      "kana": "こいぬ",
+      "vi": "chó con"
+     }
+    ]
+   },
+   {
+    "c": "牛",
+    "hv": "NGƯU",
+    "vi": "bò",
+    "on": [
+     "ギュウ"
+    ],
+    "kun": [
+     "うし"
+    ],
+    "tip": "Con bò có cái sừng ló lên trên.",
+    "words": [
+     {
+      "jp": "牛",
+      "kana": "うし",
+      "vi": "con bò"
+     },
+     {
+      "jp": "牛乳",
+      "kana": "ぎゅうにゅう",
+      "vi": "sữa bò"
+     }
+    ]
+   },
+   {
+    "c": "鳥",
+    "hv": "ĐIỂU",
+    "vi": "chim",
+    "on": [
+     "チョウ"
+    ],
+    "kun": [
+     "とり"
+    ],
+    "tip": "Con chim có mào, bốn chấm dưới là móng chân.",
+    "words": [
+     {
+      "jp": "鳥",
+      "kana": "とり",
+      "vi": "con chim"
+     },
+     {
+      "jp": "焼き鳥",
+      "kana": "やきとり",
+      "vi": "gà nướng xiên"
+     }
+    ]
+   },
+   {
+    "c": "魚",
+    "hv": "NGƯ",
+    "vi": "cá",
+    "on": [
+     "ギョ"
+    ],
+    "kun": [
+     "さかな"
+    ],
+    "tip": "Đầu cá ở trên, thân có vảy 田, bốn chấm là đuôi.",
+    "words": [
+     {
+      "jp": "魚",
+      "kana": "さかな",
+      "vi": "con cá"
+     },
+     {
+      "jp": "金魚",
+      "kana": "きんぎょ",
+      "vi": "cá vàng"
+     }
+    ]
+   },
+   {
+    "c": "肉",
+    "hv": "NHỤC",
+    "vi": "thịt",
+    "on": [
+     "ニク"
+    ],
+    "kun": [],
+    "tip": "Tảng thịt có các vân mỡ bên trong.",
+    "words": [
+     {
+      "jp": "肉",
+      "kana": "にく",
+      "vi": "thịt"
+     },
+     {
+      "jp": "牛肉",
+      "kana": "ぎゅうにく",
+      "vi": "thịt bò"
+     }
+    ]
+   },
+   {
+    "c": "茶",
+    "hv": "TRÀ",
+    "vi": "trà",
+    "on": [
+     "チャ",
+     "サ"
+    ],
+    "kun": [],
+    "tip": "Người 人 đứng giữa cỏ 艹 và cây 木 để hái trà.",
+    "words": [
+     {
+      "jp": "お茶",
+      "kana": "おちゃ",
+      "vi": "trà"
+     },
+     {
+      "jp": "茶色",
+      "kana": "ちゃいろ",
+      "vi": "màu nâu"
+     }
+    ]
+   },
+   {
+    "c": "飯",
+    "hv": "PHẠN",
+    "vi": "cơm; bữa ăn",
+    "on": [
+     "ハン"
+    ],
+    "kun": [
+     "めし"
+    ],
+    "tip": "Bộ thực 飠 cho biết đây là đồ ăn, âm ハン lấy từ 反.",
+    "words": [
+     {
+      "jp": "ご飯",
+      "kana": "ごはん",
+      "vi": "cơm"
+     },
+     {
+      "jp": "昼ご飯",
+      "kana": "ひるごはん",
+      "vi": "bữa trưa"
+     }
+    ]
+   },
+   {
+    "c": "味",
+    "hv": "VỊ",
+    "vi": "vị",
+    "on": [
+     "ミ"
+    ],
+    "kun": [
+     "あじ"
+    ],
+    "tip": "Miệng 口 nếm thử món chưa 未 biết vị.",
+    "words": [
+     {
+      "jp": "味",
+      "kana": "あじ",
+      "vi": "vị"
+     },
+     {
+      "jp": "意味",
+      "kana": "いみ",
+      "vi": "ý nghĩa"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-7",
+  "level": "n4",
+  "emoji": "🌅",
+  "title": "Các buổi trong ngày",
+  "chars": [
+   {
+    "c": "朝",
+    "hv": "TRIỀU",
+    "vi": "buổi sáng",
+    "on": [
+     "チョウ"
+    ],
+    "kun": [
+     "あさ"
+    ],
+    "tip": "Mặt trời 日 lên giữa đám cỏ, trăng 月 còn chưa lặn.",
+    "words": [
+     {
+      "jp": "朝",
+      "kana": "あさ",
+      "vi": "buổi sáng"
+     },
+     {
+      "jp": "朝ご飯",
+      "kana": "あさごはん",
+      "vi": "bữa sáng"
+     }
+    ]
+   },
+   {
+    "c": "昼",
+    "hv": "TRÚ",
+    "vi": "buổi trưa",
+    "on": [
+     "チュウ"
+    ],
+    "kun": [
+     "ひる"
+    ],
+    "tip": "Mặt trời 日 đã lên khỏi đường chân trời 一.",
+    "words": [
+     {
+      "jp": "昼",
+      "kana": "ひる",
+      "vi": "buổi trưa"
+     },
+     {
+      "jp": "昼休み",
+      "kana": "ひるやすみ",
+      "vi": "giờ nghỉ trưa"
+     }
+    ]
+   },
+   {
+    "c": "夜",
+    "hv": "DẠ",
+    "vi": "đêm",
+    "on": [
+     "ヤ"
+    ],
+    "kun": [
+     "よる",
+     "よ"
+    ],
+    "tip": "Dưới mái nhà có người 亻 ngắm trăng ban đêm.",
+    "words": [
+     {
+      "jp": "夜",
+      "kana": "よる",
+      "vi": "đêm"
+     },
+     {
+      "jp": "今夜",
+      "kana": "こんや",
+      "vi": "tối nay"
+     }
+    ]
+   },
+   {
+    "c": "夕",
+    "hv": "TỊCH",
+    "vi": "chiều tối",
+    "on": [
+     "セキ"
+    ],
+    "kun": [
+     "ゆう"
+    ],
+    "tip": "Mặt trăng 月 mới ló nên thiếu một nét.",
+    "words": [
+     {
+      "jp": "夕方",
+      "kana": "ゆうがた",
+      "vi": "chiều tối"
+     },
+     {
+      "jp": "夕食",
+      "kana": "ゆうしょく",
+      "vi": "bữa tối"
+     }
+    ]
+   },
+   {
+    "c": "曜",
+    "hv": "DIỆU",
+    "vi": "ngày trong tuần",
+    "on": [
+     "ヨウ"
+    ],
+    "kun": [],
+    "tip": "Mặt trời 日, đôi cánh 羽 và con chim 隹: ngày tháng bay đi.",
+    "words": [
+     {
+      "jp": "曜日",
+      "kana": "ようび",
+      "vi": "thứ trong tuần"
+     },
+     {
+      "jp": "日曜日",
+      "kana": "にちようび",
+      "vi": "Chủ nhật"
+     }
+    ]
+   },
+   {
+    "c": "週",
+    "hv": "CHU",
+    "vi": "tuần",
+    "on": [
+     "シュウ"
+    ],
+    "kun": [],
+    "tip": "Đi ⻌ hết một vòng 周 là một tuần.",
+    "words": [
+     {
+      "jp": "今週",
+      "kana": "こんしゅう",
+      "vi": "tuần này"
+     },
+     {
+      "jp": "週末",
+      "kana": "しゅうまつ",
+      "vi": "cuối tuần"
+     }
+    ]
+   },
+   {
+    "c": "早",
+    "hv": "TẢO",
+    "vi": "sớm",
+    "on": [
+     "ソウ"
+    ],
+    "kun": [
+     "はや(い)"
+    ],
+    "tip": "Mặt trời 日 vừa nhô lên trên ngọn cỏ 十: còn sớm.",
+    "words": [
+     {
+      "jp": "早い",
+      "kana": "はやい",
+      "vi": "sớm"
+     },
+     {
+      "jp": "早く",
+      "kana": "はやく",
+      "vi": "sớm, nhanh lên"
+     }
+    ]
+   },
+   {
+    "c": "度",
+    "hv": "ĐỘ",
+    "vi": "độ; lần",
+    "on": [
+     "ド"
+    ],
+    "kun": [
+     "たび"
+    ],
+    "tip": "Dưới mái 广, bàn tay 又 đo từng chút một.",
+    "words": [
+     {
+      "jp": "今度",
+      "kana": "こんど",
+      "vi": "lần này, lần tới"
+     },
+     {
+      "jp": "三十度",
+      "kana": "さんじゅうど",
+      "vi": "30 độ"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-8",
+  "level": "n4",
+  "emoji": "🏙️",
+  "title": "Phố xá",
+  "chars": [
+   {
+    "c": "町",
+    "hv": "ĐINH",
+    "vi": "thị trấn, phố",
+    "on": [
+     "チョウ"
+    ],
+    "kun": [
+     "まち"
+    ],
+    "tip": "Bên ruộng 田 có ngã ba đường 丁, thành khu phố.",
+    "words": [
+     {
+      "jp": "町",
+      "kana": "まち",
+      "vi": "thị trấn, phố"
+     },
+     {
+      "jp": "下町",
+      "kana": "したまち",
+      "vi": "khu phố cổ bình dân"
+     }
+    ]
+   },
+   {
+    "c": "京",
+    "hv": "KINH",
+    "vi": "kinh đô",
+    "on": [
+     "キョウ",
+     "ケイ"
+    ],
+    "kun": [],
+    "tip": "Cổng thành có mái, đứng trên nền cao: kinh đô.",
+    "words": [
+     {
+      "jp": "東京",
+      "kana": "とうきょう",
+      "vi": "Tokyo"
+     },
+     {
+      "jp": "京都",
+      "kana": "きょうと",
+      "vi": "Kyoto"
+     }
+    ]
+   },
+   {
+    "c": "地",
+    "hv": "ĐỊA",
+    "vi": "đất",
+    "on": [
+     "チ",
+     "ジ"
+    ],
+    "kun": [],
+    "tip": "Bộ thổ 土 đứng bên trái nên nghĩa là đất.",
+    "words": [
+     {
+      "jp": "地図",
+      "kana": "ちず",
+      "vi": "bản đồ"
+     },
+     {
+      "jp": "地震",
+      "kana": "じしん",
+      "vi": "động đất"
+     }
+    ]
+   },
+   {
+    "c": "場",
+    "hv": "TRƯỜNG",
+    "vi": "nơi, chỗ",
+    "on": [
+     "ジョウ"
+    ],
+    "kun": [
+     "ば"
+    ],
+    "tip": "Bãi đất 土 có nắng 日 chiếu, mọi người tụ lại.",
+    "words": [
+     {
+      "jp": "場所",
+      "kana": "ばしょ",
+      "vi": "địa điểm"
+     },
+     {
+      "jp": "工場",
+      "kana": "こうじょう",
+      "vi": "nhà máy"
+     }
+    ]
+   },
+   {
+    "c": "道",
+    "hv": "ĐẠO",
+    "vi": "con đường",
+    "on": [
+     "ドウ"
+    ],
+    "kun": [
+     "みち"
+    ],
+    "tip": "Cái đầu 首 dẫn bước chân ⻌ đi trên đường.",
+    "words": [
+     {
+      "jp": "道",
+      "kana": "みち",
+      "vi": "con đường"
+     },
+     {
+      "jp": "柔道",
+      "kana": "じゅうどう",
+      "vi": "Judo"
+     }
+    ]
+   },
+   {
+    "c": "駅",
+    "hv": "DỊCH",
+    "vi": "nhà ga",
+    "on": [
+     "エキ"
+    ],
+    "kun": [],
+    "tip": "Ngày xưa ga là trạm thay ngựa 馬.",
+    "words": [
+     {
+      "jp": "駅",
+      "kana": "えき",
+      "vi": "nhà ga"
+     },
+     {
+      "jp": "駅員",
+      "kana": "えきいん",
+      "vi": "nhân viên nhà ga"
+     }
+    ]
+   },
+   {
+    "c": "店",
+    "hv": "ĐIẾM",
+    "vi": "cửa hàng",
+    "on": [
+     "テン"
+    ],
+    "kun": [
+     "みせ"
+    ],
+    "tip": "Dưới mái 广 chiếm 占 một chỗ để bán hàng.",
+    "words": [
+     {
+      "jp": "店",
+      "kana": "みせ",
+      "vi": "cửa hàng"
+     },
+     {
+      "jp": "店員",
+      "kana": "てんいん",
+      "vi": "nhân viên cửa hàng"
+     }
+    ]
+   },
+   {
+    "c": "屋",
+    "hv": "ỐC",
+    "vi": "cửa hàng; mái nhà",
+    "on": [
+     "オク"
+    ],
+    "kun": [
+     "や"
+    ],
+    "tip": "Đi đến 至 dưới mái 尸 là tới cửa hàng.",
+    "words": [
+     {
+      "jp": "部屋",
+      "kana": "へや",
+      "vi": "căn phòng"
+     },
+     {
+      "jp": "本屋",
+      "kana": "ほんや",
+      "vi": "hiệu sách"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-9",
+  "level": "n4",
+  "emoji": "🏛️",
+  "title": "Công trình",
+  "chars": [
+   {
+    "c": "館",
+    "hv": "QUÁN",
+    "vi": "tòa nhà lớn",
+    "on": [
+     "カン"
+    ],
+    "kun": [],
+    "tip": "Tòa nhà của quan 官 có phục vụ ăn uống 飠.",
+    "words": [
+     {
+      "jp": "映画館",
+      "kana": "えいがかん",
+      "vi": "rạp chiếu phim"
+     },
+     {
+      "jp": "旅館",
+      "kana": "りょかん",
+      "vi": "nhà trọ kiểu Nhật"
+     }
+    ]
+   },
+   {
+    "c": "室",
+    "hv": "THẤT",
+    "vi": "phòng",
+    "on": [
+     "シツ"
+    ],
+    "kun": [],
+    "tip": "Dưới mái nhà 宀, đi đến 至 tận trong là căn phòng.",
+    "words": [
+     {
+      "jp": "教室",
+      "kana": "きょうしつ",
+      "vi": "phòng học"
+     },
+     {
+      "jp": "会議室",
+      "kana": "かいぎしつ",
+      "vi": "phòng họp"
+     }
+    ]
+   },
+   {
+    "c": "堂",
+    "hv": "ĐƯỜNG",
+    "vi": "sảnh, nhà lớn",
+    "on": [
+     "ドウ"
+    ],
+    "kun": [],
+    "tip": "Ngôi nhà lớn có mái, xây cao trên nền đất 土.",
+    "words": [
+     {
+      "jp": "食堂",
+      "kana": "しょくどう",
+      "vi": "nhà ăn"
+     },
+     {
+      "jp": "講堂",
+      "kana": "こうどう",
+      "vi": "giảng đường"
+     }
+    ]
+   },
+   {
+    "c": "台",
+    "hv": "ĐÀI",
+    "vi": "bệ; (đếm máy, xe)",
+    "on": [
+     "ダイ",
+     "タイ"
+    ],
+    "kun": [],
+    "tip": "Khối ム đặt trên cái bệ 口.",
+    "words": [
+     {
+      "jp": "台所",
+      "kana": "だいどころ",
+      "vi": "nhà bếp"
+     },
+     {
+      "jp": "一台",
+      "kana": "いちだい",
+      "vi": "một chiếc (xe, máy)"
+     }
+    ]
+   },
+   {
+    "c": "建",
+    "hv": "KIẾN",
+    "vi": "xây dựng",
+    "on": [
+     "ケン"
+    ],
+    "kun": [
+     "た(てる)"
+    ],
+    "tip": "Bàn tay cầm bút 聿 vẽ thiết kế rồi mới xây.",
+    "words": [
+     {
+      "jp": "建てる",
+      "kana": "たてる",
+      "vi": "xây"
+     },
+     {
+      "jp": "建物",
+      "kana": "たてもの",
+      "vi": "tòa nhà"
+     }
+    ]
+   },
+   {
+    "c": "図",
+    "hv": "ĐỒ",
+    "vi": "hình vẽ, bản đồ",
+    "on": [
+     "ズ",
+     "ト"
+    ],
+    "kun": [
+     "はか(る)"
+    ],
+    "tip": "Tờ bản đồ có khung, bên trong đánh dấu các điểm.",
+    "words": [
+     {
+      "jp": "地図",
+      "kana": "ちず",
+      "vi": "bản đồ"
+     },
+     {
+      "jp": "図書館",
+      "kana": "としょかん",
+      "vi": "thư viện"
+     }
+    ]
+   },
+   {
+    "c": "公",
+    "hv": "CÔNG",
+    "vi": "công cộng",
+    "on": [
+     "コウ"
+    ],
+    "kun": [
+     "おおやけ"
+    ],
+    "tip": "Chia 八 phần riêng ム ra cho mọi người: công cộng.",
+    "words": [
+     {
+      "jp": "公園",
+      "kana": "こうえん",
+      "vi": "công viên"
+     },
+     {
+      "jp": "公務員",
+      "kana": "こうむいん",
+      "vi": "công chức"
+     }
+    ]
+   },
+   {
+    "c": "工",
+    "hv": "CÔNG",
+    "vi": "thợ; chế tạo",
+    "on": [
+     "コウ",
+     "ク"
+    ],
+    "kun": [],
+    "tip": "Cây thước của người thợ.",
+    "words": [
+     {
+      "jp": "工場",
+      "kana": "こうじょう",
+      "vi": "nhà máy"
+     },
+     {
+      "jp": "工事",
+      "kana": "こうじ",
+      "vi": "công trình thi công"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-10",
+  "level": "n4",
+  "emoji": "💼",
+  "title": "Công việc",
+  "chars": [
+   {
+    "c": "会",
+    "hv": "HỘI",
+    "vi": "gặp; hội họp",
+    "on": [
+     "カイ"
+    ],
+    "kun": [
+     "あ(う)"
+    ],
+    "tip": "Mọi người 人 tụ dưới một mái để gặp nhau.",
+    "words": [
+     {
+      "jp": "会う",
+      "kana": "あう",
+      "vi": "gặp"
+     },
+     {
+      "jp": "会議",
+      "kana": "かいぎ",
+      "vi": "cuộc họp"
+     }
+    ]
+   },
+   {
+    "c": "社",
+    "hv": "XÃ",
+    "vi": "công ty; đền",
+    "on": [
+     "シャ"
+    ],
+    "kun": [
+     "やしろ"
+    ],
+    "tip": "Bàn thờ thần đất 土, nơi mọi người tụ họp.",
+    "words": [
+     {
+      "jp": "会社",
+      "kana": "かいしゃ",
+      "vi": "công ty"
+     },
+     {
+      "jp": "神社",
+      "kana": "じんじゃ",
+      "vi": "đền thờ Thần đạo"
+     }
+    ]
+   },
+   {
+    "c": "員",
+    "hv": "VIÊN",
+    "vi": "nhân viên, thành viên",
+    "on": [
+     "イン"
+    ],
+    "kun": [],
+    "tip": "Cái miệng 口 trên đồng tiền 貝: người làm được trả lương.",
+    "words": [
+     {
+      "jp": "会社員",
+      "kana": "かいしゃいん",
+      "vi": "nhân viên công ty"
+     },
+     {
+      "jp": "店員",
+      "kana": "てんいん",
+      "vi": "nhân viên cửa hàng"
+     }
+    ]
+   },
+   {
+    "c": "仕",
+    "hv": "SĨ",
+    "vi": "làm việc, phục vụ",
+    "on": [
+     "シ"
+    ],
+    "kun": [
+     "つか(える)"
+    ],
+    "tip": "Người 亻 làm kẻ sĩ 士 để phục vụ.",
+    "words": [
+     {
+      "jp": "仕事",
+      "kana": "しごと",
+      "vi": "công việc"
+     },
+     {
+      "jp": "仕方",
+      "kana": "しかた",
+      "vi": "cách làm"
+     }
+    ]
+   },
+   {
+    "c": "事",
+    "hv": "SỰ",
+    "vi": "việc",
+    "on": [
+     "ジ"
+    ],
+    "kun": [
+     "こと"
+    ],
+    "tip": "Bàn tay cầm bút ghi lại mọi việc.",
+    "words": [
+     {
+      "jp": "仕事",
+      "kana": "しごと",
+      "vi": "công việc"
+     },
+     {
+      "jp": "食事",
+      "kana": "しょくじ",
+      "vi": "bữa ăn"
+     }
+    ]
+   },
+   {
+    "c": "業",
+    "hv": "NGHIỆP",
+    "vi": "nghề, ngành",
+    "on": [
+     "ギョウ"
+    ],
+    "kun": [
+     "わざ"
+    ],
+    "tip": "Công việc chất đống như giá treo ở trên cây.",
+    "words": [
+     {
+      "jp": "授業",
+      "kana": "じゅぎょう",
+      "vi": "tiết học"
+     },
+     {
+      "jp": "卒業",
+      "kana": "そつぎょう",
+      "vi": "tốt nghiệp"
+     }
+    ]
+   },
+   {
+    "c": "者",
+    "hv": "GIẢ",
+    "vi": "người (làm gì đó)",
+    "on": [
+     "シャ"
+    ],
+    "kun": [
+     "もの"
+    ],
+    "tip": "Cụ già 耂 ngồi dưới nắng 日.",
+    "words": [
+     {
+      "jp": "医者",
+      "kana": "いしゃ",
+      "vi": "bác sĩ"
+     },
+     {
+      "jp": "学者",
+      "kana": "がくしゃ",
+      "vi": "học giả"
+     }
+    ]
+   },
+   {
+    "c": "私",
+    "hv": "TƯ",
+    "vi": "tôi; riêng tư",
+    "on": [
+     "シ"
+    ],
+    "kun": [
+     "わたし"
+    ],
+    "tip": "Ôm bó lúa 禾 về phần riêng ム của mình: của tôi!",
+    "words": [
+     {
+      "jp": "私",
+      "kana": "わたし",
+      "vi": "tôi"
+     },
+     {
+      "jp": "私立",
+      "kana": "しりつ",
+      "vi": "tư lập"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-11",
+  "level": "n4",
+  "emoji": "📖",
+  "title": "Học hành",
+  "chars": [
+   {
+    "c": "勉",
+    "hv": "MIỄN",
+    "vi": "cố gắng",
+    "on": [
+     "ベン"
+    ],
+    "kun": [],
+    "tip": "Bộ lực 力: phải dùng sức mới học được.",
+    "words": [
+     {
+      "jp": "勉強",
+      "kana": "べんきょう",
+      "vi": "học tập"
+     },
+     {
+      "jp": "勉強する",
+      "kana": "べんきょうする",
+      "vi": "học bài"
+     }
+    ]
+   },
+   {
+    "c": "強",
+    "hv": "CƯỜNG",
+    "vi": "mạnh",
+    "on": [
+     "キョウ"
+    ],
+    "kun": [
+     "つよ(い)"
+    ],
+    "tip": "Cung 弓 cứng và con bọ 虫 có vỏ: rất khỏe.",
+    "words": [
+     {
+      "jp": "強い",
+      "kana": "つよい",
+      "vi": "mạnh"
+     },
+     {
+      "jp": "勉強",
+      "kana": "べんきょう",
+      "vi": "học tập"
+     }
+    ]
+   },
+   {
+    "c": "教",
+    "hv": "GIÁO",
+    "vi": "dạy",
+    "on": [
+     "キョウ"
+    ],
+    "kun": [
+     "おし(える)"
+    ],
+    "tip": "Người lớn 耂 dạy đứa trẻ 子.",
+    "words": [
+     {
+      "jp": "教える",
+      "kana": "おしえる",
+      "vi": "dạy, chỉ cho"
+     },
+     {
+      "jp": "教室",
+      "kana": "きょうしつ",
+      "vi": "phòng học"
+     }
+    ]
+   },
+   {
+    "c": "習",
+    "hv": "TẬP",
+    "vi": "tập, học",
+    "on": [
+     "シュウ"
+    ],
+    "kun": [
+     "なら(う)"
+    ],
+    "tip": "Chim non vỗ cánh 羽 tập bay.",
+    "words": [
+     {
+      "jp": "習う",
+      "kana": "ならう",
+      "vi": "học (từ ai đó)"
+     },
+     {
+      "jp": "練習",
+      "kana": "れんしゅう",
+      "vi": "luyện tập"
+     }
+    ]
+   },
+   {
+    "c": "研",
+    "hv": "NGHIÊN",
+    "vi": "mài; nghiên cứu",
+    "on": [
+     "ケン"
+    ],
+    "kun": [
+     "と(ぐ)"
+    ],
+    "tip": "Mài đá 石 cho phẳng, như mài giũa kiến thức.",
+    "words": [
+     {
+      "jp": "研究",
+      "kana": "けんきゅう",
+      "vi": "nghiên cứu"
+     },
+     {
+      "jp": "研究室",
+      "kana": "けんきゅうしつ",
+      "vi": "phòng nghiên cứu"
+     }
+    ]
+   },
+   {
+    "c": "究",
+    "hv": "CỨU",
+    "vi": "tìm đến cùng",
+    "on": [
+     "キュウ"
+    ],
+    "kun": [],
+    "tip": "Chui vào hang 穴 tìm đến tận cùng, số lớn nhất 九.",
+    "words": [
+     {
+      "jp": "研究",
+      "kana": "けんきゅう",
+      "vi": "nghiên cứu"
+     },
+     {
+      "jp": "研究者",
+      "kana": "けんきゅうしゃ",
+      "vi": "nhà nghiên cứu"
+     }
+    ]
+   },
+   {
+    "c": "題",
+    "hv": "ĐỀ",
+    "vi": "đề, chủ đề",
+    "on": [
+     "ダイ"
+    ],
+    "kun": [],
+    "tip": "Phần 頁 bên phải là cái đầu trang, nơi ghi đề bài.",
+    "words": [
+     {
+      "jp": "問題",
+      "kana": "もんだい",
+      "vi": "vấn đề, câu hỏi"
+     },
+     {
+      "jp": "宿題",
+      "kana": "しゅくだい",
+      "vi": "bài tập về nhà"
+     }
+    ]
+   },
+   {
+    "c": "問",
+    "hv": "VẤN",
+    "vi": "hỏi",
+    "on": [
+     "モン"
+    ],
+    "kun": [
+     "と(う)"
+    ],
+    "tip": "Cái miệng 口 đứng ở cửa 門 để hỏi.",
+    "words": [
+     {
+      "jp": "問題",
+      "kana": "もんだい",
+      "vi": "vấn đề, câu hỏi"
+     },
+     {
+      "jp": "質問",
+      "kana": "しつもん",
+      "vi": "câu hỏi"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-12",
+  "level": "n4",
+  "emoji": "📝",
+  "title": "Thi cử",
+  "chars": [
+   {
+    "c": "答",
+    "hv": "ĐÁP",
+    "vi": "trả lời",
+    "on": [
+     "トウ"
+    ],
+    "kun": [
+     "こた(える)"
+    ],
+    "tip": "Viết câu trả lời hợp 合 lý lên thẻ tre 竹.",
+    "words": [
+     {
+      "jp": "答える",
+      "kana": "こたえる",
+      "vi": "trả lời"
+     },
+     {
+      "jp": "答え",
+      "kana": "こたえ",
+      "vi": "câu trả lời"
+     }
+    ]
+   },
+   {
+    "c": "試",
+    "hv": "THÍ",
+    "vi": "thử",
+    "on": [
+     "シ"
+    ],
+    "kun": [
+     "ため(す)"
+    ],
+    "tip": "Dùng lời 言 hỏi theo khuôn mẫu 式 để kiểm tra.",
+    "words": [
+     {
+      "jp": "試験",
+      "kana": "しけん",
+      "vi": "kỳ thi"
+     },
+     {
+      "jp": "試合",
+      "kana": "しあい",
+      "vi": "trận đấu"
+     }
+    ]
+   },
+   {
+    "c": "験",
+    "hv": "NGHIỆM",
+    "vi": "kiểm nghiệm",
+    "on": [
+     "ケン"
+    ],
+    "kun": [],
+    "tip": "Cưỡi thử con ngựa 馬 mới biết ngựa hay.",
+    "words": [
+     {
+      "jp": "試験",
+      "kana": "しけん",
+      "vi": "kỳ thi"
+     },
+     {
+      "jp": "経験",
+      "kana": "けいけん",
+      "vi": "kinh nghiệm"
+     }
+    ]
+   },
+   {
+    "c": "字",
+    "hv": "TỰ",
+    "vi": "chữ",
+    "on": [
+     "ジ"
+    ],
+    "kun": [],
+    "tip": "Đứa trẻ 子 ngồi dưới mái nhà 宀 tập viết chữ.",
+    "words": [
+     {
+      "jp": "漢字",
+      "kana": "かんじ",
+      "vi": "chữ Hán"
+     },
+     {
+      "jp": "文字",
+      "kana": "もじ",
+      "vi": "chữ viết"
+     }
+    ]
+   },
+   {
+    "c": "文",
+    "hv": "VĂN",
+    "vi": "câu, văn",
+    "on": [
+     "ブン",
+     "モン"
+    ],
+    "kun": [],
+    "tip": "Các nét bắt chéo như hoa văn.",
+    "words": [
+     {
+      "jp": "文化",
+      "kana": "ぶんか",
+      "vi": "văn hóa"
+     },
+     {
+      "jp": "作文",
+      "kana": "さくぶん",
+      "vi": "bài văn"
+     }
+    ]
+   },
+   {
+    "c": "漢",
+    "hv": "HÁN",
+    "vi": "Hán, Trung Hoa",
+    "on": [
+     "カン"
+    ],
+    "kun": [],
+    "tip": "Bộ nước 氵: tên gọi từ sông Hán.",
+    "words": [
+     {
+      "jp": "漢字",
+      "kana": "かんじ",
+      "vi": "chữ Hán"
+     },
+     {
+      "jp": "漢語",
+      "kana": "かんご",
+      "vi": "từ gốc Hán"
+     }
+    ]
+   },
+   {
+    "c": "英",
+    "hv": "ANH",
+    "vi": "nước Anh; tài giỏi",
+    "on": [
+     "エイ"
+    ],
+    "kun": [],
+    "tip": "Bông hoa 艹 nở ở chính giữa 央, nổi bật nhất.",
+    "words": [
+     {
+      "jp": "英語",
+      "kana": "えいご",
+      "vi": "tiếng Anh"
+     },
+     {
+      "jp": "英国",
+      "kana": "えいこく",
+      "vi": "nước Anh"
+     }
+    ]
+   },
+   {
+    "c": "質",
+    "hv": "CHẤT",
+    "vi": "chất lượng",
+    "on": [
+     "シツ"
+    ],
+    "kun": [],
+    "tip": "Hai cái rìu 斤 đổi lấy tiền 貝, phải xem chất lượng.",
+    "words": [
+     {
+      "jp": "質問",
+      "kana": "しつもん",
+      "vi": "câu hỏi"
+     },
+     {
+      "jp": "品質",
+      "kana": "ひんしつ",
+      "vi": "chất lượng"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-13",
+  "level": "n4",
+  "emoji": "🚶",
+  "title": "Di chuyển",
+  "chars": [
+   {
+    "c": "動",
+    "hv": "ĐỘNG",
+    "vi": "chuyển động",
+    "on": [
+     "ドウ"
+    ],
+    "kun": [
+     "うご(く)"
+    ],
+    "tip": "Vật nặng 重 phải dùng sức 力 mới chuyển động.",
+    "words": [
+     {
+      "jp": "動く",
+      "kana": "うごく",
+      "vi": "chuyển động"
+     },
+     {
+      "jp": "動物",
+      "kana": "どうぶつ",
+      "vi": "động vật"
+     }
+    ]
+   },
+   {
+    "c": "運",
+    "hv": "VẬN",
+    "vi": "chở; vận may",
+    "on": [
+     "ウン"
+    ],
+    "kun": [
+     "はこ(ぶ)"
+    ],
+    "tip": "Xe 車 có mui đi ⻌ chở đồ.",
+    "words": [
+     {
+      "jp": "運ぶ",
+      "kana": "はこぶ",
+      "vi": "chở, bê"
+     },
+     {
+      "jp": "運動",
+      "kana": "うんどう",
+      "vi": "vận động"
+     }
+    ]
+   },
+   {
+    "c": "転",
+    "hv": "CHUYỂN",
+    "vi": "lăn, xoay",
+    "on": [
+     "テン"
+    ],
+    "kun": [
+     "ころ(ぶ)"
+    ],
+    "tip": "Bánh xe 車 lăn tròn.",
+    "words": [
+     {
+      "jp": "自転車",
+      "kana": "じてんしゃ",
+      "vi": "xe đạp"
+     },
+     {
+      "jp": "運転",
+      "kana": "うんてん",
+      "vi": "lái xe"
+     }
+    ]
+   },
+   {
+    "c": "通",
+    "hv": "THÔNG",
+    "vi": "đi qua, thông",
+    "on": [
+     "ツウ"
+    ],
+    "kun": [
+     "とお(る)",
+     "かよ(う)"
+    ],
+    "tip": "Bước chân ⻌ đi xuyên qua lối đi.",
+    "words": [
+     {
+      "jp": "通る",
+      "kana": "とおる",
+      "vi": "đi qua"
+     },
+     {
+      "jp": "交通",
+      "kana": "こうつう",
+      "vi": "giao thông"
+     }
+    ]
+   },
+   {
+    "c": "走",
+    "hv": "TẨU",
+    "vi": "chạy",
+    "on": [
+     "ソウ"
+    ],
+    "kun": [
+     "はし(る)"
+    ],
+    "tip": "Chân bước dài trên đất 土: đang chạy.",
+    "words": [
+     {
+      "jp": "走る",
+      "kana": "はしる",
+      "vi": "chạy"
+     },
+     {
+      "jp": "走り方",
+      "kana": "はしりかた",
+      "vi": "cách chạy"
+     }
+    ]
+   },
+   {
+    "c": "歩",
+    "hv": "BỘ",
+    "vi": "đi bộ",
+    "on": [
+     "ホ"
+    ],
+    "kun": [
+     "ある(く)"
+    ],
+    "tip": "Dừng 止 một chút 少 rồi lại bước: đi bộ.",
+    "words": [
+     {
+      "jp": "歩く",
+      "kana": "あるく",
+      "vi": "đi bộ"
+     },
+     {
+      "jp": "散歩",
+      "kana": "さんぽ",
+      "vi": "đi dạo"
+     }
+    ]
+   },
+   {
+    "c": "起",
+    "hv": "KHỞI",
+    "vi": "thức dậy",
+    "on": [
+     "キ"
+    ],
+    "kun": [
+     "お(きる)"
+    ],
+    "tip": "Tự mình 己 nhấc chân chạy 走: dậy thôi!",
+    "words": [
+     {
+      "jp": "起きる",
+      "kana": "おきる",
+      "vi": "thức dậy"
+     },
+     {
+      "jp": "起こす",
+      "kana": "おこす",
+      "vi": "đánh thức"
+     }
+    ]
+   },
+   {
+    "c": "止",
+    "hv": "CHỈ",
+    "vi": "dừng",
+    "on": [
+     "シ"
+    ],
+    "kun": [
+     "と(まる)",
+     "や(める)"
+    ],
+    "tip": "Hình bàn chân đứng yên một chỗ.",
+    "words": [
+     {
+      "jp": "止まる",
+      "kana": "とまる",
+      "vi": "dừng lại"
+     },
+     {
+      "jp": "中止",
+      "kana": "ちゅうし",
+      "vi": "hủy, ngừng"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-14",
+  "level": "n4",
+  "emoji": "🚏",
+  "title": "Đi và đến",
+  "chars": [
+   {
+    "c": "送",
+    "hv": "TỐNG",
+    "vi": "gửi, tiễn",
+    "on": [
+     "ソウ"
+    ],
+    "kun": [
+     "おく(る)"
+    ],
+    "tip": "Bước chân ⻌ đi theo để tiễn.",
+    "words": [
+     {
+      "jp": "送る",
+      "kana": "おくる",
+      "vi": "gửi, tiễn"
+     },
+     {
+      "jp": "放送",
+      "kana": "ほうそう",
+      "vi": "phát sóng"
+     }
+    ]
+   },
+   {
+    "c": "去",
+    "hv": "KHỨ",
+    "vi": "đi mất; đã qua",
+    "on": [
+     "キョ",
+     "コ"
+    ],
+    "kun": [
+     "さ(る)"
+    ],
+    "tip": "Rời mảnh đất 土, mang theo phần riêng ム.",
+    "words": [
+     {
+      "jp": "去年",
+      "kana": "きょねん",
+      "vi": "năm ngoái"
+     },
+     {
+      "jp": "去る",
+      "kana": "さる",
+      "vi": "rời đi"
+     }
+    ]
+   },
+   {
+    "c": "帰",
+    "hv": "QUY",
+    "vi": "trở về",
+    "on": [
+     "キ"
+    ],
+    "kun": [
+     "かえ(る)"
+    ],
+    "tip": "Cầm cây chổi 帚 về nhà quét dọn.",
+    "words": [
+     {
+      "jp": "帰る",
+      "kana": "かえる",
+      "vi": "về nhà"
+     },
+     {
+      "jp": "帰国",
+      "kana": "きこく",
+      "vi": "về nước"
+     }
+    ]
+   },
+   {
+    "c": "着",
+    "hv": "TRƯỚC",
+    "vi": "mặc; đến nơi",
+    "on": [
+     "チャク"
+    ],
+    "kun": [
+     "き(る)",
+     "つ(く)"
+    ],
+    "tip": "Mắt 目 nhìn bộ áo lông cừu 羊 rồi mặc vào.",
+    "words": [
+     {
+      "jp": "着る",
+      "kana": "きる",
+      "vi": "mặc"
+     },
+     {
+      "jp": "着く",
+      "kana": "つく",
+      "vi": "đến nơi"
+     }
+    ]
+   },
+   {
+    "c": "発",
+    "hv": "PHÁT",
+    "vi": "xuất phát",
+    "on": [
+     "ハツ"
+    ],
+    "kun": [],
+    "tip": "Phần trên là hai bàn chân bắt đầu bước đi.",
+    "words": [
+     {
+      "jp": "出発",
+      "kana": "しゅっぱつ",
+      "vi": "xuất phát"
+     },
+     {
+      "jp": "発音",
+      "kana": "はつおん",
+      "vi": "phát âm"
+     }
+    ]
+   },
+   {
+    "c": "近",
+    "hv": "CẬN",
+    "vi": "gần",
+    "on": [
+     "キン"
+    ],
+    "kun": [
+     "ちか(い)"
+    ],
+    "tip": "Cầm rìu 斤 đi ⻌ một quãng gần để đốn củi.",
+    "words": [
+     {
+      "jp": "近い",
+      "kana": "ちかい",
+      "vi": "gần"
+     },
+     {
+      "jp": "近所",
+      "kana": "きんじょ",
+      "vi": "hàng xóm"
+     }
+    ]
+   },
+   {
+    "c": "始",
+    "hv": "THỦY",
+    "vi": "bắt đầu",
+    "on": [
+     "シ"
+    ],
+    "kun": [
+     "はじ(まる)"
+    ],
+    "tip": "Người mẹ 女 là nơi bắt đầu của mọi người.",
+    "words": [
+     {
+      "jp": "始まる",
+      "kana": "はじまる",
+      "vi": "bắt đầu"
+     },
+     {
+      "jp": "開始",
+      "kana": "かいし",
+      "vi": "sự bắt đầu"
+     }
+    ]
+   },
+   {
+    "c": "終",
+    "hv": "CHUNG",
+    "vi": "kết thúc",
+    "on": [
+     "シュウ"
+    ],
+    "kun": [
+     "お(わる)"
+    ],
+    "tip": "Cuối cuộn chỉ 糸, và mùa đông 冬 là cuối năm.",
+    "words": [
+     {
+      "jp": "終わる",
+      "kana": "おわる",
+      "vi": "kết thúc"
+     },
+     {
+      "jp": "終電",
+      "kana": "しゅうでん",
+      "vi": "chuyến tàu cuối"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-15",
+  "level": "n4",
+  "emoji": "🛍️",
+  "title": "Mua bán, vay mượn",
+  "chars": [
+   {
+    "c": "買",
+    "hv": "MÃI",
+    "vi": "mua",
+    "on": [
+     "バイ"
+    ],
+    "kun": [
+     "か(う)"
+    ],
+    "tip": "Cái lưới 罒 đựng đầy tiền 貝 để đi mua.",
+    "words": [
+     {
+      "jp": "買う",
+      "kana": "かう",
+      "vi": "mua"
+     },
+     {
+      "jp": "買い物",
+      "kana": "かいもの",
+      "vi": "mua sắm"
+     }
+    ]
+   },
+   {
+    "c": "売",
+    "hv": "MẠI",
+    "vi": "bán",
+    "on": [
+     "バイ"
+    ],
+    "kun": [
+     "う(る)"
+    ],
+    "tip": "Người đứng rao trước quầy có mái.",
+    "words": [
+     {
+      "jp": "売る",
+      "kana": "うる",
+      "vi": "bán"
+     },
+     {
+      "jp": "売店",
+      "kana": "ばいてん",
+      "vi": "quầy bán hàng"
+     }
+    ]
+   },
+   {
+    "c": "借",
+    "hv": "TÁ",
+    "vi": "vay, mượn",
+    "on": [
+     "シャク"
+    ],
+    "kun": [
+     "か(りる)"
+    ],
+    "tip": "Người 亻 mượn đồ từ ngày xưa 昔 đến giờ chưa trả.",
+    "words": [
+     {
+      "jp": "借りる",
+      "kana": "かりる",
+      "vi": "mượn, vay"
+     },
+     {
+      "jp": "借金",
+      "kana": "しゃっきん",
+      "vi": "tiền nợ"
+     }
+    ]
+   },
+   {
+    "c": "貸",
+    "hv": "THẢI",
+    "vi": "cho mượn",
+    "on": [
+     "タイ"
+    ],
+    "kun": [
+     "か(す)"
+    ],
+    "tip": "Đưa tiền 貝 cho người dùng thay 代.",
+    "words": [
+     {
+      "jp": "貸す",
+      "kana": "かす",
+      "vi": "cho mượn"
+     },
+     {
+      "jp": "貸し出し",
+      "kana": "かしだし",
+      "vi": "việc cho mượn"
+     }
+    ]
+   },
+   {
+    "c": "物",
+    "hv": "VẬT",
+    "vi": "đồ vật",
+    "on": [
+     "ブツ",
+     "モツ"
+    ],
+    "kun": [
+     "もの"
+    ],
+    "tip": "Con bò 牛 là vật quý của nhà nông.",
+    "words": [
+     {
+      "jp": "食べ物",
+      "kana": "たべもの",
+      "vi": "đồ ăn"
+     },
+     {
+      "jp": "荷物",
+      "kana": "にもつ",
+      "vi": "hành lý"
+     }
+    ]
+   },
+   {
+    "c": "品",
+    "hv": "PHẨM",
+    "vi": "hàng hóa",
+    "on": [
+     "ヒン"
+    ],
+    "kun": [
+     "しな"
+    ],
+    "tip": "Ba cái hộp 口 xếp chồng: hàng hóa.",
+    "words": [
+     {
+      "jp": "品物",
+      "kana": "しなもの",
+      "vi": "món hàng"
+     },
+     {
+      "jp": "作品",
+      "kana": "さくひん",
+      "vi": "tác phẩm"
+     }
+    ]
+   },
+   {
+    "c": "料",
+    "hv": "LIỆU",
+    "vi": "phí; nguyên liệu",
+    "on": [
+     "リョウ"
+    ],
+    "kun": [],
+    "tip": "Lấy đấu 斗 đong gạo 米.",
+    "words": [
+     {
+      "jp": "料理",
+      "kana": "りょうり",
+      "vi": "món ăn"
+     },
+     {
+      "jp": "料金",
+      "kana": "りょうきん",
+      "vi": "tiền phí"
+     }
+    ]
+   },
+   {
+    "c": "有",
+    "hv": "HỮU",
+    "vi": "có",
+    "on": [
+     "ユウ"
+    ],
+    "kun": [
+     "あ(る)"
+    ],
+    "tip": "Bàn tay cầm miếng thịt: có đồ ăn.",
+    "words": [
+     {
+      "jp": "有名",
+      "kana": "ゆうめい",
+      "vi": "nổi tiếng"
+     },
+     {
+      "jp": "有る",
+      "kana": "ある",
+      "vi": "có"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-16",
+  "level": "n4",
+  "emoji": "🛠️",
+  "title": "Làm và dùng",
+  "chars": [
+   {
+    "c": "作",
+    "hv": "TÁC",
+    "vi": "làm, tạo ra",
+    "on": [
+     "サク",
+     "サ"
+    ],
+    "kun": [
+     "つく(る)"
+    ],
+    "tip": "Người 亻 đang chế tạo đồ.",
+    "words": [
+     {
+      "jp": "作る",
+      "kana": "つくる",
+      "vi": "làm, nấu"
+     },
+     {
+      "jp": "作文",
+      "kana": "さくぶん",
+      "vi": "bài văn"
+     }
+    ]
+   },
+   {
+    "c": "使",
+    "hv": "SỬ",
+    "vi": "dùng",
+    "on": [
+     "シ"
+    ],
+    "kun": [
+     "つか(う)"
+    ],
+    "tip": "Người 亻 làm quan 吏 thì sai khiến, sử dụng.",
+    "words": [
+     {
+      "jp": "使う",
+      "kana": "つかう",
+      "vi": "dùng"
+     },
+     {
+      "jp": "大使館",
+      "kana": "たいしかん",
+      "vi": "đại sứ quán"
+     }
+    ]
+   },
+   {
+    "c": "用",
+    "hv": "DỤNG",
+    "vi": "dùng; việc",
+    "on": [
+     "ヨウ"
+    ],
+    "kun": [
+     "もち(いる)"
+    ],
+    "tip": "Tấm lưới chia ô, thứ hữu dụng.",
+    "words": [
+     {
+      "jp": "用事",
+      "kana": "ようじ",
+      "vi": "việc bận"
+     },
+     {
+      "jp": "利用",
+      "kana": "りよう",
+      "vi": "sử dụng"
+     }
+    ]
+   },
+   {
+    "c": "持",
+    "hv": "TRÌ",
+    "vi": "cầm, có",
+    "on": [
+     "ジ"
+    ],
+    "kun": [
+     "も(つ)"
+    ],
+    "tip": "Bàn tay 扌 cầm đồ vào chùa 寺.",
+    "words": [
+     {
+      "jp": "持つ",
+      "kana": "もつ",
+      "vi": "cầm, có"
+     },
+     {
+      "jp": "気持ち",
+      "kana": "きもち",
+      "vi": "cảm giác"
+     }
+    ]
+   },
+   {
+    "c": "待",
+    "hv": "ĐÃI",
+    "vi": "chờ",
+    "on": [
+     "タイ"
+    ],
+    "kun": [
+     "ま(つ)"
+    ],
+    "tip": "Đứng bên đường 彳 trước chùa 寺 để chờ.",
+    "words": [
+     {
+      "jp": "待つ",
+      "kana": "まつ",
+      "vi": "chờ"
+     },
+     {
+      "jp": "招待",
+      "kana": "しょうたい",
+      "vi": "mời"
+     }
+    ]
+   },
+   {
+    "c": "切",
+    "hv": "THIẾT",
+    "vi": "cắt",
+    "on": [
+     "セツ"
+    ],
+    "kun": [
+     "き(る)"
+    ],
+    "tip": "Con dao 刀 chém bảy 七 nhát.",
+    "words": [
+     {
+      "jp": "切る",
+      "kana": "きる",
+      "vi": "cắt"
+     },
+     {
+      "jp": "切手",
+      "kana": "きって",
+      "vi": "tem thư"
+     }
+    ]
+   },
+   {
+    "c": "集",
+    "hv": "TẬP",
+    "vi": "tụ tập",
+    "on": [
+     "シュウ"
+    ],
+    "kun": [
+     "あつ(まる)"
+    ],
+    "tip": "Chim 隹 đậu kín trên cây 木.",
+    "words": [
+     {
+      "jp": "集まる",
+      "kana": "あつまる",
+      "vi": "tụ tập"
+     },
+     {
+      "jp": "集合",
+      "kana": "しゅうごう",
+      "vi": "tập hợp"
+     }
+    ]
+   },
+   {
+    "c": "開",
+    "hv": "KHAI",
+    "vi": "mở",
+    "on": [
+     "カイ"
+    ],
+    "kun": [
+     "あ(ける)",
+     "ひら(く)"
+    ],
+    "tip": "Hai tay kéo then để mở cửa 門.",
+    "words": [
+     {
+      "jp": "開ける",
+      "kana": "あける",
+      "vi": "mở"
+     },
+     {
+      "jp": "開く",
+      "kana": "ひらく",
+      "vi": "mở ra"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-17",
+  "level": "n4",
+  "emoji": "💭",
+  "title": "Suy nghĩ",
+  "chars": [
+   {
+    "c": "思",
+    "hv": "TƯ",
+    "vi": "nghĩ",
+    "on": [
+     "シ"
+    ],
+    "kun": [
+     "おも(う)"
+    ],
+    "tip": "Trái tim 心 nghĩ về thửa ruộng 田 ở quê.",
+    "words": [
+     {
+      "jp": "思う",
+      "kana": "おもう",
+      "vi": "nghĩ"
+     },
+     {
+      "jp": "思い出",
+      "kana": "おもいで",
+      "vi": "kỷ niệm"
+     }
+    ]
+   },
+   {
+    "c": "考",
+    "hv": "KHẢO",
+    "vi": "suy nghĩ kỹ",
+    "on": [
+     "コウ"
+    ],
+    "kun": [
+     "かんが(える)"
+    ],
+    "tip": "Cụ già 耂 chống gậy, ngẫm nghĩ.",
+    "words": [
+     {
+      "jp": "考える",
+      "kana": "かんがえる",
+      "vi": "suy nghĩ"
+     },
+     {
+      "jp": "参考",
+      "kana": "さんこう",
+      "vi": "tham khảo"
+     }
+    ]
+   },
+   {
+    "c": "知",
+    "hv": "TRI",
+    "vi": "biết",
+    "on": [
+     "チ"
+    ],
+    "kun": [
+     "し(る)"
+    ],
+    "tip": "Miệng 口 nói nhanh như tên 矢 bắn vì đã biết.",
+    "words": [
+     {
+      "jp": "知る",
+      "kana": "しる",
+      "vi": "biết"
+     },
+     {
+      "jp": "知らせる",
+      "kana": "しらせる",
+      "vi": "thông báo"
+     }
+    ]
+   },
+   {
+    "c": "意",
+    "hv": "Ý",
+    "vi": "ý",
+    "on": [
+     "イ"
+    ],
+    "kun": [],
+    "tip": "Âm thanh 音 phát ra từ trái tim 心 là ý nghĩ.",
+    "words": [
+     {
+      "jp": "意味",
+      "kana": "いみ",
+      "vi": "ý nghĩa"
+     },
+     {
+      "jp": "意見",
+      "kana": "いけん",
+      "vi": "ý kiến"
+     }
+    ]
+   },
+   {
+    "c": "言",
+    "hv": "NGÔN",
+    "vi": "nói",
+    "on": [
+     "ゲン",
+     "ゴン"
+    ],
+    "kun": [
+     "い(う)",
+     "こと"
+    ],
+    "tip": "Từ miệng 口 bay lên những dòng chữ.",
+    "words": [
+     {
+      "jp": "言う",
+      "kana": "いう",
+      "vi": "nói"
+     },
+     {
+      "jp": "言葉",
+      "kana": "ことば",
+      "vi": "từ ngữ"
+     }
+    ]
+   },
+   {
+    "c": "計",
+    "hv": "KẾ",
+    "vi": "đo, tính",
+    "on": [
+     "ケイ"
+    ],
+    "kun": [
+     "はか(る)"
+    ],
+    "tip": "Miệng 言 đếm đến mười 十.",
+    "words": [
+     {
+      "jp": "時計",
+      "kana": "とけい",
+      "vi": "đồng hồ"
+     },
+     {
+      "jp": "計画",
+      "kana": "けいかく",
+      "vi": "kế hoạch"
+     }
+    ]
+   },
+   {
+    "c": "楽",
+    "hv": "LẠC, NHẠC",
+    "vi": "vui; âm nhạc",
+    "on": [
+     "ラク",
+     "ガク"
+    ],
+    "kun": [
+     "たの(しい)"
+    ],
+    "tip": "Cái trống trắng 白 đặt trên giá gỗ 木.",
+    "words": [
+     {
+      "jp": "楽しい",
+      "kana": "たのしい",
+      "vi": "vui"
+     },
+     {
+      "jp": "音楽",
+      "kana": "おんがく",
+      "vi": "âm nhạc"
+     }
+    ]
+   },
+   {
+    "c": "悪",
+    "hv": "ÁC",
+    "vi": "xấu",
+    "on": [
+     "アク"
+    ],
+    "kun": [
+     "わる(い)"
+    ],
+    "tip": "Trái tim 心 bị đè nén nên hóa xấu.",
+    "words": [
+     {
+      "jp": "悪い",
+      "kana": "わるい",
+      "vi": "xấu"
+     },
+     {
+      "jp": "悪口",
+      "kana": "わるぐち",
+      "vi": "lời nói xấu"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-18",
+  "level": "n4",
+  "emoji": "🎬",
+  "title": "Giải trí",
+  "chars": [
+   {
+    "c": "音",
+    "hv": "ÂM",
+    "vi": "âm thanh",
+    "on": [
+     "オン"
+    ],
+    "kun": [
+     "おと"
+    ],
+    "tip": "Đứng 立 hát dưới nắng 日.",
+    "words": [
+     {
+      "jp": "音",
+      "kana": "おと",
+      "vi": "âm thanh"
+     },
+     {
+      "jp": "音楽",
+      "kana": "おんがく",
+      "vi": "âm nhạc"
+     }
+    ]
+   },
+   {
+    "c": "歌",
+    "hv": "CA",
+    "vi": "bài hát",
+    "on": [
+     "カ"
+    ],
+    "kun": [
+     "うた",
+     "うた(う)"
+    ],
+    "tip": "Bên phải 欠 là người há miệng hát.",
+    "words": [
+     {
+      "jp": "歌",
+      "kana": "うた",
+      "vi": "bài hát"
+     },
+     {
+      "jp": "歌手",
+      "kana": "かしゅ",
+      "vi": "ca sĩ"
+     }
+    ]
+   },
+   {
+    "c": "映",
+    "hv": "ÁNH",
+    "vi": "chiếu",
+    "on": [
+     "エイ"
+    ],
+    "kun": [
+     "うつ(る)"
+    ],
+    "tip": "Ánh sáng 日 rọi vào chính giữa 央 màn hình.",
+    "words": [
+     {
+      "jp": "映画",
+      "kana": "えいが",
+      "vi": "phim"
+     },
+     {
+      "jp": "映る",
+      "kana": "うつる",
+      "vi": "được chiếu lên"
+     }
+    ]
+   },
+   {
+    "c": "画",
+    "hv": "HỌA",
+    "vi": "tranh; nét",
+    "on": [
+     "ガ",
+     "カク"
+    ],
+    "kun": [],
+    "tip": "Bức tranh thửa ruộng 田 đặt trong khung.",
+    "words": [
+     {
+      "jp": "映画",
+      "kana": "えいが",
+      "vi": "phim"
+     },
+     {
+      "jp": "計画",
+      "kana": "けいかく",
+      "vi": "kế hoạch"
+     }
+    ]
+   },
+   {
+    "c": "写",
+    "hv": "TẢ",
+    "vi": "chép; chụp",
+    "on": [
+     "シャ"
+    ],
+    "kun": [
+     "うつ(す)"
+    ],
+    "tip": "Dưới mái che, ngồi chép lại từng nét.",
+    "words": [
+     {
+      "jp": "写真",
+      "kana": "しゃしん",
+      "vi": "ảnh"
+     },
+     {
+      "jp": "写す",
+      "kana": "うつす",
+      "vi": "chép lại"
+     }
+    ]
+   },
+   {
+    "c": "真",
+    "hv": "CHÂN",
+    "vi": "thật",
+    "on": [
+     "シン"
+    ],
+    "kun": [
+     "ま"
+    ],
+    "tip": "Mười 十 con mắt 目 nhìn vào thì phải là thật.",
+    "words": [
+     {
+      "jp": "写真",
+      "kana": "しゃしん",
+      "vi": "ảnh"
+     },
+     {
+      "jp": "真ん中",
+      "kana": "まんなか",
+      "vi": "chính giữa"
+     }
+    ]
+   },
+   {
+    "c": "紙",
+    "hv": "CHỈ",
+    "vi": "giấy",
+    "on": [
+     "シ"
+    ],
+    "kun": [
+     "かみ"
+    ],
+    "tip": "Giấy làm từ sợi 糸.",
+    "words": [
+     {
+      "jp": "紙",
+      "kana": "かみ",
+      "vi": "giấy"
+     },
+     {
+      "jp": "手紙",
+      "kana": "てがみ",
+      "vi": "lá thư"
+     }
+    ]
+   },
+   {
+    "c": "服",
+    "hv": "PHỤC",
+    "vi": "quần áo",
+    "on": [
+     "フク"
+    ],
+    "kun": [],
+    "tip": "Bàn tay 又 khoác áo lên thân mình.",
+    "words": [
+     {
+      "jp": "服",
+      "kana": "ふく",
+      "vi": "quần áo"
+     },
+     {
+      "jp": "洋服",
+      "kana": "ようふく",
+      "vi": "Âu phục"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-19",
+  "level": "n4",
+  "emoji": "⚖️",
+  "title": "Tính chất",
+  "chars": [
+   {
+    "c": "多",
+    "hv": "ĐA",
+    "vi": "nhiều",
+    "on": [
+     "タ"
+    ],
+    "kun": [
+     "おお(い)"
+    ],
+    "tip": "Hai buổi tối 夕夕: nhiều đêm.",
+    "words": [
+     {
+      "jp": "多い",
+      "kana": "おおい",
+      "vi": "nhiều"
+     },
+     {
+      "jp": "多分",
+      "kana": "たぶん",
+      "vi": "có lẽ"
+     }
+    ]
+   },
+   {
+    "c": "少",
+    "hv": "THIỂU",
+    "vi": "ít",
+    "on": [
+     "ショウ"
+    ],
+    "kun": [
+     "すく(ない)",
+     "すこ(し)"
+    ],
+    "tip": "Đã nhỏ 小 lại còn bị phẩy bớt đi: còn ít.",
+    "words": [
+     {
+      "jp": "少ない",
+      "kana": "すくない",
+      "vi": "ít"
+     },
+     {
+      "jp": "少し",
+      "kana": "すこし",
+      "vi": "một chút"
+     }
+    ]
+   },
+   {
+    "c": "重",
+    "hv": "TRỌNG",
+    "vi": "nặng",
+    "on": [
+     "ジュウ"
+    ],
+    "kun": [
+     "おも(い)"
+    ],
+    "tip": "Xe chở nhiều tầng hàng nên nặng.",
+    "words": [
+     {
+      "jp": "重い",
+      "kana": "おもい",
+      "vi": "nặng"
+     },
+     {
+      "jp": "体重",
+      "kana": "たいじゅう",
+      "vi": "cân nặng"
+     }
+    ]
+   },
+   {
+    "c": "広",
+    "hv": "QUẢNG",
+    "vi": "rộng",
+    "on": [
+     "コウ"
+    ],
+    "kun": [
+     "ひろ(い)"
+    ],
+    "tip": "Dưới mái 广 chỉ có khối nhỏ ム nên rất rộng.",
+    "words": [
+     {
+      "jp": "広い",
+      "kana": "ひろい",
+      "vi": "rộng"
+     },
+     {
+      "jp": "広告",
+      "kana": "こうこく",
+      "vi": "quảng cáo"
+     }
+    ]
+   },
+   {
+    "c": "特",
+    "hv": "ĐẶC",
+    "vi": "đặc biệt",
+    "on": [
+     "トク"
+    ],
+    "kun": [],
+    "tip": "Con bò 牛 ở chùa 寺: bò đặc biệt.",
+    "words": [
+     {
+      "jp": "特別",
+      "kana": "とくべつ",
+      "vi": "đặc biệt"
+     },
+     {
+      "jp": "特に",
+      "kana": "とくに",
+      "vi": "đặc biệt là"
+     }
+    ]
+   },
+   {
+    "c": "別",
+    "hv": "BIỆT",
+    "vi": "khác; chia tay",
+    "on": [
+     "ベツ"
+    ],
+    "kun": [
+     "わか(れる)"
+    ],
+    "tip": "Con dao 刂 tách làm hai phần khác nhau.",
+    "words": [
+     {
+      "jp": "別れる",
+      "kana": "わかれる",
+      "vi": "chia tay"
+     },
+     {
+      "jp": "別に",
+      "kana": "べつに",
+      "vi": "không hẳn, riêng ra"
+     }
+    ]
+   },
+   {
+    "c": "正",
+    "hv": "CHÍNH",
+    "vi": "đúng",
+    "on": [
+     "セイ",
+     "ショウ"
+    ],
+    "kun": [
+     "ただ(しい)"
+    ],
+    "tip": "Dừng 止 đúng ở vạch 一.",
+    "words": [
+     {
+      "jp": "正しい",
+      "kana": "ただしい",
+      "vi": "đúng"
+     },
+     {
+      "jp": "お正月",
+      "kana": "おしょうがつ",
+      "vi": "Tết"
+     }
+    ]
+   },
+   {
+    "c": "同",
+    "hv": "ĐỒNG",
+    "vi": "giống nhau",
+    "on": [
+     "ドウ"
+    ],
+    "kun": [
+     "おな(じ)"
+    ],
+    "tip": "Trong cùng một khung, mọi người nói một 一 lời 口.",
+    "words": [
+     {
+      "jp": "同じ",
+      "kana": "おなじ",
+      "vi": "giống nhau"
+     },
+     {
+      "jp": "同時",
+      "kana": "どうじ",
+      "vi": "đồng thời"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-20",
+  "level": "n4",
+  "emoji": "🌏",
+  "title": "Thế giới",
+  "chars": [
+   {
+    "c": "洋",
+    "hv": "DƯƠNG",
+    "vi": "đại dương; phương Tây",
+    "on": [
+     "ヨウ"
+    ],
+    "kun": [],
+    "tip": "Sóng nước 氵 trắng như bầy cừu 羊.",
+    "words": [
+     {
+      "jp": "洋服",
+      "kana": "ようふく",
+      "vi": "Âu phục"
+     },
+     {
+      "jp": "西洋",
+      "kana": "せいよう",
+      "vi": "phương Tây"
+     }
+    ]
+   },
+   {
+    "c": "旅",
+    "hv": "LỮ",
+    "vi": "du lịch",
+    "on": [
+     "リョ"
+    ],
+    "kun": [
+     "たび"
+    ],
+    "tip": "Đoàn người đi theo lá cờ của hướng dẫn viên.",
+    "words": [
+     {
+      "jp": "旅行",
+      "kana": "りょこう",
+      "vi": "du lịch"
+     },
+     {
+      "jp": "旅館",
+      "kana": "りょかん",
+      "vi": "nhà trọ kiểu Nhật"
+     }
+    ]
+   },
+   {
+    "c": "世",
+    "hv": "THẾ",
+    "vi": "thế giới; đời",
+    "on": [
+     "セイ",
+     "セ"
+    ],
+    "kun": [
+     "よ"
+    ],
+    "tip": "Gốc là ba chữ 十 ghép lại: 30 năm là một đời.",
+    "words": [
+     {
+      "jp": "世界",
+      "kana": "せかい",
+      "vi": "thế giới"
+     },
+     {
+      "jp": "世話",
+      "kana": "せわ",
+      "vi": "chăm sóc"
+     }
+    ]
+   },
+   {
+    "c": "界",
+    "hv": "GIỚI",
+    "vi": "ranh giới; thế giới",
+    "on": [
+     "カイ"
+    ],
+    "kun": [],
+    "tip": "Ruộng 田 có đường ranh giới 介.",
+    "words": [
+     {
+      "jp": "世界",
+      "kana": "せかい",
+      "vi": "thế giới"
+     },
+     {
+      "jp": "限界",
+      "kana": "げんかい",
+      "vi": "giới hạn"
+     }
+    ]
+   },
+   {
+    "c": "田",
+    "hv": "ĐIỀN",
+    "vi": "ruộng lúa",
+    "on": [
+     "デン"
+    ],
+    "kun": [
+     "た"
+    ],
+    "tip": "Thửa ruộng chia bốn ô.",
+    "words": [
+     {
+      "jp": "田んぼ",
+      "kana": "たんぼ",
+      "vi": "ruộng lúa"
+     },
+     {
+      "jp": "田舎",
+      "kana": "いなか",
+      "vi": "nông thôn"
+     }
+    ]
+   },
+   {
+    "c": "野",
+    "hv": "DÃ",
+    "vi": "cánh đồng",
+    "on": [
+     "ヤ"
+    ],
+    "kun": [
+     "の"
+    ],
+    "tip": "Làng 里 nằm giữa cánh đồng.",
+    "words": [
+     {
+      "jp": "野菜",
+      "kana": "やさい",
+      "vi": "rau"
+     },
+     {
+      "jp": "野原",
+      "kana": "のはら",
+      "vi": "cánh đồng"
+     }
+    ]
+   },
+   {
+    "c": "住",
+    "hv": "TRÚ",
+    "vi": "sống, ở",
+    "on": [
+     "ジュウ"
+    ],
+    "kun": [
+     "す(む)"
+    ],
+    "tip": "Người 亻 làm chủ 主 nơi mình ở.",
+    "words": [
+     {
+      "jp": "住む",
+      "kana": "すむ",
+      "vi": "sống, ở"
+     },
+     {
+      "jp": "住所",
+      "kana": "じゅうしょ",
+      "vi": "địa chỉ"
+     }
+    ]
+   },
+   {
+    "c": "立",
+    "hv": "LẬP",
+    "vi": "đứng",
+    "on": [
+     "リツ"
+    ],
+    "kun": [
+     "た(つ)"
+    ],
+    "tip": "Người đứng thẳng trên mặt đất.",
+    "words": [
+     {
+      "jp": "立つ",
+      "kana": "たつ",
+      "vi": "đứng"
+     },
+     {
+      "jp": "国立",
+      "kana": "こくりつ",
+      "vi": "quốc lập"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kanji-n4-21",
+  "level": "n4",
+  "emoji": "🧩",
+  "title": "Chữ hay dùng",
+  "chars": [
+   {
+    "c": "自",
+    "hv": "TỰ",
+    "vi": "tự mình",
+    "on": [
+     "ジ",
+     "シ"
+    ],
+    "kun": [
+     "みずか(ら)"
+    ],
+    "tip": "Hình cái mũi: người Nhật chỉ vào mũi để nói về mình.",
+    "words": [
+     {
+      "jp": "自分",
+      "kana": "じぶん",
+      "vi": "bản thân"
+     },
+     {
+      "jp": "自由",
+      "kana": "じゆう",
+      "vi": "tự do"
+     }
+    ]
+   },
+   {
+    "c": "代",
+    "hv": "ĐẠI",
+    "vi": "thay thế; thời đại",
+    "on": [
+     "ダイ"
+    ],
+    "kun": [
+     "か(わる)"
+    ],
+    "tip": "Người 亻 này thay cho người khác.",
+    "words": [
+     {
+      "jp": "時代",
+      "kana": "じだい",
+      "vi": "thời đại"
+     },
+     {
+      "jp": "代わりに",
+      "kana": "かわりに",
+      "vi": "thay cho"
+     }
+    ]
+   },
+   {
+    "c": "以",
+    "hv": "DĨ",
+    "vi": "lấy làm mốc",
+    "on": [
+     "イ"
+    ],
+    "kun": [],
+    "tip": "Có người 人 đứng bên phải làm mốc để so.",
+    "words": [
+     {
+      "jp": "以上",
+      "kana": "いじょう",
+      "vi": "trở lên"
+     },
+     {
+      "jp": "以下",
+      "kana": "いか",
+      "vi": "trở xuống"
+     }
+    ]
+   },
+   {
+    "c": "理",
+    "hv": "LÝ",
+    "vi": "lý lẽ",
+    "on": [
+     "リ"
+    ],
+    "kun": [],
+    "tip": "Mài ngọc 王 theo đúng thớ: có lý.",
+    "words": [
+     {
+      "jp": "料理",
+      "kana": "りょうり",
+      "vi": "món ăn"
+     },
+     {
+      "jp": "理由",
+      "kana": "りゆう",
+      "vi": "lý do"
+     }
+    ]
+   },
+   {
+    "c": "方",
+    "hv": "PHƯƠNG",
+    "vi": "hướng; cách; người",
+    "on": [
+     "ホウ"
+    ],
+    "kun": [
+     "かた"
+    ],
+    "tip": "Con thuyền rẽ về một hướng.",
+    "words": [
+     {
+      "jp": "方法",
+      "kana": "ほうほう",
+      "vi": "phương pháp"
+     },
+     {
+      "jp": "読み方",
+      "kana": "よみかた",
+      "vi": "cách đọc"
+     }
+    ]
+   },
+   {
+    "c": "飲",
+    "hv": "ẨM",
+    "vi": "uống",
+    "on": [
+     "イン"
+    ],
+    "kun": [
+     "の(む)"
+    ],
+    "tip": "Há miệng 欠 bên đồ ăn 飠 để uống.",
+    "words": [
+     {
+      "jp": "飲む",
+      "kana": "のむ",
+      "vi": "uống"
+     },
+     {
+      "jp": "飲み物",
+      "kana": "のみもの",
+      "vi": "đồ uống"
+     }
+    ]
+   },
+   {
+    "c": "注",
+    "hv": "CHÚ",
+    "vi": "rót; chú ý",
+    "on": [
+     "チュウ"
+    ],
+    "kun": [
+     "そそ(ぐ)"
+    ],
+    "tip": "Nước 氵 rót ra, người chủ 主 phải chú ý.",
+    "words": [
+     {
+      "jp": "注意",
+      "kana": "ちゅうい",
+      "vi": "chú ý"
+     },
+     {
+      "jp": "注文",
+      "kana": "ちゅうもん",
+      "vi": "gọi món, đặt hàng"
+     }
+    ]
+   }
+  ]
+ }
+]

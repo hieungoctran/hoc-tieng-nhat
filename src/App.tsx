@@ -14,11 +14,17 @@ import GrammarScreen from './screens/GrammarScreen';
 import GrammarPractice from './screens/GrammarPractice';
 import DialogueList from './screens/DialogueList';
 import DialogueScene from './screens/DialogueScene';
+import KanjiLessonScreen from './screens/KanjiLesson';
+import KanjiLearn from './screens/KanjiLearn';
+import KanjiTest from './screens/KanjiTest';
+import { kanjiByHex, kanjiLessonById } from './data/kanji';
 import { dialogueById } from './data/dialogues';
 
 export default function App() {
   const [page, id, sub] = useRoute();
   const deck = id ? deckById(id) : undefined;
+  const lesson = page === 'kanji' && sub ? kanjiLessonById(sub) : undefined;
+  const kanji = page === 'kanji' && sub ? kanjiByHex(sub) : undefined;
   const point = page === 'grammar' && id ? grammarById(id) : undefined;
 
   let tab: Tab | null = null;
@@ -29,11 +35,15 @@ export default function App() {
   else if (point && sub === 'practice') screen = <GrammarPractice key={location.hash} point={point} />;
   else if (point) screen = <GrammarScreen key={point.id} point={point} />;
   else if (page === 'talk' && id && dialogueById(id)) screen = <DialogueScene key={location.hash} scene={dialogueById(id)!} />;
+  else if (lesson && id === 'lesson') screen = <KanjiLessonScreen lesson={lesson} />;
+  else if (id === 'learn' && (lesson || kanji)) screen = <KanjiLearn key={location.hash} lesson={lesson} single={kanji} />;
+  else if (id === 'test' && (lesson || kanji)) screen = <KanjiTest key={location.hash} lesson={lesson} single={kanji} />;
+  else if (page === 'kanji' && id === 'review') screen = <KanjiTest key={location.hash} />;
   else if (page === 'talk') screen = <DialogueList />;
   else if (page === 'topics') { tab = 'topics'; screen = <TopicsScreen />; }
   else if (page === 'exam') {
     tab = 'exam';
-    screen = <ExamScreen level={id === 'n4' || id === 'n5' ? id : lastExamLevel()} mode={sub === 'grammar' ? 'grammar' : 'vocab'} />;
+    screen = <ExamScreen level={id === 'n4' || id === 'n5' ? id : lastExamLevel()} mode={sub === 'grammar' || sub === 'kanji' ? sub : 'vocab'} />;
   }
   else if (page === 'profile') { tab = 'profile'; screen = <ProfileScreen />; }
   else { tab = 'home'; screen = <Home />; }

@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react';
 import { EXAM_LEVELS, examDecks, type ExamLevel } from '../data/decks';
 import { grammarFor, grammarKey, SITUATIONS, type GrammarPoint } from '../data/grammar';
+import KanjiList from './KanjiList';
 import { TalkEntry } from './DialogueList';
 import { deckProgress, examPath, go, rememberExamLevel, rememberExamMode, useStore, type State } from '../lib/store';
 
-type Mode = 'vocab' | 'grammar';
+type Mode = 'vocab' | 'grammar' | 'kanji';
 const GROUP_KEY = 'nihongo-grammar-group';
 
-// Luyện thi tab, one JLPT level at a time, split into Từ vựng (vocabulary lessons) and Ngữ pháp (grammar points).
+// Luyện thi tab, one JLPT level at a time, split into Từ vựng (vocabulary lessons), Ngữ pháp (grammar points) and Kanji (writing).
 export default function ExamScreen({ level, mode }: { level: ExamLevel; mode: Mode }) {
   const s = useStore();
   const info = EXAM_LEVELS.find((l) => l.id === level)!;
@@ -25,11 +26,11 @@ export default function ExamScreen({ level, mode }: { level: ExamLevel; mode: Mo
         </div>
       </header>
 
-      {mode === 'vocab' ? <VocabList s={s} level={level} /> : <GrammarList s={s} level={level} />}
+      {mode === 'vocab' ? <VocabList s={s} level={level} /> : mode === 'grammar' ? <GrammarList s={s} level={level} /> : <KanjiList s={s} level={level} />}
 
       {/* fixed just above the tab bar, within thumb reach */}
-      <div className="mode-switch" role="tablist" aria-label="Từ vựng hoặc ngữ pháp">
-        {([['vocab', '📇 Từ vựng'], ['grammar', '📖 Ngữ pháp']] as const).map(([m, label]) => (
+      <div className="mode-switch" role="tablist" aria-label="Từ vựng, ngữ pháp hoặc kanji">
+        {([['vocab', '📇 Từ vựng'], ['grammar', '📖 Ngữ pháp'], ['kanji', '✍️ Kanji']] as const).map(([m, label]) => (
           <button key={m} role="tab" aria-selected={m === mode} className={m === mode ? 'on' : ''}
             onClick={() => { rememberExamMode(m); go(examPath(level, m)); }}>{label}</button>
         ))}

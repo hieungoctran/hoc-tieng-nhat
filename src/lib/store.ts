@@ -6,6 +6,9 @@ export interface DeckProgress {
   studied: boolean;     // finished a full study pass -> quiz unlocked
   bestQuiz?: number;    // best quiz score, 0..100
 }
+// A kanji is added once it has been traced with the guide. `passed`: written from memory at least once.
+// Reviews come back 1, 3, 7, 14 then 30 days after a pass; a miss sends the kanji back to the first step.
+export interface KanjiProgress { step: number; due: string; passed: boolean; at: number }
 export type Theme = 'auto' | 'light' | 'dark';
 export interface Settings { autoplay: boolean; theme: Theme }
 // XP rewards are paid once: each deck once for a full study pass, each word once for its first correct quiz answer.
@@ -13,11 +16,12 @@ interface Rewards { study: string[]; quiz: string[] }
 export interface State {
   decks: Record<string, DeckProgress>; settings: Settings; xp: number; rewards: Rewards;
   activity: Record<string, number>; // 'YYYY-MM-DD' (local) -> cards answered + quiz questions answered that day
+  kanji: Record<string, KanjiProgress>; // writing progress per kanji character
   last?: string;                    // deck id last studied or quizzed, for "Học tiếp"
 }
 
 const KEY = 'nihongo-flashcards-v1';
-const initial: State = { decks: {}, settings: { autoplay: true, theme: 'auto' }, xp: 0, rewards: { study: [], quiz: [] }, activity: {} };
+const initial: State = { decks: {}, settings: { autoplay: true, theme: 'auto' }, xp: 0, rewards: { study: [], quiz: [] }, activity: {}, kanji: {} };
 
 export const XP = { study: 10, quizWord: 3 };
 
@@ -103,7 +107,13 @@ export function mergeStates(a: State, b: State): State {
     quiz: [...new Set([...a.rewards.quiz, ...b.rewards.quiz])],
   };
   const xp = Math.max(a.xp, b.xp, rewards.study.length * XP.study + rewards.quiz.length * XP.quizWord);
-  return { decks, settings: a.settings, xp, rewards, activity, last: a.last ?? b.last };
+  const kanji = { ...b.kanji };
+  for (const [c, p] of Object.entries(a.kanji ?? {})) {
+    const q = kanji[c];
+    const newer = !q || p.at > q.at ? p : q;
+    kanji[c] = { ...newer, passed: p.passed || !!q?.passed };
+  }
+  return { decks, settings: a.settings, xp, rewards, activity, kanji, last: a.last ?? b.last };
 }
 
 export const emptyProgress: DeckProgress = { known: [], studied: false };
@@ -113,7 +123,27 @@ function patchDeck(id: string, fn: (p: DeckProgress) => DeckProgress) {
   set({ ...state, decks: { ...state.decks, [id]: fn(deckProgress(state, id)) } });
 }
 
+// ---------- kanji reviews ----------
+const REVIEW_DAYS = [0, 1, 3, 7, 14, 30];
+export const isDue = (p: KanjiProgress | undefined) => !!p && p.due <= dayKey(new Date());
+// Kanji to write again today, longest overdue first.
+export const dueKanji = (s: State) => Object.keys(s.kanji).filter((c) => isDue(s.kanji[c]))
+  .sort((a, b) => s.kanji[a].due.localeCompare(s.kanji[b].due) || s.kanji[a].step - s.kanji[b].step);
+
 export const actions = {
+  // Traced every stroke with the guide: ready for its first test today.
+  kanjiTraced(c: string) {
+    if (state.kanji[c]) return;
+    set({ ...state, kanji: { ...state.kanji, [c]: { step: 0, due: dayKey(new Date()), passed: false, at: Date.now() } } });
+  },
+  // Result of writing a kanji from memory. Practising before it is due never pushes the next review further away.
+  kanjiTested(c: string, pass: boolean) {
+    const p = state.kanji[c];
+    const early = pass && p && !isDue(p);
+    const step = !pass ? 0 : early ? p.step : Math.min((p?.step ?? 0) + 1, REVIEW_DAYS.length - 1);
+    const due = early ? p.due : dayKey(addDays(new Date(), REVIEW_DAYS[step]));
+    set({ ...state, kanji: { ...state.kanji, [c]: { step, due, passed: pass || !!p?.passed, at: Date.now() } } });
+  },
   markKnown(deckId: string, wordId: string, known: boolean) {
     patchDeck(deckId, (p) => ({
       ...p,
@@ -166,10 +196,10 @@ const EXAM_KEY = 'nihongo-exam-level';
 const EXAM_MODE_KEY = 'nihongo-exam-mode';
 export const lastExamLevel = () => (localStorage.getItem(EXAM_KEY) === 'n4' ? 'n4' : 'n5');
 export const rememberExamLevel = (l: string) => localStorage.setItem(EXAM_KEY, l);
-// 'vocab' or 'grammar': which half of the Luyện thi tab was open last
-export const lastExamMode = () => (localStorage.getItem(EXAM_MODE_KEY) === 'grammar' ? 'grammar' : 'vocab');
+// 'vocab', 'grammar' or 'kanji': which part of the Luyện thi tab was open last
+export const lastExamMode = () => localStorage.getItem(EXAM_MODE_KEY) ?? 'vocab';
 export const rememberExamMode = (m: string) => localStorage.setItem(EXAM_MODE_KEY, m);
-export const examPath = (level = lastExamLevel(), mode = lastExamMode()) => `/exam/${level}${mode === 'grammar' ? '/grammar' : ''}`;
+export const examPath = (level = lastExamLevel(), mode = lastExamMode()) => `/exam/${level}${mode === 'grammar' || mode === 'kanji' ? `/${mode}` : ''}`;
 
 // Query value from the hash, e.g. #/study/family?review=a,b -> hashParam('review') = 'a,b'
 export const hashParam = (k: string) => new URLSearchParams(location.hash.split('?')[1] ?? '').get(k);

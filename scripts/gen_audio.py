@@ -31,6 +31,11 @@ def words():
         for n, q in enumerate(g["practice"], 1):
             jp = q["jp"] if q["type"] == "choice" else q["options"][q["answer"]] if q["type"] == "translate" else "".join(q["pieces"])
             yield f"g-{g['id']}-p{n}", jp.split("≈")[0].strip().replace("…", "、")
+    # example words of each kanji: k-<unicode hex>-<n>.mp3, n from 1
+    for lesson in json.loads((ROOT / "src" / "data" / "kanji.json").read_text(encoding="utf-8")):
+        for k in lesson["chars"]:
+            for n, w in enumerate(k["words"], 1):
+                yield f"k-{ord(k['c']):x}-{n}", w["kana"]
     # phrase of the day on the home screen: q-<n>.mp3
     for q in json.loads((ROOT / "src" / "data" / "daily.json").read_text(encoding="utf-8")):
         yield q["id"], q["jp"].replace("…", "")

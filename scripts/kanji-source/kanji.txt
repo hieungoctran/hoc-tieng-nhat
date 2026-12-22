@@ -1,0 +1,278 @@
+# n5 1 🔢 Số đếm 1–8
+一|NHẤT|một|イチ、イツ|ひと(つ)|Một nét ngang là số một.|一つ,ひとつ,một cái|一月,いちがつ,tháng Một
+二|NHỊ|hai|ニ|ふた(つ)|Hai nét ngang: nét trên ngắn, nét dưới dài.|二つ,ふたつ,hai cái|二月,にがつ,tháng Hai
+三|TAM|ba|サン|み(つ)、みっ(つ)|Ba nét ngang xếp chồng, nét giữa ngắn nhất.|三つ,みっつ,ba cái|三月,さんがつ,tháng Ba
+四|TỨ|bốn|シ|よん、よっ(つ)|Khung cửa sổ bốn cạnh, bên trong có rèm kéo sang hai bên.|四つ,よっつ,bốn cái|四月,しがつ,tháng Tư
+五|NGŨ|năm|ゴ|いつ(つ)|Nhìn giống số 5 viết vuông vức.|五つ,いつつ,năm cái|五月,ごがつ,tháng Năm
+六|LỤC|sáu|ロク|むっ(つ)|Mái nhà nhỏ ở trên, hai chân dang ra ở dưới.|六つ,むっつ,sáu cái|六月,ろくがつ,tháng Sáu
+七|THẤT|bảy|シチ|なな、なな(つ)|Giống số 7 lật ngược, có gạch ngang ở giữa.|七つ,ななつ,bảy cái|七月,しちがつ,tháng Bảy
+八|BÁT|tám|ハチ|やっ(つ)|Hai nét tách ra hai bên, như chia đôi một vật.|八つ,やっつ,tám cái|八月,はちがつ,tháng Tám
+# n5 2 💴 Số lớn và tiền
+九|CỬU|chín|キュウ、ク|ここの(つ)|Gần giống chữ lực 力, nhưng nét móc vểnh ra ngoài.|九つ,ここのつ,chín cái|九月,くがつ,tháng Chín
+十|THẬP|mười|ジュウ|とお|Dấu cộng: đủ mười ngón tay.|十,とお,mười cái|十月,じゅうがつ,tháng Mười
+百|BÁCH|một trăm|ヒャク|—|Nét ngang 一 nằm trên chữ trắng 白.|百円,ひゃくえん,100 yên|三百,さんびゃく,ba trăm
+千|THIÊN|một nghìn|セン|ち|Chữ mười 十 đội thêm một nét phẩy ở trên.|千円,せんえん,1.000 yên|三千,さんぜん,ba nghìn
+万|VẠN|mười nghìn|マン、バン|—|Tiếng Nhật đếm theo vạn: 一万 = 10.000.|一万円,いちまんえん,10.000 yên|万年筆,まんねんひつ,bút máy
+円|VIÊN|yên Nhật; tròn|エン|まる(い)|Khung quầy thu ngân, nơi trả tiền yên.|十円,じゅうえん,10 yên|円い,まるい,tròn
+日|NHẬT|ngày; mặt trời|ニチ、ジツ|ひ、か|Mặt trời vẽ vuông lại, vạch giữa là ánh sáng.|日曜日,にちようび,Chủ nhật|三日,みっか,ngày mồng 3
+月|NGUYỆT|tháng; mặt trăng|ゲツ、ガツ|つき|Trăng lưỡi liềm có hai vệt mây ngang.|月曜日,げつようび,thứ Hai|月,つき,mặt trăng
+# n5 3 🔥 Ngày trong tuần và giờ
+火|HỎA|lửa|カ|ひ|Đống lửa: ngọn ở giữa, tia lửa bắn hai bên.|火曜日,かようび,thứ Ba|火,ひ,lửa
+水|THỦY|nước|スイ|みず|Dòng nước ở giữa, nước bắn ra hai bên.|水曜日,すいようび,thứ Tư|水,みず,nước
+木|MỘC|cây; gỗ|モク、ボク|き|Thân cây, cành ngang và rễ xòe ra.|木曜日,もくようび,thứ Năm|木,き,cái cây
+金|KIM|vàng; tiền|キン|かね|Dưới mái nhà có đất, trong đất lấp lánh hạt vàng.|金曜日,きんようび,thứ Sáu|お金,おかね,tiền
+土|THỔ|đất|ド、ト|つち|Mầm cây 十 mọc lên từ mặt đất 一.|土曜日,どようび,thứ Bảy|土,つち,đất
+年|NIÊN|năm|ネン|とし|Mỗi năm một mùa gặt, chữ này vốn vẽ người gánh lúa.|今年,ことし,năm nay|来年,らいねん,năm sau
+時|THỜI|giờ; thời gian|ジ|とき|Mặt trời 日 bên ngôi chùa 寺: chùa đánh chuông báo giờ.|三時,さんじ,3 giờ|時計,とけい,đồng hồ
+分|PHÂN|phút; chia; hiểu|フン、ブン|わ(ける)、わ(かる)|Con dao 刀 chẻ vật làm đôi 八: phân chia.|五分,ごふん,5 phút|分かる,わかる,hiểu
+# n5 4 ⏰ Thời gian
+午|NGỌ|buổi trưa|ゴ|—|Giống con bò 牛 nhưng không ló đầu.|午前,ごぜん,buổi sáng (trước 12 giờ)|午後,ごご,buổi chiều
+前|TIỀN|trước|ゼン|まえ|Đứng trước cửa: trên có hai chấm, dưới có trăng 月 và dao 刂.|名前,なまえ,tên|駅前,えきまえ,trước nhà ga
+後|HẬU|sau|ゴ、コウ|うし(ろ)、あと|Chân đi 彳 bị sợi chỉ 幺 vướng nên tụt lại phía sau.|後ろ,うしろ,phía sau|後で,あとで,để sau
+今|KIM|bây giờ|コン|いま|Mọi thứ tụ dưới một mái nhà ngay lúc này.|今,いま,bây giờ|今週,こんしゅう,tuần này
+半|BÁN|một nửa|ハン|なか(ば)|Nét dọc chẻ đôi hai nét ngang thành hai nửa.|半分,はんぶん,một nửa|三時半,さんじはん,3 giờ rưỡi
+間|GIAN|khoảng giữa|カン|あいだ、ま|Ánh mặt trời 日 lọt qua khe cửa 門.|時間,じかん,thời gian|間,あいだ,khoảng giữa
+毎|MỖI|mỗi, hằng|マイ|—|Người đội nón nhớ mẹ 母 mỗi ngày.|毎日,まいにち,mỗi ngày|毎朝,まいあさ,mỗi sáng
+何|HÀ|cái gì|カ|なに、なん|Người 亻 mở miệng 口 hỏi: cái gì?|何,なに,cái gì|何時,なんじ,mấy giờ
+# n5 5 👨‍👩‍👧 Con người
+人|NHÂN|người|ジン、ニン|ひと|Một người đang đứng dang hai chân.|人,ひと,người|日本人,にほんじん,người Nhật
+女|NỮ|phụ nữ|ジョ|おんな|Người phụ nữ ngồi bắt chéo chân.|女の人,おんなのひと,người phụ nữ|女性,じょせい,nữ giới
+男|NAM|đàn ông|ダン、ナン|おとこ|Người dùng sức 力 làm ruộng 田.|男の人,おとこのひと,người đàn ông|男性,だんせい,nam giới
+子|TỬ|đứa trẻ|シ|こ|Em bé quấn tã, hai tay dang ra.|子ども,こども,trẻ con|女の子,おんなのこ,bé gái
+父|PHỤ|bố|フ|ちち|Hai hàng lông mày và bộ râu bắt chéo của bố.|父,ちち,bố (của mình)|お父さん,おとうさん,bố
+母|MẪU|mẹ|ボ|はは|Hai chấm bên trong là bầu sữa mẹ.|母,はは,mẹ (của mình)|お母さん,おかあさん,mẹ
+友|HỮU|bạn bè|ユウ|とも|Hai bàn tay nắm lấy nhau.|友達,ともだち,bạn bè|友人,ゆうじん,người bạn
+先|TIÊN|trước; đầu tiên|セン|さき|Đôi chân 儿 bước lên trước mọi người.|先生,せんせい,thầy cô giáo|先週,せんしゅう,tuần trước
+# n5 6 📏 To nhỏ, trong ngoài
+大|ĐẠI|to, lớn|ダイ、タイ|おお(きい)|Người 人 dang rộng tay: to thế này!|大きい,おおきい,to|大学,だいがく,đại học
+小|TIỂU|nhỏ|ショウ|ちい(さい)、こ|Nét giữa đứng khép nép, hai chấm nhỏ hai bên.|小さい,ちいさい,nhỏ|小学校,しょうがっこう,trường tiểu học
+高|CAO|cao; đắt|コウ|たか(い)|Tòa lầu nhiều tầng, có mái ở trên.|高い,たかい,cao; đắt|高校,こうこう,trường cấp ba
+長|TRƯỜNG|dài; người đứng đầu|チョウ|なが(い)|Cụ già có mái tóc dài bay trong gió.|長い,ながい,dài|社長,しゃちょう,giám đốc
+白|BẠCH|trắng|ハク|しろ(い)|Mặt trời 日 thêm một tia sáng nên trắng lóa.|白い,しろい,trắng|白,しろ,màu trắng
+中|TRUNG|trong, giữa|チュウ|なか|Nét dọc xuyên qua chính giữa cái hộp.|中,なか,bên trong|中国,ちゅうごく,Trung Quốc
+外|NGOẠI|bên ngoài|ガイ|そと、ほか|Chiều tối 夕 ra ngoài xem bói 卜.|外,そと,bên ngoài|外国,がいこく,nước ngoài
+上|THƯỢNG|trên|ジョウ|うえ、あ(がる)|Vật nằm phía trên đường kẻ.|上,うえ,phía trên|上手,じょうず,giỏi
+# n5 7 🧭 Phương hướng
+下|HẠ|dưới|カ、ゲ|した、さ(がる)|Vật nằm phía dưới đường kẻ.|下,した,phía dưới|地下鉄,ちかてつ,tàu điện ngầm
+左|TẢ|bên trái|サ|ひだり|Tay trái cầm thước thợ 工.|左,ひだり,bên trái|左手,ひだりて,tay trái
+右|HỮU|bên phải|ウ、ユウ|みぎ|Tay phải đưa đồ ăn lên miệng 口.|右,みぎ,bên phải|右手,みぎて,tay phải
+東|ĐÔNG|phía đông|トウ|ひがし|Mặt trời 日 mọc sau thân cây 木 ở phía đông.|東,ひがし,phía đông|東京,とうきょう,Tokyo
+西|TÂY|phía tây|セイ、サイ|にし|Chim về tổ khi mặt trời lặn ở phía tây.|西,にし,phía tây|西口,にしぐち,cửa tây (nhà ga)
+南|NAM|phía nam|ナン|みなみ|Khu vườn ấm có hàng rào, cây mọc tốt ở phía nam.|南,みなみ,phía nam|南口,みなみぐち,cửa nam (nhà ga)
+北|BẮC|phía bắc|ホク|きた|Hai người quay lưng vào nhau tránh gió bắc lạnh.|北,きた,phía bắc|北海道,ほっかいどう,Hokkaido
+本|BẢN|sách; gốc|ホン|もと|Cây 木 có vạch đánh dấu ở gốc rễ.|本,ほん,sách|日本,にほん,Nhật Bản
+# n5 8 ⛰️ Thiên nhiên và đi lại
+山|SƠN|núi|サン|やま|Ba đỉnh núi, đỉnh giữa cao nhất.|山,やま,núi|富士山,ふじさん,núi Phú Sĩ
+川|XUYÊN|sông|セン|かわ|Ba dòng nước chảy xuôi.|川,かわ,sông|小川,おがわ,suối nhỏ
+天|THIÊN|trời|テン|あま|Khoảng trời 一 nằm trên đầu người dang tay 大.|天気,てんき,thời tiết|天の川,あまのがわ,dải Ngân Hà
+雨|VŨ|mưa|ウ|あめ|Nhìn qua cửa sổ thấy bốn giọt mưa rơi.|雨,あめ,mưa|大雨,おおあめ,mưa to
+気|KHÍ|khí; tinh thần|キ、ケ|—|Hơi nước bay lên từ nồi cơm.|元気,げんき,khỏe mạnh|気をつけて,きをつけて,cẩn thận nhé
+電|ĐIỆN|điện|デン|—|Mưa 雨 kéo theo tia sét đánh xuống ruộng.|電話,でんわ,điện thoại|電気,でんき,điện, đèn
+車|XA|xe|シャ|くるま|Chiếc xe nhìn từ trên xuống: thân xe, trục và hai bánh.|車,くるま,ô tô|電車,でんしゃ,tàu điện
+国|QUỐC|đất nước|コク|くに|Viên ngọc 玉 được giữ trong bờ cõi 囗.|国,くに,đất nước|外国人,がいこくじん,người nước ngoài
+# n5 9 🏫 Trường học
+学|HỌC|học|ガク|まな(ぶ)|Đứa trẻ 子 dưới mái trường.|学生,がくせい,học sinh, sinh viên|学ぶ,まなぶ,học
+校|HIỆU|trường học|コウ|—|Trường làm bằng gỗ 木, nơi mọi người giao 交 lưu.|学校,がっこう,trường học|高校生,こうこうせい,học sinh cấp ba
+生|SINH|sống; sinh ra|セイ、ショウ|い(きる)、う(まれる)|Mầm cây nhú lên khỏi mặt đất 土.|学生,がくせい,học sinh, sinh viên|生まれる,うまれる,được sinh ra
+名|DANH|tên|メイ、ミョウ|な|Chiều tối 夕 không thấy mặt, phải dùng miệng 口 gọi tên.|名前,なまえ,tên|有名,ゆうめい,nổi tiếng
+語|NGỮ|ngôn ngữ|ゴ|かた(る)|Lời nói 言 của tôi 吾.|日本語,にほんご,tiếng Nhật|英語,えいご,tiếng Anh
+話|THOẠI|nói chuyện|ワ|はな(す)、はなし|Lời 言 phát ra từ cái lưỡi 舌.|話す,はなす,nói chuyện|会話,かいわ,hội thoại
+読|ĐỘC|đọc|ドク|よ(む)|Người bán 売 rao lời 言, như đang đọc to.|読む,よむ,đọc|読書,どくしょ,việc đọc sách
+書|THƯ|viết; sách|ショ|か(く)|Bàn tay cầm bút lông viết lên giấy.|書く,かく,viết|図書館,としょかん,thư viện
+# n5 10 🏃 Hành động
+見|KIẾN|nhìn, xem|ケン|み(る)|Con mắt 目 mọc thêm chân 儿 để đi xem.|見る,みる,nhìn, xem|見せる,みせる,cho xem
+聞|VĂN|nghe; hỏi|ブン|き(く)|Ghé tai 耳 vào cửa 門 để nghe.|聞く,きく,nghe; hỏi|新聞,しんぶん,báo
+食|THỰC|ăn|ショク|た(べる)|Món ngon 良 đậy dưới nắp vung.|食べる,たべる,ăn|食事,しょくじ,bữa ăn
+行|HÀNH|đi|コウ、ギョウ|い(く)|Hình ngã tư đường: đi thôi.|行く,いく,đi|銀行,ぎんこう,ngân hàng
+来|LAI|đến|ライ|く(る)|Hạt gạo 米 đội thêm nét ngang: mùa lúa đang đến.|来る,くる,đến|来週,らいしゅう,tuần sau
+出|XUẤT|ra ngoài|シュツ|で(る)、だ(す)|Mầm cây đâm ra khỏi hố đất.|出る,でる,đi ra|出口,でぐち,lối ra
+入|NHẬP|vào|ニュウ|はい(る)、い(れる)|Giống chữ nhân 人 nhưng nét phải dài hơn, như cúi đầu bước vào.|入る,はいる,đi vào|入口,いりぐち,lối vào
+休|HƯU|nghỉ|キュウ|やす(む)|Người 亻 tựa vào gốc cây 木 để nghỉ.|休む,やすむ,nghỉ|休み,やすみ,ngày nghỉ
+# n4 1 👪 Gia đình
+兄|HUYNH|anh trai|キョウ、ケイ|あに|Cái miệng 口 có chân 儿: anh cả hay sai bảo.|兄,あに,anh trai (của mình)|兄弟,きょうだい,anh chị em
+弟|ĐỆ|em trai|ダイ、テイ|おとうと|Em trai buộc tóc hai chỏm, tay cầm cung 弓 chơi.|弟,おとうと,em trai|兄弟,きょうだい,anh chị em
+姉|TỶ|chị gái|シ|あね|Người nữ 女 đi chợ 市 giúp mẹ là chị gái.|姉,あね,chị gái (của mình)|お姉さん,おねえさん,chị gái
+妹|MUỘI|em gái|マイ|いもうと|Người nữ 女 chưa 未 lớn là em gái.|妹,いもうと,em gái|姉妹,しまい,chị em gái
+親|THÂN|bố mẹ; thân thiết|シン|おや、した(しい)|Đứng 立 trên cây 木 nhìn 見 con: đó là bố mẹ.|両親,りょうしん,bố mẹ|親切,しんせつ,tốt bụng
+家|GIA|nhà|カ|いえ、うち|Dưới mái nhà 宀 có nuôi lợn 豕.|家,いえ,ngôi nhà|家族,かぞく,gia đình
+族|TỘC|gia tộc, họ|ゾク|—|Cả nhà đứng chung dưới lá cờ, cầm mũi tên 矢.|家族,かぞく,gia đình|水族館,すいぞくかん,thủy cung
+主|CHỦ|chủ|シュ|おも(な)、ぬし|Vua 王 thêm một chấm trên đầu là người làm chủ.|ご主人,ごしゅじん,chồng (của người khác)|主な,おもな,chính, chủ yếu
+# n4 2 🧍 Cơ thể
+体|THỂ|cơ thể|タイ|からだ|Gốc 本 của con người 亻 là cơ thể.|体,からだ,cơ thể|体重,たいじゅう,cân nặng
+目|MỤC|mắt|モク|め|Con mắt dựng đứng, hai vạch là con ngươi.|目,め,mắt|目的,もくてき,mục đích
+口|KHẨU|miệng; cửa|コウ|くち|Cái miệng đang mở to.|口,くち,miệng|人口,じんこう,dân số
+手|THỦ|tay|シュ|て|Bàn tay với các ngón xòe ra.|手,て,tay|歌手,かしゅ,ca sĩ
+足|TÚC|chân; đủ|ソク|あし、た(りる)|Đầu gối 口 ở trên, bàn chân bước ở dưới.|足,あし,chân|足りる,たりる,đủ
+心|TÂM|trái tim, tấm lòng|シン|こころ|Trái tim với những giọt máu bắn quanh.|心,こころ,tấm lòng|安心,あんしん,yên tâm
+力|LỰC|sức lực|リョク、リキ|ちから|Cánh tay gập lại khoe bắp.|力,ちから,sức mạnh|協力,きょうりょく,hợp tác
+病|BỆNH|bệnh|ビョウ|やまい|Bộ nạch 疒 là giường bệnh, có người nằm bên trong.|病気,びょうき,bệnh|病院,びょういん,bệnh viện
+# n4 3 🏥 Sức khỏe và trạng thái
+医|Y|y, chữa bệnh|イ|—|Mũi tên 矢 cất trong hộp: lấy tên ra, chữa vết thương.|医者,いしゃ,bác sĩ|医学,いがく,y học
+院|VIỆN|viện|イン|—|Tòa nhà hoàn 完 chỉnh nằm bên gò đất ⻖.|病院,びょういん,bệnh viện|大学院,だいがくいん,cao học
+死|TỬ|chết|シ|し(ぬ)|Bộ xương 歹 và một người gục xuống 匕.|死ぬ,しぬ,chết|必死,ひっし,liều mình, hết sức
+元|NGUYÊN|gốc; ban đầu|ゲン、ガン|もと|Số hai 二 có đôi chân 儿, trở về chỗ ban đầu.|元気,げんき,khỏe mạnh|元,もと,ban đầu, vốn là
+急|CẤP|gấp, vội|キュウ|いそ(ぐ)|Tay với theo, tim 心 đập nhanh vì vội.|急ぐ,いそぐ,vội, gấp|急行,きゅうこう,tàu tốc hành
+安|AN|rẻ; yên ổn|アン|やす(い)|Người phụ nữ 女 dưới mái nhà 宀: yên ổn.|安い,やすい,rẻ|安全,あんぜん,an toàn
+不|BẤT|không|フ、ブ|—|Con chim bay chạm trần 一, không lên được nữa.|不便,ふべん,bất tiện|不安,ふあん,bất an
+無|VÔ|không có|ム、ブ|な(い)|Lửa 灬 đốt sạch bên dưới nên chẳng còn gì.|無料,むりょう,miễn phí|無理,むり,quá sức, không thể
+# n4 4 🎨 Màu sắc, cũ mới
+青|THANH|xanh dương|セイ|あお(い)|Cây mới mọc ở trên, ánh trăng 月 xanh ở dưới.|青い,あおい,xanh dương|青年,せいねん,thanh niên
+赤|XÍCH|đỏ|セキ|あか(い)|Đất 土 trên, ngọn lửa đỏ rực dưới.|赤い,あかい,đỏ|赤ちゃん,あかちゃん,em bé
+黒|HẮC|đen|コク|くろ(い)|Lửa 灬 bốc khói làm mọi thứ ở trên đen sì.|黒い,くろい,đen|黒板,こくばん,bảng đen
+色|SẮC|màu sắc|ショク、シキ|いろ|Nhớ phần dưới giống 巴, uốn cong như dải màu.|色,いろ,màu sắc|景色,けしき,phong cảnh
+銀|NGÂN|bạc|ギン|—|Kim loại 金 xếp sau vàng là bạc.|銀行,ぎんこう,ngân hàng|銀,ぎん,bạc
+明|MINH|sáng|メイ|あか(るい)、あ(ける)|Mặt trời 日 cạnh mặt trăng 月: sáng quá!|明るい,あかるい,sáng|説明,せつめい,giải thích
+古|CỔ|cũ|コ|ふる(い)|Chuyện truyền qua mười 十 cái miệng 口 là chuyện cũ.|古い,ふるい,cũ|中古,ちゅうこ,đồ cũ
+新|TÂN|mới|シン|あたら(しい)|Rìu 斤 vừa đốn cây 木, vết chặt còn mới.|新しい,あたらしい,mới|新聞,しんぶん,báo
+# n4 5 🌸 Bốn mùa
+春|XUÂN|mùa xuân|シュン|はる|Ba 三 người 人 đi chơi dưới nắng 日 xuân.|春,はる,mùa xuân|春休み,はるやすみ,kỳ nghỉ xuân
+夏|HẠ|mùa hè|カ|なつ|Mùa hè nóng, chân 夂 bước chậm chạp.|夏,なつ,mùa hè|夏休み,なつやすみ,kỳ nghỉ hè
+秋|THU|mùa thu|シュウ|あき|Lúa 禾 chín vàng như lửa 火 là mùa thu.|秋,あき,mùa thu|秋分,しゅうぶん,thu phân
+冬|ĐÔNG|mùa đông|トウ|ふゆ|Hai chấm ở dưới là băng đọng.|冬,ふゆ,mùa đông|冬休み,ふゆやすみ,kỳ nghỉ đông
+風|PHONG|gió; kiểu|フウ|かぜ|Con sâu 虫 nấp trong khung để tránh gió.|風,かぜ,gió|台風,たいふう,bão
+空|KHÔNG|bầu trời; trống|クウ|そら、あ(く)|Người thợ 工 khoét hang 穴: bên trong trống không.|空,そら,bầu trời|空港,くうこう,sân bay
+花|HOA|hoa|カ|はな|Cỏ 艹 biến hóa 化 thành hoa.|花,はな,hoa|花見,はなみ,ngắm hoa anh đào
+海|HẢI|biển|カイ|うみ|Nước 氵 mỗi 毎 ngày đều đổ về biển.|海,うみ,biển|海外,かいがい,nước ngoài
+# n4 6 🍚 Động vật và món ăn
+犬|KHUYỂN|chó|ケン|いぬ|Chữ to 大 thêm một chấm là cái tai chó vểnh.|犬,いぬ,con chó|子犬,こいぬ,chó con
+牛|NGƯU|bò|ギュウ|うし|Con bò có cái sừng ló lên trên.|牛,うし,con bò|牛乳,ぎゅうにゅう,sữa bò
+鳥|ĐIỂU|chim|チョウ|とり|Con chim có mào, bốn chấm dưới là móng chân.|鳥,とり,con chim|焼き鳥,やきとり,gà nướng xiên
+魚|NGƯ|cá|ギョ|さかな|Đầu cá ở trên, thân có vảy 田, bốn chấm là đuôi.|魚,さかな,con cá|金魚,きんぎょ,cá vàng
+肉|NHỤC|thịt|ニク|—|Tảng thịt có các vân mỡ bên trong.|肉,にく,thịt|牛肉,ぎゅうにく,thịt bò
+茶|TRÀ|trà|チャ、サ|—|Người 人 đứng giữa cỏ 艹 và cây 木 để hái trà.|お茶,おちゃ,trà|茶色,ちゃいろ,màu nâu
+飯|PHẠN|cơm; bữa ăn|ハン|めし|Bộ thực 飠 cho biết đây là đồ ăn, âm ハン lấy từ 反.|ご飯,ごはん,cơm|昼ご飯,ひるごはん,bữa trưa
+味|VỊ|vị|ミ|あじ|Miệng 口 nếm thử món chưa 未 biết vị.|味,あじ,vị|意味,いみ,ý nghĩa
+# n4 7 🌅 Các buổi trong ngày
+朝|TRIỀU|buổi sáng|チョウ|あさ|Mặt trời 日 lên giữa đám cỏ, trăng 月 còn chưa lặn.|朝,あさ,buổi sáng|朝ご飯,あさごはん,bữa sáng
+昼|TRÚ|buổi trưa|チュウ|ひる|Mặt trời 日 đã lên khỏi đường chân trời 一.|昼,ひる,buổi trưa|昼休み,ひるやすみ,giờ nghỉ trưa
+夜|DẠ|đêm|ヤ|よる、よ|Dưới mái nhà có người 亻 ngắm trăng ban đêm.|夜,よる,đêm|今夜,こんや,tối nay
+夕|TỊCH|chiều tối|セキ|ゆう|Mặt trăng 月 mới ló nên thiếu một nét.|夕方,ゆうがた,chiều tối|夕食,ゆうしょく,bữa tối
+曜|DIỆU|ngày trong tuần|ヨウ|—|Mặt trời 日, đôi cánh 羽 và con chim 隹: ngày tháng bay đi.|曜日,ようび,thứ trong tuần|日曜日,にちようび,Chủ nhật
+週|CHU|tuần|シュウ|—|Đi ⻌ hết một vòng 周 là một tuần.|今週,こんしゅう,tuần này|週末,しゅうまつ,cuối tuần
+早|TẢO|sớm|ソウ|はや(い)|Mặt trời 日 vừa nhô lên trên ngọn cỏ 十: còn sớm.|早い,はやい,sớm|早く,はやく,sớm, nhanh lên
+度|ĐỘ|độ; lần|ド|たび|Dưới mái 广, bàn tay 又 đo từng chút một.|今度,こんど,lần này, lần tới|三十度,さんじゅうど,30 độ
+# n4 8 🏙️ Phố xá
+町|ĐINH|thị trấn, phố|チョウ|まち|Bên ruộng 田 có ngã ba đường 丁, thành khu phố.|町,まち,thị trấn, phố|下町,したまち,khu phố cổ bình dân
+京|KINH|kinh đô|キョウ、ケイ|—|Cổng thành có mái, đứng trên nền cao: kinh đô.|東京,とうきょう,Tokyo|京都,きょうと,Kyoto
+地|ĐỊA|đất|チ、ジ|—|Bộ thổ 土 đứng bên trái nên nghĩa là đất.|地図,ちず,bản đồ|地震,じしん,động đất
+場|TRƯỜNG|nơi, chỗ|ジョウ|ば|Bãi đất 土 có nắng 日 chiếu, mọi người tụ lại.|場所,ばしょ,địa điểm|工場,こうじょう,nhà máy
+道|ĐẠO|con đường|ドウ|みち|Cái đầu 首 dẫn bước chân ⻌ đi trên đường.|道,みち,con đường|柔道,じゅうどう,Judo
+駅|DỊCH|nhà ga|エキ|—|Ngày xưa ga là trạm thay ngựa 馬.|駅,えき,nhà ga|駅員,えきいん,nhân viên nhà ga
+店|ĐIẾM|cửa hàng|テン|みせ|Dưới mái 广 chiếm 占 một chỗ để bán hàng.|店,みせ,cửa hàng|店員,てんいん,nhân viên cửa hàng
+屋|ỐC|cửa hàng; mái nhà|オク|や|Đi đến 至 dưới mái 尸 là tới cửa hàng.|部屋,へや,căn phòng|本屋,ほんや,hiệu sách
+# n4 9 🏛️ Công trình
+館|QUÁN|tòa nhà lớn|カン|—|Tòa nhà của quan 官 có phục vụ ăn uống 飠.|映画館,えいがかん,rạp chiếu phim|旅館,りょかん,nhà trọ kiểu Nhật
+室|THẤT|phòng|シツ|—|Dưới mái nhà 宀, đi đến 至 tận trong là căn phòng.|教室,きょうしつ,phòng học|会議室,かいぎしつ,phòng họp
+堂|ĐƯỜNG|sảnh, nhà lớn|ドウ|—|Ngôi nhà lớn có mái, xây cao trên nền đất 土.|食堂,しょくどう,nhà ăn|講堂,こうどう,giảng đường
+台|ĐÀI|bệ; (đếm máy, xe)|ダイ、タイ|—|Khối ム đặt trên cái bệ 口.|台所,だいどころ,nhà bếp|一台,いちだい,một chiếc (xe, máy)
+建|KIẾN|xây dựng|ケン|た(てる)|Bàn tay cầm bút 聿 vẽ thiết kế rồi mới xây.|建てる,たてる,xây|建物,たてもの,tòa nhà
+図|ĐỒ|hình vẽ, bản đồ|ズ、ト|はか(る)|Tờ bản đồ có khung, bên trong đánh dấu các điểm.|地図,ちず,bản đồ|図書館,としょかん,thư viện
+公|CÔNG|công cộng|コウ|おおやけ|Chia 八 phần riêng ム ra cho mọi người: công cộng.|公園,こうえん,công viên|公務員,こうむいん,công chức
+工|CÔNG|thợ; chế tạo|コウ、ク|—|Cây thước của người thợ.|工場,こうじょう,nhà máy|工事,こうじ,công trình thi công
+# n4 10 💼 Công việc
+会|HỘI|gặp; hội họp|カイ|あ(う)|Mọi người 人 tụ dưới một mái để gặp nhau.|会う,あう,gặp|会議,かいぎ,cuộc họp
+社|XÃ|công ty; đền|シャ|やしろ|Bàn thờ thần đất 土, nơi mọi người tụ họp.|会社,かいしゃ,công ty|神社,じんじゃ,đền thờ Thần đạo
+員|VIÊN|nhân viên, thành viên|イン|—|Cái miệng 口 trên đồng tiền 貝: người làm được trả lương.|会社員,かいしゃいん,nhân viên công ty|店員,てんいん,nhân viên cửa hàng
+仕|SĨ|làm việc, phục vụ|シ|つか(える)|Người 亻 làm kẻ sĩ 士 để phục vụ.|仕事,しごと,công việc|仕方,しかた,cách làm
+事|SỰ|việc|ジ|こと|Bàn tay cầm bút ghi lại mọi việc.|仕事,しごと,công việc|食事,しょくじ,bữa ăn
+業|NGHIỆP|nghề, ngành|ギョウ|わざ|Công việc chất đống như giá treo ở trên cây.|授業,じゅぎょう,tiết học|卒業,そつぎょう,tốt nghiệp
+者|GIẢ|người (làm gì đó)|シャ|もの|Cụ già 耂 ngồi dưới nắng 日.|医者,いしゃ,bác sĩ|学者,がくしゃ,học giả
+私|TƯ|tôi; riêng tư|シ|わたし|Ôm bó lúa 禾 về phần riêng ム của mình: của tôi!|私,わたし,tôi|私立,しりつ,tư lập
+# n4 11 📖 Học hành
+勉|MIỄN|cố gắng|ベン|—|Bộ lực 力: phải dùng sức mới học được.|勉強,べんきょう,học tập|勉強する,べんきょうする,học bài
+強|CƯỜNG|mạnh|キョウ|つよ(い)|Cung 弓 cứng và con bọ 虫 có vỏ: rất khỏe.|強い,つよい,mạnh|勉強,べんきょう,học tập
+教|GIÁO|dạy|キョウ|おし(える)|Người lớn 耂 dạy đứa trẻ 子.|教える,おしえる,dạy, chỉ cho|教室,きょうしつ,phòng học
+習|TẬP|tập, học|シュウ|なら(う)|Chim non vỗ cánh 羽 tập bay.|習う,ならう,học (từ ai đó)|練習,れんしゅう,luyện tập
+研|NGHIÊN|mài; nghiên cứu|ケン|と(ぐ)|Mài đá 石 cho phẳng, như mài giũa kiến thức.|研究,けんきゅう,nghiên cứu|研究室,けんきゅうしつ,phòng nghiên cứu
+究|CỨU|tìm đến cùng|キュウ|—|Chui vào hang 穴 tìm đến tận cùng, số lớn nhất 九.|研究,けんきゅう,nghiên cứu|研究者,けんきゅうしゃ,nhà nghiên cứu
+題|ĐỀ|đề, chủ đề|ダイ|—|Phần 頁 bên phải là cái đầu trang, nơi ghi đề bài.|問題,もんだい,vấn đề, câu hỏi|宿題,しゅくだい,bài tập về nhà
+問|VẤN|hỏi|モン|と(う)|Cái miệng 口 đứng ở cửa 門 để hỏi.|問題,もんだい,vấn đề, câu hỏi|質問,しつもん,câu hỏi
+# n4 12 📝 Thi cử
+答|ĐÁP|trả lời|トウ|こた(える)|Viết câu trả lời hợp 合 lý lên thẻ tre 竹.|答える,こたえる,trả lời|答え,こたえ,câu trả lời
+試|THÍ|thử|シ|ため(す)|Dùng lời 言 hỏi theo khuôn mẫu 式 để kiểm tra.|試験,しけん,kỳ thi|試合,しあい,trận đấu
+験|NGHIỆM|kiểm nghiệm|ケン|—|Cưỡi thử con ngựa 馬 mới biết ngựa hay.|試験,しけん,kỳ thi|経験,けいけん,kinh nghiệm
+字|TỰ|chữ|ジ|—|Đứa trẻ 子 ngồi dưới mái nhà 宀 tập viết chữ.|漢字,かんじ,chữ Hán|文字,もじ,chữ viết
+文|VĂN|câu, văn|ブン、モン|—|Các nét bắt chéo như hoa văn.|文化,ぶんか,văn hóa|作文,さくぶん,bài văn
+漢|HÁN|Hán, Trung Hoa|カン|—|Bộ nước 氵: tên gọi từ sông Hán.|漢字,かんじ,chữ Hán|漢語,かんご,từ gốc Hán
+英|ANH|nước Anh; tài giỏi|エイ|—|Bông hoa 艹 nở ở chính giữa 央, nổi bật nhất.|英語,えいご,tiếng Anh|英国,えいこく,nước Anh
+質|CHẤT|chất lượng|シツ|—|Hai cái rìu 斤 đổi lấy tiền 貝, phải xem chất lượng.|質問,しつもん,câu hỏi|品質,ひんしつ,chất lượng
+# n4 13 🚶 Di chuyển
+動|ĐỘNG|chuyển động|ドウ|うご(く)|Vật nặng 重 phải dùng sức 力 mới chuyển động.|動く,うごく,chuyển động|動物,どうぶつ,động vật
+運|VẬN|chở; vận may|ウン|はこ(ぶ)|Xe 車 có mui đi ⻌ chở đồ.|運ぶ,はこぶ,chở, bê|運動,うんどう,vận động
+転|CHUYỂN|lăn, xoay|テン|ころ(ぶ)|Bánh xe 車 lăn tròn.|自転車,じてんしゃ,xe đạp|運転,うんてん,lái xe
+通|THÔNG|đi qua, thông|ツウ|とお(る)、かよ(う)|Bước chân ⻌ đi xuyên qua lối đi.|通る,とおる,đi qua|交通,こうつう,giao thông
+走|TẨU|chạy|ソウ|はし(る)|Chân bước dài trên đất 土: đang chạy.|走る,はしる,chạy|走り方,はしりかた,cách chạy
+歩|BỘ|đi bộ|ホ|ある(く)|Dừng 止 một chút 少 rồi lại bước: đi bộ.|歩く,あるく,đi bộ|散歩,さんぽ,đi dạo
+起|KHỞI|thức dậy|キ|お(きる)|Tự mình 己 nhấc chân chạy 走: dậy thôi!|起きる,おきる,thức dậy|起こす,おこす,đánh thức
+止|CHỈ|dừng|シ|と(まる)、や(める)|Hình bàn chân đứng yên một chỗ.|止まる,とまる,dừng lại|中止,ちゅうし,hủy, ngừng
+# n4 14 🚏 Đi và đến
+送|TỐNG|gửi, tiễn|ソウ|おく(る)|Bước chân ⻌ đi theo để tiễn.|送る,おくる,gửi, tiễn|放送,ほうそう,phát sóng
+去|KHỨ|đi mất; đã qua|キョ、コ|さ(る)|Rời mảnh đất 土, mang theo phần riêng ム.|去年,きょねん,năm ngoái|去る,さる,rời đi
+帰|QUY|trở về|キ|かえ(る)|Cầm cây chổi 帚 về nhà quét dọn.|帰る,かえる,về nhà|帰国,きこく,về nước
+着|TRƯỚC|mặc; đến nơi|チャク|き(る)、つ(く)|Mắt 目 nhìn bộ áo lông cừu 羊 rồi mặc vào.|着る,きる,mặc|着く,つく,đến nơi
+発|PHÁT|xuất phát|ハツ|—|Phần trên là hai bàn chân bắt đầu bước đi.|出発,しゅっぱつ,xuất phát|発音,はつおん,phát âm
+近|CẬN|gần|キン|ちか(い)|Cầm rìu 斤 đi ⻌ một quãng gần để đốn củi.|近い,ちかい,gần|近所,きんじょ,hàng xóm
+始|THỦY|bắt đầu|シ|はじ(まる)|Người mẹ 女 là nơi bắt đầu của mọi người.|始まる,はじまる,bắt đầu|開始,かいし,sự bắt đầu
+終|CHUNG|kết thúc|シュウ|お(わる)|Cuối cuộn chỉ 糸, và mùa đông 冬 là cuối năm.|終わる,おわる,kết thúc|終電,しゅうでん,chuyến tàu cuối
+# n4 15 🛍️ Mua bán, vay mượn
+買|MÃI|mua|バイ|か(う)|Cái lưới 罒 đựng đầy tiền 貝 để đi mua.|買う,かう,mua|買い物,かいもの,mua sắm
+売|MẠI|bán|バイ|う(る)|Người đứng rao trước quầy có mái.|売る,うる,bán|売店,ばいてん,quầy bán hàng
+借|TÁ|vay, mượn|シャク|か(りる)|Người 亻 mượn đồ từ ngày xưa 昔 đến giờ chưa trả.|借りる,かりる,mượn, vay|借金,しゃっきん,tiền nợ
+貸|THẢI|cho mượn|タイ|か(す)|Đưa tiền 貝 cho người dùng thay 代.|貸す,かす,cho mượn|貸し出し,かしだし,việc cho mượn
+物|VẬT|đồ vật|ブツ、モツ|もの|Con bò 牛 là vật quý của nhà nông.|食べ物,たべもの,đồ ăn|荷物,にもつ,hành lý
+品|PHẨM|hàng hóa|ヒン|しな|Ba cái hộp 口 xếp chồng: hàng hóa.|品物,しなもの,món hàng|作品,さくひん,tác phẩm
+料|LIỆU|phí; nguyên liệu|リョウ|—|Lấy đấu 斗 đong gạo 米.|料理,りょうり,món ăn|料金,りょうきん,tiền phí
+有|HỮU|có|ユウ|あ(る)|Bàn tay cầm miếng thịt: có đồ ăn.|有名,ゆうめい,nổi tiếng|有る,ある,có
+# n4 16 🛠️ Làm và dùng
+作|TÁC|làm, tạo ra|サク、サ|つく(る)|Người 亻 đang chế tạo đồ.|作る,つくる,làm, nấu|作文,さくぶん,bài văn
+使|SỬ|dùng|シ|つか(う)|Người 亻 làm quan 吏 thì sai khiến, sử dụng.|使う,つかう,dùng|大使館,たいしかん,đại sứ quán
+用|DỤNG|dùng; việc|ヨウ|もち(いる)|Tấm lưới chia ô, thứ hữu dụng.|用事,ようじ,việc bận|利用,りよう,sử dụng
+持|TRÌ|cầm, có|ジ|も(つ)|Bàn tay 扌 cầm đồ vào chùa 寺.|持つ,もつ,cầm, có|気持ち,きもち,cảm giác
+待|ĐÃI|chờ|タイ|ま(つ)|Đứng bên đường 彳 trước chùa 寺 để chờ.|待つ,まつ,chờ|招待,しょうたい,mời
+切|THIẾT|cắt|セツ|き(る)|Con dao 刀 chém bảy 七 nhát.|切る,きる,cắt|切手,きって,tem thư
+集|TẬP|tụ tập|シュウ|あつ(まる)|Chim 隹 đậu kín trên cây 木.|集まる,あつまる,tụ tập|集合,しゅうごう,tập hợp
+開|KHAI|mở|カイ|あ(ける)、ひら(く)|Hai tay kéo then để mở cửa 門.|開ける,あける,mở|開く,ひらく,mở ra
+# n4 17 💭 Suy nghĩ
+思|TƯ|nghĩ|シ|おも(う)|Trái tim 心 nghĩ về thửa ruộng 田 ở quê.|思う,おもう,nghĩ|思い出,おもいで,kỷ niệm
+考|KHẢO|suy nghĩ kỹ|コウ|かんが(える)|Cụ già 耂 chống gậy, ngẫm nghĩ.|考える,かんがえる,suy nghĩ|参考,さんこう,tham khảo
+知|TRI|biết|チ|し(る)|Miệng 口 nói nhanh như tên 矢 bắn vì đã biết.|知る,しる,biết|知らせる,しらせる,thông báo
+意|Ý|ý|イ|—|Âm thanh 音 phát ra từ trái tim 心 là ý nghĩ.|意味,いみ,ý nghĩa|意見,いけん,ý kiến
+言|NGÔN|nói|ゲン、ゴン|い(う)、こと|Từ miệng 口 bay lên những dòng chữ.|言う,いう,nói|言葉,ことば,từ ngữ
+計|KẾ|đo, tính|ケイ|はか(る)|Miệng 言 đếm đến mười 十.|時計,とけい,đồng hồ|計画,けいかく,kế hoạch
+楽|LẠC, NHẠC|vui; âm nhạc|ラク、ガク|たの(しい)|Cái trống trắng 白 đặt trên giá gỗ 木.|楽しい,たのしい,vui|音楽,おんがく,âm nhạc
+悪|ÁC|xấu|アク|わる(い)|Trái tim 心 bị đè nén nên hóa xấu.|悪い,わるい,xấu|悪口,わるぐち,lời nói xấu
+# n4 18 🎬 Giải trí
+音|ÂM|âm thanh|オン|おと|Đứng 立 hát dưới nắng 日.|音,おと,âm thanh|音楽,おんがく,âm nhạc
+歌|CA|bài hát|カ|うた、うた(う)|Bên phải 欠 là người há miệng hát.|歌,うた,bài hát|歌手,かしゅ,ca sĩ
+映|ÁNH|chiếu|エイ|うつ(る)|Ánh sáng 日 rọi vào chính giữa 央 màn hình.|映画,えいが,phim|映る,うつる,được chiếu lên
+画|HỌA|tranh; nét|ガ、カク|—|Bức tranh thửa ruộng 田 đặt trong khung.|映画,えいが,phim|計画,けいかく,kế hoạch
+写|TẢ|chép; chụp|シャ|うつ(す)|Dưới mái che, ngồi chép lại từng nét.|写真,しゃしん,ảnh|写す,うつす,chép lại
+真|CHÂN|thật|シン|ま|Mười 十 con mắt 目 nhìn vào thì phải là thật.|写真,しゃしん,ảnh|真ん中,まんなか,chính giữa
+紙|CHỈ|giấy|シ|かみ|Giấy làm từ sợi 糸.|紙,かみ,giấy|手紙,てがみ,lá thư
+服|PHỤC|quần áo|フク|—|Bàn tay 又 khoác áo lên thân mình.|服,ふく,quần áo|洋服,ようふく,Âu phục
+# n4 19 ⚖️ Tính chất
+多|ĐA|nhiều|タ|おお(い)|Hai buổi tối 夕夕: nhiều đêm.|多い,おおい,nhiều|多分,たぶん,có lẽ
+少|THIỂU|ít|ショウ|すく(ない)、すこ(し)|Đã nhỏ 小 lại còn bị phẩy bớt đi: còn ít.|少ない,すくない,ít|少し,すこし,một chút
+重|TRỌNG|nặng|ジュウ|おも(い)|Xe chở nhiều tầng hàng nên nặng.|重い,おもい,nặng|体重,たいじゅう,cân nặng
+広|QUẢNG|rộng|コウ|ひろ(い)|Dưới mái 广 chỉ có khối nhỏ ム nên rất rộng.|広い,ひろい,rộng|広告,こうこく,quảng cáo
+特|ĐẶC|đặc biệt|トク|—|Con bò 牛 ở chùa 寺: bò đặc biệt.|特別,とくべつ,đặc biệt|特に,とくに,đặc biệt là
+別|BIỆT|khác; chia tay|ベツ|わか(れる)|Con dao 刂 tách làm hai phần khác nhau.|別れる,わかれる,chia tay|別に,べつに,không hẳn, riêng ra
+正|CHÍNH|đúng|セイ、ショウ|ただ(しい)|Dừng 止 đúng ở vạch 一.|正しい,ただしい,đúng|お正月,おしょうがつ,Tết
+同|ĐỒNG|giống nhau|ドウ|おな(じ)|Trong cùng một khung, mọi người nói một 一 lời 口.|同じ,おなじ,giống nhau|同時,どうじ,đồng thời
+# n4 20 🌏 Thế giới
+洋|DƯƠNG|đại dương; phương Tây|ヨウ|—|Sóng nước 氵 trắng như bầy cừu 羊.|洋服,ようふく,Âu phục|西洋,せいよう,phương Tây
+旅|LỮ|du lịch|リョ|たび|Đoàn người đi theo lá cờ của hướng dẫn viên.|旅行,りょこう,du lịch|旅館,りょかん,nhà trọ kiểu Nhật
+世|THẾ|thế giới; đời|セイ、セ|よ|Gốc là ba chữ 十 ghép lại: 30 năm là một đời.|世界,せかい,thế giới|世話,せわ,chăm sóc
+界|GIỚI|ranh giới; thế giới|カイ|—|Ruộng 田 có đường ranh giới 介.|世界,せかい,thế giới|限界,げんかい,giới hạn
+田|ĐIỀN|ruộng lúa|デン|た|Thửa ruộng chia bốn ô.|田んぼ,たんぼ,ruộng lúa|田舎,いなか,nông thôn
+野|DÃ|cánh đồng|ヤ|の|Làng 里 nằm giữa cánh đồng.|野菜,やさい,rau|野原,のはら,cánh đồng
+住|TRÚ|sống, ở|ジュウ|す(む)|Người 亻 làm chủ 主 nơi mình ở.|住む,すむ,sống, ở|住所,じゅうしょ,địa chỉ
+立|LẬP|đứng|リツ|た(つ)|Người đứng thẳng trên mặt đất.|立つ,たつ,đứng|国立,こくりつ,quốc lập
+# n4 21 🧩 Chữ hay dùng
+自|TỰ|tự mình|ジ、シ|みずか(ら)|Hình cái mũi: người Nhật chỉ vào mũi để nói về mình.|自分,じぶん,bản thân|自由,じゆう,tự do
+代|ĐẠI|thay thế; thời đại|ダイ|か(わる)|Người 亻 này thay cho người khác.|時代,じだい,thời đại|代わりに,かわりに,thay cho
+以|DĨ|lấy làm mốc|イ|—|Có người 人 đứng bên phải làm mốc để so.|以上,いじょう,trở lên|以下,いか,trở xuống
+理|LÝ|lý lẽ|リ|—|Mài ngọc 王 theo đúng thớ: có lý.|料理,りょうり,món ăn|理由,りゆう,lý do
+方|PHƯƠNG|hướng; cách; người|ホウ|かた|Con thuyền rẽ về một hướng.|方法,ほうほう,phương pháp|読み方,よみかた,cách đọc
+飲|ẨM|uống|イン|の(む)|Há miệng 欠 bên đồ ăn 飠 để uống.|飲む,のむ,uống|飲み物,のみもの,đồ uống
+注|CHÚ|rót; chú ý|チュウ|そそ(ぐ)|Nước 氵 rót ra, người chủ 主 phải chú ý.|注意,ちゅうい,chú ý|注文,ちゅうもん,gọi món, đặt hàng

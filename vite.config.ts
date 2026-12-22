@@ -37,12 +37,12 @@ export default defineConfig({
         // cache the app and every word's mp3 so the app works offline
         globPatterns: ['**/*.{js,css,html,svg,png,mp3,woff2}'],
         // JLPT audio (~870 files) is cached on first play instead of downloaded up front
-        globIgnores: ['**/audio/n5-*.mp3', '**/audio/n4-*.mp3', '**/audio/g-*.mp3', '**/audio/d-*.mp3', '**/audio/q-*.mp3'],
+        globIgnores: ['**/audio/n5-*.mp3', '**/audio/n4-*.mp3', '**/audio/g-*.mp3', '**/audio/d-*.mp3', '**/audio/q-*.mp3', '**/audio/k-*.mp3'],
         runtimeCaching: [
           {
-            urlPattern: /\/audio\/(n[45]-\d+|[gdq]-[\w-]+)\.mp3$/,
+            urlPattern: /\/audio\/(n[45]-\d+|[gdqk]-[\w-]+)\.mp3$/,
             handler: 'CacheFirst',
-            options: { cacheName: 'jlpt-audio', expiration: { maxEntries: 2000 }, rangeRequests: true },
+            options: { cacheName: 'jlpt-audio', expiration: { maxEntries: 2600 }, rangeRequests: true },
           },
           {
             // kuromoji dictionary for the Home lookup box (~17 MB): downloaded on first lookup, then offline
