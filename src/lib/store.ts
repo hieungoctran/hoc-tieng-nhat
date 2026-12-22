@@ -130,6 +130,18 @@ export function mergeStates(a: State, b: State): State {
   return { decks, settings: a.settings, xp, rewards, activity, kanji, quest, stickers, last: a.last ?? b.last };
 }
 
+// Same learning progress? Ignores the order of lists and keys, and what belongs to one device (settings, last deck):
+// two open devices always differ there, and would otherwise keep overwriting each other's cloud copy.
+export function sameProgress(a: State, b: State): boolean {
+  const plain = (v: unknown): unknown => {
+    if (Array.isArray(v)) return [...v].sort();   // every list in State is a set of strings
+    if (v && typeof v === 'object') return Object.entries(v).sort(([x], [y]) => (x < y ? -1 : 1)).map(([k, x]) => [k, plain(x)]);
+    return v;
+  };
+  const key = (s: State) => JSON.stringify(plain({ ...s, settings: null, last: null }));
+  return key(a) === key(b);
+}
+
 export const emptyProgress: DeckProgress = { known: [], studied: false };
 export const deckProgress = (s: State, id: string) => s.decks[id] ?? emptyProgress;
 

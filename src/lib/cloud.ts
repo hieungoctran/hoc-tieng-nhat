@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from 'react';
 import type { User } from 'firebase/auth';
 import { cloudConfigured, firebaseConfig } from './firebaseConfig';
-import { getState, mergeStates, onReset, replaceState, subscribeStore, type State } from './store';
+import { getState, mergeStates, onReset, replaceState, sameProgress, subscribeStore, type State } from './store';
 
 // Google sign-in and progress sync through Firebase. The Firebase code is only downloaded when the user
 // signs in (or was signed in last time), so the app stays light for everyone else.
@@ -27,7 +27,6 @@ async function loadFirebase() {
 
 const firebase = () => (fbPromise ??= loadFirebase().then((fb) => { watchAuth(fb); return fb; }));
 
-const sameData = (a: State, b: State) => JSON.stringify(a) === JSON.stringify(b);
 const parse = (raw: unknown): State | null => { try { return typeof raw === 'string' ? JSON.parse(raw) : null; } catch { return null; } };
 
 let uid: string | null = null;
@@ -51,8 +50,8 @@ function startSync(fb: Fb, user: User) {
     const local = getState();
     if (remote) {
       const merged = mergeStates(local, remote);
-      if (!sameData(merged, local)) replaceState(merged);
-      if (sameData(merged, remote)) { setInfo({ status: 'synced', syncedAt: Date.now() }); return; }
+      if (!sameProgress(merged, local)) replaceState(merged);
+      if (sameProgress(merged, remote)) { setInfo({ status: 'synced', syncedAt: Date.now() }); return; }
     }
     schedulePush(0);   // cloud is missing something this device has
   }, (e) => setInfo({ status: 'error', error: e.message }));
@@ -80,7 +79,7 @@ async function push() {
     await fb.fs.runTransaction(fb.db, async (tx) => {
       const remote = replace ? null : parse((await tx.get(ref)).data()?.data);
       const merged = remote ? mergeStates(getState(), remote) : getState();
-      if (remote && sameData(merged, remote)) return;
+      if (remote && sameProgress(merged, remote)) return;
       tx.set(ref, { data: JSON.stringify(merged), updatedAt: fb.fs.serverTimestamp() });
     });
     setInfo({ status: 'synced', syncedAt: Date.now(), error: undefined });
