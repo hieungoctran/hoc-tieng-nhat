@@ -6,13 +6,12 @@ import { PictureEntry } from './PictureList';
 import { TalkEntry } from './DialogueList';
 import { DECKS, deckById, EXAM_LEVELS } from '../data/decks';
 import { GRAMMAR, grammarKey } from '../data/grammar';
-import { RankAvatar, rankFor, StreakGrid, XpBar } from '../components/Gamify';
-import { deckProgress, examPath, go, levelInfo, useStore } from '../lib/store';
+import { StreakGrid } from '../components/Gamify';
+import { deckProgress, examPath, go, useStore } from '../lib/store';
 
-// Trang chủ tab: level, streak, "Học tiếp" and a few suggested topics.
+// Trang chủ tab: streak, "Học tiếp" and a few suggested topics.
 export default function Home() {
   const s = useStore();
-  const lv = levelInfo(s.xp).level;
   const totalWords = DECKS.reduce((n, d) => n + d.words.length, 0);
   const knownWords = DECKS.reduce((n, d) => n + deckProgress(s, d.id).known.length, 0);
   const last = s.last ? deckById(s.last) : undefined;
@@ -32,6 +31,8 @@ export default function Home() {
         </div>
       </header>
 
+      <StreakGrid />
+
       <JpLookup />
 
       <DailyPhrase />
@@ -41,19 +42,6 @@ export default function Home() {
       <PictureEntry />
 
       <KanjiEntry />
-
-      <section className="player-card">
-        <button className="player" onClick={() => go('/profile')}>
-          <RankAvatar level={lv} />
-          <div className="player-main">
-            <div className="player-title">{rankFor(lv).name}<span className="muted"> · tổng {s.xp} XP</span></div>
-            <XpBar />
-          </div>
-          <span className="chev-r">›</span>
-        </button>
-      </section>
-
-      <StreakGrid />
 
       {last && lastP && (
         <button className="continue-card" style={{ ['--c' as string]: last.color }} onClick={() => go(`/deck/${last.id}`)}>
