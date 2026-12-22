@@ -1,3 +1,4 @@
+import BackCorner from '../components/BackCorner';
 import { useState } from 'react';
 import { KanjiReadings, KanjiWords } from '../components/KanjiInfo';
 import { StrokePlayer, WritingPad } from '../components/KanjiPad';
@@ -48,11 +49,11 @@ export default function KanjiLearn({ lesson, single }: { lesson?: KanjiLesson; s
   const next = () => { setTraced(false); setStep('look'); setI(i + 1); window.scrollTo(0, 0); };
 
   return (
-    <div className="screen kj">
+    <div className="screen kj corner">
+      <BackCorner onClick={() => (step === 'write' ? (setStep('look'), setTraced(false)) : back())} />
       <header className="topbar">
-        <button className="icon-btn" aria-label="Quay lại" onClick={() => (step === 'write' ? (setStep('look'), setTraced(false)) : back())}>←</button>
         {lesson ? <span className="bar grow"><i style={{ width: `${((i + (traced ? 1 : 0)) / list.length) * 100}%` }} /></span> : <span className="topbar-title">Kanji</span>}
-        {lesson ? <span className="count">{i + 1}/{list.length}</span> : <span className="icon-btn placeholder" />}
+        {lesson && <span className="count">{i + 1}/{list.length}</span>}
       </header>
 
       <div className="kj-title"><b>{k.hv}</b><span>{k.vi}</span></div>

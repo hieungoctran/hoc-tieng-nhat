@@ -9,7 +9,7 @@ export default function DeckScreen({ deck }: { deck: Deck }) {
   return (
     <div className="screen" style={{ ['--c' as string]: deck.color }}>
       <header className="topbar">
-        <button className="icon-btn" aria-label="Quay lại" onClick={() => go(deck.level ? `/exam/${deck.level}` : '/topics')}>←</button>
+        <button className="icon-btn" aria-label="Quay lại" onClick={() => go(deck.level ? `/exam/${deck.level}/vocab` : '/topics')}>←</button>
         <span className="topbar-title">{deck.title}</span>
         <span className="icon-btn placeholder" />
       </header>

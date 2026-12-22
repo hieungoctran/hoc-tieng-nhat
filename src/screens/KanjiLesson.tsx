@@ -1,3 +1,4 @@
+import BackCorner from '../components/BackCorner';
 import { hexOf, type KanjiLesson as Lesson } from '../data/kanji';
 import { examPath, go, isDue, useStore } from '../lib/store';
 
@@ -9,11 +10,10 @@ export default function KanjiLesson({ lesson }: { lesson: Lesson }) {
   const total = lesson.chars.length;
   const allLearned = learned === total;
   return (
-    <div className="screen">
+    <div className="screen corner">
+      <BackCorner onClick={() => go(examPath(lesson.level, 'kanji'))} />
       <header className="topbar">
-        <button className="icon-btn" aria-label="Quay lại" onClick={() => go(examPath(lesson.level, 'kanji'))}>←</button>
         <span className="topbar-title">Kanji {lesson.level.toUpperCase()}</span>
-        <span className="icon-btn placeholder" />
       </header>
       <h1 className="kj-h1">{lesson.emoji} {lesson.title}</h1>
       <p className="kj-sub">Đã học {learned}/{total} · Tự viết được {passed}/{total}</p>

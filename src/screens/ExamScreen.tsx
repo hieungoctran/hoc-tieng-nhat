@@ -1,40 +1,84 @@
 import { useEffect, useState } from 'react';
 import { EXAM_LEVELS, examDecks, type ExamLevel } from '../data/decks';
 import { grammarFor, grammarKey, SITUATIONS, type GrammarPoint } from '../data/grammar';
+import { kanjiLessons } from '../data/kanji';
+import BackCorner from '../components/BackCorner';
 import KanjiList from './KanjiList';
 import { QuickCard } from '../components/QuickTest';
-import { deckProgress, examPath, go, rememberExamLevel, rememberExamMode, useStore, type State } from '../lib/store';
+import { deckProgress, dueKanji, examPath, go, rememberExamLevel, useStore, type ExamMode, type State } from '../lib/store';
 
-type Mode = 'vocab' | 'grammar' | 'kanji';
 const GROUP_KEY = 'nihongo-grammar-group';
 
-// Luyện thi tab, one JLPT level at a time, split into Từ vựng (vocabulary lessons), Ngữ pháp (grammar points) and Kanji (writing).
-export default function ExamScreen({ level, mode }: { level: ExamLevel; mode: Mode }) {
+const LABEL: Record<ExamMode, string> = { vocab: '📇 Từ vựng', grammar: '📖 Ngữ pháp', kanji: '✍️ Kanji' };
+
+function LevelSwitch({ level, mode }: { level: ExamLevel; mode?: ExamMode }) {
+  return (
+    <div className="segmented level-switch" role="tablist" aria-label="Cấp độ JLPT">
+      {EXAM_LEVELS.map((l) => (
+        <button key={l.id} role="tab" aria-selected={l.id === level} className={l.id === level ? 'on' : ''}
+          onClick={() => { rememberExamLevel(l.id); go(examPath(l.id, mode)); }}>{l.id.toUpperCase()}</button>
+      ))}
+    </div>
+  );
+}
+
+// Luyện thi tab: one JLPT level at a time, with a card for each part. A card opens that part's list (ExamList).
+export default function ExamScreen({ level }: { level: ExamLevel }) {
   const s = useStore();
   const info = EXAM_LEVELS.find((l) => l.id === level)!;
-  useEffect(() => { rememberExamLevel(level); rememberExamMode(mode); }, [level, mode]);
+  useEffect(() => rememberExamLevel(level), [level]);
+
+  const lessons = examDecks(level);
+  const points = grammarFor(level);
+  const chars = kanjiLessons(level).flatMap((l) => l.chars);
+  const due = dueKanji(s).length;
+  const parts: { mode: ExamMode; icon: string; name: string; about: string; done: number; total: number; unit: string; note?: string }[] = [
+    { mode: 'vocab', icon: '📇', name: 'Từ vựng', about: `${lessons.length} bài học bằng thẻ và quiz`, unit: 'từ đã nhớ',
+      done: lessons.reduce((n, d) => n + deckProgress(s, d.id).known.length, 0), total: lessons.reduce((n, d) => n + d.words.length, 0) },
+    { mode: 'grammar', icon: '📖', name: 'Ngữ pháp', about: 'Giải thích, ví dụ và bài luyện tập', unit: 'điểm đã luyện',
+      done: points.filter((g) => deckProgress(s, grammarKey(g.id)).studied).length, total: points.length },
+    { mode: 'kanji', icon: '✍️', name: 'Kanji', about: 'Viết theo từng nét, rồi tự viết lại', unit: 'chữ tự viết được',
+      done: chars.filter((k) => s.kanji[k.c]?.passed).length, total: chars.length, note: due ? `🔁 ${due} chữ cần ôn` : undefined },
+  ];
 
   return (
-    <div className="screen with-tabs with-modes" style={{ ['--c' as string]: info.color }}>
+    <div className="screen with-tabs" style={{ ['--c' as string]: info.color }}>
       <header className="tab-head">
         <h1>Luyện thi</h1>
-        <div className="segmented level-switch" role="tablist" aria-label="Cấp độ JLPT">
-          {EXAM_LEVELS.map((l) => (
-            <button key={l.id} role="tab" aria-selected={l.id === level} className={l.id === level ? 'on' : ''}
-              onClick={() => { rememberExamLevel(l.id); go(examPath(l.id, mode)); }}>{l.id.toUpperCase()}</button>
-          ))}
-        </div>
+        <LevelSwitch level={level} />
       </header>
-
-      {mode === 'vocab' ? <VocabList s={s} level={level} /> : mode === 'grammar' ? <GrammarList s={s} level={level} /> : <KanjiList s={s} level={level} />}
-
-      {/* fixed just above the tab bar, within thumb reach */}
-      <div className="mode-switch" role="tablist" aria-label="Từ vựng, ngữ pháp hoặc kanji">
-        {([['vocab', '📇 Từ vựng'], ['grammar', '📖 Ngữ pháp'], ['kanji', '✍️ Kanji']] as const).map(([m, label]) => (
-          <button key={m} role="tab" aria-selected={m === mode} className={m === mode ? 'on' : ''}
-            onClick={() => { rememberExamMode(m); go(examPath(level, m)); }}>{label}</button>
+      <p className="talk-intro">{info.title} · {info.blurb}</p>
+      <div className="exam-parts">
+        {parts.map((p) => (
+          <button key={p.mode} className={`exam-part ${p.mode}`} onClick={() => go(examPath(level, p.mode))}>
+            <span className="exam-part-icon">{p.icon}</span>
+            <span className="exam-part-main">
+              <b>{p.name}</b>
+              <small>{p.about}</small>
+              <span className="bar"><i style={{ width: `${(p.done / p.total) * 100}%` }} /></span>
+              <small>{p.done}/{p.total} {p.unit}{p.note && <em>{p.note}</em>}</small>
+            </span>
+            <span className="chev-r">›</span>
+          </button>
         ))}
       </div>
+    </div>
+  );
+}
+
+// The list behind one card: vocabulary lessons, grammar points or kanji lessons.
+export function ExamList({ level, mode }: { level: ExamLevel; mode: ExamMode }) {
+  const s = useStore();
+  const info = EXAM_LEVELS.find((l) => l.id === level)!;
+  useEffect(() => rememberExamLevel(level), [level]);
+  return (
+    <div className="screen corner" style={{ ['--c' as string]: info.color }}>
+      <BackCorner onClick={() => go(examPath(level))} />
+      <header className="tab-head">
+        <h1>{LABEL[mode]}</h1>
+        <LevelSwitch level={level} mode={mode} />
+      </header>
+      {mode === 'vocab' ? <VocabList s={s} level={level} /> : mode === 'grammar' ? <GrammarList s={s} level={level} /> : <KanjiList s={s} level={level} />}
     </div>
   );
 }

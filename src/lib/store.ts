@@ -193,13 +193,11 @@ export const go = (path: string) => { location.hash = path; };
 
 // Last JLPT level opened in the Luyện thi tab, so the tab reopens where you left it.
 const EXAM_KEY = 'nihongo-exam-level';
-const EXAM_MODE_KEY = 'nihongo-exam-mode';
 export const lastExamLevel = () => (localStorage.getItem(EXAM_KEY) === 'n4' ? 'n4' : 'n5');
 export const rememberExamLevel = (l: string) => localStorage.setItem(EXAM_KEY, l);
-// 'vocab', 'grammar' or 'kanji': which part of the Luyện thi tab was open last
-export const lastExamMode = () => localStorage.getItem(EXAM_MODE_KEY) ?? 'vocab';
-export const rememberExamMode = (m: string) => localStorage.setItem(EXAM_MODE_KEY, m);
-export const examPath = (level = lastExamLevel(), mode = lastExamMode()) => `/exam/${level}${mode === 'grammar' || mode === 'kanji' ? `/${mode}` : ''}`;
+export type ExamMode = 'vocab' | 'grammar' | 'kanji';
+// Without a mode: the Luyện thi tab with its three cards; with one: that part's list.
+export const examPath = (level = lastExamLevel(), mode?: ExamMode) => `/exam/${level}${mode ? `/${mode}` : ''}`;
 
 // Query value from the hash, e.g. #/study/family?review=a,b -> hashParam('review') = 'a,b'
 export const hashParam = (k: string) => new URLSearchParams(location.hash.split('?')[1] ?? '').get(k);

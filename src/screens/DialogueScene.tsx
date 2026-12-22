@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import BackCorner from '../components/BackCorner';
+import { useEffect, useMemo, useState } from 'react';
 import { DIALOGUES, dialogueAudioId, dialogueKey, starsFor, type Dialogue, type Line, type MeTurn } from '../data/dialogues';
 import { blip, fanfare, speakClip } from '../lib/audio';
 import { actions, go, shuffle } from '../lib/store';
@@ -15,7 +16,6 @@ export default function DialogueScene({ scene }: { scene: Dialogue }) {
   const [showVi, setShowVi] = useState(() => localStorage.getItem(VI_KEY) === '1');
   const [xp, setXp] = useState(0);
   const [answered, setAnswered] = useState<number | null>(null); // turn whose right reply is being read out
-  const endRef = useRef<HTMLDivElement>(null);
 
   const turn = scene.turns[t];
   const finished = t >= scene.turns.length;
@@ -49,7 +49,7 @@ export default function DialogueScene({ scene }: { scene: Dialogue }) {
     return () => window.clearTimeout(id);
   }, [t]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  useEffect(() => { endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' }); }, [bubbles.length, lastTried, finished, answered]);
+  useEffect(() => { window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' }); }, [bubbles.length, lastTried, finished, answered]);
 
   // Scene done: stars, one-time XP, streak.
   useEffect(() => {
@@ -87,9 +87,9 @@ export default function DialogueScene({ scene }: { scene: Dialogue }) {
   const stars = starsFor(mistakes);
 
   return (
-    <div className="screen talk">
+    <div className="screen talk corner">
+      <BackCorner close onClick={() => go('/talk')} />
       <header className="talk-top">
-        <button className="icon-btn" onClick={() => go('/talk')} aria-label="Đóng">✕</button>
         <div className="talk-title">
           <b>{scene.emoji} {scene.title}</b>
           <small>{scene.vi}</small>
@@ -109,7 +109,6 @@ export default function DialogueScene({ scene }: { scene: Dialogue }) {
             </button>
           </div>
         ))}
-        <div ref={endRef} />
       </div>
 
       {turn?.who === 'me' && answered !== t && (

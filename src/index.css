@@ -507,9 +507,6 @@ h1, h2, h3, p { margin: 0; }
 .tip p { font-size: 15px; line-height: 1.45; }
 
 /* ---------- grammar ---------- */
-.mode-switch { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; margin: -4px 0 16px; border-radius: 16px; background: var(--line); }
-.mode-switch button { padding: 10px 0; border-radius: 12px; font-weight: 800; font-size: 15px; color: var(--muted); transition: background .2s, color .2s; }
-.mode-switch button.on { background: var(--surface); color: var(--c); box-shadow: 0 1px 4px rgba(0,0,0,.12); }
 .g-summary { background: var(--surface); box-shadow: var(--shadow); border-radius: var(--radius); padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
 .g-summary b { font-size: 18px; color: var(--c); }
 .group-switch { display: flex; align-items: center; justify-content: space-between; margin: 14px 4px 4px; font-size: 14px; color: var(--muted); font-weight: 700; }
@@ -596,15 +593,6 @@ h1, h2, h3, p { margin: 0; }
 .bd-sentence small { font-size: 14px; font-weight: 600; color: var(--muted); }
 .bd-part { display: flex; flex-direction: column; }
 .bd-part small { font-size: 12px; font-weight: 600; color: var(--muted); }
-/* Từ vựng / Ngữ pháp switch: pinned above the tab bar */
-.mode-switch {
-  position: fixed; z-index: 14; left: 50%; transform: translateX(-50%);
-  bottom: calc(env(safe-area-inset-bottom) + 76px); width: calc(min(100vw, 520px) - 36px); margin: 0;
-  background: var(--line); border: 1px solid color-mix(in srgb, var(--ink) 8%, transparent);
-  box-shadow: 0 6px 20px -8px rgba(0,0,0,.35);
-}
-.screen.with-modes { padding-bottom: calc(env(safe-area-inset-bottom) + 150px); }
-
 /* grammar practice page */
 .gp-prompt { min-height: 150px; }
 .gpractice .gp-q { font-size: 24px; }
@@ -788,15 +776,12 @@ h1, h2, h3, p { margin: 0; }
 .kj-w-main b { font-size: 14.5px; }
 .kj-w-main small { font-size: 12.5px; color: var(--muted); }
 .kj-actions { position: sticky; bottom: 0; margin-top: auto; padding: 10px 0 calc(env(safe-area-inset-bottom) + 6px); background: var(--bg); display: grid; gap: 10px; }
-.kj-actions:empty { display: none; }
 .kj-actions.two { grid-template-columns: 1fr 1.5fr; }
 .kj-loading { min-height: 230px; display: grid; place-content: center; gap: 12px; text-align: center; color: var(--muted); }
 .kj-end { margin: auto 0; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px; line-height: 1.45; }
 .kj-end-emoji { font-size: 60px; line-height: 1.1; }
 .kj-end h1 { font-size: 23px; }
 .kj-end-chars { font-size: 26px; font-weight: 700; }
-.mode-switch { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 1fr; }
-.mode-switch button { font-size: 14px; }
 
 /* ---------- quick test ---------- */
 .quick-entry { margin: 16px 0 6px; background: linear-gradient(135deg, var(--c), color-mix(in srgb, var(--c) 55%, #6c5ce7)); }
@@ -845,3 +830,29 @@ h1, h2, h3, p { margin: 0; }
 .pic-card:active { transform: scale(.98); }
 .pic-thumb { display: block; width: 100%; height: 150px; }
 .pic-card-foot { display: flex; align-items: center; gap: 12px; padding: 12px 14px; }
+
+/* back button in the bottom-left corner (dialogue, picture and kanji screens) */
+.back-corner { position: fixed; z-index: 20; left: max(18px, calc(50vw - 242px)); bottom: calc(env(safe-area-inset-bottom) + 12px); width: 52px; height: 52px; border: 1.5px solid color-mix(in srgb, var(--ink) 32%, var(--surface)); box-shadow: 0 4px 16px rgb(0 0 0 / .35); }
+.screen.corner { --corner: calc(env(safe-area-inset-bottom) + 76px); padding-bottom: var(--corner); animation-name: enter-fade; }
+/* no transform here: it would move the fixed button while the screen opens */
+@keyframes enter-fade { from { opacity: 0; } }
+.corner > .topbar { min-height: 32px; }
+.corner .talk-choices { margin-bottom: calc(-1 * var(--corner)); padding-bottom: var(--corner); }
+.screen.kj.corner { padding-bottom: 0; }
+/* action buttons share the row with the back button */
+.corner .kj-actions { min-height: var(--corner); padding: 12px 0 calc(env(safe-area-inset-bottom) + 12px) 62px; }
+.corner .kj-actions .btn { padding-left: 10px; padding-right: 10px; }
+
+/* Luyện thi: one card per part */
+.exam-parts { display: grid; gap: 14px; }
+.exam-part { display: flex; align-items: center; gap: 14px; padding: 20px 16px; text-align: left; border-radius: 20px; background: var(--surface); box-shadow: var(--shadow); --p: #4a90e2; }
+.exam-part.grammar { --p: #8b5cf6; }
+.exam-part.kanji { --p: #ef7f33; }
+.exam-part:active { transform: scale(.98); }
+.exam-part-icon { flex: none; width: 58px; height: 58px; display: grid; place-items: center; font-size: 28px; border-radius: 16px; background: color-mix(in srgb, var(--p) 24%, var(--surface)); }
+.exam-part-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.exam-part-main b { font-size: 19px; }
+.exam-part-main small { color: var(--muted); font-size: 13px; }
+.exam-part-main em { font-style: normal; font-weight: 700; color: var(--p); margin-left: 8px; }
+.exam-part .bar { margin-top: 6px; }
+.exam-part .bar i { background: var(--p); }

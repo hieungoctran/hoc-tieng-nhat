@@ -8,7 +8,7 @@ import DeckScreen from './screens/DeckScreen';
 import Study from './screens/Study';
 import Quiz from './screens/Quiz';
 import TopicsScreen from './screens/TopicsScreen';
-import ExamScreen from './screens/ExamScreen';
+import ExamScreen, { ExamList } from './screens/ExamScreen';
 import ProfileScreen from './screens/ProfileScreen';
 import GrammarScreen from './screens/GrammarScreen';
 import GrammarPractice from './screens/GrammarPractice';
@@ -52,8 +52,9 @@ export default function App() {
   else if (page === 'talk') screen = <DialogueList />;
   else if (page === 'topics') { tab = 'topics'; screen = <TopicsScreen />; }
   else if (page === 'exam') {
-    tab = 'exam';
-    screen = <ExamScreen level={id === 'n4' || id === 'n5' ? id : lastExamLevel()} mode={sub === 'grammar' || sub === 'kanji' ? sub : 'vocab'} />;
+    const level = id === 'n4' || id === 'n5' ? id : lastExamLevel();
+    if (sub === 'vocab' || sub === 'grammar' || sub === 'kanji') screen = <ExamList key={sub} level={level} mode={sub} />;
+    else { tab = 'exam'; screen = <ExamScreen level={level} />; }
   }
   else if (page === 'profile') { tab = 'profile'; screen = <ProfileScreen />; }
   else { tab = 'home'; screen = <Home />; }
