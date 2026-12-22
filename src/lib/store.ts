@@ -1,4 +1,6 @@
 import { useEffect, useState, useSyncExternalStore } from 'react';
+import { questsFor, type QuestKind } from '../data/quests';
+import { noStickers, ownedStickers, pieces, RARITY, rollSticker, isGold, stickerById, type StickerState } from '../data/stickers';
 
 // ---------- progress (localStorage) ----------
 export interface DeckProgress {
@@ -17,11 +19,13 @@ export interface State {
   decks: Record<string, DeckProgress>; settings: Settings; xp: number; rewards: Rewards;
   activity: Record<string, number>; // 'YYYY-MM-DD' (local) -> cards answered + quiz questions answered that day
   kanji: Record<string, KanjiProgress>; // writing progress per kanji character
+  quest: { day: string; n: Partial<Record<QuestKind, number>> }; // what was done on `day`, for the daily quests
+  stickers: StickerState;
   last?: string;                    // deck id last studied or quizzed, for "Học tiếp"
 }
 
 const KEY = 'nihongo-flashcards-v1';
-const initial: State = { decks: {}, settings: { autoplay: true, theme: 'auto' }, xp: 0, rewards: { study: [], quiz: [] }, activity: {}, kanji: {} };
+const initial: State = { decks: {}, settings: { autoplay: true, theme: 'auto' }, xp: 0, rewards: { study: [], quiz: [] }, activity: {}, kanji: {}, quest: { day: '', n: {} }, stickers: noStickers };
 
 export const XP = { study: 10, quizWord: 3 };
 
@@ -113,7 +117,17 @@ export function mergeStates(a: State, b: State): State {
     const newer = !q || p.at > q.at ? p : q;
     kanji[c] = { ...newer, passed: p.passed || !!q?.passed };
   }
-  return { decks, settings: a.settings, xp, rewards, activity, kanji, last: a.last ?? b.last };
+  // b (the cloud copy) comes first, so merging the same things again changes nothing
+  const both = (x: string[] = [], y: string[] = []) => [...new Set([...y, ...x])];
+  const stickers = {
+    earned: both(a.stickers?.earned, b.stickers?.earned),
+    opened: both(a.stickers?.opened, b.stickers?.opened),
+    crafted: both(a.stickers?.crafted, b.stickers?.crafted),
+  };
+  const [qa, qb] = [a.quest ?? initial.quest, b.quest ?? initial.quest];
+  const quest = qa.day === qb.day ? { day: qb.day, n: { ...qb.n } } : qa.day > qb.day ? qa : qb;
+  if (qa.day === qb.day) for (const [k, n] of Object.entries(qa.n) as [QuestKind, number][]) quest.n[k] = Math.max(n, quest.n[k] ?? 0);
+  return { decks, settings: a.settings, xp, rewards, activity, kanji, quest, stickers, last: a.last ?? b.last };
 }
 
 export const emptyProgress: DeckProgress = { known: [], studied: false };
@@ -130,7 +144,47 @@ export const isDue = (p: KanjiProgress | undefined) => !!p && p.due <= dayKey(ne
 export const dueKanji = (s: State) => Object.keys(s.kanji).filter((c) => isDue(s.kanji[c]))
   .sort((a, b) => s.kanji[a].due.localeCompare(s.kanji[b].due) || s.kanji[a].step - s.kanji[b].step);
 
+// ---------- daily quests and stickers ----------
+export interface QuestEvent { id: number; title: string; gold: boolean }
+const questListeners = new Set<(e: QuestEvent) => void>();
+export const onQuest = (l: (e: QuestEvent) => void) => { questListeners.add(l); return () => { questListeners.delete(l); }; };
+let questEventId = 0;
+export const questCount = (s: State, kind: QuestKind) => (s.quest.day === dayKey(new Date()) ? s.quest.n[kind] ?? 0 : 0);
+
 export const actions = {
+  // One step towards a daily quest. Finishing a quest pays a pack; finishing all three pays a gold one.
+  quest(kind: QuestKind) {
+    const day = dayKey(new Date());
+    const n = { ...(state.quest.day === day ? state.quest.n : {}), [kind]: questCount(state, kind) + 1 };
+    const quests = questsFor(day);
+    const earned = [...state.stickers.earned];
+    const events: QuestEvent[] = [];
+    const q = quests.find((x) => x.kind === kind);
+    if (q && n[kind]! >= q.n && !earned.includes(`${day}:${kind}`)) {
+      earned.push(`${day}:${kind}`);
+      events.push({ id: ++questEventId, title: q.title, gold: false });
+      if (quests.every((x) => earned.includes(`${day}:${x.kind}`)) && !earned.includes(`${day}:gold`)) {
+        earned.push(`${day}:gold`);
+        events.push({ id: ++questEventId, title: '', gold: true });
+      }
+    }
+    set({ ...state, quest: { day, n }, stickers: events.length ? { ...state.stickers, earned } : state.stickers });
+    for (const e of events) questListeners.forEach((l) => l(e));
+  },
+  // Opens an earned pack and returns the sticker inside (null if there is no such pack or it is already open).
+  openPack(key: string): string | null {
+    const st = state.stickers;
+    if (!st.earned.includes(key) || st.opened.some((o) => o.startsWith(`${key}|`))) return null;
+    const id = rollSticker(isGold(key));
+    set({ ...state, stickers: { ...st, opened: [...st.opened, `${key}|${id}`] } });
+    return id;
+  },
+  craftSticker(id: string): boolean {
+    const st = state.stickers, x = stickerById(id);
+    if (!x || ownedStickers(st).has(id) || pieces(st) < RARITY[x.r].cost) return false;
+    set({ ...state, stickers: { ...st, crafted: [...st.crafted, id] } });
+    return true;
+  },
   // Traced every stroke with the guide: ready for its first test today.
   kanjiTraced(c: string) {
     if (state.kanji[c]) return;

@@ -40,6 +40,10 @@ def words():
     for p in json.loads((ROOT / "src" / "data" / "pictures.json").read_text(encoding="utf-8")):
         for o in p["objects"]:
             yield f"o-{p['id']}-{o['id']}", o["kana"]
+    # collectible stickers: s-<id>.mp3
+    for c in json.loads((ROOT / "src" / "data" / "stickers.json").read_text(encoding="utf-8")):
+        for x in c["items"]:
+            yield f"s-{x['id']}", x["kana"]
     # phrase of the day on the home screen: q-<n>.mp3
     for q in json.loads((ROOT / "src" / "data" / "daily.json").read_text(encoding="utf-8")):
         yield q["id"], q["jp"].replace("…", "")

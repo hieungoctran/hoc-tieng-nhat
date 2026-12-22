@@ -50,7 +50,7 @@ export default function KanjiTest({ lesson, single }: { lesson?: KanjiLesson; si
     setResult(clean);
     actions.logActivity();
     actions.kanjiTested(k.c, clean);
-    if (clean) actions.claim('quiz', `kanji-write:${k.c}`);
+    if (clean) { actions.claim('quiz', `kanji-write:${k.c}`); actions.quest('kanji'); }
     else if (!retrying) setMissed([...missed, k.c]);
     window.setTimeout(() => speakClip(kanjiAudioId(k.c, 0), k.words[0].kana), 450);
   };

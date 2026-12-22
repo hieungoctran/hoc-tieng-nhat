@@ -49,6 +49,7 @@ export default function Study({ deck }: { deck: Deck }) {
     if (!card || leaving) return;
     actions.markKnown(deck.id, card.id, known);
     actions.logActivity(deck.id);
+    actions.quest('card');
     setLeaving(known ? 1 : -1);
     setTimeout(() => {
       setQueue((q) => (known ? q.slice(1) : [...q.slice(1), q[0]]));

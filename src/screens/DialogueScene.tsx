@@ -57,6 +57,7 @@ export default function DialogueScene({ scene }: { scene: Dialogue }) {
     actions.saveQuiz(key, starsFor(mistakes));
     actions.finishStudy(key);
     setXp(actions.claim('study', key));
+    actions.quest('talk');
     fanfare();
   }, [finished]); // eslint-disable-line react-hooks/exhaustive-deps
 

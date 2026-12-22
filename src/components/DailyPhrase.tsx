@@ -26,6 +26,7 @@ export default function DailyPhrase() {
     say();
     actions.logActivity();
     actions.claim('quiz', key);
+    actions.quest('phrase');
   };
 
   return (

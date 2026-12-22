@@ -1,3 +1,4 @@
+import { QuestToast } from './components/Quests';
 import { XpLayer } from './components/Gamify';
 import TabBar, { type Tab } from './components/TabBar';
 import { deckById, EXAM_LEVELS } from './data/decks';
@@ -17,6 +18,7 @@ import DialogueScene from './screens/DialogueScene';
 import KanjiLessonScreen from './screens/KanjiLesson';
 import KanjiLearn from './screens/KanjiLearn';
 import KanjiTest from './screens/KanjiTest';
+import QuestPage from './screens/QuestPage';
 import PictureList from './screens/PictureList';
 import PictureGame from './screens/PictureGame';
 import { pictureById } from './data/pictures';
@@ -50,6 +52,7 @@ export default function App() {
   else if (picture) screen = <PictureGame key={picture.id} pic={picture} />;
   else if (page === 'picture') screen = <PictureList />;
   else if (page === 'talk') screen = <DialogueList />;
+  else if (page === 'quests') screen = <QuestPage />;
   else if (page === 'topics') { tab = 'topics'; screen = <TopicsScreen />; }
   else if (page === 'exam') {
     const level = id === 'n4' || id === 'n5' ? id : lastExamLevel();
@@ -59,5 +62,5 @@ export default function App() {
   else if (page === 'profile') { tab = 'profile'; screen = <ProfileScreen />; }
   else { tab = 'home'; screen = <Home />; }
 
-  return <>{screen}{tab && <TabBar active={tab} />}<XpLayer /></>;
+  return <>{screen}{tab && <TabBar active={tab} />}<XpLayer /><QuestToast /></>;
 }

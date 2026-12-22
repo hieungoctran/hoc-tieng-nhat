@@ -6,6 +6,7 @@ import { PictureEntry } from './PictureList';
 import { TalkEntry } from './DialogueList';
 import { DECKS, deckById, EXAM_LEVELS } from '../data/decks';
 import { GRAMMAR, grammarKey } from '../data/grammar';
+import { QuestCard } from '../components/Quests';
 import { StreakGrid } from '../components/Gamify';
 import { deckProgress, examPath, go, useStore } from '../lib/store';
 
@@ -32,6 +33,8 @@ export default function Home() {
       </header>
 
       <StreakGrid />
+
+      <QuestCard />
 
       <JpLookup />
 

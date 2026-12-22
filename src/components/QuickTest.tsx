@@ -12,6 +12,7 @@ const rewardKey = (level: ExamLevel, mode: QuickMode) => `${quickKey(level, mode
 // Saves a finished test and returns the XP paid.
 export function finishQuick(level: ExamLevel, mode: QuickMode, score: number): number {
   actions.saveQuiz(quickKey(level, mode), score);
+  actions.quest('quick');
   return score >= QUICK_PASS ? actions.claim('study', rewardKey(level, mode)) : 0;
 }
 

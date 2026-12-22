@@ -84,6 +84,7 @@ export default function Quiz({ deck, quick }: Props) {
     actions.logActivity(deck?.id);
     speak(q.word);
     if (!ok) { setWrong((w) => [...w, q.word]); if (deck) actions.markKnown(deck.id, q.word.id, false); setLastXp(0); return; }
+    actions.quest('quiz');
     if (!deck) return;   // a Quick test pays at the end
     // +3 XP the first time ever this word is answered right
     const gained = actions.claim('quiz', q.word.id);

@@ -71,6 +71,7 @@ export default function GrammarPractice({ point: only, quick }: Props) {
     actions.logActivity();
     if (!ok) { setLastXp(0); return; }
     setScore((n) => n + 1);
+    actions.quest('grammar');
     if (!only) return;   // a Quick test pays at the end
     const gained = actions.claim('quiz', `${grammarKey(point.id)}#${qn}`);
     setXp((n) => n + gained); setLastXp(gained);

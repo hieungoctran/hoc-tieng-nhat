@@ -56,6 +56,7 @@ export default function PictureGame({ pic }: { pic: Picture }) {
       return;
     }
     blip('good');
+    actions.quest('picture');
     window.setTimeout(() => say(o), 250);
     const nowPlaced = [...placed, id];
     setPlaced(nowPlaced);

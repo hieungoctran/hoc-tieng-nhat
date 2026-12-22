@@ -1,0 +1,47 @@
+[
+ {"id":"food","emoji":"🍡","title":"Món ăn","jp":"食べ物","items":[
+  {"id":"onigiri","kana":"おにぎり","jp":"おにぎり","ro":"onigiri","vi":"Cơm nắm","r":1,"story":"Món mang theo quen thuộc nhất của người Nhật. Cửa hàng tiện lợi nào cũng bán, với đủ loại nhân như mơ muối, cá hồi, cá ngừ."},
+  {"id":"ramen","kana":"ラーメン","jp":"ラーメン","ro":"raamen","vi":"Mì ramen","r":1,"story":"Bắt nguồn từ mì Trung Hoa rồi được biến tấu khắp nước Nhật: Sapporo nổi tiếng với vị miso, Hakata với nước xương heo."},
+  {"id":"dango","kana":"だんご","jp":"団子","ro":"dango","vi":"Bánh viên xiên que","r":1,"story":"Bánh bột gạo xiên que. Loại ba màu hồng, trắng, xanh là món ăn khi đi ngắm hoa anh đào."},
+  {"id":"taiyaki","kana":"たいやき","jp":"たい焼き","ro":"taiyaki","vi":"Bánh cá","r":1,"story":"Bánh nướng hình cá tráp, thường có nhân đậu đỏ. Cá tráp (tai) được coi là loài cá may mắn ở Nhật."},
+  {"id":"sushi","kana":"すし","jp":"寿司","ro":"sushi","vi":"Sushi","r":2,"story":"Sushi nắm tay ra đời ở Edo (Tokyo ngày nay) khoảng 200 năm trước, bán ở quầy ven đường như một món ăn nhanh."},
+  {"id":"takoyaki","kana":"たこやき","jp":"たこ焼き","ro":"takoyaki","vi":"Bánh bạch tuộc","r":2,"story":"Đặc sản Osaka. Bên trong viên bánh tròn là một miếng bạch tuộc, tiếng Nhật là tako. Coi chừng rất nóng!"},
+  {"id":"kakigori","kana":"かきごおり","jp":"かき氷","ro":"kakigoori","vi":"Đá bào","r":2,"story":"Món giải nhiệt mùa hè. Quán nào treo lá cờ có chữ 氷 (băng) là có bán đá bào."},
+  {"id":"bento","kana":"おべんとう","jp":"お弁当","ro":"obentou","vi":"Cơm hộp","r":3,"story":"Nhiều người dậy sớm làm cơm hộp cho con, có khi tạo hình cả nhân vật hoạt hình, gọi là kyaraben."}]},
+ {"id":"festival","emoji":"🎆","title":"Lễ hội","jp":"祭り","items":[
+  {"id":"koinobori","kana":"こいのぼり","jp":"鯉のぼり","ro":"koinobori","vi":"Cờ cá chép","r":1,"story":"Treo vào dịp Tết Thiếu nhi 5/5 để cầu cho trẻ em lớn lên mạnh mẽ như cá chép vượt dòng."},
+  {"id":"chochin","kana":"ちょうちん","jp":"提灯","ro":"chouchin","vi":"Đèn lồng giấy","r":1,"story":"Đèn lồng giấy treo ở lễ hội và trước quán nhậu. Đèn đỏ trước quán là dấu hiệu quen thuộc của izakaya."},
+  {"id":"uchiwa","kana":"うちわ","jp":"団扇","ro":"uchiwa","vi":"Quạt tròn","r":1,"story":"Quạt tròn không gấp lại được, thường cầm theo khi mặc yukata đi xem pháo hoa."},
+  {"id":"kadomatsu","kana":"かどまつ","jp":"門松","ro":"kadomatsu","vi":"Cây tre thông năm mới","r":1,"story":"Đặt trước cửa nhà dịp năm mới, làm từ tre và thông, để đón vị thần của năm mới ghé thăm."},
+  {"id":"hanabi","kana":"はなび","jp":"花火","ro":"hanabi","vi":"Pháo hoa","r":2,"story":"Ghép từ 花 (hoa) và 火 (lửa). Mùa hè ở Nhật có rất nhiều đại hội pháo hoa bên bờ sông."},
+  {"id":"hina","kana":"ひなにんぎょう","jp":"ひな人形","ro":"hina ningyou","vi":"Búp bê Hina","r":2,"story":"Bày trong ngày lễ của các bé gái 3/3 để cầu cho con khỏe mạnh và hạnh phúc."},
+  {"id":"tanabata","kana":"たなばた","jp":"七夕","ro":"tanabata","vi":"Lễ Thất tịch","r":2,"story":"Ngày 7/7, mọi người viết điều ước lên giấy màu rồi treo lên cành tre. Bạn sẽ ước gì?"},
+  {"id":"mikoshi","kana":"みこし","jp":"神輿","ro":"mikoshi","vi":"Kiệu rước thần","r":3,"story":"Kiệu chở thần đi quanh khu phố trong lễ hội. Người khiêng kiệu cùng hô vang wasshoi!"}]},
+ {"id":"yokai","emoji":"👹","title":"Yêu quái","jp":"妖怪","items":[
+  {"id":"tanuki","kana":"たぬき","jp":"狸","ro":"tanuki","vi":"Lửng chó tanuki","r":1,"story":"Trong truyện dân gian, tanuki giỏi biến hình và hay trêu người. Tượng tanuki bụng phệ thường đứng trước quán ăn."},
+  {"id":"kappa","kana":"かっぱ","jp":"河童","ro":"kappa","vi":"Thủy quái kappa","r":1,"story":"Sống dưới sông, trên đầu có đĩa nước. Kappa mê dưa chuột, nên sushi cuộn dưa chuột tên là kappamaki."},
+  {"id":"karakasa","kana":"からかさこぞう","jp":"唐傘小僧","ro":"karakasa kozou","vi":"Ma ô giấy","r":1,"story":"Người xưa kể đồ vật để quá lâu sẽ hóa yêu quái. Chiếc ô cũ này có một mắt, một chân và cái lưỡi dài."},
+  {"id":"oni","kana":"おに","jp":"鬼","ro":"oni","vi":"Quỷ oni","r":1,"story":"Vào lễ Setsubun đầu tháng 2, mọi người ném đậu và hô: quỷ ra ngoài, phúc vào nhà!"},
+  {"id":"kitsune","kana":"きつね","jp":"狐","ro":"kitsune","vi":"Hồ ly","r":2,"story":"Cáo là sứ giả của thần lúa gạo Inari. Tương truyền cáo mê đậu phụ chiên, nên mì có đậu phụ chiên gọi là kitsune udon."},
+  {"id":"yukionna","kana":"ゆきおんな","jp":"雪女","ro":"yuki onna","vi":"Nàng tuyết","r":2,"story":"Người phụ nữ áo trắng hiện ra trong đêm bão tuyết, đẹp nhưng hơi thở lạnh đến đóng băng."},
+  {"id":"tengu","kana":"てんぐ","jp":"天狗","ro":"tengu","vi":"Thiên cẩu tengu","r":2,"story":"Mặt đỏ, mũi dài, sống trên núi sâu. Tiếng Nhật nói ai đó thành tengu nghĩa là người ấy đang vênh váo."},
+  {"id":"ryu","kana":"りゅう","jp":"龍","ro":"ryuu","vi":"Rồng","r":3,"story":"Rồng Nhật gắn với nước và mưa. Ở nhiều đền chùa, vòi nước rửa tay có hình đầu rồng."}]},
+ {"id":"place","emoji":"🗻","title":"Địa danh","jp":"名所","items":[
+  {"id":"torii","kana":"とりい","jp":"鳥居","ro":"torii","vi":"Cổng đền","r":1,"story":"Cổng đánh dấu lối vào nơi của thần linh ở đền Thần đạo. Nhiều người cúi chào nhẹ trước khi đi qua."},
+  {"id":"tower","kana":"とうきょうタワー","jp":"東京タワー","ro":"toukyou tawaa","vi":"Tháp Tokyo","r":1,"story":"Hoàn thành năm 1958, cao 333 mét, từng là biểu tượng cho sự hồi sinh của nước Nhật."},
+  {"id":"onsen","kana":"おんせん","jp":"温泉","ro":"onsen","vi":"Suối nước nóng","r":1,"story":"Nhật có rất nhiều núi lửa nên có hàng nghìn khu suối nước nóng. Nhớ tắm sạch trước khi xuống hồ nhé."},
+  {"id":"bamboo","kana":"ちくりん","jp":"竹林","ro":"chikurin","vi":"Rừng tre","r":1,"story":"Con đường tre ở Arashiyama, Kyoto là nơi rất nhiều du khách ghé thăm. Đứng yên sẽ nghe tiếng tre xào xạc."},
+  {"id":"fuji","kana":"ふじさん","jp":"富士山","ro":"fujisan","vi":"Núi Phú Sĩ","r":2,"story":"Ngọn núi cao nhất Nhật Bản, 3776 mét. Mơ thấy núi Phú Sĩ đầu năm được coi là điềm rất may."},
+  {"id":"castle","kana":"おおさかじょう","jp":"大阪城","ro":"oosakajou","vi":"Thành Osaka","r":2,"story":"Toyotomi Hideyoshi bắt đầu xây năm 1583. Quanh thành là công viên nổi tiếng về hoa mơ và hoa anh đào."},
+  {"id":"shirakawa","kana":"しらかわごう","jp":"白川郷","ro":"shirakawagou","vi":"Làng Shirakawa","r":2,"story":"Mái nhà tranh dốc như hai bàn tay chắp lại để tuyết dễ trượt xuống. Làng là Di sản Thế giới từ năm 1995."},
+  {"id":"kinkaku","kana":"きんかくじ","jp":"金閣寺","ro":"kinkakuji","vi":"Chùa Vàng","r":3,"story":"Ngôi chùa ở Kyoto có hai tầng trên phủ vàng lá, soi bóng xuống mặt hồ trước chùa."}]},
+ {"id":"lucky","emoji":"🍀","title":"May mắn","jp":"縁起物","items":[
+  {"id":"daruma","kana":"だるま","jp":"だるま","ro":"daruma","vi":"Búp bê Daruma","r":1,"story":"Khi đặt mục tiêu, bạn tô một mắt. Đạt được rồi thì tô nốt mắt còn lại. Đẩy ngã nó vẫn bật dậy!"},
+  {"id":"omamori","kana":"おまもり","jp":"お守り","ro":"omamori","vi":"Bùa hộ mệnh","r":1,"story":"Túi bùa nhỏ mua ở đền chùa: bùa thi cử, bùa an toàn giao thông, bùa tình duyên. Đừng mở ra xem bên trong nhé."},
+  {"id":"tsuru","kana":"おりづる","jp":"折り鶴","ro":"orizuru","vi":"Hạc giấy","r":1,"story":"Người ta gấp một nghìn con hạc giấy, gọi là senbazuru, để cầu cho người bệnh mau khỏe và cầu hòa bình."},
+  {"id":"teru","kana":"てるてるぼうず","jp":"てるてる坊主","ro":"teru teru bouzu","vi":"Búp bê cầu nắng","r":1,"story":"Trẻ em treo búp bê vải trắng này bên cửa sổ để mong ngày mai trời nắng, nhất là trước hôm đi dã ngoại."},
+  {"id":"neko","kana":"まねきねこ","jp":"招き猫","ro":"maneki neko","vi":"Mèo vẫy khách","r":2,"story":"Thường được giải thích là giơ tay phải để gọi tiền tài, giơ tay trái để gọi khách đến."},
+  {"id":"ema","kana":"えま","jp":"絵馬","ro":"ema","vi":"Thẻ gỗ ước nguyện","r":2,"story":"Viết điều ước lên thẻ gỗ rồi treo ở đền. Tên có chữ 馬 (ngựa) vì ngày xưa người ta dâng ngựa cho thần."},
+  {"id":"goen","kana":"ごえんだま","jp":"五円玉","ro":"goendama","vi":"Đồng 5 yên","r":2,"story":"Năm yên đọc là go-en, đồng âm với từ chỉ duyên lành, nên nhiều người thả đồng này khi đi lễ đền."},
+  {"id":"ship","kana":"たからぶね","jp":"宝船","ro":"takarabune","vi":"Thuyền kho báu","r":3,"story":"Con thuyền chở bảy vị thần may mắn. Đặt tranh thuyền dưới gối đầu năm thì mong có giấc mơ đẹp."}]}
+]

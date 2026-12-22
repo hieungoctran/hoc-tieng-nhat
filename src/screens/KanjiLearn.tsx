@@ -41,6 +41,7 @@ export default function KanjiLearn({ lesson, single }: { lesson?: KanjiLesson; s
     setTraced(true);
     actions.kanjiTraced(k.c);
     actions.logActivity();
+    actions.quest('kanji');
     actions.claim('quiz', `kanji-trace:${k.c}`);
     window.setTimeout(() => speakClip(kanjiAudioId(k.c, 0), k.words[0].kana), 350);
   };
