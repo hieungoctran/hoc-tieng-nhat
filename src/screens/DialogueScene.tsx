@@ -1,4 +1,3 @@
-import BackCorner from '../components/BackCorner';
 import { useEffect, useMemo, useState } from 'react';
 import { DIALOGUES, dialogueAudioId, dialogueKey, starsFor, type Dialogue, type Line, type MeTurn } from '../data/dialogues';
 import { blip, fanfare, speakClip } from '../lib/audio';
@@ -87,9 +86,9 @@ export default function DialogueScene({ scene }: { scene: Dialogue }) {
   const stars = starsFor(mistakes);
 
   return (
-    <div className="screen talk corner">
-      <BackCorner close onClick={() => go('/talk')} />
+    <div className="screen talk">
       <header className="talk-top">
+        <button className="icon-btn" onClick={() => go('/talk')} aria-label="Đóng">✕</button>
         <div className="talk-title">
           <b>{scene.emoji} {scene.title}</b>
           <small>{scene.vi}</small>

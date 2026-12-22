@@ -1,4 +1,3 @@
-import BackCorner from '../components/BackCorner';
 import { DIALOGUES, dialogueKey } from '../data/dialogues';
 import { deckProgress, go, useStore } from '../lib/store';
 
@@ -8,10 +7,11 @@ export default function DialogueList() {
   const total = DIALOGUES.reduce((n, d) => n + (deckProgress(s, dialogueKey(d.id)).bestQuiz ?? 0), 0);
 
   return (
-    <div className="screen corner">
-      <BackCorner onClick={() => (history.length > 1 ? history.back() : go('/'))} />
+    <div className="screen">
       <header className="topbar">
+        <button className="icon-btn" onClick={() => history.length > 1 ? history.back() : go('/')} aria-label="Quay lại">←</button>
         <span className="topbar-title">💬 Hội thoại tình huống</span>
+        <span className="icon-btn placeholder" />
       </header>
       <p className="talk-intro">Nhân vật nói, bạn chọn câu trả lời để câu chuyện đi tiếp. Chọn sai thì xem họ phản ứng ra sao 😄 · ⭐ {total}/{DIALOGUES.length * 3}</p>
       <div className="talk-list">

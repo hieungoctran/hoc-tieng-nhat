@@ -1,4 +1,3 @@
-import BackCorner from '../components/BackCorner';
 import { useEffect, useRef, useState } from 'react';
 import { finishQuick, QUICK_COUNT, QuickResult } from '../components/QuickTest';
 import { EXAM_LEVELS, examDecks, type Deck, type ExamLevel, type Word } from '../data/decks';
@@ -172,9 +171,9 @@ export default function Quiz({ deck, quick }: Props) {
     !answered ? '' : o.id === q.word.id ? 'right' : o.id === picked ? 'wrong' : 'dim';
 
   return (
-    <div className="screen quiz corner" style={{ ['--c' as string]: color }}>
-      <BackCorner close onClick={exit} />
+    <div className="screen quiz" style={{ ['--c' as string]: color }}>
       <header className="topbar">
+        <button className="icon-btn" aria-label="Thoát quiz" onClick={exit}>✕</button>
         <span className="bar grow"><i style={{ width: `${(i / questions.length) * 100}%` }} /></span>
         <span className="count">{i + 1}/{questions.length}</span>
       </header>

@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react';
 import { EXAM_LEVELS, examDecks, type ExamLevel } from '../data/decks';
 import { grammarFor, grammarKey, SITUATIONS, type GrammarPoint } from '../data/grammar';
 import { kanjiLessons } from '../data/kanji';
-import BackCorner from '../components/BackCorner';
 import KanjiList from './KanjiList';
 import { QuickCard } from '../components/QuickTest';
 import { deckProgress, dueKanji, examPath, go, rememberExamLevel, useStore, type ExamMode, type State } from '../lib/store';
@@ -72,10 +71,10 @@ export function ExamList({ level, mode }: { level: ExamLevel; mode: ExamMode }) 
   const info = EXAM_LEVELS.find((l) => l.id === level)!;
   useEffect(() => rememberExamLevel(level), [level]);
   return (
-    <div className="screen corner" style={{ ['--c' as string]: info.color }}>
-      <BackCorner onClick={() => go(examPath(level))} />
-      <header className="tab-head">
-        <h1>{LABEL[mode]}</h1>
+    <div className="screen" style={{ ['--c' as string]: info.color }}>
+      <header className="topbar">
+        <button className="icon-btn" aria-label="Quay lại" onClick={() => go(examPath(level))}>←</button>
+        <h1 className="exam-list-title">{LABEL[mode]}</h1>
         <LevelSwitch level={level} mode={mode} />
       </header>
       {mode === 'vocab' ? <VocabList s={s} level={level} /> : mode === 'grammar' ? <GrammarList s={s} level={level} /> : <KanjiList s={s} level={level} />}

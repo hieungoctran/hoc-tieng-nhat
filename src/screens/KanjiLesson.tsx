@@ -1,4 +1,3 @@
-import BackCorner from '../components/BackCorner';
 import { hexOf, type KanjiLesson as Lesson } from '../data/kanji';
 import { examPath, go, isDue, useStore } from '../lib/store';
 
@@ -10,10 +9,11 @@ export default function KanjiLesson({ lesson }: { lesson: Lesson }) {
   const total = lesson.chars.length;
   const allLearned = learned === total;
   return (
-    <div className="screen corner">
-      <BackCorner onClick={() => go(examPath(lesson.level, 'kanji'))} />
+    <div className="screen">
       <header className="topbar">
+        <button className="icon-btn" aria-label="Quay lại" onClick={() => go(examPath(lesson.level, 'kanji'))}>←</button>
         <span className="topbar-title">Kanji {lesson.level.toUpperCase()}</span>
+        <span className="icon-btn placeholder" />
       </header>
       <h1 className="kj-h1">{lesson.emoji} {lesson.title}</h1>
       <p className="kj-sub">Đã học {learned}/{total} · Tự viết được {passed}/{total}</p>
@@ -32,11 +32,11 @@ export default function KanjiLesson({ lesson }: { lesson: Lesson }) {
         })}
       </div>
       <p className="kj-legend">✏️ đã viết theo mẫu · ✓ đã tự viết được · 🔁 đến hạn ôn</p>
-      <div className="stack">
+      <div className="bottom-bar kj-start">
         <button className={`btn big ${allLearned ? 'ghost' : 'primary'}`} onClick={() => go(`/kanji/learn/${lesson.id}`)}>
           ✍️ {allLearned ? 'Học lại từ đầu' : learned ? 'Học tiếp' : 'Bắt đầu học'}
         </button>
-        <button className={`btn big ${allLearned ? 'primary' : 'ghost'}`} onClick={() => go(`/kanji/test/${lesson.id}`)}>🧠 Kiểm tra viết từ trí nhớ</button>
+        <button className={`btn big ${allLearned ? 'primary' : 'ghost'}`} onClick={() => go(`/kanji/test/${lesson.id}`)}>🧠 Kiểm tra trí nhớ</button>
       </div>
     </div>
   );

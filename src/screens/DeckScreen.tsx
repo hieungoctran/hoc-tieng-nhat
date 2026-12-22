@@ -1,4 +1,3 @@
-import BackCorner from '../components/BackCorner';
 import type { Deck } from '../data/decks';
 import { speak } from '../lib/audio';
 import { deckProgress, go, useStore } from '../lib/store';
@@ -8,10 +7,11 @@ export default function DeckScreen({ deck }: { deck: Deck }) {
   const p = deckProgress(s, deck.id);
 
   return (
-    <div className="screen corner" style={{ ['--c' as string]: deck.color }}>
-      <BackCorner onClick={() => go(deck.level ? `/exam/${deck.level}/vocab` : '/topics')} />
+    <div className="screen" style={{ ['--c' as string]: deck.color }}>
       <header className="topbar">
+        <button className="icon-btn" aria-label="Quay lại" onClick={() => go(deck.level ? `/exam/${deck.level}/vocab` : '/topics')}>←</button>
         <span className="topbar-title">{deck.title}</span>
+        <span className="icon-btn placeholder" />
       </header>
 
       <section className="deck-hero">

@@ -1,4 +1,3 @@
-import BackCorner from '../components/BackCorner';
 import { useState } from 'react';
 import { KanjiReadings } from '../components/KanjiInfo';
 import { StrokePlayer, WritingPad } from '../components/KanjiPad';
@@ -64,9 +63,9 @@ export default function KanjiTest({ lesson, single }: { lesson?: KanjiLesson; si
   };
 
   return (
-    <div className="screen kj corner">
-      <BackCorner close onClick={back} />
+    <div className="screen kj">
       <header className="topbar">
+        <button className="icon-btn" aria-label="Thoát" onClick={back}>✕</button>
         <span className="bar grow"><i style={{ width: `${((list.length - queue.length + (result ? 1 : 0)) / list.length) * 100}%` }} /></span>
         <span className="count">còn {queue.length}</span>
       </header>

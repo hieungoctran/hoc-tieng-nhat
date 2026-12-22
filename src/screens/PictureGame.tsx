@@ -1,4 +1,3 @@
-import BackCorner from '../components/BackCorner';
 import { useEffect, useRef, useState } from 'react';
 import { PICTURE_ART } from '../components/pictureArt';
 import { objectAt, PIC_H, PIC_W, pictureAudioId, pictureKey, spotY, type PicObject, type Picture } from '../data/pictures';
@@ -104,9 +103,9 @@ export default function PictureGame({ pic }: { pic: Picture }) {
   const label = (id: string) => { const o = byId(id); return <><b className={`jp ${o.kana.length > 5 ? 'long' : ''}`}>{o.kana}</b>{romaji && <small>{kanaToRomaji(o.kana)}</small>}</>; };
   const stars = starsFor(missCount);
   return (
-    <div className="screen pic corner">
-      <BackCorner close onClick={() => go('/picture')} />
+    <div className="screen pic">
       <header className="topbar">
+        <button className="icon-btn" aria-label="Thoát" onClick={() => go('/picture')}>✕</button>
         <span className="bar grow"><i style={{ width: `${(placed.length / total) * 100}%` }} /></span>
         <span className="count">{placed.length}/{total}</span>
         <button className={`talk-vi ${romaji ? 'on' : ''}`} aria-pressed={romaji} onClick={() => setRomaji(!romaji)}>Romaji</button>

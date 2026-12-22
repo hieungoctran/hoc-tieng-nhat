@@ -1,4 +1,3 @@
-import BackCorner from '../components/BackCorner';
 import { PICTURE_ART } from '../components/pictureArt';
 import { PIC_W, PICTURES, pictureKey, type Picture } from '../data/pictures';
 import { deckProgress, go, useStore } from '../lib/store';
@@ -18,10 +17,11 @@ function Thumb({ pic }: { pic: Picture }) {
 export default function PictureList() {
   const s = useStore();
   return (
-    <div className="screen corner">
-      <BackCorner onClick={() => go('/')} />
+    <div className="screen">
       <header className="topbar">
+        <button className="icon-btn" onClick={() => go('/')} aria-label="Quay lại">←</button>
         <span className="topbar-title">🏞️ Gọi tên trong tranh</span>
+        <span className="icon-btn placeholder" />
       </header>
       <p className="talk-intro">Chọn một bức tranh, rồi kéo tên tiếng Nhật vào đúng vật trong tranh.</p>
       <div className="pic-list">
