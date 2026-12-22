@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
-import type { Deck, Word } from '../data/decks';
+import { finishQuick, QUICK_COUNT, QuickResult } from '../components/QuickTest';
+import { EXAM_LEVELS, examDecks, type Deck, type ExamLevel, type Word } from '../data/decks';
 import { blip, speak } from '../lib/audio';
 import { toHira } from '../lib/kana';
 import { checkRomaji, type RomajiResult } from '../lib/romaji';
-import { actions, go, shuffle, XP } from '../lib/store';
+import { actions, examPath, go, shuffle, XP } from '../lib/store';
 
 type QType = 'pic-word' | 'word-pic' | 'listen' | 'kana-kanji' | 'vi-word' | 'word-vi' | 'type';
 
@@ -27,7 +28,7 @@ function likeness(a: string, b: string) {
   return (pre + suf) * 2 - Math.abs(a.length - b.length);
 }
 
-function buildQuiz(words: Word[]): Question[] {
+function buildQuiz(words: Word[], count = words.length): Question[] {
   // picture questions only for decks whose words have an emoji (JLPT lessons have none)
   const hasPics = words.every((w) => w.emoji);
   const types: QType[] = hasPics
@@ -35,7 +36,7 @@ function buildQuiz(words: Word[]): Question[] {
     : ['listen', 'kana-kanji', 'vi-word', 'word-vi', 'type'];
   const fallback: QType = hasPics ? 'pic-word' : 'word-vi';
   let bag: QType[] = [];
-  return shuffle(words).map((word) => {
+  return shuffle(words).slice(0, count).map((word) => {
     if (!bag.length) bag = shuffle(types);
     let type = bag.pop()!;
     // kanji question only makes sense when the word has a kanji spelling different from its kana
@@ -50,8 +51,13 @@ function buildQuiz(words: Word[]): Question[] {
   });
 }
 
-export default function Quiz({ deck }: { deck: Deck }) {
-  const [questions, setQuestions] = useState(() => buildQuiz(deck.words));
+// The quiz of one deck, or with `quick` a Quick test over every word of a JLPT level.
+type Props = { deck: Deck; quick?: undefined } | { quick: ExamLevel; deck?: undefined };
+export default function Quiz({ deck, quick }: Props) {
+  const color = deck ? deck.color : EXAM_LEVELS.find((l) => l.id === quick)!.color;
+  const build = () => (deck ? buildQuiz(deck.words) : buildQuiz(examDecks(quick).flatMap((d) => d.words), QUICK_COUNT));
+  const exit = () => go(deck ? `/deck/${deck.id}` : examPath(quick, 'vocab'));
+  const [questions, setQuestions] = useState(build);
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
   const [typed, setTyped] = useState('');
@@ -75,9 +81,10 @@ export default function Quiz({ deck }: { deck: Deck }) {
 
   function settle(ok: boolean) {
     blip(ok ? 'good' : 'bad');
-    actions.logActivity(deck.id);
+    actions.logActivity(deck?.id);
     speak(q.word);
-    if (!ok) { setWrong((w) => [...w, q.word]); actions.markKnown(deck.id, q.word.id, false); setLastXp(0); return; }
+    if (!ok) { setWrong((w) => [...w, q.word]); if (deck) actions.markKnown(deck.id, q.word.id, false); setLastXp(0); return; }
+    if (!deck) return;   // a Quick test pays at the end
     // +3 XP the first time ever this word is answered right
     const gained = actions.claim('quiz', q.word.id);
     setLastXp(gained);
@@ -99,8 +106,9 @@ export default function Quiz({ deck }: { deck: Deck }) {
 
   function next() {
     if (i + 1 >= questions.length) {
-      const score = Math.round(((questions.length - wrong.length) / questions.length) * 100);
-      actions.saveQuiz(deck.id, score);
+      const right = questions.length - wrong.length;
+      if (deck) actions.saveQuiz(deck.id, Math.round((right / questions.length) * 100));
+      else setQuizXp(finishQuick(quick, 'vocab', right));
       setFinished(true);
       return;
     }
@@ -108,7 +116,7 @@ export default function Quiz({ deck }: { deck: Deck }) {
   }
 
   function restart() {
-    setQuestions(buildQuiz(deck.words));
+    setQuestions(build());
     setI(0); setPicked(null); setTyped(''); setTypedResult(null); setWrong([]); setFinished(false); setQuizXp(0); setLastXp(0);
   }
 
@@ -117,7 +125,8 @@ export default function Quiz({ deck }: { deck: Deck }) {
     const stars = score >= 90 ? 3 : score >= 70 ? 2 : score >= 40 ? 1 : 0;
     const msg = score === 100 ? 'Hoàn hảo! すごい！' : score >= 70 ? 'Giỏi lắm! よくできました' : score >= 40 ? 'Khá rồi, ôn thêm chút nhé' : 'Cố lên! がんばって';
     return (
-      <div className="screen result" style={{ ['--c' as string]: deck.color }}>
+      <div className="screen result" style={{ ['--c' as string]: color }}>
+        {!deck ? <div className="quick-result"><QuickResult level={quick} mode="vocab" score={questions.length - wrong.length} xp={quizXp} onRestart={restart} /></div> : <>
         <div className="result-card">
           <div className="stars">{[0, 1, 2].map((k) => <span key={k} className={k < stars ? 'on' : ''}>★</span>)}</div>
           <div className="score">{score}<small>%</small></div>
@@ -136,8 +145,9 @@ export default function Quiz({ deck }: { deck: Deck }) {
             </button>
           )}
           <button className={`btn ${wrong.length ? 'ghost' : 'primary big'}`} onClick={restart}>🔁 Làm lại Quiz</button>
-          <button className="btn ghost" onClick={() => go(`/deck/${deck.id}`)}>Về chủ đề</button>
+          <button className="btn ghost" onClick={exit}>Về chủ đề</button>
         </div>
+        </>}
         {wrong.length > 0 && (
           <>
             <h2 className="section-title">Từ cần ôn lại</h2>
@@ -161,9 +171,9 @@ export default function Quiz({ deck }: { deck: Deck }) {
     !answered ? '' : o.id === q.word.id ? 'right' : o.id === picked ? 'wrong' : 'dim';
 
   return (
-    <div className="screen quiz" style={{ ['--c' as string]: deck.color }}>
+    <div className="screen quiz" style={{ ['--c' as string]: color }}>
       <header className="topbar">
-        <button className="icon-btn" aria-label="Thoát quiz" onClick={() => go(`/deck/${deck.id}`)}>✕</button>
+        <button className="icon-btn" aria-label="Thoát quiz" onClick={exit}>✕</button>
         <span className="bar grow"><i style={{ width: `${(i / questions.length) * 100}%` }} /></span>
         <span className="count">{i + 1}/{questions.length}</span>
       </header>

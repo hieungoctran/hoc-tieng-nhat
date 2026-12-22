@@ -1,8 +1,9 @@
 import { useState } from 'react';
-import { EXAM_LEVELS } from '../data/decks';
+import { finishQuick, QUICK_COUNT, QuickResult } from '../components/QuickTest';
+import { EXAM_LEVELS, type ExamLevel } from '../data/decks';
 import { grammarFor, grammarKey, practiceAudioId, type GrammarPoint, type Practice } from '../data/grammar';
 import { blip, speakClip } from '../lib/audio';
-import { actions, go, shuffle } from '../lib/store';
+import { actions, examPath, go, shuffle } from '../lib/store';
 
 const LABEL: Record<Practice['type'], string> = {
   choice: 'Chọn đáp án đúng',
@@ -30,37 +31,49 @@ function optionOrder(q: Practice) {
   return q.type === 'order' ? [] : shuffle(q.options.map((_, n) => n));
 }
 
-// Practice page of a grammar point: one question at a time, each answer followed by what the sentence means.
-export default function GrammarPractice({ point }: { point: GrammarPoint }) {
-  const info = EXAM_LEVELS.find((l) => l.id === point.level)!;
-  const list = grammarFor(point.level);
-  const nextPoint = list[list.indexOf(point) + 1];
-  const total = point.practice.length;
+// Which question to ask: question number n (0-based) of a grammar point.
+interface Item { point: GrammarPoint; n: number }
+const itemsOf = (point: GrammarPoint): Item[] => point.practice.map((_, n) => ({ point, n }));
+
+// Practice page of a grammar point, or with `quick` a Quick test over every point of a JLPT level: one question at a time, each answer followed by what the sentence means.
+type Props = { point: GrammarPoint; quick?: undefined } | { quick: ExamLevel; point?: undefined };
+export default function GrammarPractice({ point: only, quick }: Props) {
+  const level = only ? only.level : quick;
+  const info = EXAM_LEVELS.find((l) => l.id === level)!;
+  const list = grammarFor(level);
+  const nextPoint = only && list[list.indexOf(only) + 1];
+  const build = () => (only ? itemsOf(only) : shuffle(list.flatMap(itemsOf)).slice(0, QUICK_COUNT));
+  const [items, setItems] = useState(build);
+  const total = items.length;
+  const question = (it: Item) => it.point.practice[it.n];
 
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [built, setBuilt] = useState<number[]>([]);
   const [orderOk, setOrderOk] = useState<boolean | null>(null);
-  const [bank, setBank] = useState(() => bankFor(point.practice[0]));
-  const [order, setOrder] = useState(() => optionOrder(point.practice[0]));
+  const [bank, setBank] = useState(() => bankFor(question(items[0])));
+  const [order, setOrder] = useState(() => optionOrder(question(items[0])));
   const [score, setScore] = useState(0);
   const [xp, setXp] = useState(0);
   const [lastXp, setLastXp] = useState(0);
   const [done, setDone] = useState(false);
 
-  const q = point.practice[i];
+  const { point, n: qn } = items[i];
+  const q = question(items[i]);
   const answered = q.type === 'order' ? orderOk !== null : picked !== null;
   const correct = q.type === 'order' ? orderOk === true : picked === q.answer;
-  const back = () => go(`/grammar/${point.id}`);
+  const back = () => go(only ? `/grammar/${only.id}` : examPath(level, 'grammar'));
 
-  const say = () => speakClip(practiceAudioId(point.id, i), solution(q).jp.split('≈')[0]);
+  const say = () => speakClip(practiceAudioId(point.id, qn), solution(q).jp.split('≈')[0]);
   function settle(ok: boolean) {
     blip(ok ? 'good' : 'bad');
     if (ok) window.setTimeout(say, 450);   // read the right answer aloud once, after the chime
     actions.logActivity();
     if (!ok) { setLastXp(0); return; }
-    const gained = actions.claim('quiz', `${grammarKey(point.id)}#${i}`);
-    setScore((n) => n + 1); setXp((n) => n + gained); setLastXp(gained);
+    setScore((n) => n + 1);
+    if (!only) return;   // a Quick test pays at the end
+    const gained = actions.claim('quiz', `${grammarKey(point.id)}#${qn}`);
+    setXp((n) => n + gained); setLastXp(gained);
   }
   function pick(n: number) {
     if (answered || q.type === 'order') return;
@@ -75,18 +88,29 @@ export default function GrammarPractice({ point }: { point: GrammarPoint }) {
   }
   function next() {
     if (i + 1 >= total) {
-      actions.saveQuiz(grammarKey(point.id), Math.round((score / total) * 100));
-      actions.finishStudy(grammarKey(point.id));
+      if (only) {
+        actions.saveQuiz(grammarKey(only.id), Math.round((score / total) * 100));
+        actions.finishStudy(grammarKey(only.id));
+      } else setXp(finishQuick(level, 'grammar', score));
       setDone(true);
       window.scrollTo(0, 0);
       return;
     }
-    setI(i + 1); setPicked(null); setBuilt([]); setOrderOk(null); setBank(bankFor(point.practice[i + 1])); setOrder(optionOrder(point.practice[i + 1]));
+    setI(i + 1); setPicked(null); setBuilt([]); setOrderOk(null); setBank(bankFor(question(items[i + 1]))); setOrder(optionOrder(question(items[i + 1])));
     window.scrollTo(0, 0);
   }
   function restart() {
-    setI(0); setPicked(null); setBuilt([]); setOrderOk(null); setScore(0); setXp(0); setDone(false);
-    setBank(bankFor(point.practice[0])); setOrder(optionOrder(point.practice[0]));
+    const fresh = build();
+    setItems(fresh); setI(0); setPicked(null); setBuilt([]); setOrderOk(null); setScore(0); setXp(0); setDone(false);
+    setBank(bankFor(question(fresh[0]))); setOrder(optionOrder(question(fresh[0])));
+  }
+
+  if (done && !only) {
+    return (
+      <div className="screen quiz center-screen" style={{ ['--c' as string]: info.color }}>
+        <QuickResult level={level} mode="grammar" score={score} xp={xp} onRestart={restart} />
+      </div>
+    );
   }
 
   if (done) {
@@ -114,7 +138,7 @@ export default function GrammarPractice({ point }: { point: GrammarPoint }) {
         <span className="count">{i + 1}/{total}</span>
       </header>
 
-      <div className="q-label"><span className="jp">{point.title}</span> · {LABEL[q.type]}</div>
+      <div className="q-label">{only && <><span className="jp">{point.title}</span> · </>}{LABEL[q.type]}</div>
 
       <div className="prompt gp-prompt">
         {q.type === 'choice' && <div className="gp-q jp">{q.q}</div>}

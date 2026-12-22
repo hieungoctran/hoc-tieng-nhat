@@ -754,17 +754,18 @@ h1, h2, h3, p { margin: 0; }
 .kj-pad.bad { border-color: var(--red); }
 .kj-pad path, .kj-pad polyline { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .kj-cross { stroke: var(--line); stroke-width: .7; stroke-dasharray: 3 3; }
-.kj-ghost { stroke: color-mix(in srgb, var(--ink) 13%, transparent); stroke-width: 5; }
+.kj-ghost { stroke: color-mix(in srgb, var(--ink) 32%, var(--surface)); stroke-width: 5; }
 .kj-ink { stroke: var(--ink); stroke-width: 5; }
 .kj-pad.good .kj-ink { stroke: var(--green); }
 .kj-ink.draw { stroke-dasharray: 1; animation: kj-draw .55s ease both; }
 @keyframes kj-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
-.kj-next { stroke: color-mix(in srgb, var(--red) 30%, transparent); stroke-width: 5; }
+.kj-next { stroke: color-mix(in srgb, var(--red) 45%, var(--surface)); stroke-width: 5; }
 .kj-run { stroke: var(--red); stroke-width: 2; stroke-dasharray: 1; animation: kj-run 1.6s ease-in-out infinite; }
 @keyframes kj-run { 0% { stroke-dashoffset: 1; opacity: 1; } 65% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
 .kj-start { fill: var(--red); }
 .kj-start-n { fill: #fff; font-size: 6px; font-weight: 800; text-anchor: middle; }
 .kj-num { fill: var(--red); font-size: 6.5px; font-weight: 800; text-anchor: middle; }
+.kj-num.later { font-size: 6px; paint-order: stroke; stroke: var(--surface); stroke-width: 1.4; }
 .kj-line { stroke: #3e7bfa; stroke-width: 4.5; opacity: .85; }
 .kj-pad-foot { display: flex; justify-content: space-between; gap: 10px; min-height: 22px; font-size: 13.5px; font-weight: 600; color: var(--muted); }
 .kj-note.bad { color: var(--red); animation: kj-shake .3s; }
@@ -796,3 +797,8 @@ h1, h2, h3, p { margin: 0; }
 .kj-end-chars { font-size: 26px; font-weight: 700; }
 .mode-switch { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 1fr; }
 .mode-switch button { font-size: 14px; }
+
+/* ---------- quick test ---------- */
+.quick-entry { margin: 16px 0 6px; background: linear-gradient(135deg, var(--c), color-mix(in srgb, var(--c) 55%, #6c5ce7)); }
+.quick-entry .talk-entry-count { flex: none; }
+.quick-result { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; padding-top: 24px; }

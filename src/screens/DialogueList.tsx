@@ -33,7 +33,7 @@ export default function DialogueList() {
   );
 }
 
-// Entry card for the Home and Luyện thi tabs.
+// Entry card for the Home tab.
 export function TalkEntry() {
   const s = useStore();
   const done = DIALOGUES.filter((d) => deckProgress(s, dialogueKey(d.id)).studied).length;

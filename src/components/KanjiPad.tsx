@@ -8,7 +8,18 @@ const HINTS: Record<Exclude<Verdict, 'ok'>, string> = {
   shape: 'Nét chưa khớp, thử lại nhé',
 };
 
-// Square writing area. mode "trace": the kanji is shown faintly and the next stroke is marked with its start and direction.
+// Where to print each stroke's number: at its start, or a little further along when an earlier number is already there.
+function numberSpots(strokes: string[]): Pt[] {
+  const spots: Pt[] = [];
+  for (const d of strokes) {
+    const pts = pathPoints(d);
+    const free = [0, 3, 5, 7, 9, 11].find((j) => spots.every((s) => Math.hypot(s[0] - pts[j][0], s[1] - pts[j][1]) > 8));
+    spots.push(pts[free ?? 11]);
+  }
+  return spots;
+}
+
+// Square writing area. mode "trace": the whole kanji is shown with every stroke numbered, and the next stroke is marked with its start and direction.
 // mode "memory": empty square; writing out of order, or missing the same stroke 3 times, fails the kanji and shows that stroke.
 export function WritingPad({ strokes, mode, onDone }: { strokes: string[]; mode: 'trace' | 'memory'; onDone: (clean: boolean) => void }) {
   const [next, setNext] = useState(0);
@@ -59,6 +70,7 @@ export function WritingPad({ strokes, mode, onDone }: { strokes: string[]; mode:
     setNote({ text: HINTS[v] + (fail ? '. Viết theo nét gợi ý để xong chữ' : ''), bad: true, id: Date.now() });
   };
 
+  const spots = numberSpots(strokes);
   const start = !done && guide ? pathPoints(strokes[next]) : null;
   return (
     <div className="kj-pad-wrap">
@@ -67,6 +79,11 @@ export function WritingPad({ strokes, mode, onDone }: { strokes: string[]; mode:
         <path className="kj-cross" d={`M${BOX / 2} 0V${BOX}M0 ${BOX / 2}H${BOX}`} />
         {mode === 'trace' && strokes.map((d, i) => <path key={i} className="kj-ghost" d={d} />)}
         {strokes.slice(0, next).map((d, i) => <path key={i} className="kj-ink" d={d} />)}
+        {mode === 'trace' && strokes.map((_, i) => {
+          if (i <= next) return null;
+          const [x, y] = spots[i];
+          return <text key={i} className="kj-num later" x={x - 3} y={y - 1}>{i + 1}</text>;
+        })}
         {start && (
           <g key={`g${next}`}>
             <path className="kj-next" d={strokes[next]} />
@@ -95,6 +112,7 @@ export function StrokePlayer({ strokes }: { strokes: string[] }) {
     const t = window.setTimeout(() => setShown((n) => n + 1), 620);
     return () => window.clearTimeout(t);
   }, [shown, run, strokes.length]);
+  const spots = numberSpots(strokes);
   const replay = () => { setShown(1); setRun((r) => r + 1); };
   return (
     <button className="kj-player" onClick={replay} aria-label="Xem lại thứ tự nét">
@@ -102,7 +120,7 @@ export function StrokePlayer({ strokes }: { strokes: string[] }) {
         <path className="kj-cross" d={`M${BOX / 2} 0V${BOX}M0 ${BOX / 2}H${BOX}`} />
         {strokes.map((d, i) => <path key={i} className="kj-ghost" d={d} />)}
         {strokes.slice(0, shown).map((d, i) => <path key={`${run}-${i}`} className="kj-ink draw" d={d} pathLength={1} />)}
-        {strokes.slice(0, shown).map((d, i) => { const [x, y] = pathPoints(d)[0]; return <text key={i} className="kj-num" x={x - 4} y={y - 1}>{i + 1}</text>; })}
+        {strokes.slice(0, shown).map((_, i) => { const [x, y] = spots[i]; return <text key={i} className="kj-num" x={x - 4} y={y - 1}>{i + 1}</text>; })}
       </svg>
       <span className="kj-replay">↻ Xem lại · {strokes.length} nét</span>
     </button>

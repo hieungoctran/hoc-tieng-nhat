@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { EXAM_LEVELS, examDecks, type ExamLevel } from '../data/decks';
 import { grammarFor, grammarKey, SITUATIONS, type GrammarPoint } from '../data/grammar';
 import KanjiList from './KanjiList';
-import { TalkEntry } from './DialogueList';
+import { QuickCard } from '../components/QuickTest';
 import { deckProgress, examPath, go, rememberExamLevel, rememberExamMode, useStore, type State } from '../lib/store';
 
 type Mode = 'vocab' | 'grammar' | 'kanji';
@@ -58,7 +58,7 @@ function VocabList({ s, level }: { s: State; level: ExamLevel }) {
         </div>
       </section>
 
-      <TalkEntry />
+      <QuickCard level={level} mode="vocab" />
 
       <h2 className="section-title">Bài học</h2>
       <ul className="lesson-list">
@@ -111,6 +111,8 @@ function GrammarList({ s, level }: { s: State; level: ExamLevel }) {
         <div><b>{done}/{points.length}</b> điểm ngữ pháp {level.toUpperCase()} đã luyện</div>
         <span className="bar"><i style={{ width: `${(done / points.length) * 100}%` }} /></span>
       </section>
+
+      <QuickCard level={level} mode="grammar" />
 
       <div className="group-switch">
         <span>Xem theo</span>

@@ -1,6 +1,6 @@
 import { XpLayer } from './components/Gamify';
 import TabBar, { type Tab } from './components/TabBar';
-import { deckById } from './data/decks';
+import { deckById, EXAM_LEVELS } from './data/decks';
 import { grammarById } from './data/grammar';
 import { lastExamLevel, useRoute } from './lib/store';
 import Home from './screens/Home';
@@ -27,11 +27,15 @@ export default function App() {
   const kanji = page === 'kanji' && sub ? kanjiByHex(sub) : undefined;
   const point = page === 'grammar' && id ? grammarById(id) : undefined;
 
+  const quick = page === 'quick' ? EXAM_LEVELS.find((l) => l.id === id)?.id : undefined;
+
   let tab: Tab | null = null;
   let screen;
   if (deck && page === 'deck') screen = <DeckScreen deck={deck} />;
   else if (deck && page === 'study') screen = <Study key={location.hash} deck={deck} />;
   else if (deck && page === 'quiz') screen = <Quiz key={location.hash} deck={deck} />;
+  else if (page === 'quick' && quick && sub === 'vocab') screen = <Quiz key={location.hash} quick={quick} />;
+  else if (page === 'quick' && quick && sub === 'grammar') screen = <GrammarPractice key={location.hash} quick={quick} />;
   else if (point && sub === 'practice') screen = <GrammarPractice key={location.hash} point={point} />;
   else if (point) screen = <GrammarScreen key={point.id} point={point} />;
   else if (page === 'talk' && id && dialogueById(id)) screen = <DialogueScene key={location.hash} scene={dialogueById(id)!} />;
