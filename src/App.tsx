@@ -17,6 +17,7 @@ import DialogueScene from './screens/DialogueScene';
 import KanjiLessonScreen from './screens/KanjiLesson';
 import KanjiLearn from './screens/KanjiLearn';
 import KanjiTest from './screens/KanjiTest';
+import PictureList from './screens/PictureList';
 import PictureGame from './screens/PictureGame';
 import { pictureById } from './data/pictures';
 import { kanjiByHex, kanjiLessonById } from './data/kanji';
@@ -47,6 +48,7 @@ export default function App() {
   else if (id === 'test' && (lesson || kanji)) screen = <KanjiTest key={location.hash} lesson={lesson} single={kanji} />;
   else if (page === 'kanji' && id === 'review') screen = <KanjiTest key={location.hash} />;
   else if (picture) screen = <PictureGame key={picture.id} pic={picture} />;
+  else if (page === 'picture') screen = <PictureList />;
   else if (page === 'talk') screen = <DialogueList />;
   else if (page === 'topics') { tab = 'topics'; screen = <TopicsScreen />; }
   else if (page === 'exam') {

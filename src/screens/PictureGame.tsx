@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
-import { FOREST_ART, ForestBackdrop } from '../components/ForestArt';
-import { objectAt, PIC_H, PIC_W, PICTURES, pictureAudioId, pictureKey, type PicObject, type Picture } from '../data/pictures';
+import { PICTURE_ART } from '../components/pictureArt';
+import { objectAt, PIC_H, PIC_W, pictureAudioId, pictureKey, spotY, type PicObject, type Picture } from '../data/pictures';
 import { blip, fanfare, speakClip } from '../lib/audio';
 import { kanaToRomaji } from '../lib/kanaRomaji';
-import { actions, deckProgress, go, shuffle, useStore } from '../lib/store';
+import { actions, go, shuffle } from '../lib/store';
 
 const TRAY = 6;              // names on offer at a time
 const LIFT = 26;             // the dragged name floats this far above the finger, and drops where its tip points
@@ -23,6 +23,7 @@ export default function PictureGame({ pic }: { pic: Picture }) {
   const [msg, setMsg] = useState<{ ok: boolean; o: PicObject; id: number } | null>(null);
   const [romaji, setRomaji] = useState(() => localStorage.getItem(ROMAJI_KEY) !== '0');
   const [xp, setXp] = useState(0);
+  const { Backdrop, art } = PICTURE_ART[pic.id];
   const svg = useRef<SVGSVGElement>(null);
 
   const byId = (id: string) => pic.objects.find((o) => o.id === id)!;
@@ -104,17 +105,17 @@ export default function PictureGame({ pic }: { pic: Picture }) {
   return (
     <div className="screen pic">
       <header className="topbar">
-        <button className="icon-btn" aria-label="Thoát" onClick={() => go('/')}>✕</button>
+        <button className="icon-btn" aria-label="Thoát" onClick={() => go('/picture')}>✕</button>
         <span className="bar grow"><i style={{ width: `${(placed.length / total) * 100}%` }} /></span>
         <span className="count">{placed.length}/{total}</span>
         <button className={`talk-vi ${romaji ? 'on' : ''}`} aria-pressed={romaji} onClick={() => setRomaji(!romaji)}>Romaji</button>
       </header>
 
       <svg ref={svg} className="pic-art" viewBox={`0 0 ${PIC_W} ${PIC_H}`} role="img" aria-label={`Bức tranh: ${pic.title}`} onClick={tapPicture}>
-        <ForestBackdrop />
+        <Backdrop />
         {pic.objects.map((o) => (
           <g key={o.id} transform={`translate(${o.x} ${o.y})`}>
-            <g className={`pic-obj ${hover?.id === o.id ? 'hover' : ''} ${placed.at(-1) === o.id ? 'pop' : ''}`}>{FOREST_ART[o.id]}</g>
+            <g className={`pic-obj ${hover?.id === o.id ? 'hover' : ''} ${placed.at(-1) === o.id ? 'pop' : ''}`}>{art[o.id]}</g>
           </g>
         ))}
         {pic.objects.map((o) => {
@@ -124,7 +125,7 @@ export default function PictureGame({ pic }: { pic: Picture }) {
             return <g key={o.id} className="pic-tag" transform={`translate(${x} ${o.y + o.ly})`}><rect x={-w / 2} y={-8} width={w} height={16} rx={8} /><text y={3.8}>{o.kana}</text></g>;
           }
           return (
-            <g key={o.id} transform={`translate(${o.x} ${o.y + o.ly - 3})`} className={`pic-spot ${hover?.id === o.id ? 'hover' : ''} ${hint === o.id ? 'hint' : ''}`}>
+            <g key={o.id} transform={`translate(${o.x} ${spotY(o)})`} className={`pic-spot ${hover?.id === o.id ? 'hover' : ''} ${hint === o.id ? 'hint' : ''}`}>
               {hint === o.id && <circle className="pic-pulse" r={20} />}
               <circle r={7} /><text y={3.2}>?</text>
             </g>
@@ -138,7 +139,7 @@ export default function PictureGame({ pic }: { pic: Picture }) {
           <b>Đặt đúng cả {total} tên! {missCount ? `Sai ${missCount} lần` : 'Không sai lần nào 🎉'}</b>
           <small>{xp > 0 ? `+${xp} XP · ` : ''}Chạm vào từng vật trong tranh để nghe lại</small>
           <div className="pic-end-btns">
-            <button className="btn ghost" onClick={() => go('/')}>Trang chủ</button>
+            <button className="btn ghost" onClick={() => go('/picture')}>Tranh khác</button>
             <button className="btn primary" onClick={restart}>↻ Chơi lại</button>
           </div>
         </div>
@@ -162,22 +163,5 @@ export default function PictureGame({ pic }: { pic: Picture }) {
       )}
       {drag?.moved && <div className={`pic-chip ghost ${hover ? 'over' : ''}`} style={{ left: drag.x, top: drag.y - LIFT }}>{label(drag.id)}</div>}
     </div>
-  );
-}
-
-// Home card.
-export function PictureEntry() {
-  const s = useStore();
-  const pic = PICTURES[0];
-  const stars = deckProgress(s, pictureKey(pic.id)).bestQuiz ?? 0;
-  return (
-    <button className="talk-entry pic-entry" onClick={() => go(`/picture/${pic.id}`)}>
-      <span className="talk-entry-emoji">{pic.emoji}</span>
-      <span className="talk-entry-main">
-        <b>Gọi tên trong tranh</b>
-        <small>{pic.title}: kéo {pic.objects.length} tên tiếng Nhật vào đúng chỗ</small>
-      </span>
-      {stars > 0 && <span className="talk-entry-count">{'★'.repeat(stars)}</span>}
-    </button>
   );
 }

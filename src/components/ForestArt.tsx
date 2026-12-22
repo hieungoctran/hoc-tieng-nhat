@@ -1,10 +1,8 @@
 import type { ReactNode } from 'react';
 import { PIC_H, PIC_W } from '../data/pictures';
+import { Eye } from './artKit';
 
 // "Khu rừng bên sông": every nameable thing is drawn around (0,0) and placed by PictureGame at its spot in pictures.json.
-const Eye = ({ x, y, r = 1.7 }: { x: number; y: number; r?: number }) => (
-  <><circle cx={x} cy={y} r={r} fill="#2b2430" /><circle cx={x + r * 0.35} cy={y - r * 0.4} r={r * 0.35} fill="#fff" /></>
-);
 const ring = (n: number, f: (deg: number) => ReactNode) => Array.from({ length: n }, (_, i) => f((360 / n) * i));
 
 export function ForestBackdrop() {

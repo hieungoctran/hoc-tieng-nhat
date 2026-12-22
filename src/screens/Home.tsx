@@ -2,7 +2,7 @@ import DeckCard from '../components/DeckCard';
 import JpLookup from '../components/JpLookup';
 import DailyPhrase from '../components/DailyPhrase';
 import { KanjiEntry } from './KanjiList';
-import { PictureEntry } from './PictureGame';
+import { PictureEntry } from './PictureList';
 import { TalkEntry } from './DialogueList';
 import { DECKS, deckById, EXAM_LEVELS } from '../data/decks';
 import { GRAMMAR, grammarKey } from '../data/grammar';
