@@ -1,3 +1,4 @@
+import BackCorner from '../components/BackCorner';
 import { useState } from 'react';
 import { finishQuick, QUICK_COUNT, QuickResult } from '../components/QuickTest';
 import { EXAM_LEVELS, type ExamLevel } from '../data/decks';
@@ -131,9 +132,9 @@ export default function GrammarPractice({ point: only, quick }: Props) {
 
   const sol = solution(q);
   return (
-    <div className="screen quiz gpractice" style={{ ['--c' as string]: info.color }}>
+    <div className="screen quiz gpractice corner" style={{ ['--c' as string]: info.color }}>
+      <BackCorner close onClick={back} />
       <header className="topbar">
-        <button className="icon-btn" aria-label="Thoát luyện tập" onClick={back}>✕</button>
         <span className="bar grow"><i style={{ width: `${(i / total) * 100}%` }} /></span>
         <span className="count">{i + 1}/{total}</span>
       </header>

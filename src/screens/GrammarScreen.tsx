@@ -1,3 +1,4 @@
+import BackCorner from '../components/BackCorner';
 import { EXAM_LEVELS } from '../data/decks';
 import { RichLine, RichNote } from '../components/RichText';
 import { exampleAudioId, formulaRomaji, grammarKey, SITUATIONS, type GrammarPoint } from '../data/grammar';
@@ -13,11 +14,10 @@ export default function GrammarScreen({ point }: { point: GrammarPoint }) {
   const p = deckProgress(s, grammarKey(point.id));
 
   return (
-    <div className="screen grammar" style={{ ['--c' as string]: info.color }}>
+    <div className="screen grammar corner" style={{ ['--c' as string]: info.color }}>
+      <BackCorner onClick={() => go(examPath(point.level, 'grammar'))} />
       <header className="topbar">
-        <button className="icon-btn" aria-label="Quay lại" onClick={() => go(examPath(point.level, 'grammar'))}>←</button>
         <span className="topbar-title">Ngữ pháp {point.level.toUpperCase()}</span>
-        <span className="icon-btn placeholder" />
       </header>
 
       <section className="g-hero">

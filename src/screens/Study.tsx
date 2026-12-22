@@ -1,3 +1,4 @@
+import BackCorner from '../components/BackCorner';
 import { useEffect, useRef, useState } from 'react';
 import type { Deck, Word } from '../data/decks';
 import { speak } from '../lib/audio';
@@ -96,11 +97,10 @@ export default function Study({ deck }: { deck: Deck }) {
   const offset = leaving ? leaving * 500 : dx;
 
   return (
-    <div className="screen study" style={{ ['--c' as string]: deck.color }}>
+    <div className="screen study corner" style={{ ['--c' as string]: deck.color }}>
+      <BackCorner close onClick={() => go(`/deck/${deck.id}`)} />
       <header className="topbar">
-        <button className="icon-btn" aria-label="Đóng" onClick={() => go(`/deck/${deck.id}`)}>✕</button>
         <span className="topbar-title">{deck.emoji} {deck.title}{review && ' · ôn lại'}</span>
-        <span className="icon-btn placeholder" />
       </header>
 
       <div className="card-stage">

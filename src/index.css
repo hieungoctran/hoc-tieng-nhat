@@ -831,7 +831,7 @@ h1, h2, h3, p { margin: 0; }
 .pic-thumb { display: block; width: 100%; height: 150px; }
 .pic-card-foot { display: flex; align-items: center; gap: 12px; padding: 12px 14px; }
 
-/* back button in the bottom-left corner (dialogue, picture and kanji screens) */
+/* back button in the bottom-left corner (every screen without the tab bar) */
 .back-corner { position: fixed; z-index: 20; left: max(18px, calc(50vw - 242px)); bottom: calc(env(safe-area-inset-bottom) + 12px); width: 52px; height: 52px; border: 1.5px solid color-mix(in srgb, var(--ink) 32%, var(--surface)); box-shadow: 0 4px 16px rgb(0 0 0 / .35); }
 .screen.corner { --corner: calc(env(safe-area-inset-bottom) + 76px); padding-bottom: var(--corner); animation-name: enter-fade; }
 /* no transform here: it would move the fixed button while the screen opens */
@@ -840,6 +840,14 @@ h1, h2, h3, p { margin: 0; }
 .corner .talk-choices { margin-bottom: calc(-1 * var(--corner)); padding-bottom: var(--corner); }
 .screen.kj.corner { padding-bottom: 0; }
 /* action buttons share the row with the back button */
+.corner .bottom-bar { min-height: var(--corner); margin-bottom: calc(-1 * var(--corner)); padding: 10px 18px calc(env(safe-area-inset-bottom) + 10px) 80px; gap: 8px; }
+.corner .bottom-bar .mode-btn { padding: 8px 10px; gap: 8px; min-height: 56px; }
+.corner .bottom-bar .mode-btn small { display: none; }
+.screen.study.corner { padding-bottom: 0; }
+.corner .study-actions { position: sticky; bottom: 0; z-index: 10; margin-top: 0; padding: 12px 0 calc(env(safe-area-inset-bottom) + 12px) 62px; gap: 10px; background: var(--bg); }
+.corner .study-actions .btn { padding-left: 8px; padding-right: 8px; }
+.corner .feedback { margin-bottom: calc(-1 * var(--corner)); padding-bottom: calc(env(safe-area-inset-bottom) + 12px); }
+.corner .feedback .btn.next { margin-left: 62px; }
 .corner .kj-actions { min-height: var(--corner); padding: 12px 0 calc(env(safe-area-inset-bottom) + 12px) 62px; }
 .corner .kj-actions .btn { padding-left: 10px; padding-right: 10px; }
 
