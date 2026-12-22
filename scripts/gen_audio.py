@@ -36,6 +36,10 @@ def words():
         for k in lesson["chars"]:
             for n, w in enumerate(k["words"], 1):
                 yield f"k-{ord(k['c']):x}-{n}", w["kana"]
+    # names in the label-the-picture game: o-<picture>-<object>.mp3
+    for p in json.loads((ROOT / "src" / "data" / "pictures.json").read_text(encoding="utf-8")):
+        for o in p["objects"]:
+            yield f"o-{p['id']}-{o['id']}", o["kana"]
     # phrase of the day on the home screen: q-<n>.mp3
     for q in json.loads((ROOT / "src" / "data" / "daily.json").read_text(encoding="utf-8")):
         yield q["id"], q["jp"].replace("…", "")

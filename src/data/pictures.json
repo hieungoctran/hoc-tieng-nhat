@@ -1,0 +1,27 @@
+[
+ {
+  "id": "forest", "emoji": "🏞️", "title": "Khu rừng bên sông", "vi": "Muông thú trong rừng, hoa bên bờ sông",
+  "objects": [
+   { "id": "sun", "kana": "たいよう", "jp": "太陽", "vi": "mặt trời", "x": 40, "y": 40, "rx": 27, "ry": 27, "ly": 34 },
+   { "id": "cloud", "kana": "くも", "jp": "雲", "vi": "đám mây", "x": 300, "y": 36, "rx": 38, "ry": 21, "ly": 22 },
+   { "id": "bird", "kana": "とり", "jp": "鳥", "vi": "con chim", "x": 216, "y": 48, "rx": 25, "ry": 21, "ly": 23 },
+   { "id": "mountain", "kana": "やま", "jp": "山", "vi": "ngọn núi", "x": 128, "y": 84, "rx": 50, "ry": 40, "ly": 14 },
+   { "id": "owl", "kana": "ふくろう", "jp": "ふくろう", "vi": "con cú", "x": 300, "y": 122, "rx": 24, "ry": 25, "ly": 29 },
+   { "id": "sakura", "kana": "さくら", "jp": "桜", "vi": "hoa anh đào", "x": 48, "y": 158, "rx": 42, "ry": 48, "ly": 12 },
+   { "id": "deer", "kana": "しか", "jp": "鹿", "vi": "con hươu", "x": 134, "y": 172, "rx": 28, "ry": 33, "ly": 37 },
+   { "id": "bear", "kana": "くま", "jp": "熊", "vi": "con gấu", "x": 214, "y": 168, "rx": 28, "ry": 32, "ly": 36 },
+   { "id": "squirrel", "kana": "りす", "jp": "りす", "vi": "con sóc", "x": 318, "y": 206, "rx": 26, "ry": 25, "ly": 29 },
+   { "id": "fox", "kana": "きつね", "jp": "狐", "vi": "con cáo", "x": 262, "y": 236, "rx": 28, "ry": 26, "ly": 29 },
+   { "id": "rabbit", "kana": "うさぎ", "jp": "うさぎ", "vi": "con thỏ", "x": 96, "y": 242, "rx": 23, "ry": 29, "ly": 30 },
+   { "id": "mushroom", "kana": "きのこ", "jp": "きのこ", "vi": "cây nấm", "x": 176, "y": 246, "rx": 24, "ry": 22, "ly": 25 },
+   { "id": "river", "kana": "かわ", "jp": "川", "vi": "con sông", "x": 178, "y": 330, "rx": 180, "ry": 34, "ly": 14 },
+   { "id": "frog", "kana": "かえる", "jp": "かえる", "vi": "con ếch", "x": 54, "y": 322, "rx": 26, "ry": 22, "ly": 24 },
+   { "id": "duck", "kana": "あひる", "jp": "あひる", "vi": "con vịt", "x": 124, "y": 316, "rx": 27, "ry": 24, "ly": 26 },
+   { "id": "fish", "kana": "さかな", "jp": "魚", "vi": "con cá", "x": 296, "y": 322, "rx": 28, "ry": 25, "ly": 27 },
+   { "id": "sunflower", "kana": "ひまわり", "jp": "ひまわり", "vi": "hoa hướng dương", "x": 44, "y": 402, "rx": 28, "ry": 36, "ly": 38 },
+   { "id": "tulip", "kana": "チューリップ", "jp": "チューリップ", "vi": "hoa tulip", "x": 128, "y": 412, "rx": 32, "ry": 28, "ly": 28 },
+   { "id": "butterfly", "kana": "ちょう", "jp": "蝶", "vi": "con bướm", "x": 212, "y": 392, "rx": 24, "ry": 22, "ly": 22 },
+   { "id": "rose", "kana": "ばら", "jp": "バラ", "vi": "hoa hồng", "x": 304, "y": 408, "rx": 36, "ry": 30, "ly": 32 }
+  ]
+ }
+]

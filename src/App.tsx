@@ -17,6 +17,8 @@ import DialogueScene from './screens/DialogueScene';
 import KanjiLessonScreen from './screens/KanjiLesson';
 import KanjiLearn from './screens/KanjiLearn';
 import KanjiTest from './screens/KanjiTest';
+import PictureGame from './screens/PictureGame';
+import { pictureById } from './data/pictures';
 import { kanjiByHex, kanjiLessonById } from './data/kanji';
 import { dialogueById } from './data/dialogues';
 
@@ -27,6 +29,7 @@ export default function App() {
   const kanji = page === 'kanji' && sub ? kanjiByHex(sub) : undefined;
   const point = page === 'grammar' && id ? grammarById(id) : undefined;
 
+  const picture = page === 'picture' && id ? pictureById(id) : undefined;
   const quick = page === 'quick' ? EXAM_LEVELS.find((l) => l.id === id)?.id : undefined;
 
   let tab: Tab | null = null;
@@ -43,6 +46,7 @@ export default function App() {
   else if (id === 'learn' && (lesson || kanji)) screen = <KanjiLearn key={location.hash} lesson={lesson} single={kanji} />;
   else if (id === 'test' && (lesson || kanji)) screen = <KanjiTest key={location.hash} lesson={lesson} single={kanji} />;
   else if (page === 'kanji' && id === 'review') screen = <KanjiTest key={location.hash} />;
+  else if (picture) screen = <PictureGame key={picture.id} pic={picture} />;
   else if (page === 'talk') screen = <DialogueList />;
   else if (page === 'topics') { tab = 'topics'; screen = <TopicsScreen />; }
   else if (page === 'exam') {
