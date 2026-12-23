@@ -25,6 +25,8 @@ export default function PictureGame({ pic }: { pic: Picture }) {
   const [xp, setXp] = useState(0);
   const { Backdrop, art } = PICTURE_ART[pic.id];
   const svg = useRef<SVGSVGElement>(null);
+  const dragRef = useRef<Drag | null>(null);
+  const dragFrame = useRef<number | null>(null);
 
   const byId = (id: string) => pic.objects.find((o) => o.id === id)!;
   const say = (o: PicObject) => speakClip(pictureAudioId(pic.id, o.id), o.kana);
@@ -71,20 +73,44 @@ export default function PictureGame({ pic }: { pic: Picture }) {
   }
 
   const down = (e: React.PointerEvent<HTMLButtonElement>, id: string) => {
-    if (drag) return;
+    if (dragRef.current) return;
     try { e.currentTarget.setPointerCapture(e.pointerId); } catch { /* pointer already gone */ }
-    setDrag({ id, pointer: e.pointerId, x0: e.clientX, y0: e.clientY, x: e.clientX, y: e.clientY, moved: false });
+    const next = { id, pointer: e.pointerId, x0: e.clientX, y0: e.clientY, x: e.clientX, y: e.clientY, moved: false };
+    dragRef.current = next;
+    setDrag(next);
   };
   const move = (e: React.PointerEvent) => {
-    if (drag?.pointer !== e.pointerId) return;
-    setDrag({ ...drag, x: e.clientX, y: e.clientY, moved: drag.moved || Math.hypot(e.clientX - drag.x0, e.clientY - drag.y0) > 7 });
+    const current = dragRef.current;
+    if (current?.pointer !== e.pointerId) return;
+    current.x = e.clientX;
+    current.y = e.clientY;
+    current.moved ||= Math.hypot(e.clientX - current.x0, e.clientY - current.y0) > 7;
+    if (dragFrame.current === null) {
+      dragFrame.current = requestAnimationFrame(() => {
+        dragFrame.current = null;
+        if (dragRef.current) setDrag({ ...dragRef.current });
+      });
+    }
   };
   const up = (e: React.PointerEvent) => {
-    if (drag?.pointer !== e.pointerId) return;
+    const current = dragRef.current;
+    if (current?.pointer !== e.pointerId) return;
+    current.x = e.clientX;
+    current.y = e.clientY;
+    current.moved ||= Math.hypot(e.clientX - current.x0, e.clientY - current.y0) > 7;
+    dragRef.current = null;
+    if (dragFrame.current !== null) cancelAnimationFrame(dragFrame.current);
+    dragFrame.current = null;
     setDrag(null);
-    if (!drag.moved) { setSelected(selected === drag.id ? null : drag.id); say(byId(drag.id)); return; }
-    const target = under(e.clientX, e.clientY - LIFT);
-    if (target) drop(drag.id, target);
+    if (!current.moved) { setSelected(selected === current.id ? null : current.id); say(byId(current.id)); return; }
+    const target = under(current.x, current.y - LIFT);
+    if (target) drop(current.id, target);
+  };
+  const cancel = () => {
+    dragRef.current = null;
+    if (dragFrame.current !== null) cancelAnimationFrame(dragFrame.current);
+    dragFrame.current = null;
+    setDrag(null);
   };
 
   const tapPicture = (e: React.MouseEvent) => {
@@ -154,7 +180,7 @@ export default function PictureGame({ pic }: { pic: Picture }) {
           <div className="pic-tray">
             {tray.map((id) => (
               <button key={id} className={`pic-chip ${selected === id ? 'sel' : ''} ${drag?.moved && drag.id === id ? 'away' : ''}`}
-                onPointerDown={(e) => down(e, id)} onPointerMove={move} onPointerUp={up} onPointerCancel={() => setDrag(null)}
+                onPointerDown={(e) => down(e, id)} onPointerMove={move} onPointerUp={up} onPointerCancel={cancel}
                 onClick={(e) => { if (e.detail === 0) { setSelected(id); say(byId(id)); } }}>
                 {label(id)}
               </button>
