@@ -87,19 +87,21 @@ h1, h2, h3, p { margin: 0; }
 .eyebrow { font-family: var(--jp); color: var(--red); font-weight: 700; font-size: 13px; letter-spacing: .08em; }
 .home-head h1 { font-size: 28px; margin-top: 2px; }
 
+/* "Học tiếp" and the overall word progress share one card */
+.learn-card { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
 .summary {
-  display: flex; align-items: center; gap: 16px; padding: 16px;
-  background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow);
+  display: flex; align-items: center; gap: 14px; padding: 14px 16px;
 }
+.continue-card + .summary { border-top: 1px solid var(--line); }
 .summary p { color: var(--muted); font-size: 14px; margin-top: 4px; line-height: 1.4; }
 .summary-ring {
-  --p: 0; flex: none; width: 64px; height: 64px; border-radius: 50%;
+  --p: 0; flex: none; width: 48px; height: 48px; border-radius: 50%;
   background: conic-gradient(var(--red) calc(var(--p) * 360deg), var(--line) 0);
   display: grid; place-items: center;
 }
 .summary-ring span {
-  width: 50px; height: 50px; border-radius: 50%; background: var(--surface);
-  display: grid; place-items: center; font-weight: 800; font-size: 14px;
+  width: 38px; height: 38px; border-radius: 50%; background: var(--surface);
+  display: grid; place-items: center; font-weight: 800; font-size: 12px;
 }
 
 .deck-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
@@ -462,8 +464,7 @@ h1, h2, h3, p { margin: 0; }
 
 .continue-card {
   width: 100%; display: flex; align-items: center; gap: 14px; text-align: left;
-  margin-bottom: 12px; padding: 14px 16px; border-radius: var(--radius);
-  background: var(--surface); box-shadow: var(--shadow); border-left: 5px solid var(--c);
+  padding: 14px 16px;
 }
 .continue-emoji {
   flex: none; width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center;
@@ -925,5 +926,4 @@ h1, h2, h3, p { margin: 0; }
 .st-card.reveal .st-stage { animation: pop .5s cubic-bezier(.3,1.6,.5,1); }
 .pack-stage { display: flex; flex-direction: column; align-items: center; gap: 8px; color: #fff; }
 .pack-stage b { font-size: 22px; }
-.pack-stage .btn { margin-top: 10px; color: #fff; min-width: 140px; }
 .pack-big .pack { width: 170px; filter: drop-shadow(0 16px 24px rgba(0,0,0,.5)); animation: pack-shake 1.6s infinite; }

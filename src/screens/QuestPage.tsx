@@ -106,13 +106,12 @@ function Opening({ onClose }: { onClose: () => void }) {
   };
   if (!got && !packs.length) return null;
   return (
-    <div className="sheet-backdrop center" onClick={() => { if (got) onClose(); }}>
+    <div className="sheet-backdrop center" onClick={onClose}>
       {!got ? (
         <div className="pack-stage" onClick={(e) => e.stopPropagation()}>
           <button className="pack-big" onClick={open} aria-label="Mở gói"><Pack gold={isGold(packs[0])} /></button>
           <b>{isGold(packs[0]) ? 'Gói vàng' : 'Gói sticker'}</b>
           <span>Chạm vào gói để mở</span>
-          <button className="btn ghost" onClick={onClose}>Để sau</button>
         </div>
       ) : (
         <div key={s.stickers.opened.length} className={`st-card reveal r${got.x.r}`} role="dialog" aria-modal="true" onClick={(e) => e.stopPropagation()}>

@@ -46,25 +46,26 @@ export default function Home() {
 
       <KanjiEntry />
 
-      {last && lastP && (
-        <button className="continue-card" style={{ ['--c' as string]: last.color }} onClick={() => go(`/deck/${last.id}`)}>
-          <span className="continue-emoji">{last.level ? last.level.toUpperCase() : last.emoji}</span>
-          <span className="continue-main">
-            <small>Học tiếp</small>
-            <b>{last.level ? `${last.emoji} ${last.title}` : last.title}</b>
-            <span className="bar"><i style={{ width: `${(lastP.known.length / last.words.length) * 100}%` }} /></span>
-          </span>
-          <span className="continue-go">▶</span>
-        </button>
-      )}
-
-      <section className="summary">
-        <div className="summary-ring" style={{ ['--p' as string]: knownWords / totalWords }}>
-          <span>{Math.round((knownWords / totalWords) * 100)}%</span>
-        </div>
-        <div>
-          <b>{knownWords} / {totalWords} từ chủ đề đã nhớ</b>
-          <p>Học thẻ hoặc làm Quiz bất cứ lúc nào. Luyện thi N5/N4 ở tab 🎯.</p>
+      <section className="learn-card">
+        {last && lastP && (
+          <button className="continue-card" style={{ ['--c' as string]: last.color }} onClick={() => go(`/deck/${last.id}`)}>
+            <span className="continue-emoji">{last.level ? last.level.toUpperCase() : last.emoji}</span>
+            <span className="continue-main">
+              <small>Học tiếp</small>
+              <b>{last.level ? `${last.emoji} ${last.title}` : last.title}</b>
+              <span className="bar"><i style={{ width: `${(lastP.known.length / last.words.length) * 100}%` }} /></span>
+            </span>
+            <span className="continue-go">▶</span>
+          </button>
+        )}
+        <div className="summary">
+          <div className="summary-ring" style={{ ['--p' as string]: knownWords / totalWords }}>
+            <span>{Math.round((knownWords / totalWords) * 100)}%</span>
+          </div>
+          <div>
+            <b>{knownWords} / {totalWords} từ chủ đề đã nhớ</b>
+            <p>Học thẻ hoặc làm Quiz bất cứ lúc nào. Luyện thi N5/N4 ở tab 🎯.</p>
+          </div>
         </div>
       </section>
 
