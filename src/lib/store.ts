@@ -164,21 +164,16 @@ let questEventId = 0;
 export const questCount = (s: State, kind: QuestKind) => (s.quest.day === dayKey(new Date()) ? s.quest.n[kind] ?? 0 : 0);
 
 export const actions = {
-  // One step towards a daily quest. Finishing a quest pays a pack; finishing all three pays a gold one.
+  // One step towards a daily quest. Finishing all quests for the day unlocks one gold pack.
   quest(kind: QuestKind) {
     const day = dayKey(new Date());
     const n = { ...(state.quest.day === day ? state.quest.n : {}), [kind]: questCount(state, kind) + 1 };
     const quests = questsFor(day);
     const earned = [...state.stickers.earned];
     const events: QuestEvent[] = [];
-    const q = quests.find((x) => x.kind === kind);
-    if (q && n[kind]! >= q.n && !earned.includes(`${day}:${kind}`)) {
-      earned.push(`${day}:${kind}`);
-      events.push({ id: ++questEventId, title: q.title, gold: false });
-      if (quests.every((x) => earned.includes(`${day}:${x.kind}`)) && !earned.includes(`${day}:gold`)) {
-        earned.push(`${day}:gold`);
-        events.push({ id: ++questEventId, title: '', gold: true });
-      }
+    if (quests.every((x) => (x.kind === kind ? n[x.kind] ?? 0 : questCount(state, x.kind)) >= x.n) && !earned.includes(`${day}:gold`)) {
+      earned.push(`${day}:gold`);
+      events.push({ id: ++questEventId, title: '', gold: true });
     }
     set({ ...state, quest: { day, n }, stickers: events.length ? { ...state.stickers, earned } : state.stickers });
     for (const e of events) questListeners.forEach((l) => l(e));

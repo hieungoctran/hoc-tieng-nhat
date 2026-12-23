@@ -36,7 +36,7 @@ export default function QuestPage() {
       <section className="quest-list">
         <span className="quest-head"><b>Nhiệm vụ hôm nay</b><span>{done}/{quests.length}</span></span>
         {quests.map((q) => <QuestRow key={q.kind} q={q} open />)}
-        <p className="quest-note">Mỗi nhiệm vụ tặng 1 gói sticker. Xong cả 3 được thêm <b>1 gói vàng</b>, chắc chắn có sticker hiếm trở lên. Nhiệm vụ đổi mới mỗi ngày.</p>
+        <p className="quest-note">Hoàn thành cả 3 nhiệm vụ để mở <b>1 gói vàng</b>, chắc chắn có sticker hiếm trở lên. Nhiệm vụ đổi mới mỗi ngày.</p>
       </section>
 
       <div className="col-head">
