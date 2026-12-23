@@ -3,6 +3,7 @@ import JpLookup from '../components/JpLookup';
 import DailyPhrase from '../components/DailyPhrase';
 import { KanjiEntry } from './KanjiList';
 import { PictureEntry } from './PictureList';
+import { ReflexEntry } from './Reflex';
 import { TalkEntry } from './DialogueList';
 import { DECKS, deckById, EXAM_LEVELS } from '../data/decks';
 import { GRAMMAR, grammarKey } from '../data/grammar';
@@ -39,6 +40,8 @@ export default function Home() {
       <JpLookup />
 
       <DailyPhrase />
+
+      <ReflexEntry />
 
       <TalkEntry />
 

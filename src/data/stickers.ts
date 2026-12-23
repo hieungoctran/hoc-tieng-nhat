@@ -16,7 +16,7 @@ export const RARITY: Record<Rarity, { name: string; stars: string; dup: number; 
   3: { name: 'Siêu hiếm', stars: '★★★', dup: 8, cost: 30 },
 };
 
-// Chance of each rarity: a normal pack, and the gold pack for finishing all three quests of a day.
+// Chance of each rarity: a normal pack, and the gold pack that the longer quests of a day pay.
 const ODDS: Record<'normal' | 'gold', [Rarity, number][]> = {
   normal: [[1, 0.72], [2, 0.23], [3, 0.05]],
   gold: [[2, 0.8], [3, 0.2]],
@@ -31,7 +31,7 @@ export function rollSticker(gold: boolean, rnd = Math.random): string {
 
 // What the player has. Everything is an append-only list, so two devices can be merged without losing a sticker.
 export interface StickerState {
-  earned: string[];   // pack keys: '<day>:<quest kind>' or '<day>:gold'
+  earned: string[];   // pack keys: '<day>:q<level>', with ':gold' at the end for a gold pack (older: '<day>:gold')
   opened: string[];   // '<pack key>|<sticker id>'
   crafted: string[];  // sticker ids made from pieces
 }

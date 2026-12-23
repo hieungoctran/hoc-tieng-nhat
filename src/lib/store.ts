@@ -1,5 +1,5 @@
 import { useEffect, useState, useSyncExternalStore } from 'react';
-import { questsFor, type QuestKind } from '../data/quests';
+import { questFor, questLevel, questPack, type TaskKind } from '../data/quests';
 import { noStickers, ownedStickers, pieces, RARITY, rollSticker, isGold, stickerById, type StickerState } from '../data/stickers';
 
 // ---------- progress (localStorage) ----------
@@ -19,7 +19,7 @@ export interface State {
   decks: Record<string, DeckProgress>; settings: Settings; xp: number; rewards: Rewards;
   activity: Record<string, number>; // 'YYYY-MM-DD' (local) -> cards answered + quiz questions answered that day
   kanji: Record<string, KanjiProgress>; // writing progress per kanji character
-  quest: { day: string; n: Partial<Record<QuestKind, number>> }; // what was done on `day`, for the daily quests
+  quest: { day: string; n: Partial<Record<TaskKind, number>> }; // what was done on `day` for the current quest
   stickers: StickerState;
   last?: string;                    // deck id last studied or quizzed, for "Học tiếp"
 }
@@ -125,8 +125,11 @@ export function mergeStates(a: State, b: State): State {
     crafted: both(a.stickers?.crafted, b.stickers?.crafted),
   };
   const [qa, qb] = [a.quest ?? initial.quest, b.quest ?? initial.quest];
-  const quest = qa.day === qb.day ? { day: qb.day, n: { ...qb.n } } : qa.day > qb.day ? qa : qb;
-  if (qa.day === qb.day) for (const [k, n] of Object.entries(qa.n) as [QuestKind, number][]) quest.n[k] = Math.max(n, quest.n[k] ?? 0);
+  // counts belong to one quest of one day: the device that is further along wins, on the same quest the highest count
+  const lead = qa.day.localeCompare(qb.day)
+    || questLevel(a.stickers?.earned ?? [], qa.day) - questLevel(b.stickers?.earned ?? [], qb.day);
+  const quest = lead > 0 ? qa : lead < 0 ? qb : { day: qb.day, n: { ...qb.n } };
+  if (!lead) for (const [k, n] of Object.entries(qa.n) as [TaskKind, number][]) quest.n[k] = Math.max(n, quest.n[k] ?? 0);
   return { decks, settings: a.settings, xp, rewards, activity, kanji, quest, stickers, last: a.last ?? b.last };
 }
 
@@ -157,26 +160,30 @@ export const dueKanji = (s: State) => Object.keys(s.kanji).filter((c) => isDue(s
   .sort((a, b) => s.kanji[a].due.localeCompare(s.kanji[b].due) || s.kanji[a].step - s.kanji[b].step);
 
 // ---------- daily quests and stickers ----------
-export interface QuestEvent { id: number; title: string; gold: boolean }
+export interface QuestEvent { id: number; level: number; gold: boolean }
 const questListeners = new Set<(e: QuestEvent) => void>();
 export const onQuest = (l: (e: QuestEvent) => void) => { questListeners.add(l); return () => { questListeners.delete(l); }; };
 let questEventId = 0;
-export const questCount = (s: State, kind: QuestKind) => (s.quest.day === dayKey(new Date()) ? s.quest.n[kind] ?? 0 : 0);
+export const questCount = (s: State, kind: TaskKind) => (s.quest.day === dayKey(new Date()) ? s.quest.n[kind] ?? 0 : 0);
 
 export const actions = {
-  // One step towards a daily quest. Finishing all quests for the day unlocks one gold pack.
-  quest(kind: QuestKind) {
+  // One step towards the current quest.
+  quest(kind: TaskKind) {
     const day = dayKey(new Date());
-    const n = { ...(state.quest.day === day ? state.quest.n : {}), [kind]: questCount(state, kind) + 1 };
-    const quests = questsFor(day);
-    const earned = [...state.stickers.earned];
-    const events: QuestEvent[] = [];
-    if (quests.every((x) => (x.kind === kind ? n[x.kind] ?? 0 : questCount(state, x.kind)) >= x.n) && !earned.includes(`${day}:gold`)) {
-      earned.push(`${day}:gold`);
-      events.push({ id: ++questEventId, title: '', gold: true });
-    }
-    set({ ...state, quest: { day, n }, stickers: events.length ? { ...state.stickers, earned } : state.stickers });
-    for (const e of events) questListeners.forEach((l) => l(e));
+    set({ ...state, quest: { day, n: { ...(state.quest.day === day ? state.quest.n : {}), [kind]: questCount(state, kind) + 1 } } });
+    actions.settleQuest();
+  },
+  // Pays the current quest if all its tasks are done, and opens the next one with its counts at zero.
+  // Also called when the quest is shown: progress merged from two devices can complete it without a last step here.
+  settleQuest() {
+    const day = dayKey(new Date());
+    const level = questLevel(state.stickers.earned, day);
+    const done = (kind: TaskKind) => (kind === 'phrase' && state.rewards.quiz.includes(`daily:${day}`) ? 1 : questCount(state, kind));
+    if (!questFor(day, level).every((t) => done(t.kind) >= t.n)) return;
+    const pack = questPack(day, level);
+    set({ ...state, quest: { day, n: {} }, stickers: { ...state.stickers, earned: [...state.stickers.earned, pack] } });
+    const e = { id: ++questEventId, level, gold: isGold(pack) };
+    questListeners.forEach((l) => l(e));
   },
   // Opens an earned pack and returns the sticker inside (null if there is no such pack or it is already open).
   openPack(key: string): string | null {

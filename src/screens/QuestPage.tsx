@@ -8,10 +8,10 @@ import { actions, go, useStore } from '../lib/store';
 
 const say = (x: StickerItem) => speakClip(stickerAudioId(x.id), x.kana);
 
-// Today's quests, the packs they paid, and the sticker collection.
+// Today's quest, the packs they paid, and the sticker collection.
 export default function QuestPage() {
   const s = useStore();
-  const { quests, done, packs } = useToday();
+  const { level, tasks, done, gold, packs } = useToday();
   const owned = ownedStickers(s.stickers);
   const left = pieces(s.stickers);
   const [opening, setOpening] = useState(false);
@@ -34,9 +34,9 @@ export default function QuestPage() {
       )}
 
       <section className="quest-list">
-        <span className="quest-head"><b>Nhiệm vụ hôm nay</b><span>{done}/{quests.length}</span></span>
-        {quests.map((q) => <QuestRow key={q.kind} q={q} open />)}
-        <p className="quest-note">Hoàn thành cả 3 nhiệm vụ để mở <b>1 gói vàng</b>, chắc chắn có sticker hiếm trở lên. Nhiệm vụ đổi mới mỗi ngày.</p>
+        <span className="quest-head"><b>Quest {level} hôm nay</b><span>{done}/{tasks.length}</span></span>
+        {tasks.map((q) => <QuestRow key={q.kind} q={q} open />)}
+        <p className="quest-note">{level > 1 && <>✓ Hôm nay đã xong {level - 1} quest. </>}Làm xong cả {tasks.length} nhiệm vụ để nhận {gold ? <><b>1 gói vàng</b> (chắc chắn có sticker hiếm trở lên)</> : <b>1 gói sticker</b>} và mở Quest {level + 1}. Quest sau khó và dài hơn quest trước, sang ngày mới bắt đầu lại từ Quest 1.</p>
       </section>
 
       <div className="col-head">

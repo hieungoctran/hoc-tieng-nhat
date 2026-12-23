@@ -20,6 +20,7 @@ import KanjiLearn from './screens/KanjiLearn';
 import KanjiTest from './screens/KanjiTest';
 import QuestPage from './screens/QuestPage';
 import PictureList from './screens/PictureList';
+import Reflex from './screens/Reflex';
 import PictureGame from './screens/PictureGame';
 import { pictureById } from './data/pictures';
 import { kanjiByHex, kanjiLessonById } from './data/kanji';
@@ -52,6 +53,7 @@ export default function App() {
   else if (picture) screen = <PictureGame key={picture.id} pic={picture} />;
   else if (page === 'picture') screen = <PictureList />;
   else if (page === 'talk') screen = <DialogueList />;
+  else if (page === 'reflex') screen = <Reflex />;
   else if (page === 'quests') screen = <QuestPage />;
   else if (page === 'topics') { tab = 'topics'; screen = <TopicsScreen />; }
   else if (page === 'exam') {

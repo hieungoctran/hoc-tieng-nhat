@@ -927,3 +927,15 @@ h1, h2, h3, p { margin: 0; }
 .pack-stage { display: flex; flex-direction: column; align-items: center; gap: 8px; color: #fff; }
 .pack-stage b { font-size: 22px; }
 .pack-big .pack { width: 170px; filter: drop-shadow(0 16px 24px rgba(0,0,0,.5)); animation: pack-shake 1.6s infinite; }
+
+/* ---------- reflex drill ---------- */
+.reflex-entry { background: linear-gradient(135deg, #d9480f, #e0a100); }
+.reflex-entry .talk-entry-count { flex: none; }
+.reflex-speed { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.reflex-best { flex: none; font-size: 14px; font-weight: 800; color: var(--muted); }
+.reflex-time i { width: 100%; background: var(--c); transform-origin: left; transition: none; animation: reflex-time linear forwards; }
+.reflex-time i.stop { animation-play-state: paused; }
+@keyframes reflex-time { 60% { background: var(--c); } to { transform: scaleX(0); background: var(--red); } }
+.reflex .prompt-jp { font-size: 26px; line-height: 1.4; text-align: center; word-break: auto-phrase; text-wrap: balance; }
+.reflex-cue { font-size: 18px; color: var(--muted); text-align: center; }
+.reflex-cue b { color: var(--ink); }

@@ -10,6 +10,12 @@ VOICE = "ja-JP-NanamiNeural"
 RATE = "-10%"
 # Kanji words with more than one common reading (明日 = ashita / asu): speak the kana so TTS says the taught one.
 SPEAK_KANA = {"time-kyou", "time-kinou", "time-ashita", "emotions-ikari"}
+# The same for the reflex drill's sentences: say the reading its romaji shows.
+READINGS = {"明日": "あした", "昨日": "きのう", "今日": "きょう", "二十歳": "はたち", "何色": "なにいろ", "何で": "なんで", "家に": "いえに"}
+def say(text):
+    for k, v in READINGS.items():
+        text = text.replace(k, v)
+    return text
 ROW = re.compile(r"w\('([^']+)',\s*'[^']*',\s*'([^']+)',\s*'([^']+)'")
 
 def words():
@@ -47,6 +53,11 @@ def words():
     # phrase of the day on the home screen: q-<n>.mp3
     for q in json.loads((ROOT / "src" / "data" / "daily.json").read_text(encoding="utf-8")):
         yield q["id"], q["jp"].replace("…", "")
+    # reflex drill questions: rf-<id>.mp3 for the question, rf-<id>-a.mp3 for the model answer
+    src = (ROOT / "src" / "data" / "reflex.ts").read_text(encoding="utf-8")
+    for rid, jp, ans in re.findall(r"^  q\('([^']+)', '[^']*', '([^']+)', '[^']*', '[^']*', '[^']*', '([^']+)'", src, re.M):
+        yield f"rf-{rid}", say(jp)
+        yield f"rf-{rid}-a", say(ans), "ja-JP-KeitaNeural"
     # dialogue scenes: d-<scene>-<turn>.mp3 for each character line and correct reply,
     # d-<scene>-<turn>r<option>.mp3 for the character's reaction to a wrong reply.
     # The character speaks with the scene's voice, the learner's reply with the other one.
