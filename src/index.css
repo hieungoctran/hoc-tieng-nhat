@@ -939,3 +939,12 @@ h1, h2, h3, p { margin: 0; }
 .reflex .prompt-jp { font-size: 26px; line-height: 1.4; text-align: center; word-break: auto-phrase; text-wrap: balance; }
 .reflex-cue { font-size: 18px; color: var(--muted); text-align: center; }
 .reflex-cue b { color: var(--ink); }
+.reflex-purse { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 12px; margin-bottom: 14px; padding: 12px 14px; border-radius: 18px; background: var(--surface); box-shadow: var(--shadow); }
+.reflex-bulbs { font-size: 20px; letter-spacing: 2px; }
+.reflex-bulbs i { font-style: normal; filter: grayscale(1); opacity: .3; }
+.reflex-bulbs i.on { filter: none; opacity: 1; }
+.reflex-purse small { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.reflex-purse p { grid-column: 1 / -1; font-size: 12.5px; line-height: 1.4; color: var(--muted); }
+.reflex-hint-btn { align-self: center; margin-bottom: 12px; padding: 10px 16px; min-height: 44px; border-radius: 99px; font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ink); background: color-mix(in srgb, #f5b301 22%, var(--surface)); }
+.reflex-hint-btn:disabled { color: var(--muted); background: var(--line); }
+.reflex-hint { font-size: 26px; font-weight: 800; letter-spacing: .06em; text-align: center; color: var(--c); animation: pop .3s ease; }

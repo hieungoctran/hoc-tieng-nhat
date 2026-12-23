@@ -21,6 +21,7 @@ export interface State {
   kanji: Record<string, KanjiProgress>; // writing progress per kanji character
   quest: { day: string; n: Partial<Record<TaskKind, number>> }; // what was done on `day` for the current quest
   stickers: StickerState;
+  hintFull?: number;                // when the hint purse is full again (ms), see hintInfo
   last?: string;                    // deck id last studied or quizzed, for "Học tiếp"
 }
 
@@ -130,10 +131,11 @@ export function mergeStates(a: State, b: State): State {
     || questLevel(a.stickers?.earned ?? [], qa.day) - questLevel(b.stickers?.earned ?? [], qb.day);
   const quest = lead > 0 ? qa : lead < 0 ? qb : { day: qb.day, n: { ...qb.n } };
   if (!lead) for (const [k, n] of Object.entries(qa.n) as [TaskKind, number][]) quest.n[k] = Math.max(n, quest.n[k] ?? 0);
-  return { decks, settings: a.settings, xp, rewards, activity, kanji, quest, stickers, last: a.last ?? b.last };
+  return { decks, settings: a.settings, xp, rewards, activity, kanji, quest, stickers, hintFull: Math.max(a.hintFull ?? 0, b.hintFull ?? 0), last: a.last ?? b.last };
 }
 
-// Same learning progress? Ignores the order of lists and keys, and what belongs to one device (settings, last deck):
+// Same learning progress? Ignores the order of lists and keys, hints (they travel along with the next real change),
+// and what belongs to one device (settings, last deck):
 // two open devices always differ there, and would otherwise keep overwriting each other's cloud copy.
 export function sameProgress(a: State, b: State): boolean {
   const plain = (v: unknown): unknown => {
@@ -141,7 +143,7 @@ export function sameProgress(a: State, b: State): boolean {
     if (v && typeof v === 'object') return Object.entries(v).sort(([x], [y]) => (x < y ? -1 : 1)).map(([k, x]) => [k, plain(x)]);
     return v;
   };
-  const key = (s: State) => JSON.stringify(plain({ ...s, settings: null, last: null }));
+  const key = (s: State) => JSON.stringify(plain({ ...s, settings: null, last: null, hintFull: null }));
   return key(a) === key(b);
 }
 
@@ -158,6 +160,18 @@ export const isDue = (p: KanjiProgress | undefined) => !!p && p.due <= dayKey(ne
 // Kanji to write again today, longest overdue first.
 export const dueKanji = (s: State) => Object.keys(s.kanji).filter((c) => isDue(s.kanji[c]))
   .sort((a, b) => s.kanji[a].due.localeCompare(s.kanji[b].due) || s.kanji[a].step - s.kanji[b].step);
+
+// ---------- hints ----------
+// Hints are a currency: a purse of HINT_MAX, one spent per hint, one back every HINT_REFILL.
+// Only the moment the purse is full again is stored, so it refills while the app is closed
+// and two devices merge by taking the later moment.
+export const HINT_MAX = 5;
+export const HINT_REFILL = 10 * 60 * 1000;
+export function hintInfo(s: State, now = Date.now()) {
+  const wait = Math.min(Math.max(0, (s.hintFull ?? 0) - now), HINT_MAX * HINT_REFILL);   // ms until full
+  const missing = Math.ceil(wait / HINT_REFILL);
+  return { left: HINT_MAX - missing, nextIn: missing ? wait - (missing - 1) * HINT_REFILL : 0 };   // nextIn: ms until one more
+}
 
 // ---------- daily quests and stickers ----------
 export interface QuestEvent { id: number; level: number; gold: boolean }
@@ -192,6 +206,13 @@ export const actions = {
     const id = rollSticker(isGold(key));
     set({ ...state, stickers: { ...st, opened: [...st.opened, `${key}|${id}`] } });
     return id;
+  },
+  // Pays for one hint; false when the purse is empty.
+  spendHint(): boolean {
+    const now = Date.now();
+    if (!hintInfo(state, now).left) return false;
+    set({ ...state, hintFull: Math.max(now, state.hintFull ?? 0) + HINT_REFILL });
+    return true;
   },
   craftSticker(id: string): boolean {
     const st = state.stickers, x = stickerById(id);

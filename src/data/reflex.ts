@@ -54,6 +54,12 @@ export const acceptedAnswers = (x: ReflexQ) => x.answers.flatMap(expand);
 export const modelAnswer = (x: ReflexQ) =>
   x.answers[0].replace(/\(([^)]*)\)/g, (_, part: string) => (['hai', 'iie', 'desu', 'o'].includes(part) ? part : '')).replace(/\s+/g, ' ').trim();
 
+// Half of an answer: the first half of every word, the rest as dots, so no word is ever given away whole.
+// 'neko' -> 'ne··', 'hon desu' -> 'h·· de··'
+export const canHint = (romaji: string) => /[a-z]{2}/i.test(romaji);
+export const halfHint = (romaji: string) =>
+  romaji.replace(/[a-z]+/gi, (w) => w.slice(0, Math.floor(w.length / 2)).padEnd(w.length, '·'));
+
 // ---------- modes and speeds ----------
 export type ReflexMode = 'topic' | 'n5' | 'n4' | 'question';
 export const REFLEX_MODES: { id: ReflexMode; emoji: string; title: string; vi: string }[] = [
