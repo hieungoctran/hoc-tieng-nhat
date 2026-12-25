@@ -20,6 +20,7 @@ function Readings({ label, list }: { label: string; list: string[] }) {
 }
 
 export function KanjiReadings({ k }: { k: Kanji }) {
+  if (!k.on.length && !k.kun.length) return null;
   return <div className="kj-box"><Readings label="Âm on" list={k.on} /><Readings label="Âm kun" list={k.kun} /></div>;
 }
 
@@ -28,7 +29,7 @@ export function KanjiWords({ k }: { k: Kanji }) {
     <ul className="kj-words">
       {k.words.map((w, n) => (
         <li key={w.jp}>
-          <button onClick={() => speakClip(kanjiAudioId(k.c, n), w.kana)}>
+          <button onClick={() => speakClip(kanjiAudioId(k, n), w.kana)}>
             <span className="kj-w-jp jp">{w.jp}</span>
             <span className="kj-w-main"><b>{w.vi}</b><small><span className="jp">{w.kana}</span> · {romaji(w.kana)}</small></span>
             <span>🔊</span>

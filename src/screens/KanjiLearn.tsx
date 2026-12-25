@@ -1,23 +1,25 @@
 import { useState } from 'react';
 import { KanjiReadings, KanjiWords } from '../components/KanjiInfo';
 import { StrokePlayer, WritingPad } from '../components/KanjiPad';
-import { hexOf, kanjiAudioId, KANJI_LESSONS, type Kanji, type KanjiLesson } from '../data/kanji';
+import { hexOf, isExtraKanji, kanjiAudioId, kanjiByChar, lessonOf, type Kanji, type KanjiLesson } from '../data/kanji';
 import { speakClip } from '../lib/audio';
-import { actions, getState, go } from '../lib/store';
+import { actions, getState, go, hashParam, savedKanji } from '../lib/store';
 import { useStrokes } from '../lib/useStrokes';
 
-// Learn a lesson's kanji (or a single one): look at it, then trace every stroke with the guide.
+// Learn a lesson's kanji, the bookmarked ones, or a single one: look at it, then trace every stroke with the guide.
 export default function KanjiLearn({ lesson, single }: { lesson?: KanjiLesson; single?: Kanji }) {
-  const home = lesson ?? KANJI_LESSONS.find((l) => l.chars.some((k) => k.c === single!.c))!;
-  const list = lesson ? lesson.chars : [single!];
+  const [list] = useState(() => (single ? [single] : lesson ? lesson.chars : savedKanji(getState()).flatMap((c) => kanjiByChar(c) ?? [])));
+  const fromSaved = hashParam('from') === 'saved';
+  const home = lesson ?? (single && !fromSaved ? lessonOf(single.c) : undefined);   // none: the bookmarked kanji
   // continue from the first kanji not traced yet; when all are, start again
   const [i, setI] = useState(() => Math.max(0, list.findIndex((k) => !getState().kanji[k.c])));
   const [step, setStep] = useState<'look' | 'write'>('look');
   const [round, setRound] = useState(0);
   const [traced, setTraced] = useState(false);
-  const { data, error, retry } = useStrokes();
-  const back = () => go(`/kanji/lesson/${home.id}`);
+  const { data, error, retry } = useStrokes(list.some((k) => isExtraKanji(k.c)));
+  const back = () => go(home ? `/kanji/lesson/${home.id}` : '/kanji/saved');
 
+  if (!list.length) { back(); return null; }
   if (i >= list.length) {
     return (
       <div className="screen">
@@ -27,7 +29,7 @@ export default function KanjiLearn({ lesson, single }: { lesson?: KanjiLesson; s
           <p className="kj-end-chars jp">{list.map((k) => k.c).join(' ')}</p>
           <p className="muted">Giờ thử tự viết lại, không có mẫu. Đúng thứ tự và đủ nét thì chữ được đánh dấu là đã thuộc.</p>
           <div className="stack">
-            <button className="btn big primary" onClick={() => go(`/kanji/test/${home.id}`)}>🧠 Kiểm tra ngay</button>
+            <button className="btn big primary" onClick={() => go(`/kanji/test/${home?.id ?? 'saved'}`)}>🧠 Kiểm tra ngay</button>
             <button className="btn big ghost" onClick={back}>Để sau</button>
           </div>
         </div>
@@ -43,7 +45,7 @@ export default function KanjiLearn({ lesson, single }: { lesson?: KanjiLesson; s
     actions.logActivity();
     actions.quest('kanji');
     actions.claim('quiz', `kanji-trace:${k.c}`);
-    window.setTimeout(() => speakClip(kanjiAudioId(k.c, 0), k.words[0].kana), 350);
+    window.setTimeout(() => speakClip(kanjiAudioId(k, 0), k.words[0].kana), 350);
   };
   const again = () => { setTraced(false); setRound((r) => r + 1); };
   const next = () => { setTraced(false); setStep('look'); setI(i + 1); window.scrollTo(0, 0); };
@@ -52,8 +54,8 @@ export default function KanjiLearn({ lesson, single }: { lesson?: KanjiLesson; s
     <div className="screen kj">
       <header className="topbar">
         <button className="icon-btn" aria-label="Quay lại" onClick={() => (step === 'write' ? (setStep('look'), setTraced(false)) : back())}>←</button>
-        {lesson ? <span className="bar grow"><i style={{ width: `${((i + (traced ? 1 : 0)) / list.length) * 100}%` }} /></span> : <span className="topbar-title">Kanji</span>}
-        {lesson ? <span className="count">{i + 1}/{list.length}</span> : <span className="icon-btn placeholder" />}
+        {!single ? <span className="bar grow"><i style={{ width: `${((i + (traced ? 1 : 0)) / list.length) * 100}%` }} /></span> : <span className="topbar-title">Kanji</span>}
+        {!single ? <span className="count">{i + 1}/{list.length}</span> : <span className="icon-btn placeholder" />}
       </header>
 
       <div className="kj-title"><b>{k.hv}</b><span>{k.vi}</span></div>
@@ -64,7 +66,7 @@ export default function KanjiLearn({ lesson, single }: { lesson?: KanjiLesson; s
 
       {step === 'look' ? (
         <>
-          <div className="kj-tip">💡 {k.tip}</div>
+          {k.tip && <div className="kj-tip">💡 {k.tip}</div>}
           <KanjiReadings k={k} />
           <KanjiWords k={k} />
           <div className="kj-actions"><button className="btn big primary" disabled={!strokes} onClick={() => setStep('write')}>✍️ Viết theo mẫu</button></div>
@@ -72,8 +74,8 @@ export default function KanjiLearn({ lesson, single }: { lesson?: KanjiLesson; s
       ) : (
         <div className="kj-actions two">
           <button className="btn big ghost" onClick={again}>↻ Viết lại</button>
-          {lesson ? <button className="btn big primary" disabled={!traced} onClick={next}>{i + 1 < list.length ? 'Chữ tiếp →' : 'Hoàn thành'}</button>
-            : <button className="btn big primary" disabled={!traced} onClick={() => go(`/kanji/test/${hexOf(k.c)}`)}>🧠 Tự viết</button>}
+          {!single ? <button className="btn big primary" disabled={!traced} onClick={next}>{i + 1 < list.length ? 'Chữ tiếp →' : 'Hoàn thành'}</button>
+            : <button className="btn big primary" disabled={!traced} onClick={() => go(`/kanji/test/${hexOf(k.c)}${fromSaved ? '?from=saved' : ''}`)}>🧠 Tự viết</button>}
         </div>
       )}
     </div>

@@ -281,7 +281,7 @@ h1, h2, h3, p { margin: 0; }
 .ok .fb-head { color: var(--green); }
 .no .fb-head { color: var(--red); }
 .fb-word { display: flex; align-items: center; gap: 12px; }
-.fb-word > span:nth-child(2) { flex: 1; font-size: 20px; font-weight: 700; }
+.fb-word > span:not(.fb-emoji) { flex: 1; font-size: 20px; font-weight: 700; }
 .fb-word small { display: block; font-size: 14px; font-weight: 500; color: var(--muted); }
 .fb-emoji { font-size: 36px; }
 .btn.next { color: #fff; }
@@ -948,3 +948,28 @@ h1, h2, h3, p { margin: 0; }
 .reflex-hint-btn { align-self: center; margin-bottom: 12px; padding: 10px 16px; min-height: 44px; border-radius: 99px; font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ink); background: color-mix(in srgb, #f5b301 22%, var(--surface)); }
 .reflex-hint-btn:disabled { color: var(--muted); background: var(--line); }
 .reflex-hint { font-size: 26px; font-weight: 800; letter-spacing: .06em; text-align: center; color: var(--c); animation: pop .3s ease; }
+
+/* ---------- bookmarked kanji ---------- */
+.bm { width: 20px; height: 20px; flex: none; }
+.bm path { fill: none; stroke: var(--muted); stroke-width: 2; stroke-linejoin: round; }
+.bm.on path { fill: #f5a700; stroke: #f5a700; }
+.save-kanji { display: flex; flex-direction: column; gap: 6px; }
+.save-kanji > small { font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.save-kanji > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.save-kanji button { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 4px 10px 4px 13px; border-radius: 14px; background: var(--surface); border: 1.5px solid var(--line); }
+.save-kanji button.on { border-color: #f5a700; }
+.save-kanji button .jp { font-size: 23px; font-weight: 700; }
+.kj-saved-card { justify-content: flex-start; background: var(--surface); }
+.kj-saved-card .bm { width: 26px; height: 26px; }
+.kj-review .kj-saved-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.kj-review small.kj-saved-hint { font-size: 13px; color: var(--muted); }
+.kj-saved { position: relative; display: grid; }
+.kj-saved.off .kj-cell { opacity: .4; }
+.kj-saved .kj-cell { padding-top: 22px; }
+.kj-saved .kj-cell-tag { right: auto; left: 7px; }
+.kj-unsave { position: absolute; top: 0; right: 0; width: 38px; height: 34px; display: grid; place-items: center; }
+.kj-saved-empty .bm { width: 60px; height: 60px; }
+.kj-hint { align-items: center; gap: 2px; }
+.kj-hint .jp { font-size: 20px; font-weight: 700; }
+.kj-hint small { color: var(--muted); font-size: 14px; }
+.reflex-kanji { margin-top: 18px; }

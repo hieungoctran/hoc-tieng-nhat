@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { finishQuick, QUICK_COUNT, QuickResult } from '../components/QuickTest';
+import { SaveKanji } from '../components/SaveKanji';
 import { EXAM_LEVELS, type ExamLevel } from '../data/decks';
 import { grammarFor, grammarKey, practiceAudioId, type GrammarPoint, type Practice } from '../data/grammar';
 import { blip, speakClip } from '../lib/audio';
@@ -183,6 +184,7 @@ export default function GrammarPractice({ point: only, quick }: Props) {
             <div className="gp-sol-vi"><b>Nghĩa:</b> {sol.meaning}</div>
             {q.explain && <div className="gp-sol-why">💡 {q.explain}</div>}
           </div>
+          <SaveKanji text={sol.jp} />
           <button className="btn big next" onClick={next}>{i + 1 >= total ? 'Xem kết quả' : 'Câu tiếp →'}</button>
         </div>
       )}

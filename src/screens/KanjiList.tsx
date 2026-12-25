@@ -1,6 +1,7 @@
 import type { ExamLevel } from '../data/decks';
 import { kanjiLessons } from '../data/kanji';
-import { dueKanji, examPath, go, lastExamLevel, useStore, type State } from '../lib/store';
+import { Bookmark } from '../components/SaveKanji';
+import { dueKanji, examPath, go, lastExamLevel, savedKanji, useStore, type State } from '../lib/store';
 
 // Kanji part of the Luyện thi tab: reviews due today, then the lessons of one JLPT level.
 export default function KanjiList({ s, level }: { s: State; level: ExamLevel }) {
@@ -14,6 +15,7 @@ export default function KanjiList({ s, level }: { s: State; level: ExamLevel }) 
         <span className="bar"><i style={{ width: `${(passed / all.length) * 100}%` }} /></span>
       </section>
       <ReviewCard s={s} />
+      <SavedCard s={s} />
       <ul className="lesson-list">
         {lessons.map((l, i) => {
           const ok = l.chars.filter((k) => s.kanji[k.c]?.passed).length;
@@ -46,6 +48,19 @@ function ReviewCard({ s }: { s: State }) {
     <button className="kj-review" onClick={() => go('/kanji/review')}>
       <span><b>🔁 Ôn tập: {due.length} chữ đến hạn</b><small className="jp">{due.slice(0, 10).join(' ')}{due.length > 10 && ' …'}</small></span>
       <span className="continue-go">▶</span>
+    </button>
+  );
+}
+
+// Kanji bookmarked from answers.
+function SavedCard({ s }: { s: State }) {
+  const list = savedKanji(s);
+  return (
+    <button className="kj-review kj-saved-card" onClick={() => go('/kanji/saved')}>
+      <Bookmark on />
+      <span className="kj-saved-main"><b>Kanji đã lưu{list.length > 0 && `: ${list.length} chữ`}</b>
+        {list.length ? <small className="jp">{list.slice(0, 10).join(' ')}{list.length > 10 && ' …'}</small> : <small className="kj-saved-hint">Chạm dấu trang ở đáp án để lưu chữ vào đây</small>}</span>
+      <span className="chev-r">›</span>
     </button>
   );
 }

@@ -18,6 +18,7 @@ import DialogueScene from './screens/DialogueScene';
 import KanjiLessonScreen from './screens/KanjiLesson';
 import KanjiLearn from './screens/KanjiLearn';
 import KanjiTest from './screens/KanjiTest';
+import KanjiSaved from './screens/KanjiSaved';
 import QuestPage from './screens/QuestPage';
 import PictureList from './screens/PictureList';
 import Reflex from './screens/Reflex';
@@ -49,6 +50,9 @@ export default function App() {
   else if (lesson && id === 'lesson') screen = <KanjiLessonScreen lesson={lesson} />;
   else if (id === 'learn' && (lesson || kanji)) screen = <KanjiLearn key={location.hash} lesson={lesson} single={kanji} />;
   else if (id === 'test' && (lesson || kanji)) screen = <KanjiTest key={location.hash} lesson={lesson} single={kanji} />;
+  else if (page === 'kanji' && id === 'saved') screen = <KanjiSaved />;
+  else if (page === 'kanji' && id === 'learn' && sub === 'saved') screen = <KanjiLearn key={location.hash} />;
+  else if (page === 'kanji' && id === 'test' && sub === 'saved') screen = <KanjiTest key={location.hash} saved />;
   else if (page === 'kanji' && id === 'review') screen = <KanjiTest key={location.hash} />;
   else if (picture) screen = <PictureGame key={picture.id} pic={picture} />;
   else if (page === 'picture') screen = <PictureList />;

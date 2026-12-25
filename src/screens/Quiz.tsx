@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { finishQuick, QUICK_COUNT, QuickResult } from '../components/QuickTest';
+import { SaveKanji } from '../components/SaveKanji';
 import { EXAM_LEVELS, examDecks, type Deck, type ExamLevel, type Word } from '../data/decks';
 import { blip, speak } from '../lib/audio';
 import { toHira } from '../lib/kana';
@@ -243,6 +244,7 @@ export default function Quiz({ deck, quick }: Props) {
             </span>
             <button className="icon-btn small" aria-label="Nghe lại" onClick={() => speak(q.word)}>🔊</button>
           </div>
+          <SaveKanji text={q.word.kanji ?? q.word.jp} />
           <button className="btn big next" onClick={next}>{i + 1 >= questions.length ? 'Xem kết quả' : 'Tiếp tục'}</button>
         </div>
       )}

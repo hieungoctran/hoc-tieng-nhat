@@ -11,6 +11,8 @@ export interface DeckProgress {
 // A kanji is added once it has been traced with the guide. `passed`: written from memory at least once.
 // Reviews come back 1, 3, 7, 14 then 30 days after a pass; a miss sends the kanji back to the first step.
 export interface KanjiProgress { step: number; due: string; passed: boolean; at: number }
+// `on: false` is kept after a bookmark is taken off, so another device does not bring it back.
+export interface SavedKanji { on: boolean; at: number }
 export type Theme = 'auto' | 'light' | 'dark';
 export interface Settings { autoplay: boolean; theme: Theme }
 // XP rewards are paid once: each deck once for a full study pass, each word once for its first correct quiz answer.
@@ -22,11 +24,12 @@ export interface State {
   quest: { day: string; n: Partial<Record<TaskKind, number>> }; // what was done on `day` for the current quest
   stickers: StickerState;
   hintFull?: number;                // when the hint purse is full again (ms), see hintInfo
+  saved: Record<string, SavedKanji>; // kanji bookmarked from an answer
   last?: string;                    // deck id last studied or quizzed, for "Học tiếp"
 }
 
 const KEY = 'nihongo-flashcards-v1';
-const initial: State = { decks: {}, settings: { autoplay: true, theme: 'auto' }, xp: 0, rewards: { study: [], quiz: [] }, activity: {}, kanji: {}, quest: { day: '', n: {} }, stickers: noStickers };
+const initial: State = { decks: {}, settings: { autoplay: true, theme: 'auto' }, xp: 0, rewards: { study: [], quiz: [] }, activity: {}, kanji: {}, quest: { day: '', n: {} }, stickers: noStickers, saved: {} };
 
 export const XP = { study: 10, quizWord: 3 };
 
@@ -118,6 +121,8 @@ export function mergeStates(a: State, b: State): State {
     const newer = !q || p.at > q.at ? p : q;
     kanji[c] = { ...newer, passed: p.passed || !!q?.passed };
   }
+  const saved = { ...b.saved };
+  for (const [c, p] of Object.entries(a.saved ?? {})) if (!saved[c] || p.at > saved[c].at) saved[c] = p;
   // b (the cloud copy) comes first, so merging the same things again changes nothing
   const both = (x: string[] = [], y: string[] = []) => [...new Set([...y, ...x])];
   const stickers = {
@@ -131,7 +136,7 @@ export function mergeStates(a: State, b: State): State {
     || questLevel(a.stickers?.earned ?? [], qa.day) - questLevel(b.stickers?.earned ?? [], qb.day);
   const quest = lead > 0 ? qa : lead < 0 ? qb : { day: qb.day, n: { ...qb.n } };
   if (!lead) for (const [k, n] of Object.entries(qa.n) as [TaskKind, number][]) quest.n[k] = Math.max(n, quest.n[k] ?? 0);
-  return { decks, settings: a.settings, xp, rewards, activity, kanji, quest, stickers, hintFull: Math.max(a.hintFull ?? 0, b.hintFull ?? 0), last: a.last ?? b.last };
+  return { decks, settings: a.settings, xp, rewards, activity, kanji, quest, stickers, saved, hintFull: Math.max(a.hintFull ?? 0, b.hintFull ?? 0), last: a.last ?? b.last };
 }
 
 // Same learning progress? Ignores the order of lists and keys, hints (they travel along with the next real change),
@@ -172,6 +177,9 @@ export function hintInfo(s: State, now = Date.now()) {
   const missing = Math.ceil(wait / HINT_REFILL);
   return { left: HINT_MAX - missing, nextIn: missing ? wait - (missing - 1) * HINT_REFILL : 0 };   // nextIn: ms until one more
 }
+
+// Bookmarked kanji, newest first.
+export const savedKanji = (s: State) => Object.keys(s.saved).filter((c) => s.saved[c].on).sort((a, b) => s.saved[b].at - s.saved[a].at);
 
 // ---------- daily quests and stickers ----------
 export interface QuestEvent { id: number; level: number; gold: boolean }
@@ -221,6 +229,9 @@ export const actions = {
     return true;
   },
   // Traced every stroke with the guide: ready for its first test today.
+  saveKanji(c: string, on: boolean) {
+    set({ ...state, saved: { ...state.saved, [c]: { on, at: Date.now() } } });
+  },
   kanjiTraced(c: string) {
     if (state.kanji[c]) return;
     set({ ...state, kanji: { ...state.kanji, [c]: { step: 0, due: dayKey(new Date()), passed: false, at: Date.now() } } });

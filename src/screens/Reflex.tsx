@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import { DECKS, examDecks, type Word } from '../data/decks';
 import { acceptedAnswers, canHint, halfHint, modelAnswer, reflexAudioId, REFLEX_COUNT, reflexKey, REFLEX_MODES, REFLEX_QUESTIONS, REFLEX_SPEEDS, type ReflexMode, type ReflexSpeed } from '../data/reflex';
+import { SaveKanji } from '../components/SaveKanji';
 import { blip, speakClip } from '../lib/audio';
 import { checkRomaji } from '../lib/romaji';
 import { actions, deckProgress, go, HINT_MAX, HINT_REFILL, hintInfo, shuffle, useStore } from '../lib/store';
@@ -14,6 +15,7 @@ const clean = (s: string) => s.replace(/[,.!?。、？！]/g, ' ').replace(/\bwo
 interface Item {
   id: string; emoji: string; prompt: string; cue?: string;           // what is asked
   jp: string; romaji: string; vi: string; accepted: string[];        // the answer
+  written: string;                                                   // the answer with its kanji, to bookmark them
   reward: string; say: () => void; ask?: () => void; asked?: string; // asked: the question in romaji and Vietnamese
 }
 
@@ -22,14 +24,14 @@ function buildRound(mode: ReflexMode): Item[] {
     return shuffle(REFLEX_QUESTIONS).slice(0, REFLEX_COUNT).map((x) => {
       const ask = () => speakClip(reflexAudioId(x.id), x.jp);
       return {
-        id: x.id, emoji: x.emoji, prompt: x.jp, cue: x.cue, jp: x.ansJp, romaji: modelAnswer(x), vi: x.cue,
+        id: x.id, emoji: x.emoji, prompt: x.jp, cue: x.cue, jp: x.ansJp, written: x.ansJp, romaji: modelAnswer(x), vi: x.cue,
         accepted: acceptedAnswers(x), reward: `reflex:${x.id}`, ask, say: () => speakClip(`${reflexAudioId(x.id)}-a`, x.ansJp), asked: `${x.romaji} · ${x.vi}`,
       };
     });
   }
   const words: Word[] = (mode === 'topic' ? DECKS : examDecks(mode)).flatMap((d) => d.words);
   return shuffle(words).slice(0, REFLEX_COUNT).map((w) => ({
-    id: w.id, emoji: w.emoji, prompt: w.vi, jp: w.jp, romaji: w.romaji, vi: w.vi,
+    id: w.id, emoji: w.emoji, prompt: w.vi, jp: w.jp, written: w.kanji ?? w.jp, romaji: w.romaji, vi: w.vi,
     // two words can share one Vietnamese meaning: either is right
     accepted: [w.romaji, ...words.filter((x) => x.vi === w.vi && x.id !== w.id).map((x) => x.romaji)],
     reward: w.id, say: () => speakClip(w.id, w.kana),
@@ -137,6 +139,7 @@ function Round({ mode, items, seconds, onAgain, onExit }: { mode: ReflexMode; it
   const [typed, setTyped] = useState('');
   const [outcome, setOutcome] = useState<Outcome | null>(null);
   const [hinted, setHinted] = useState(false);
+  const [held, setHeld] = useState(false);   // a kanji was bookmarked after a right answer: wait for the button
   const [missed, setMissed] = useState<Item[]>([]);
   const [combo, setCombo] = useState(0);
   const [bestCombo, setBestCombo] = useState(0);
@@ -170,7 +173,7 @@ function Round({ mode, items, seconds, onAgain, onExit }: { mode: ReflexMode; it
       setFinished(true);
       return;
     }
-    setI(i + 1); setTyped(''); setOutcome(null); setHinted(false);
+    setI(i + 1); setTyped(''); setOutcome(null); setHinted(false); setHeld(false);
     input.current?.focus();
   }
 
@@ -185,10 +188,10 @@ function Round({ mode, items, seconds, onAgain, onExit }: { mode: ReflexMode; it
 
   // A right answer moves on by itself; a miss waits, so there is time to read it.
   useEffect(() => {
-    if (!good || finished) return;
+    if (!good || finished || held) return;
     const timer = window.setTimeout(next, mode === 'question' ? 2200 : 1300);
     return () => window.clearTimeout(timer);
-  }, [outcome]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [outcome, held]); // eslint-disable-line react-hooks/exhaustive-deps
 
   function change(value: string) {
     if (outcome) return;
@@ -213,6 +216,7 @@ function Round({ mode, items, seconds, onAgain, onExit }: { mode: ReflexMode; it
           <button className="btn primary big" onClick={onAgain}>🔁 Lượt mới</button>
           <button className="btn ghost" onClick={onExit}>Chọn bài khác</button>
         </div>
+        <div className="reflex-kanji"><SaveKanji text={items.map((x) => x.written).join('')} label="Kanji trong lượt này · chạm để lưu, luyện viết sau" /></div>
         {missed.length > 0 && (
           <>
             <h2 className="section-title">Cần ôn lại</h2>
@@ -266,7 +270,8 @@ function Round({ mode, items, seconds, onAgain, onExit }: { mode: ReflexMode; it
             <span><span className="jp">{item.jp}</span><small>{item.romaji} · {item.vi}</small>{item.asked && <small>Câu hỏi: {item.asked}</small>}</span>
             <button className="icon-btn small" aria-label="Nghe lại" onPointerDown={(e) => e.preventDefault()} onClick={item.say}>🔊</button>
           </div>
-          {!good && <button className="btn big next" onPointerDown={(e) => e.preventDefault()} onClick={next}>{i + 1 >= items.length ? 'Xem kết quả' : 'Tiếp tục'}</button>}
+          <SaveKanji text={item.written} onTap={() => setHeld(true)} />
+          {(!good || held) && <button className="btn big next" onPointerDown={(e) => e.preventDefault()} onClick={next}>{i + 1 >= items.length ? 'Xem kết quả' : 'Tiếp tục'}</button>}
         </div>
       )}
     </div>
