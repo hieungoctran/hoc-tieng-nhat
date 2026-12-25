@@ -61,8 +61,9 @@ export const halfHint = (romaji: string) =>
   romaji.replace(/[a-z]+/gi, (w) => w.slice(0, Math.floor(w.length / 2)).padEnd(w.length, '·'));
 
 // ---------- modes and speeds ----------
-export type ReflexMode = 'topic' | 'n5' | 'n4' | 'question';
+export type ReflexMode = 'mix' | 'topic' | 'n5' | 'n4' | 'question';
 export const REFLEX_MODES: { id: ReflexMode; emoji: string; title: string; vi: string }[] = [
+  { id: 'mix', emoji: '🎲', title: 'Trộn ngẫu nhiên', vi: 'Từ chủ đề, N5, N4 và câu hỏi, đổi liên tục' },
   { id: 'topic', emoji: '🍙', title: 'Từ vựng chủ đề', vi: 'Nhìn hình và nghĩa, gõ từ tiếng Nhật' },
   { id: 'n5', emoji: '🌱', title: 'Từ vựng N5', vi: 'Nhìn nghĩa, gõ từ tiếng Nhật' },
   { id: 'n4', emoji: '🌿', title: 'Từ vựng N4', vi: 'Nhìn nghĩa, gõ từ tiếng Nhật' },

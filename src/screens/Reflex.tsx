@@ -19,23 +19,41 @@ interface Item {
   reward: string; say: () => void; ask?: () => void; asked?: string; // asked: the question in romaji and Vietnamese
 }
 
+function questionItems(count: number): Item[] {
+  return shuffle(REFLEX_QUESTIONS).slice(0, count).map((x) => {
+    const ask = () => speakClip(reflexAudioId(x.id), x.jp);
+    return {
+      id: x.id, emoji: x.emoji, prompt: x.jp, cue: x.cue, jp: x.ansJp, written: x.ansJp, romaji: modelAnswer(x), vi: x.cue,
+      accepted: acceptedAnswers(x), reward: `reflex:${x.id}`, ask, say: () => speakClip(`${reflexAudioId(x.id)}-a`, x.ansJp), asked: `${x.romaji} · ${x.vi}`,
+    };
+  });
+}
+
+const wordsOf = (mode: 'topic' | 'n5' | 'n4'): Word[] => (mode === 'topic' ? DECKS : examDecks(mode)).flatMap((d) => d.words);
+// pool: every word that could be asked in this round
+const wordItem = (w: Word, pool: Word[]): Item => ({
+  id: w.id, emoji: w.emoji, prompt: w.vi, jp: w.jp, written: w.kanji ?? w.jp, romaji: w.romaji, vi: w.vi,
+  // two words can share one Vietnamese meaning: either is right
+  accepted: [w.romaji, ...pool.filter((x) => x.vi === w.vi && x.id !== w.id).map((x) => x.romaji)],
+  reward: w.id, say: () => speakClip(w.id, w.kana),
+});
+
+const MIX_QUESTIONS = 4;   // the other prompts of a mixed round are words, evenly from the three lists
 function buildRound(mode: ReflexMode): Item[] {
-  if (mode === 'question') {
-    return shuffle(REFLEX_QUESTIONS).slice(0, REFLEX_COUNT).map((x) => {
-      const ask = () => speakClip(reflexAudioId(x.id), x.jp);
-      return {
-        id: x.id, emoji: x.emoji, prompt: x.jp, cue: x.cue, jp: x.ansJp, written: x.ansJp, romaji: modelAnswer(x), vi: x.cue,
-        accepted: acceptedAnswers(x), reward: `reflex:${x.id}`, ask, say: () => speakClip(`${reflexAudioId(x.id)}-a`, x.ansJp), asked: `${x.romaji} · ${x.vi}`,
-      };
-    });
+  if (mode === 'question') return questionItems(REFLEX_COUNT);
+  if (mode !== 'mix') {
+    const pool = wordsOf(mode);
+    return shuffle(pool).slice(0, REFLEX_COUNT).map((w) => wordItem(w, pool));
   }
-  const words: Word[] = (mode === 'topic' ? DECKS : examDecks(mode)).flatMap((d) => d.words);
-  return shuffle(words).slice(0, REFLEX_COUNT).map((w) => ({
-    id: w.id, emoji: w.emoji, prompt: w.vi, jp: w.jp, written: w.kanji ?? w.jp, romaji: w.romaji, vi: w.vi,
-    // two words can share one Vietnamese meaning: either is right
-    accepted: [w.romaji, ...words.filter((x) => x.vi === w.vi && x.id !== w.id).map((x) => x.romaji)],
-    reward: w.id, say: () => speakClip(w.id, w.kana),
-  }));
+  const lists = [wordsOf('topic'), wordsOf('n5'), wordsOf('n4')];
+  const pool = lists.flat();
+  const picked: Word[] = [];
+  for (let k = 0; picked.length < REFLEX_COUNT - MIX_QUESTIONS; k++) {
+    // the lists overlap: never ask the same word, or the same meaning, twice
+    const w = shuffle(lists[k % lists.length]).find((x) => !picked.some((y) => y.kana === x.kana || y.vi === x.vi))!;
+    picked.push(w);
+  }
+  return shuffle([...questionItems(MIX_QUESTIONS), ...picked.map((w) => wordItem(w, pool))]);
 }
 
 const check = (typed: string, item: Item) => {
@@ -96,7 +114,7 @@ export default function Reflex() {
   };
 
   if (round) {
-    return <Round key={round.n} mode={round.mode} items={round.items} seconds={round.mode === 'question' ? speed.question : speed.word}
+    return <Round key={round.n} mode={round.mode} items={round.items} speed={speed}
       onAgain={() => start(round.mode)} onExit={() => setRound(null)} />;
   }
   return (
@@ -122,7 +140,7 @@ export default function Reflex() {
               <span className="talk-card-emoji">{m.emoji}</span>
               <span className="talk-card-main">
                 <b>{m.title}</b>
-                <small>{m.vi} · {m.id === 'question' ? speed.question : speed.word} giây/câu</small>
+                <small>{m.vi} · {m.id === 'mix' ? `${speed.word}–${speed.question}` : m.id === 'question' ? speed.question : speed.word} giây/câu</small>
               </span>
               <span className="reflex-best">{best === undefined ? 'Mới' : `${best}%`}</span>
             </button>
@@ -134,7 +152,7 @@ export default function Reflex() {
 }
 
 type Outcome = 'correct' | 'long-vowel' | 'wrong' | 'timeout';
-function Round({ mode, items, seconds, onAgain, onExit }: { mode: ReflexMode; items: Item[]; seconds: number; onAgain: () => void; onExit: () => void }) {
+function Round({ mode, items, speed, onAgain, onExit }: { mode: ReflexMode; items: Item[]; speed: { word: number; question: number }; onAgain: () => void; onExit: () => void }) {
   const [i, setI] = useState(0);
   const [typed, setTyped] = useState('');
   const [outcome, setOutcome] = useState<Outcome | null>(null);
@@ -149,6 +167,8 @@ function Round({ mode, items, seconds, onAgain, onExit }: { mode: ReflexMode; it
   const startedAt = useRef(0);
   const input = useRef<HTMLInputElement>(null);
   const item = items[i];
+  const asking = !!item.ask;   // a question; otherwise a word
+  const seconds = asking ? speed.question : speed.word;
   const good = outcome === 'correct' || outcome === 'long-vowel';
 
   function settle(result: Outcome) {
@@ -162,7 +182,7 @@ function Round({ mode, items, seconds, onAgain, onExit }: { mode: ReflexMode; it
     setCombo(combo + 1);
     setBestCombo(Math.max(bestCombo, combo + 1));
     setTimes((t) => [...t, (Date.now() - startedAt.current) / 1000]);
-    if (mode !== 'question') actions.quest('quiz');
+    if (!asking) actions.quest('quiz');
     const paid = actions.claim('quiz', item.reward);
     setXp((x) => x + paid);
   }
@@ -189,7 +209,7 @@ function Round({ mode, items, seconds, onAgain, onExit }: { mode: ReflexMode; it
   // A right answer moves on by itself; a miss waits, so there is time to read it.
   useEffect(() => {
     if (!good || finished || held) return;
-    const timer = window.setTimeout(next, mode === 'question' ? 2200 : 1300);
+    const timer = window.setTimeout(next, asking ? 2200 : 1300);
     return () => window.clearTimeout(timer);
   }, [outcome, held]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -197,7 +217,7 @@ function Round({ mode, items, seconds, onAgain, onExit }: { mode: ReflexMode; it
     if (outcome) return;
     setTyped(value);
     // a word counts the moment it is spelled right; a question waits for Enter, since its answer can be longer
-    if (mode !== 'question' && check(value, item) === 'correct') settle('correct');
+    if (!asking && check(value, item) === 'correct') settle('correct');
   }
 
   if (finished) {
@@ -242,7 +262,7 @@ function Round({ mode, items, seconds, onAgain, onExit }: { mode: ReflexMode; it
         <span className="bar grow reflex-time"><i key={i} className={outcome ? 'stop' : ''} style={{ animationDuration: `${seconds}s` }} /></span>
         <span className="count">{i + 1}/{items.length}</span>
       </header>
-      <div className="q-label">{combo > 1 ? `🔥 Đúng liên tiếp ${combo}` : mode === 'question' ? 'Trả lời câu hỏi bằng romaji' : 'Từ này tiếng Nhật là gì? Gõ romaji'}</div>
+      <div className="q-label">{combo > 1 ? `🔥 Đúng liên tiếp ${combo}` : asking ? 'Trả lời câu hỏi bằng romaji' : 'Từ này tiếng Nhật là gì? Gõ romaji'}</div>
       <div className="prompt">
         {item.emoji && <div className="prompt-emoji small">{item.emoji}</div>}
         {item.ask
@@ -257,7 +277,7 @@ function Round({ mode, items, seconds, onAgain, onExit }: { mode: ReflexMode; it
       }}>
         <input
           ref={input} className={outcome ? (good ? 'right' : 'wrong') : ''} value={typed} onChange={(e) => change(e.target.value)}
-          aria-label="Câu trả lời bằng romaji" placeholder={mode === 'question' ? 'vd: hai, genki desu' : 'vd: neko'}
+          aria-label="Câu trả lời bằng romaji" placeholder={asking ? 'vd: hai, genki desu' : 'vd: neko'}
           autoCapitalize="none" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint={outcome ? 'next' : 'done'}
         />
         {!outcome && <button className="btn primary" type="submit" disabled={!typed.trim()} onPointerDown={(e) => e.preventDefault()}>Trả lời</button>}

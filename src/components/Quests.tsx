@@ -34,7 +34,14 @@ export function useToday() {
   };
 }
 
-export function QuestRow({ q, open }: { q: Task & { done: boolean; count: number }; open?: boolean }) {
+function start(q: Task) {
+  go(q.path(lastExamLevel()));
+  // today's phrase is on the home screen itself, further down
+  if (q.kind === 'phrase') window.setTimeout(() => document.querySelector('.daily')?.scrollIntoView({ block: 'center' }), 120);
+}
+
+// One task; unless it is done, tapping it goes straight to where it is played.
+export function QuestRow({ q }: { q: Task & { done: boolean; count: number } }) {
   const body = (
     <>
       <span className="quest-icon">{q.done ? '✓' : q.icon}</span>
@@ -44,21 +51,21 @@ export function QuestRow({ q, open }: { q: Task & { done: boolean; count: number
       </span>
     </>
   );
-  if (!open || q.done) return <div className={`quest-row ${q.done ? 'done' : ''}`}>{body}</div>;
-  return <button className="quest-row" onClick={() => go(q.path(lastExamLevel()))}>{body}<span className="quest-go">Làm ›</span></button>;
+  if (q.done) return <div className="quest-row done">{body}</div>;
+  return <button className="quest-row" onClick={() => start(q)}>{body}<span className="quest-go">Làm ›</span></button>;
 }
 
 // Home card, right under the streak.
 export function QuestCard() {
   const { level, tasks, done, packs, owned } = useToday();
   return (
-    <button className="quest-card" onClick={() => go('/quests')}>
-      <span className="quest-head"><b>🎒 Quest {level} hôm nay</b><span>{done}/{tasks.length}</span></span>
+    <section className="quest-card">
+      <button className="quest-head" onClick={() => go('/quests')}><b>🎒 Quest {level} hôm nay</b><span>{done}/{tasks.length}</span></button>
       {tasks.map((q) => <QuestRow key={q.kind} q={q} />)}
-      <span className={`quest-foot ${packs.length ? 'hot' : ''}`}>
+      <button className={`quest-foot ${packs.length ? 'hot' : ''}`} onClick={() => go('/quests')}>
         {packs.length > 0 ? `🎁 Mở ${packs.length} gói sticker` : `Bộ sưu tập ${owned}/${STICKERS.length} sticker`}<span>›</span>
-      </span>
-    </button>
+      </button>
+    </section>
   );
 }
 

@@ -35,7 +35,7 @@ export default function QuestPage() {
 
       <section className="quest-list">
         <span className="quest-head"><b>Quest {level} hôm nay</b><span>{done}/{tasks.length}</span></span>
-        {tasks.map((q) => <QuestRow key={q.kind} q={q} open />)}
+        {tasks.map((q) => <QuestRow key={q.kind} q={q} />)}
         <p className="quest-note">{level > 1 && <>✓ Hôm nay đã xong {level - 1} quest. </>}Làm xong cả {tasks.length} nhiệm vụ để nhận {gold ? <><b>1 gói vàng</b> (chắc chắn có sticker hiếm trở lên)</> : <b>1 gói sticker</b>} và mở Quest {level + 1}. Quest sau khó và dài hơn quest trước, sang ngày mới bắt đầu lại từ Quest 1.</p>
       </section>
 
