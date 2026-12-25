@@ -214,13 +214,6 @@ function Round({ mode, items, speed, onAgain, onExit }: { mode: ReflexMode; item
     return () => window.clearTimeout(timer);
   }, [outcome, held]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  function change(value: string) {
-    if (outcome) return;
-    setTyped(value);
-    // a word counts the moment it is spelled right; a question waits for Enter, since its answer can be longer
-    if (!asking && check(value, item) === 'correct') settle('correct');
-  }
-
   if (finished) {
     const right = items.length - missed.length;
     const average = times.length ? times.reduce((a, b) => a + b, 0) / times.length : 0;
@@ -277,7 +270,7 @@ function Round({ mode, items, speed, onAgain, onExit }: { mode: ReflexMode; item
         if (outcome) next(); else if (typed.trim()) settle(check(typed, item));
       }}>
         <input
-          ref={input} className={outcome ? (good ? 'right' : 'wrong') : ''} value={typed} onChange={(e) => change(e.target.value)}
+          ref={input} className={outcome ? (good ? 'right' : 'wrong') : ''} value={typed} onChange={(e) => { if (!outcome) setTyped(e.target.value); }}
           aria-label="Câu trả lời bằng romaji" placeholder={asking ? 'vd: hai, genki desu' : 'vd: neko'}
           autoCapitalize="none" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint={outcome ? 'next' : 'done'}
         />
