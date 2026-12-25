@@ -1,13 +1,15 @@
 import { useState } from 'react';
+import N4 from '../data/n4Tips.json';
 import N5 from '../data/n5Tips.json';
 import { TIPS } from '../data/tips';
 
+const EXAM = { ...N5, ...N4 } as unknown as Record<string, [string, string]>;
 const OPEN_KEY = 'nihongo-tip-open';
 
 // How a word is used, and a trick to remember it. Topic words only have the trick.
 export function tipFor(id: string): { note?: string; trick: string } | undefined {
-  const n5 = (N5 as unknown as Record<string, [string, string]>)[id];
-  if (n5) return { note: n5[0], trick: n5[1] };
+  const exam = EXAM[id];
+  if (exam) return { note: exam[0], trick: exam[1] };
   return TIPS[id] ? { trick: TIPS[id] } : undefined;
 }
 

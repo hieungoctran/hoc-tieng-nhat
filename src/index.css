@@ -207,6 +207,7 @@ h1, h2, h3, p { margin: 0; }
 .compact .scripts dd { font-size: 17px; text-align: left; overflow-wrap: anywhere; }
 .compact .tip { margin: auto 0 0; padding: 10px 12px; }
 .compact .tip p { font-size: 14px; }
+@media (max-height: 720px) { .compact .back-top .card-romaji { display: none; } }   /* the table below has it too */
 
 .swipe-tag { position: absolute; top: 22px; z-index: 3; padding: 6px 12px; border-radius: 10px; font-weight: 800; border: 3px solid; pointer-events: none; }
 .swipe-tag.left { right: 20px; color: var(--red); transform: rotate(10deg); }

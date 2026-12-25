@@ -1,0 +1,130 @@
+116|Cảnh báo ngay: 危ない！= Coi chừng!|危 (nguy) vẽ người đứng trên vách đá, người bên dưới lo sợ.
+117|Bẩn, và chữ viết xấu: 字が汚い. Trái nghĩa: きれい.|汚 (ô) như "ô nhiễm", có 氵 (nước) bẩn.
+118|Cứng. Cũng viết 固い, 堅い tuỳ nghĩa. Trái nghĩa: 柔らかい.|硬 có 石 (đá): cứng như đá. "Ka-tai" → cứng tay.
+119|Mềm: 柔らかいパン. Trái nghĩa: 硬い.|柔 (nhu) như "nhu mì", judo 柔道 = đạo mềm dẻo.
+120|Dày: 厚い本. Cùng âm với 暑い, 熱い (nóng).|厚 (hậu) như "hậu hĩnh". Mặc áo dày (atsui) thì nóng (atsui).
+121|Mỏng, và nhạt (vị, màu): 味が薄い. Trái nghĩa: 厚い, 濃い.|薄 (bạc) như "bạc mỏng", có 艹 (lá) mỏng.
+122|Sâu, cả nghĩa bóng: 深い意味. Trái nghĩa: 浅い.|深 (thâm) có 氵 (nước): nước sâu. Tên 深圳 (Thâm Quyến).
+123|Nông: 浅い川. Trái nghĩa: 深い.|浅 (thiển) như "thiển cận". Asakusa 浅草 có chữ này.
+124|Sợ gì dùng が: 犬が怖い. Đừng nhầm かわいい (dễ thương).|怖 có 忄 (tim): tim đập vì sợ. Ko-wai sợ, ka-waii xinh.
+125|Ngượng, xấu hổ. Người hay ngượng: 恥ずかしがり屋.|恥 = 耳 (tai) + 心 (tim): xấu hổ đỏ cả tai.
+126|Cô đơn, và "nhớ" ai: あなたがいなくて寂しい.|寂 (tịch) như "tịch mịch", có 宀 (mái nhà) vắng.
+127|Mình vui vì chuyện tốt đến. Vui lúc chơi là 楽しい.|嬉 = 女 (nữ) + 喜 (hỉ, vui). "U-re-shii" cười tít "shii".
+128|Buồn vì chuyện đau lòng. Trái nghĩa: 嬉しい.|悲 (bi) = 非 (không) + 心 (tim): lòng không yên.
+129|Buồn ngủ là trạng thái, động từ ngủ thiếp là 眠る.|眠 = 目 (mắt) + 民: mắt díp lại.
+130|Đau chỗ nào dùng が: 頭が痛い. Kêu đau: 痛い！|痛 (thống) như "thống khổ", có 疒 (bệnh).
+131|Vị đắng: 苦い薬. Cùng chữ đọc くるしい là khổ sở.|苦 (khổ) có 艹 (cỏ): quả khổ qua đắng.
+132|Vị chua: レモンは酸っぱい.|酸 (toan) = axit. "Su" là giấm 酢, nên suppai là chua.
+133|Đẹp trang trọng, dùng trong văn. Nói chuyện dùng きれい.|美 (mỹ) như "mỹ nhân".
+134|Đúng, chính xác: 正しい答え. Trái nghĩa: 間違っている.|正 (chính) có 5 nét: người Nhật dùng để đếm 5 một.
+135|Hai nghĩa: chi tiết (詳しい説明) và rành về gì, dùng に.|詳 (tường) như "tường tận", có 言 (lời).
+136|Hiếm, lạ theo nghĩa thú vị: 珍しい鳥.|珍 (trân) như "trân quý": của hiếm.
+137|Nhỏ vụn, tỉ mỉ. Tiền lẻ: 細かいお金. Khác 細い (hosoi, mảnh).|Cùng chữ 細: có か là ko-ma-kai, vụn; không có か là hosoi, thon.
+138|Mưa, đau, tranh luận dữ dội: 激しい雨.|激 (kích) như "kích động", có 氵 (nước) xô mạnh.
+139|Rất tệ, quá đáng: ひどい！= Ác quá!|"Hi-doi": "hỡi ôi" sao tệ thế.
+140|Chơi ăn gian, khôn lỏi. Trẻ con hay kêu ずるい！|"Zu-rui": người lươn lẹo chuồn "zù".
+141|Thầy nghiêm, luật chặt, thời tiết khắc nghiệt.|厳 (nghiêm) như "nghiêm khắc". Trái nghĩa: 優しい, 甘い.
+142|Mình muốn có vật gì, dùng が: 車が欲しい. Muốn làm: động từ + たい.|"Hoshi" cũng là ngôi sao 星: muốn có cả ngôi sao.
+143|Ghen tị nhẹ, kiểu "thích thế!": いいなあ、羨ましい.|"U-ra-ya-ma": nhà người ta có cả núi (yama) ở sau (ura).
+144|Gặp lại thứ cũ và thấy nhớ: 懐かしい歌. Không dùng cho nhớ người yêu.|懐 (hoài) như "hoài niệm", có 忄 (tim).
+145|Hai nghĩa: ngon (suồng sã hơn おいしい) và giỏi: 歌がうまい.|"Uma" cũng là con ngựa: "ngựa" ăn ngon, chạy giỏi.
+146|Lịch sự hoặc cẩn thận: 丁寧な言葉, 丁寧に書く.|Hán Việt "đinh ninh": dặn đi dặn lại cho chu đáo.
+147|Khác thường, riêng biệt: 特別な日. Trạng từ: 特に.|Hán Việt "đặc biệt" → "tokubetsu".
+148|Bình thường. Tàu 普通 dừng ở mọi ga.|Hán Việt "phổ thông" → "futsuu".
+149|Cần gì dùng が: パスポートが必要です.|必 (tất, chắc chắn) + 要 (cần) = nhất định cần.
+150|Trái nghĩa của 便利: 不便な場所.|不 (bất) + 便 (tiện) = bất tiện.
+151|Dễ, đơn giản: 簡単な問題. Hay dùng hơn 易しい.|Đảo chữ "đơn giản" của tiếng Việt: giản đơn.
+152|Rắc rối, nhiều lớp. Trái nghĩa: 簡単.|Hán Việt "phức tạp" → "fukuzatsu".
+153|Không thể, quá sức: 無理です. Đừng cố quá: 無理しないで.|無 (vô) + 理 (lý), nhưng nghĩa Nhật thường là "không làm nổi".
+154|Người, công trình đáng nể: 立派な家. Có âm ngắt: rip-pa.|立 (đứng) + 派 (phái): đứng riêng thành một phái là giỏi.
+155|Phổ biến, sôi nổi: サッカーが盛んだ.|盛 (thịnh) như "thịnh vượng", có 皿 (đĩa) đầy ắp.
+156|Chắc chắn. Đầu câu 確か… lại là "hình như, nếu tôi nhớ đúng".|確 (xác) có 石 (đá): chắc như đá.
+157|Tự do: 自由に使ってください (cứ dùng thoải mái).|自 (mình) + 由 (do) = do mình quyết.
+158|Người chăm chỉ, đứng đắn: 真面目な学生.|真 (thật) + 面目 (mặt mũi): gương mặt nghiêm túc.
+159|Tiếc quá: 残念ですね.|残 (còn sót) + 念 (ý nghĩ): lòng còn vương tiếc.
+160|Hạnh phúc: 幸せになる. Trang trọng: 幸福.|幸 (hạnh) lộn ngược vẫn là 幸: hạnh phúc hai chiều.
+161|Khen người, đồ, nụ cười: 素敵なドレス.|"Su-te-ki": tuyệt như miếng bít tết (suteeki)!
+162|Hai nghĩa trái nhau: phù hợp, hoặc làm qua loa. Nhìn ngữ cảnh.|適 (hợp) + 当 (trúng). Nói 適当に thường là "đại khái thôi".
+163|Ngoài dự đoán: 意外と安い (rẻ bất ngờ).|意 (ý) + 外 (ngoài) = ngoài ý nghĩ.
+164|Đủ rồi: もう十分です. Cùng chữ đọc じゅっぷん là 10 phút!|十 (mười) + 分 (phần): đủ mười phần.
+165|Gấp, đột ngột, dốc: 急な坂. Trạng từ: 急に.|急 (cấp) như "cấp cứu, khẩn cấp".
+166|Hỏi sở thích: 趣味は何ですか.|Hán Việt "thú vị", nghĩa Nhật là thú vui.
+167|Đi du lịch: 旅行に行く. Tour nước ngoài: 海外旅行.|旅 (lữ khách) + 行 (đi).
+168|Từng làm gì: 経験がある. Chưa từng: 経験がない.|Chữ 験 cũng có trong 試験 (kỳ thi): đều là trải qua mới biết.
+169|Thói quen, tập tục: 早く寝る習慣.|習 (tập) + 慣 (quen) = tập cho quen.
+170|Lịch, kế hoạch: 明日の予定. Định làm: ～する予定です.|予 (trước) + 定 (định) = định trước.
+171|Cuộc hẹn cá nhân. Hẹn khám, đặt chỗ là 予約.|約 (hẹn) + 束 (buộc): lời hẹn buộc mình.
+172|Lý do từ chối khéo: 用事があるので….|用 (dùng) + 事 (việc) = việc cần làm.
+173|Hỏi lịch: ご都合はいかがですか. Bận: 都合が悪い.|Mẹo: 都合がいい = tiện, 都合が悪い = kẹt.
+174|Trong trường hợp: 雨の場合は…. Đọc "baai", không phải "bashoai".|場 (chỗ) + 合 (hợp) = chỗ gặp nhau của tình huống.
+175|Hỏi lý do: 理由は何ですか.|Hán Việt "lý do" → "riyuu".
+176|Nêu ý kiến: 意見を言う.|意 (ý) + 見 (thấy) = điều mình thấy.
+177|Danh từ của 考える: いい考えですね (ý hay đấy).|Bỏ "ru" của kangaeru là ra danh từ.
+178|Cảm xúc trong lòng. Dễ chịu: 気持ちいい. Khó chịu: 気持ち悪い.|気 (khí) + 持ち (mang) = tâm trạng mang trong người.
+179|Tâm trạng, thể trạng lúc này: 気分が悪い (thấy mệt, buồn nôn).|気分 thiên về lúc này, 気持ち thiên về cảm xúc với ai, cái gì.
+180|Mơ khi ngủ: 夢を見る. Ước mơ: 夢がある.|"Yu-me": mơ thấy "you & me". 夢 có 夕 (đêm).
+181|Kỷ niệm: 思い出を作る. Nhớ lại: 思い出す.|思い (nghĩ) + 出 (ra) = nghĩ lại hiện ra.
+182|Ngày Văn hoá Nhật: 3/11 (文化の日).|Hán Việt "văn hoá" → "bunka".
+183|Môn sử, lịch sử: 日本の歴史.|Hán Việt "lịch sử" → "rekishi".
+184|Xã hội. Người đi làm: 社会人.|Đảo ngược 会社 (công ty) thành 社会 (xã hội).
+185|Chính trị gia: 政治家.|Hán Việt "chính trị" → "seiji".
+186|Kinh tế, ngành kinh tế: 経済学.|Hán Việt "kinh tế" → "keizai".
+187|Họp: 会議をする. Đang họp: 会議中. Phòng họp: 会議室.|会 (hội, gặp) + 議 (nghị, bàn bạc) = gặp nhau bàn việc.
+188|Hỏi nghề: お仕事は？ Đi làm thêm là アルバイト.|仕 (phục vụ) + 事 (việc). "Goto" là koto (việc) biến âm.
+189|Khách của cửa hàng, khách đến nhà. Lịch sự nhất: お客様.|客 (khách) có 宀 (mái nhà): người đến dưới mái nhà mình.
+190|Gọi trực tiếp chức danh, không thêm さん.|社 (công ty) + 長 (trưởng) = người đứng đầu.
+191|Trên 課長, dưới 社長.|部 (bộ phận) + 長 (trưởng).
+192|Dưới 部長. Bộ phận 課 nhỏ hơn 部.|課 (khoa, tổ) + 長 (trưởng).
+193|Nhận lương: 給料をもらう. Ngày lương: 給料日, thường ngày 25.|給 (cấp) + 料 (tiền) = tiền được cấp.
+194|Nơi tổ chức sự kiện, thi cử: 試験会場.|会 (họp) + 場 (chỗ) = chỗ họp mặt.
+195|Nhà máy lớn đọc こうじょう, xưởng nhỏ hay đọc こうば.|Hán Việt "công trường" nhưng nghĩa là nhà máy!
+196|Phòng làm việc nhỏ. Trong công ty hay nói オフィス.|事務 (việc giấy tờ) + 所 (chỗ).
+197|Nơi xin visa, hộ chiếu. ベトナム大使館 ở Tokyo.|大使 (đại sứ) + 館 (toà nhà), như 図書館.
+198|Nhà thờ Thiên Chúa. Thần đạo là 神社, Phật giáo là お寺.|教 (đạo) + 会 (họp) = chỗ họp của đạo.
+199|Đền có cổng 鳥居 (torii) đỏ. Đầu năm đi 初詣.|神 (thần) + 社 (đền). Thấy cổng torii là 神社.
+200|Chùa Phật. Ở sau tên đọc じ: 金閣寺 (Kinkakuji).|寺 cũng nằm trong 時, 待, 持: chùa có mặt khắp nơi.
+201|Đi sở thú: 動物園に行く. Thuỷ cung: 水族館.|動物 (động vật) + 園 (vườn).
+202|Nơi xem tranh, tượng.|美術 (mỹ thuật) + 館 (toà nhà).
+203|Bảo tàng lịch sử, khoa học.|博 (rộng) + 物 (vật): nơi đủ thứ vật. Tranh thì đến 美術館.
+204|Bờ biển nói chung. Bãi cát tắm biển hay gọi 海 hoặc ビーチ.|海 (hải) + 岸 (bờ).
+205|Vùng quê, và quê nhà: 田舎に帰る. Cách đọc đặc biệt.|田 (ruộng) + 舎 (nhà) = nhà giữa ruộng.
+206|Thành phố lớn, đông. Trái nghĩa: 田舎.|都 (đô) + 会 (hội) = nơi đô hội.
+207|Cùng âm với 箸 (đũa) nhưng khác giọng. Qua cầu: 橋を渡る.|橋 có 木 (gỗ): cầu gỗ xưa.
+208|Chỉ đường: 次の交差点を右に.|交差 (giao nhau) + 点 (điểm).
+209|Đèn đỏ: 赤信号. Đèn xanh nói 青信号 (xanh dương).|信 (tin) + 号 (hiệu) = tín hiệu.
+210|Chỗ đường bộ cắt đường tàu, có thanh chắn, kêu "kan kan".|踏 (bước) + 切 (cắt) = bước cắt ngang đường ray.
+211|Góc phố: 角を曲がる. Góc trong phòng là 隅 (sumi).|"Ka-do" → "cua đó": chỗ cua. 角 cũng là sừng (tsuno).
+212|Xem bản đồ: 地図を見る. App bản đồ cũng gọi vậy.|地 (đất) + 図 (hình vẽ) = hình vẽ đất.
+213|Có động đất: 地震があった. Cấp độ Nhật: 震度.|地 (đất) + 震 (rung). 震 có 雨: rung như sấm.
+214|Cháy nhà: 火事だ！ Gọi cứu hoả số 119.|火 (lửa) + 事 (việc) = chuyện lửa.
+215|Tai nạn giao thông: 交通事故. Cảnh sát số 110.|Hán Việt "sự cố" → "jiko".
+216|Trận bóng, võ. Giải nhiều trận: 大会.|試 (thử) + 合 (hợp): gặp nhau thử sức.
+217|Thi: 試験を受ける (dùng "nhận"). Đỗ: 合格する.|Hán Việt "thí nghiệm" nhưng nghĩa là thi. Thí nghiệm là 実験.
+218|Làm bài tập: 宿題をする. Nộp: 宿題を出す.|宿 (trọ) + 題 (đề): đề đem về nhà ngủ cùng.
+219|Viết văn: 作文を書く.|作 (làm) + 文 (văn) = làm văn.
+220|Danh từ của 説明する. Tờ hướng dẫn: 説明書.|説 (nói) + 明 (sáng tỏ).
+221|Hỏi nghĩa: どういう意味ですか.|意 (ý) + 味 (vị): "vị" của ý.
+222|Từ, lời ăn tiếng nói. Ngôn ngữ (học thuật): 言語.|言 (lời) + 葉 (lá): lời nói như lá cây rơi ra.
+223|N4 cần khoảng 300 chữ.|漢 (Hán) + 字 (chữ).
+224|Học ngữ pháp: 文法を勉強する.|文 (câu) + 法 (phép) = phép đặt câu.
+225|Luyện nói: 会話の練習.|会 (gặp) + 話 (nói) = gặp nhau nói chuyện.
+226|Phát âm đẹp: 発音がきれい.|発 (phát) + 音 (âm).
+227|Lần đầu là 初めて. Lúc bắt đầu cũng viết 始め.|Có trong はじめまして: rất vui được gặp lần đầu.
+228|Cuối cùng: 最後に… Trái nghĩa: 最初.|最 (nhất) + 後 (sau) = sau nhất.
+229|Đầu tiên: 最初は難しかった. Trái nghĩa: 最後.|最 (nhất) + 初 (đầu) = đầu nhất.
+230|Số điện thoại: 電話番号. Số đếm toán học là 数.|番 (thứ tự) + 号 (hiệu), như 一番.
+231|Nhật ghi từ lớn đến nhỏ: tỉnh, quận, khu, số nhà.|住 (ở) + 所 (chỗ) = chỗ ở.
+232|Hỏi lịch sự: お名前は？ Họ: 名字.|名 (tên) đứng trước, 前: tên nằm ở phía trước.
+233|Quà mua khi đi xa về cho mọi người, thường là đồ ăn. Đọc đặc biệt.|土 (đất) + 産 (sản) = sản vật của vùng đất.
+234|Quà sinh nhật, Giáng sinh. Quà đi chơi về là お土産.|Mượn "present": pu-re-zen-to.
+235|Mừng cưới, mừng đỗ đạt. Động từ: 祝う.|祝 (chúc) như "chúc mừng", có 礻 (thần).
+236|Đi thăm người ốm: お見舞いに行く. Kiêng tặng hoa cả chậu.|見 (nhìn): đến nhìn xem người ốm ra sao.
+237|Đi vắng: 今、留守です. Hộp thư thoại: 留守番電話.|留 (ở lại) + 守 (giữ): gốc là "giữ nhà", nay là vắng nhà.
+238|Cơm hộp mang theo. Bán ở ga: 駅弁.|"Bento" đã thành từ quốc tế.
+239|Vào bồn: お風呂に入る. Tắm rửa sạch trước rồi mới vào ngâm.|風 (gió) + 呂: hơi nước bay như gió.
+240|Tắm vòi: シャワーを浴びる, dùng động từ "hứng".|Mượn "shower": sha-waa.
+241|Bật: エアコンをつける. Có cả làm mát (冷房) và sưởi (暖房).|Cắt ngắn "air con(ditioner)": ea-kon.
+242|Lò sưởi đốt dầu, gas. Bếp nấu là コンロ!|Mượn "stove" nhưng nghĩa Nhật là lò sưởi, không phải bếp.
+243|Gas nấu ăn. Tiền gas: ガス代. Xăng là ガソリン.|Mượn "gas" từ tiếng Hà Lan: ga-su.
+244|Nghe đài: ラジオを聞く.|Mượn "radio" nhưng đọc "ra-ji-o", không phải "rê-đi-ô".
+245|Điện thoại gập đời cũ là ガラケー.|Cắt ghép スマートフォン → sumaho.

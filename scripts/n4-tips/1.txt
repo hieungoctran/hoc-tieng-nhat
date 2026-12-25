@@ -1,0 +1,115 @@
+1|Có người chủ động gom lại, dùng を: 切手を集める (sưu tầm tem).|集 = 隹 (chim) trên 木 (cây): đàn chim gom về một cây.
+2|Tự tụ lại, dùng が: 人が集まる.|Cặp eru – aru: atsumeru (mình gom) – atsumaru (tự tụ).
+3|Chủ động làm tiếp, dùng を. Ghép động từ: 食べ続ける (ăn tiếp).|続 (tục) như "tiếp tục", có 糸 (sợi chỉ) nối dài.
+4|Tự kéo dài, dùng が: 雨が続く (mưa kéo dài).|Tsuzuku (tự nối) – tsuzukeru (mình nối).
+5|Mình quyết định, dùng を. ことに決めた = đã quyết là sẽ….|"Ki-me-ru": "kí" tên là quyết xong.
+6|Việc đã được quyết, dùng が: 日にちが決まった.|Cặp eru – aru: kimeru (mình quyết) – kimaru (được quyết).
+7|Mình đổi cái gì, dùng を: 予定を変える. Khác 帰る (về) dù cùng âm.|変 (biến) như "biến đổi". Kaeru: con ếch cũng đổi từ nòng nọc.
+8|Tự thay đổi, dùng が: 天気が変わる.|Kaeru (mình đổi) – kawaru (tự đổi): đuôi "aru" là tự xảy ra.
+9|Đang tìm, chưa chắc thấy: 仕事を探す. Tìm thấy là 見つける.|探 (thám) như "thám tử": người đi tìm.
+10|Mình tìm ra được, dùng を.|見 (nhìn) + つける (gắn vào): mắt "dính" được vật cần tìm.
+11|Được tìm thấy, dùng が: 鍵が見つかった.|Cặp eru – aru: mitsukeru – mitsukaru.
+12|Quên việc, quên đồ. Đồ bỏ quên: 忘れ物.|忘 = 亡 (mất) + 心 (tim): mất khỏi lòng là quên.
+13|Ghi vào đầu, học thuộc: 単語を覚える. "Còn nhớ" là 覚えている.|覚 (giác) có 見 (nhìn): nhìn rồi nhớ.
+14|Suy nghĩ kỹ, có lý lẽ. 思う là cảm nghĩ tự nhiên.|考 (khảo) như "tham khảo, khảo cứu".
+15|Trả lời câu hỏi dùng に: 質問に答える.|答 (đáp) có 竹 (tre): xưa viết câu đáp lên thẻ tre.
+16|Hỏi ai dùng に: 先生に質問する.|Hán Việt "chất vấn", nhưng nghĩa Nhật chỉ là hỏi bình thường.
+17|Giải thích cho ai dùng に, việc gì dùng を.|説 (thuyết) + 明 (sáng): nói cho sáng tỏ.
+18|Giới thiệu A với B: BにAを紹介する. Tự giới thiệu: 自己紹介.|Đảo chữ "giới thiệu" của tiếng Việt: thiệu giới.
+19|Đưa khách đi xem, chỉ chỗ: 京都を案内する.|Bảng 案内所 ở ga = quầy hướng dẫn.
+20|Liên lạc với ai dùng に: 友達に連絡する.|Hán Việt "liên lạc" → "renraku".
+21|Chuẩn bị có kế hoạch: 旅行の準備をする. Việc lặt vặt: 用意.|Hán Việt "chuẩn bị" → "junbi", đọc lên khá giống.
+22|Đặt bàn, đặt phòng: ホテルを予約する.|予 (trước) + 約 (hẹn) = hẹn trước.
+23|Dọn, quét, hút bụi: 部屋を掃除する. Máy hút bụi: 掃除機.|掃 (quét) + 除 (bỏ đi) = quét bỏ bụi.
+24|Giặt quần áo. Rửa nói chung là 洗う. Máy giặt: 洗濯機.|洗 và 濯 đều có 氵 (nước): giặt bằng nhiều nước.
+25|Lái xe: 車を運転する. Xe đạp thì dùng 乗る.|運 (vận) + 転 (quay): làm bánh xe quay.
+26|Đi dạo ở đâu dùng を: 公園を散歩する. Dắt chó: 犬の散歩.|Hán Việt "tản bộ": đi bộ thong thả.
+27|Đến đâu dùng に, へ hoặc を: 日本を旅行する.|旅 (lữ, lữ khách) + 行 (đi).
+28|Tập thể dục, vận động cơ thể. Chơi môn cụ thể thì nói tên môn + する.|Hán Việt "vận động" → "undou", có trường âm.
+29|Vào bệnh viện dùng に: 病院に入院する.|入 (vào) + 院 (viện). Ngược lại: 退院.
+30|Ra viện dùng を: 病院を退院する.|退 (thoái, lui) + 院 (viện) = lui khỏi viện.
+31|Tốt nghiệp trường dùng を: 大学を卒業する.|卒 (xong) + 業 (việc học). Trước tốt nghiệp là 入学.
+32|Vào trường dùng に: 大学に入学する. Lễ nhập học: tháng 4.|入 (vào) + 学 (học).
+33|Kết hôn với ai dùng と. Đang có gia đình: 結婚しています.|結 (kết) có 糸 (chỉ): sợi tơ hồng buộc hai người.
+34|Sinh ở đâu dùng で: ベトナムで生まれた.|生 (sinh) như mầm cây nhú khỏi đất.
+35|Cách nói kính trọng của 死ぬ, dùng cho người. Đồ bị mất viết 無くなる.|亡 (vong) như "tử vong". Naku-naru = trở nên không còn.
+36|Nuôi con, trồng cây: 子供を育てる. Tự lớn lên: 育つ.|育 (dục) như "giáo dục": nuôi dạy.
+37|Cứu người gặp nguy hoặc giúp lúc khó. Kêu cứu: 助けて！|助 (trợ) có 力 (sức): góp sức cứu.
+38|Phụ một tay cho việc người khác đang làm: 母を手伝う.|手 (tay) đứng đầu: đưa tay ra phụ. Khác 助ける là cứu.
+39|Gửi đồ, và đưa người đi: 駅まで送る.|送 (tống) như "tống tiễn", có 辶 (đi).
+40|Mang đến tận nơi, dùng を. Cũng là nộp giấy báo: 届け.|Cặp eru – u: todokeru (mình giao) – todoku (tới nơi).
+41|Tới nơi, dùng が: 荷物が届いた. Cũng là với tới: 手が届く.|"To-do-ku": bưu tá gõ "tộc tộc" là hàng tới.
+42|Trả đồ, trả tiền lại cho ai dùng に.|Mượn 借りる thì phải 返す. 返 (phản) + đi 辶 = đi ngược về.
+43|Sửa đồ, sửa lỗi. Chữa bệnh viết 治す, cùng âm.|直 (trực) = thẳng: nắn lại cho ngay.
+44|Đồ được sửa xong, dùng が. Khỏi bệnh thường viết 治る.|Cặp su – ru: naosu (mình sửa) – naoru (tự lành).
+45|Mình làm hỏng, dùng を.|Đuôi "su" là do mình gây ra: kowasu – kowareru.
+46|Bị hỏng, dùng が: パソコンが壊れた.|"Kowai" là sợ: đồ hỏng "kowareru" thì thật đáng sợ.
+47|Làm vỡ kính, bát. Cũng là phép chia: 10割る2.|割 có 刂 (dao): dao chẻ ra. Gặp lại ở 割引 (giảm giá).
+48|Bị vỡ, dùng が: 窓が割れた.|Waru (mình làm vỡ) – wareru (tự vỡ).
+49|Đánh rơi, làm mất: 財布を落とした.|Đuôi "su" là mình gây ra: otosu – ochiru.
+50|Rơi, và trượt kỳ thi: 試験に落ちる. Mưa rơi dùng 降る.|落 (lạc) có 艹 (cỏ, lá): lá rơi.
+51|Mình dừng cái gì: 車を止める. Trọ lại là 泊める, khác chữ.|Biển 止まれ hình tam giác đỏ ở Nhật = dừng lại.
+52|Tự dừng, dùng が: 電車が止まった. Cùng âm với 泊まる (trọ).|止 vẽ bàn chân đứng yên.
+53|Người, máy, đồ vật chuyển động: 時計が動かない.|動 = 重 (nặng) + 力 (sức): dùng sức thì vật nặng cũng nhích.
+54|Mình làm cho nó chạy, dịch chuyển, dùng を.|Đuôi "su" là mình làm: ugoku – ugokasu.
+55|Đứng thành hàng: 店の前に並ぶ.|並 vẽ hai người đứng cạnh nhau.
+56|Mình bày ra, xếp ra, dùng を: 皿を並べる.|Cặp u – eru: narabu (tự xếp hàng) – naraberu (mình bày).
+57|Cho vào đâu dùng に: かばんに入れる. Pha trà: お茶を入れる.|Cặp với 入る (hairu, tự vào), cùng chữ 入.
+58|Lấy ra, nộp bài, gửi thư, đổ rác: ゴミを出す.|Cặp với 出る (deru, tự ra): đuôi "su" là mình đưa ra.
+59|Đổi sang tàu nào dùng に: 地下鉄に乗り換える.|乗り (lên) + 換える (đổi). Nơi đổi tàu: 乗り換え.
+60|Đến nơi dùng に: 駅に着く. Cùng chữ với 着る (mặc).|"Tsu-ku" → "tới cửa". 着 (trước).
+61|Kịp việc gì dùng に: 電車に間に合う. Không kịp: 間に合わない.|間 (khoảng) + 合う (khớp): vừa khớp khoảng thời gian.
+62|Muộn việc gì dùng に: 授業に遅れる. Tính từ: 遅い.|遅 (trì) như "trì hoãn", có 辶 (đi): đi chậm nên muộn.
+63|Vội lên: 急いで！ Thể て là 急いで.|急 (cấp) có 心 (tim): tim đập gấp.
+64|Đi đón ai: 空港へ迎えに行く. Trái với 送る (tiễn).|迎 (nghênh) như "hoan nghênh".
+65|Tham gia dùng に: 会議に参加する.|Hán Việt "tham gia" → "sanka".
+66|Có mặt ở lớp, buổi họp, dùng に. Vắng: 欠席する.|出 (ra) + 席 (ghế): ra ngồi vào ghế.
+67|Cười to hoặc cười nhạo. Mỉm cười: 微笑む.|笑 (tiếu) như "tiếu lâm", có 竹 (tre) nghiêng ngả như người cười.
+68|Người khóc. Con vật kêu viết 鳴く, cùng âm.|泣 = 氵 (nước) + 立 (đứng): đứng mà nước mắt chảy.
+69|Giận, nổi giận và la mắng. Mắng có tính dạy bảo là 叱る.|怒 (nộ) như "phẫn nộ", có 心 (tim).
+70|Ngạc nhiên về gì dùng に. Nói thân mật: びっくりする.|驚 (kinh) có 馬 (ngựa): con ngựa giật mình.
+71|Rắc rối, không biết làm sao: お金がなくて困る.|困 (khốn) = 木 (cây) bị nhốt trong khung, hết đường lớn.
+72|Lo cho ai: 母のことを心配する. Cũng là tính từ な: 心配な人.|心 (tim) + 配 (chia ra): lòng bị chia ra khắp nơi.
+73|Trái nghĩa với 心配する.|安 (yên) + 心 (lòng) = an tâm.
+74|Biểu hiện vui, nhất là của người khác. Mình vui thì nói 嬉しい.|"Yoro-ko-bu": gần よろしい (tốt). Nhận lời: 喜んで！
+75|Chọn từ nhiều thứ: この中から選ぶ.|選 (tuyển) như "tuyển chọn, tuyển cử".
+76|AをBと比べる. Mẫu: Bに比べて = so với B.|比 (tỉ) vẽ hai người đứng cạnh nhau để so.
+77|Tra từ, tra mạng, điều tra: 辞書で調べる.|調 (điều) như "điều tra", có 言 (lời): đi hỏi.
+78|Kiểm lại cho chắc: 時間を確かめる.|確か (chắc) + める (làm cho) = làm cho chắc.
+79|Chạm vào gì dùng に: 絵に触らないでください.|触 (xúc) như "tiếp xúc", có 角 (sừng, râu côn trùng) để chạm.
+80|Đẩy cửa, ấn nút: ボタンを押す. Biển cửa 押 = đẩy.|押 có bộ 手 (tay) đẩy. Trái nghĩa: 引く.
+81|Kéo cửa. Còn: 風邪を引く (bị cảm), 辞書を引く (tra từ điển).|引 = 弓 (cung) + 丨 (dây): kéo dây cung.
+82|Mình xoay cái gì, dùng を. Tự xoay: 回る.|回 vẽ hai vòng xoáy vào nhau.
+83|Rẽ ở đâu dùng を, về phía nào dùng に: 角を右に曲がる.|曲 (khúc) như "khúc cua, khúc khuỷu".
+84|Băng qua dùng を: 橋を渡る, 道を渡る.|渡 = 氵 (nước) + 度: vượt qua sông.
+85|Đi ngang qua dùng を: 公園を通る. Xe có chạy qua: バスが通る.|Cùng chữ với 通う: tooru là đi qua, kayou là đi về đều đặn.
+86|Đi lại đều đặn, dùng に: 学校に通う.|Âm "ka-yo-u" có 3 nhịp: thứ Ba (kayou) nào cũng đi học thêm.
+87|Trọ ở đâu dùng に: ホテルに泊まる. Cùng âm với 止まる (dừng).|泊 = 氵 (nước) + 白: thuyền đậu lại bến qua đêm.
+88|Leo núi dùng に: 山に登る. Lên cầu thang viết 上る.|登 (đăng) như "đăng sơn": leo núi.
+89|Bay trên trời dùng を: 空を飛ぶ. Cũng là nhảy lên (跳ぶ).|飛 (phi) vẽ đôi cánh. Có trong 飛行機.
+90|Nhảy múa. Danh từ: 踊り. Múa lễ hội hè: 盆踊り.|踊 có 足 (chân): nhảy bằng chân.
+91|Cầu cho ai điều gì: 成功を祈る.|祈 (kỳ) có 礻 (thần): cầu trước bàn thờ.
+92|Hẹn với ai dùng と. Giữ lời: 約束を守る.|約 (ước) + 束 (buộc): lời hẹn trói mình lại.
+93|Mời khách tự nhiên: 遠慮しないでください.|遠 (xa) + 慮 (nghĩ): nghĩ xa nên ngại.
+94|Chịu đau, nhịn thèm: 我慢できない = không chịu nổi.|Đức tính người Nhật hay nhắc đến: "gaman" là cắn răng chịu.
+95|Xin lỗi ai dùng に: 彼に謝る.|謝 (tạ) như "tạ lỗi", có 言 (lời).
+96|Khen ai dùng を: 子供を褒める. Được khen: 褒められる.|"Ho-me-ru": hôm nay khen "hô, hay quá!"
+97|Mắng để dạy dỗ, người trên mắng người dưới.|叱 có 口 (miệng). "Shi-ka-ru" → "sợ quá rồi".
+98|Rủ ai dùng を: 友達を食事に誘う.|誘 (dụ) như "dụ dỗ", nhưng ở đây là rủ tốt lành.
+99|Từ chối lời mời, và xin phép trước. Dùng を.|断 (đoạn) như "đoạn tuyệt": cắt đứt lời mời.
+100|Trả tiền: お金を払う. Trả bằng thẻ: カードで払う.|払 có bộ 手 (tay) phủi đi: phủi tiền ra khỏi ví.
+101|Để dành tiền: お金を貯める. Tiền tiết kiệm: 貯金.|貯 có 貝 (vỏ sò = tiền): cất tiền.
+102|Kiếm tiền bằng lao động: 月に20万円稼ぐ.|稼 = 禾 (lúa) + 家 (nhà): đem lúa về nuôi nhà.
+103|Đủ, dùng が: お金が足りない (thiếu tiền). Nhóm 2 dù đuôi "iru".|足 (túc) như "sung túc". Chữ này cũng là cái chân.
+104|Còn thừa, dùng が: ご飯が余った.|Cùng gốc với あまり (không… lắm): phần dư ra.
+105|Số lượng tăng, dùng が: 人が増える. Tăng cân: 体重が増える.|増 (tăng) có 土 (đất): đất đắp cao dần.
+106|Số lượng giảm, dùng が. Đói bụng: お腹が減った. Chia nhóm 1.|減 (giảm) có 氵 (nước): nước vơi đi.
+107|Giá, nhiệt độ, người đi lên: 階段を上がる.|Agaru (tự lên) – ageru (mình nâng lên).
+108|Giá, nhiệt độ hạ. Cũng là "lùi lại": 下がってください.|Sagaru (tự xuống) – sageru (mình hạ xuống).
+109|Đang béo thì nói 太っている. Nói về người khác nên khéo.|Từ 太い (dày, to). 太 = 大 thêm một chấm bụng.
+110|Đang gầy thì nói 痩せている. Giảm cân: ダイエット.|痩 có 疒 (bệnh): ốm nên gầy.
+111|Quen với gì dùng に: 日本の生活に慣れる.|慣 (quán) như "tập quán, quen", có 忄 (tim).
+112|Giống ai dùng に, thường ở thể ている: 母に似ている.|似 (tự) như "tương tự": có 人 (người) bên trái.
+113|Vừa cỡ, hợp nhau: サイズが合う. Khác 会う (gặp).|合 = nắp đậy khít lên 口 (miệng hộp).
+114|Có ích cho việc gì: 仕事の役に立つ, hoặc gọn hơn 仕事に役立つ.|役 (vai trò) + 立つ (đứng): đứng ra gánh vai trò.
+115|Danh từ, tính từ な + になる. Tính từ い bỏ い + くなる: 高くなる.|Na-ru: "nảy ra" trạng thái mới. 春になる = xuân đến.

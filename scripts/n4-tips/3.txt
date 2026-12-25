@@ -1,0 +1,170 @@
+246|Gửi mail: メールを送る. Trước đây cũng dùng cho tin nhắn.|Mượn "mail": meeru, kéo dài "mee".
+247|Tra trên mạng: インターネットで調べる. Nói ngắn: ネット.|Mượn "internet": in-taa-net-to, có âm ngắt.
+248|Xem tin: ニュースを見る.|Mượn "news" nhưng đuôi đọc "su", không phải "zu".
+249|Chương trình tivi: テレビ番組.|番 (thứ tự) + 組 (nhóm): các tiết mục xếp theo thứ tự.
+250|Chơi game: ゲームをする.|Mượn "game": geemu, kéo dài "gee".
+251|Chơi thể thao: スポーツをする.|Mượn "sports": su-poo-tsu.
+252|Đá bóng: サッカーをする. Bóng bầu dục Mỹ: アメフト.|Mượn "soccer", có âm ngắt: sak-kaa.
+253|Chơi tennis: テニスをする. Bóng bàn: 卓球.|Mượn "tennis": te-ni-su, ba nhịp ngắn.
+254|Chơi đàn dùng 弾く: ピアノを弾く, không dùng する.|Mượn "piano": pi-a-no.
+255|Chơi ghi-ta: ギターを弾く.|Mượn "guitar": gi-taa. Cùng động từ 弾く như piano.
+256|Nghe nhạc: 音楽を聞く.|音 (âm) + 楽 (vui) = âm thanh làm vui.
+257|Vẽ tranh: 絵を描く. Truyện tranh thiếu nhi: 絵本.|Từ một âm duy nhất: "e". Thấy tranh đẹp "ê!" lên.
+258|Xem phim: 映画を見る. Rạp: 映画館.|映 (chiếu) + 画 (hình) = hình được chiếu.
+259|Nhà văn: 小説家.|Hán Việt "tiểu thuyết" → "shousetsu".
+260|Đọc truyện: 漫画を読む. Hoạ sĩ truyện: 漫画家.|"Manga" đã thành từ quốc tế. Phim hoạt hình là アニメ.
+261|Lễ hội, hay ghép tên: 夏祭り, 雪祭り.|祭 (tế) như "tế lễ", có 示 (bàn thờ).
+262|Ngồi dưới gốc hoa ăn uống, cuối tháng 3 – đầu tháng 4.|花 (hoa) + 見 (ngắm).
+263|Người Nhật ăn Tết dương lịch: 1–3/1. Thường nói お正月.|正 (chính) + 月 (tháng) = tháng giêng.
+264|Nở khoảng cuối tháng 3. Hoa anh đào nở: 桜が咲く.|桜 (anh) có 木 (cây). Tên con gái Sakura.
+265|Bị bệnh: 病気になる. Nặng hơn cảm cúm thông thường.|病 (bệnh) + 気 (khí): khí trong người bị bệnh.
+266|Bị cảm: 風邪を引く (dùng "kéo"). Đọc đặc biệt.|風 (gió) + 邪 (tà) = gió độc. Trùng âm với kaze (gió).
+267|Bị sốt: 熱がある. Đo nhiệt độ: 熱を測る.|熱 có bốn chấm lửa 灬: người nóng như lửa.
+268|Ho: 咳が出る. Cùng âm với 席 (ghế ngồi).|"Se-ki": tiếng ho "sặc… khặc".
+269|Bị thương: 怪我をする. Hay viết けが.|怪 (lạ) + 我 (tôi): tôi bỗng bị chuyện lạ.
+270|Thấy không khoẻ: 具合が悪い. Cũng chỉ tình trạng máy móc.|"Gu-ai": hỏi bệnh "gì ai?" đau.
+271|Tốt cho sức khoẻ: 健康にいい. Bảo hiểm y tế: 健康保険.|Đảo chữ "khang kiện": khoẻ mạnh.
+272|Vừa là nha sĩ, vừa là phòng nha: 歯医者に行く.|歯 (ha, răng) + 医者 (isha, bác sĩ).
+273|Đo thân nhiệt: 体温を測る. Nhiệt kế: 体温計.|体 (cơ thể) + 温 (ấm).
+274|Cắt tóc: 髪を切る. Trùng âm với 紙 (giấy), 神 (thần).|Kami: tóc, giấy, thần. Nhìn chữ để phân biệt, 髪 có 長 (dài).
+275|Chỉ cổ nói chung. Bị đuổi việc: 首になる.|首 cũng có trong 首都 (thủ đô): "thủ" là đầu, chính.
+276|Khát: 喉が渇いた. Đau họng: 喉が痛い.|"No-do": nuốt "nó" xuống họng. 喉 có 口 (miệng).
+277|Cao: 背が高い, thấp: 背が低い. Cái lưng hay nói 背中.|背 (bối) có 月 (thịt) ở dưới: bộ phận cơ thể.
+278|Ngực, và lòng: 胸がいっぱい (nghẹn ngào).|胸 (hung) có 月 bên trái là bộ thịt, cơ thể.
+279|Ngón tay, ngón chân: 足の指. Nhẫn: 指輪.|指 (chỉ) như "chỉ trỏ", có 扌 (tay).
+280|Tấm lòng, tâm hồn. Tim trong cơ thể là 心臓.|心 vẽ quả tim. Truyện "Kokoro" của Natsume Sōseki.
+281|Nêm nếm: 味がいい. Nhạt: 味が薄い.|味 (vị) có 口 (miệng): nếm bằng miệng. Có trong 意味, 趣味.
+282|Đếm đĩa bằng 枚: 一枚. Rửa bát đĩa: お皿を洗う.|皿 vẽ cái đĩa có chân, nhìn ngang.
+283|Bát ăn cơm, dù có chữ 茶 (trà). Cũng là bát uống trà đạo.|茶 (trà) + 碗 (bát): xưa là bát uống trà.
+284|Đếm đôi đũa bằng 膳. Cùng âm với 橋 (cầu).|箸 có 竹 (tre): đũa bằng tre.
+285|Ăn bằng thìa: スプーンで食べる.|Mượn "spoon": su-puun, kéo dài "puu".
+286|Ăn bằng dĩa: フォークで食べる.|Mượn "fork": foo-ku.
+287|Dao ăn hoặc dao nhỏ. Dao bếp là 包丁.|Mượn "knife": nai-fu.
+288|Cốc không quai. Cốc có quai: カップ hoặc マグカップ.|Từ tiếng Hà Lan "kop", nên khác カップ ("cup").
+289|Phân biệt ビル (toà nhà): bia kéo dài "bii".|"Bii-ru" dài hơi vì uống lâu, "bi-ru" ngắn là toà nhà.
+290|Vang đỏ: 赤ワイン, vang trắng: 白ワイン.|Mượn "wine": wa-in.
+291|Gạo chưa nấu. Nấu chín thành ご飯.|米 vẽ các hạt gạo quanh bông lúa. Cũng là chữ chỉ nước Mỹ.
+292|Loại hàng + 屋: 本屋, パン屋, 花屋.|肉 (thịt) + 屋 (tiệm).
+293|Tiệm rau. Đọc đặc biệt, không phải "happyakuya".|八百 (800) + 屋: tiệm bán tám trăm thứ rau.
+294|Hỏi giá: 値段はいくらですか. Giá cao: 値段が高い.|"Ne" là giá: 値下げ = giảm giá.
+295|10% giảm là 一割引. 二割引 = giảm 20%.|割 (chia, 10%) + 引 (kéo xuống).
+296|Miễn phí. Trái nghĩa: 有料. Nói thân mật: ただ.|無 (không) + 料 (tiền phí) = không mất phí.
+297|Nhận tiền thừa: おつりをもらう. Tiền lẻ: 小銭.|"O-tsu-ri": "ớ, trả lại" tiền thừa cho tôi.
+298|Túi giấy, túi nilon: ビニール袋. Quán hỏi: 袋はいりますか.|Ghép từ thành "bukuro": 手袋 (găng tay).
+299|Hàng để bán, từ dùng trong kinh doanh.|商 (buôn bán) + 品 (hàng) = thương phẩm.
+300|Đồ, hàng nói chung, đời thường hơn 商品.|品 vẽ ba cái miệng, ba món hàng xếp chồng.
+301|Hỏi cỡ: 他のサイズはありますか.|Mượn "size": sai-zu.
+302|Mặc áo len: セーターを着る.|Mượn "sweater": see-taa.
+303|Mặc váy dùng 履く: スカートを履く.|Mượn "skirt": su-kaa-to. Váy liền thân là ワンピース.
+304|Mặc quần dùng 履く. Giới trẻ hay gọi パンツ.|Từ tiếng Pháp "jupon". Nhớ: xỏ chân vào nghe "zubon".
+305|Đeo cà vạt: ネクタイをする hoặc しめる.|Mượn "necktie": ne-ku-tai.
+306|Đeo nhẫn: 指輪をする. Nhẫn cưới: 結婚指輪.|指 (ngón tay) + 輪 (vòng) = vòng ở ngón tay.
+307|Đeo găng: 手袋をする.|手 (tay) + 袋 (túi) = túi cho tay.
+308|Mặc kimono: 着物を着る. Mùa hè mặc 浴衣 (yukata) mỏng hơn.|着 (mặc) + 物 (đồ) = đồ để mặc.
+309|Lịch sự gọi tài xế: 運転手さん.|運転 (lái) + 手 (tay): tay lái. Ca sĩ 歌手 cũng dùng 手.
+310|Đường xe chạy, từ trang trọng hơn 道. Cao tốc: 高速道路.|道 (đạo) và 路 (lộ) đều nghĩa là đường, như "quốc lộ".
+311|Phần đường cho người đi bộ. Cầu đi bộ: 歩道橋.|歩 (đi bộ) + 道 (đường).
+312|Đỗ xe: 駐車する. Biển chữ P.|駐 (dừng ngựa) + 車 (xe) + 場 (chỗ).
+313|Chỗ đón: タクシー乗り場.|乗り (lên) + 場 (chỗ) = chỗ lên xe.
+314|Nơi bán: 売り場 cũng dùng trong siêu thị.|切符 (vé) + 売り (bán) + 場 (chỗ).
+315|Nhanh nhất trong tàu thường, dừng ít ga, có loại mất thêm tiền.|特別急行 (đặc biệt nhanh) nói tắt.
+316|Nhanh hơn 普通, chậm hơn 特急.|急 (gấp) + 行 (đi) = đi gấp.
+317|Dừng ở mọi ga. Còn gọi 各駅停車.|普通 (thường) + 電車 (tàu điện).
+318|Tàu cuối trong ngày: 最終電車, nói tắt 終電.|最 (nhất) + 終 (kết thúc). Lỡ chuyến này là đi taxi!
+319|Vé một chiều: 片道切符. Trái nghĩa: 往復.|片 (một bên) + 道 (đường).
+320|Vé khứ hồi: 往復切符.|往 (đi) + 復 (về lại). Hai chữ đều có 彳 (bước đi).
+321|Ga có nhiều lối: 北口, 南口…|出 (ra) + 口 (miệng) = cửa ra. Kuchi đổi thành "guchi".
+322|Viết 入口 hay 入り口 đều được.|入 (vào) + 口 (miệng) = cửa vào.
+323|Biển xanh lá có hình người chạy.|非常 (khẩn cấp) + 口 (cửa).
+324|Lên cầu thang: 階段を上がる.|階 cũng là "tầng": 三階 (sangai) = tầng 3.
+325|Đi thang máy: エレベーターに乗る.|Mượn "elevator". Đừng nhầm エスカレーター (thang cuốn).
+326|Ở Tokyo đứng bên trái, ở Osaka đứng bên phải.|Mượn "escalator". Có "suka": bậc thang trượt dài.
+327|Phòng ngủ kiểu Tây.|寝 (ngủ, 寝る) + 室 (phòng), như 教室.
+328|Sân thượng. Vườn bia mùa hè: 屋上ビアガーデン.|屋 (mái nhà) + 上 (trên) = trên mái.
+329|Tầng hầm 1: 地下一階 (B1). Tàu điện ngầm: 地下鉄.|地 (đất) + 下 (dưới).
+330|Toà nhà nói chung. Nhà cao tầng: ビル.|建て (xây) + 物 (vật) = vật được xây.
+331|Mấy tuần, mấy tháng gần đây: 最近、忙しい.|最 (nhất) + 近 (gần) = gần nhất.
+332|Tương lai của một người: 将来の夢. Tương lai chung, xa: 未来.|将来 là "sau này tôi…", 未来 là "thế giới tương lai".
+333|Mở đầu truyện cổ: 昔々 (ngày xửa ngày xưa).|昔 (tích) như "cổ tích", có 日 (ngày) đã xếp chồng lên.
+334|Thường là "lần sau": 今度、行きましょう. Cũng có khi là "lần này".|Rủ rê với 今度 hay chỉ là xã giao: "hôm nào nhé".
+335|Vài ngày, vài tuần trước. Trang trọng: 先日.|この (này) + 間 (khoảng) = khoảng vừa rồi.
+336|Đi trước nhé: お先に. Phía trước: この先.|先 (tiên) có trong 先生 (người sinh trước), 先週.
+337|Sau: 後で (lát nữa). 食べた後 = sau khi ăn.|Cùng chữ 後 trong 午後 (sau trưa), nhưng ở đây đọc "ato".
+338|Khoảng 4–6 giờ chiều, lúc mặt trời lặn.|夕 vẽ trăng lưỡi liềm mới mọc. Mưa rào chiều: 夕立.
+339|Nửa đêm về sáng: 夜中に起きる.|夜 (yo, đêm) + 中 (naka, giữa) = giữa đêm.
+340|Không cần に: 毎週、泳ぎます.|毎 (mỗi) + 週 (tuần).
+341|Đọc まいつき, 月 ở đây là "tsuki".|毎 (mỗi) + 月 (tháng). Lạ hơn 毎週: đọc kiểu Nhật.
+342|Đọc まいとし hoặc まいねん.|毎 (mỗi) + 年 (năm).
+343|Cuối tuần: 週末は何をしますか.|週 (tuần) + 末 (ngọn, cuối). 末 như cây có ngọn dài.
+344|Thứ Hai đến thứ Sáu, không phải ngày lễ.|平 (bình thường) + 日 (ngày).
+345|Bốn mùa: 四季. Mùa yêu thích: 好きな季節.|季 (quý) + 節 (tiết) như "thời tiết".
+346|Khoảng tháng 6 – giữa tháng 7. Vào mùa mưa: 梅雨入り. Đọc đặc biệt.|梅 (mơ) + 雨 (mưa): mưa khi quả mơ chín.
+347|Thế kỷ 21: 二十一世紀.|Hán Việt "thế kỷ" → "seiki".
+348|Đọc はんとし. Nửa tháng: 半月.|半 (nửa) + 年 (năm).
+349|Suốt: ずっと待っていた. So sánh: ずっと安い = rẻ hơn nhiều.|"Zut-to": một mạch "dút" không nghỉ.
+350|Sắp đến lúc: もうすぐ春です.|もう (đã, thêm) + すぐ (ngay) = sắp ngay rồi.
+351|Sau khi chờ mong, vất vả: やっと終わった！|Thở phào "yat-to!": việc mong đợi đã xong.
+352|Sau quá trình dài, kết quả tốt hoặc xấu: とうとう死んだ.|やっと luôn vui, とうとう có thể buồn.
+353|急に雨が降った = trời đột nhiên mưa.|急 (gấp) + に = một cách gấp gáp.
+354|Gần giống 急に nhưng mạnh hơn, hay dùng trong văn viết.|Hán Việt "đột nhiên" → "totsuzen".
+355|Ít hơn 時々: たまに映画を見る.|Thứ tự: いつも > よく > 時々 > たまに > あまり…ない.
+356|Mở đầu các bước: まず…, 次に…, 最後に….|"Ma-zu": trước hết "mở ra".
+357|Bước thứ hai trong dãy: まず – 次に – 最後に.|次 (thứ) như "thứ tự". 次 cũng là "kế tiếp".
+358|Đi với たら, ば, なら: もし雨が降ったら….|Nghe điện thoại もしもし có hai lần "moshi".
+359|Đứng đầu câu nêu ví dụ. Động từ: 例える.|例 (lệ) như "ví dụ, điển lệ".
+360|特にない = không có gì đặc biệt.|特 trong 特別 (đặc biệt) + に.
+361|Chắc 100%, cam kết: 必ず来てください.|必 (tất) = chữ 心 (tim) bị gạch một nét: quyết tâm.
+362|Mình tin là vậy, khoảng 80–90%: きっと来る.|Có âm ngắt kit-to: chắc như đóng cọc.
+363|Khoảng 60–70%, đi với でしょう: たぶん雨でしょう.|Mức chắc: 必ず > きっと > たぶん > もしかすると.
+364|Trả lời đồng ý mạnh: もちろん！|"Mo-chi-ron": bánh mochi thì tất nhiên ngon.
+365|Nhấn mạnh: 本当においしい. Danh từ: 本当.|本 (gốc) + 当 (đúng) = đúng tận gốc.
+366|Mở đầu điều muốn thú nhận: 実は….|実 (thực) + は: "sự thật thì…". は đọc "wa".
+367|相変わらず忙しい = vẫn bận như mọi khi.|変わらず = không thay đổi (変わる + phủ định).
+368|Cố trong khả năng: なるべく早く来てください.|"Naru" (thành) + beku: cố để thành được.
+369|Mạnh hơn なるべく một chút: できるだけ頑張る.|できる (có thể) + だけ (chỉ, mức) = hết mức có thể.
+370|Đi với phủ định: 全く分からない (hoàn toàn không hiểu).|全 (toàn). Mạnh như 全然 nhưng trang trọng hơn.
+371|絶対にだめ = tuyệt đối không được.|Hán Việt "tuyệt đối" → "zettai", có âm ngắt.
+372|Như とても nhưng trang trọng: 非常に大切.|非 (không) + 常 (thường) = không bình thường, phi thường.
+373|Trên mức mong đợi, dưới とても: かなり難しい.|"Ka-na-ri": "khá là rì" → khá.
+374|Đại khái, phần lớn: 大体分かった.|Hán Việt "đại thể" → "daitai".
+375|Khoảng 90%: ほとんど食べた. Với phủ định: hầu như không.|"Hoton-do": gần hết "hột" cơm trong bát.
+376|Trang trọng hơn ほとんど: ほぼ完成した.|"Ho-bo" ngắn gọn: gần đủ, còn thiếu một chút.
+377|Trang trọng của 約, だいたい: およそ百人.|Đứng trước con số: "o-yo-so" ước số.
+378|Cả lớp, cả nước: クラス全体.|Hán Việt "toàn thể" → "zentai".
+379|2倍 hoặc 倍 = gấp đôi. 3倍 = gấp ba.|倍 (bội) như "bội số, gấp bội".
+380|Cho ví dụ: 例を出す. Đọc れい, còn 例えば đọc たとえば.|例 (lệ): có 人 bên trái. "Rei" cũng là số 0 nhưng chữ 零.
+381|Tính riêng: 別々に. 別の本 = quyển khác.|別 (biệt) như "biệt lập, riêng biệt". Có 刂 (dao) cắt riêng.
+382|Còn gì khác không: 他に何かありますか.|他 (tha) như "tha nhân" (người khác), có 人.
+383|Trang trọng hơn 全部: 全ての人.|Chữ 全 như trong 全部, thêm て đọc "subete".
+384|Thêm nữa, càng hơn: さらに安くなる.|"Sara" (đĩa) + ni: thêm một đĩa nữa!
+385|Hỏi chọn giữa hai câu: コーヒー？それとも紅茶？|Dùng nối câu hỏi. Nối danh từ trong văn viết là または.
+386|A または B = A hoặc B. Hay gặp ở giấy tờ, biển báo.|また (lại) + は: "lại có thể là". は đọc "wa".
+387|Đầu câu nêu lý do, cuối câu có からです.|なぜ (tại sao) + なら (nếu) = nếu hỏi tại sao thì….
+388|Điều xảy ra trái dự đoán. Trang trọng.|が = "nhưng": tokoro-GA là "thế nhưng".
+389|Đổi sang chủ đề khác: ところで、明日は暇？|で = "ở đó": tokoro-DE là rẽ sang chuyện khác.
+390|Tóm lại bằng lời khác: つまり、だめですね.|Từ 詰まる (bị nén lại): nén ý cho gọn.
+391|Giống でも, けど nhưng lịch sự hơn. Ngắn dần: けれど, けど.|Càng ngắn càng thân mật: けれども > けれど > けど.
+392|Lịch sự của じゃあ: それでは、始めましょう.|それ + では: "với điều đó thì…". は đọc "wa".
+393|Thêm một ý cùng hướng: 安いし、それにおいしい.|それ (cái đó) + に (thêm vào) = thêm vào đó.
+394|Về trước đồng nghiệp thì nói câu này. Người ở lại đáp お疲れ様でした.|先 (trước) + 失礼 (thất lễ): thất lễ về trước.
+395|Nói với đồng nghiệp khi xong việc. Đang làm thì お疲れ様です.|疲れ (mệt) bên trong: "anh chị đã mệt rồi".
+396|Nói khi đến trễ hoặc mang món ra. Thân mật: お待たせ.|待たせる = bắt ai chờ (待つ + thể sai khiến).
+397|Nói khi bước vào nhà người khác. Lúc về: お邪魔しました.|邪魔 (tà ma) = thứ cản trở: "tôi đến làm phiền".
+398|Nói khi vào phòng họp, khi cúp máy, khi về.|失 (mất) + 礼 (lễ) = thất lễ.
+399|Hỏi người lâu không gặp. Gặp hằng ngày thì không hỏi câu này.|元気 (khoẻ) + ですか. Đáp: おかげさまで、元気です.
+400|Chỉ nói với người ốm, bị thương. Bác sĩ, dược sĩ hay nói.|大事 = quan trọng: "hãy giữ gìn thân thể quý giá".
+401|Thân mật: おめでとう. Ghép: お誕生日おめでとうございます.|Từ めでたい = đáng mừng.
+402|Nói khi tiễn ai: 気をつけて！ Cẩn thận xe: 車に気をつけて.|気 (chú ý) + つける (gắn): gắn sự chú ý vào.
+403|Cổ vũ: 頑張って！ Tự nhủ: 頑張ります. Thể thường: 頑張る.|"Gan-ba": gan lì, bám trụ → cố lên!
+404|Lịch sự: お久しぶりです. Dùng khi vài tháng trở lên.|久 (cửu) như "vĩnh cửu": lâu dài.
+405|Mời ngồi, mời ăn, nhường đường: どうぞ.|Doozo – doomo: người mời "douzo", người nhận "doumo".
+406|Cảm ơn ngắn, hoặc chào qua loa. Đầy đủ: どうもありがとう.|Đi cặp với どうぞ: một bên mời, một bên cảm ơn.
+407|Vừa cỡ, vừa giờ, vừa số lượng: ちょうどいいサイズ.|ちょうど (đúng, vừa khớp) + いい (tốt).
+408|Nhờ thân mật: お願い！ Lịch sự: お願いします.|願 (nguyện) = nguyện vọng.
+409|Đồng tình, hoặc câu giờ lúc suy nghĩ: そうですね….|Có "ne" là đồng ý. Có "ka" là mới biết.
+410|Xuống giọng: "ra là vậy". Lên giọng: "thật à?".|そうですか khi nghe tin mới, そうですね khi mình cũng nghĩ thế.
+411|Thân mật: 本当？ hoặc マジ？|本当 (sự thật) + ですか. Đáp: 本当です.
+412|Chấp nhận chuyện không đổi được. Nói nhanh: しょうがない.|仕方 (cách làm) + がない (không có) = không có cách.
+413|Trả lời lịch sự khi được nhờ. Thân mật: もちろん.|Giống từ もちろん, thêm です cho lịch sự.
+414|Nhân viên chào khách bước vào. Khách không cần đáp lại.|Từ いらっしゃる, kính ngữ của 来る: "xin mời đến".
+415|Lịch sự của ちょっと待ってください. Hay nghe ở quầy, điện thoại.|少々 = 少し (một chút) nói trang trọng, 々 là lặp chữ.
