@@ -9,7 +9,7 @@ export default function DialogueList() {
   return (
     <div className="screen">
       <header className="topbar">
-        <button className="icon-btn" onClick={() => history.length > 1 ? history.back() : go('/')} aria-label="Quay lại">←</button>
+        <button className="icon-btn" onClick={() => go('/')} aria-label="Quay lại">←</button>
         <span className="topbar-title">💬 Hội thoại tình huống</span>
         <span className="icon-btn placeholder" />
       </header>
