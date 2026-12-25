@@ -138,7 +138,7 @@ export default function PictureGame({ pic }: { pic: Picture }) {
         <button className={`talk-vi ${romaji ? 'on' : ''}`} aria-pressed={romaji} onClick={() => setRomaji(!romaji)}>Romaji</button>
       </header>
 
-      <svg ref={svg} className="pic-art" viewBox={`0 0 ${PIC_W} ${PIC_H}`} role="img" aria-label={`Bức tranh: ${pic.title}`} onClick={tapPicture}>
+      <svg ref={svg} className="pic-art" viewBox={`0 0 ${PIC_W} ${PIC_H}`} role="group" aria-label={`Bức tranh: ${pic.title}`} onClick={tapPicture}>
         <Backdrop />
         {pic.objects.map((o) => (
           <g key={o.id} transform={`translate(${o.x} ${o.y})`}>
@@ -152,7 +152,9 @@ export default function PictureGame({ pic }: { pic: Picture }) {
             return <g key={o.id} className="pic-tag" transform={`translate(${x} ${o.y + o.ly})`}><rect x={-w / 2} y={-8} width={w} height={16} rx={8} /><text y={3.8}>{o.kana}</text></g>;
           }
           return (
-            <g key={o.id} transform={`translate(${o.x} ${spotY(o)})`} className={`pic-spot ${hover?.id === o.id ? 'hover' : ''} ${hint === o.id ? 'hint' : ''}`}>
+            <g key={o.id} transform={`translate(${o.x} ${spotY(o)})`} className={`pic-spot ${hover?.id === o.id ? 'hover' : ''} ${hint === o.id ? 'hint' : ''}`}
+              role="button" tabIndex={0} aria-label="Vật chưa có tên"
+              onKeyDown={(e) => { if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) { e.preventDefault(); if (selected) drop(selected, o); } }}>
               {hint === o.id && <circle className="pic-pulse" r={20} />}
               <circle r={7} /><text y={3.2}>?</text>
             </g>

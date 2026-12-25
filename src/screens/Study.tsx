@@ -63,6 +63,7 @@ export default function Study({ deck }: { deck: Deck }) {
   // keyboard: space flips, arrows answer
   useEffect(() => {
     const on = (e: KeyboardEvent) => {
+      if (!card || e.repeat) return;
       if (e.key === ' ') { e.preventDefault(); flip(); }
       if (e.key === 'ArrowRight') answer(true);
       if (e.key === 'ArrowLeft') answer(false);

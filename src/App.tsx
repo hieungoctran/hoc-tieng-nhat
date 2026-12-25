@@ -1,5 +1,6 @@
 import { QuestToast } from './components/Quests';
 import { XpLayer } from './components/Gamify';
+import Keyboard from './components/Keyboard';
 import TabBar, { type Tab } from './components/TabBar';
 import { deckById, EXAM_LEVELS } from './data/decks';
 import { grammarById } from './data/grammar';
@@ -68,5 +69,5 @@ export default function App() {
   else if (page === 'profile') { tab = 'profile'; screen = <ProfileScreen />; }
   else { tab = 'home'; screen = <Home />; }
 
-  return <>{screen}{tab && <TabBar active={tab} />}<XpLayer /><QuestToast /></>;
+  return <>{screen}{tab && <TabBar active={tab} />}<XpLayer /><QuestToast /><Keyboard /></>;
 }

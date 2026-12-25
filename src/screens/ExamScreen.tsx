@@ -4,7 +4,7 @@ import { grammarFor, grammarKey, SITUATIONS, type GrammarPoint } from '../data/g
 import { kanjiLessons } from '../data/kanji';
 import KanjiList from './KanjiList';
 import { QuickCard } from '../components/QuickTest';
-import { deckProgress, dueKanji, examPath, go, rememberExamLevel, useStore, type ExamMode, type State } from '../lib/store';
+import { deckProgress, dueKanji, examPath, go, lastExamLevel, rememberExamLevel, useStore, type ExamMode, type State } from '../lib/store';
 
 const GROUP_KEY = 'nihongo-grammar-group';
 
@@ -176,5 +176,19 @@ function GrammarList({ s, level }: { s: State; level: ExamLevel }) {
         ))
       )}
     </>
+  );
+}
+
+// Card on the home screen; opens the level used last.
+export function ExamEntry() {
+  return (
+    <button className="talk-entry exam-entry" onClick={() => go(examPath())}>
+      <span className="talk-entry-emoji">🎯</span>
+      <span className="talk-entry-main">
+        <b>Luyện thi JLPT</b>
+        <small>Từ vựng, ngữ pháp và kanji theo từng cấp N5, N4</small>
+      </span>
+      <span className="talk-entry-count">{lastExamLevel().toUpperCase()} ▶</span>
+    </button>
   );
 }
