@@ -3,6 +3,7 @@ import { flushSync } from 'react-dom';
 import { DECKS, examDecks, type Word } from '../data/decks';
 import { acceptedAnswers, canHint, halfHint, modelAnswer, reflexAudioId, REFLEX_COUNT, reflexKey, REFLEX_MODES, REFLEX_QUESTIONS, REFLEX_SPEEDS, type ReflexMode, type ReflexSpeed } from '../data/reflex';
 import { SaveKanji } from '../components/SaveKanji';
+import WordTip from '../components/WordTip';
 import { blip, speakClip } from '../lib/audio';
 import { checkRomaji } from '../lib/romaji';
 import { actions, deckProgress, go, HINT_MAX, HINT_REFILL, hintInfo, shuffle, useStore } from '../lib/store';
@@ -290,6 +291,7 @@ function Round({ mode, items, speed, onAgain, onExit }: { mode: ReflexMode; item
             <span><span className="jp">{item.jp}</span><small>{item.romaji} · {item.vi}</small>{item.asked && <small>Câu hỏi: {item.asked}</small>}</span>
             <button className="icon-btn small" aria-label="Nghe lại" onPointerDown={(e) => e.preventDefault()} onClick={item.say}>🔊</button>
           </div>
+          <WordTip key={item.id} id={item.id} brief={good} onOpen={() => setHeld(true)} />
           <SaveKanji text={item.written} onTap={() => setHeld(true)} />
           {(!good || held) && <button className="btn big next" onPointerDown={(e) => e.preventDefault()} onClick={next}>{i + 1 >= items.length ? 'Xem kết quả' : 'Tiếp tục'}</button>}
         </div>

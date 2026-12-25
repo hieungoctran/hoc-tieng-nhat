@@ -1,0 +1,109 @@
+128|Bánh mì nói chung. Bánh ngọt kiểu Âu là ケーキ.|Từ tiếng Bồ Đào Nha "pão", không phải tiếng Anh.
+129|Trứng gà nói chung. Món ăn có khi viết 玉子: 玉子焼き.|"Tama-go": tama là quả cầu tròn, go là con → trứng.
+130|Ghép tên con vật vào trước: 牛肉, 豚肉, 鶏肉.|Hán Việt "nhục" → "niku", cùng bắt đầu bằng "nh/ni".
+131|Không đọc "ushiniku" dù con bò là 牛 (ushi).|牛 (ngưu) đọc "gyuu" khi ghép, như 牛乳 (sữa bò).
+132|Con lợn là 豚 (buta).|Buta + niku: nhớ "bụ" (buta) như lợn mũm mĩm.
+133|Con chim và con gà đều là とり. Trong món ăn hay viết 鶏.|Tori + niku. 焼き鳥 (yakitori) là gà xiên nướng.
+134|Cá nói chung. Cá sống thái lát là 刺身 (sashimi).|魚 vẽ con cá: đầu, thân có vảy, bốn chấm là đuôi.
+135|Tiệm rau là 八百屋 (yaoya).|野 (đồng) + 菜 (rau) = rau ngoài đồng.
+136|Còn gọi フルーツ khi nói về món tráng miệng.|Mono = đồ, vật, như 食べ物, 飲み物. Kuda-mono = trái cây.
+137|Kanji 林檎 rất khó, thường viết hiragana hoặc katakana.|"Rin-go": nhớ quả táo rơi "rin… gô" xuống đất.
+138|Loại quýt nhỏ không hạt, món mùa đông ở Nhật.|"Mi-kan": mi = 蜜 (mật), kan = 柑 (cam) → quýt ngọt như mật.
+139|Đếm bằng 本 (hon) vì dài: 一本.|Mượn "banana", đọc rõ ba nhịp đều nhau: ba-na-na.
+140|Trong quán: お飲み物は？ = "Anh chị uống gì ạ?".|飲む (uống) → nomi + mono (đồ) = đồ uống.
+141|Cách tạo từ: động từ bỏ ます + 物.|食べる (ăn) → tabe + mono (đồ) = đồ ăn.
+142|Là nước lạnh. Nước nóng là お湯 (oyu), từ khác hẳn.|水 (thuỷ) như dòng nước chảy ở giữa, toé hai bên.
+143|Thường chỉ trà xanh. お phía trước là cách nói lịch sự.|"Cha" gần giống "trà", "chè" của tiếng Việt.
+144|Chỉ sữa bò. ミルク hay dùng cho sữa pha cà phê, sữa bột.|牛 (bò) + 乳 (nhũ, sữa) = sữa bò.
+145|Kéo dài cả "koo" và "hii".|Từ tiếng Hà Lan "koffie". "H" thay cho "ph" của cà phê.
+146|Người Nhật gọi theo màu nước trà. Trà xanh là 緑茶.|紅 (hồng, đỏ) + 茶 (trà) = hồng trà.
+147|Đồ uống có cồn nói chung. Rượu gạo Nhật gọi rõ là 日本酒.|"Sake" chính là nó: o + sake. Bộ 氵 là nước.
+148|Có thể chỉ nước ngọt nói chung, không riêng nước ép.|Mượn "juice": juu-su, kéo dài "juu".
+149|Vừa là món ăn, vừa là việc nấu: 料理する. 日本料理 = món Nhật.|料 (nguyên liệu) + 理 (xử lý) = xử lý nguyên liệu.
+150|Muối và đường đều trắng, để ý hộp: 砂糖 là đường.|砂 (cát) + 糖 (đường): đường mịn như cát.
+151|Thêm muối vào: 塩を入れる.|"Shi-o" ngược với "satou": mặn thì "shhh… ồ!".
+152|Bánh kẹo, đồ ăn vặt nói chung.|Đừng nhầm おかし (bánh kẹo) với おかしい (kỳ lạ).
+153|Thường là quán kiểu Âu. Quán ăn bình dân là 食堂.|Mượn tiếng Pháp "restaurant": re-su-to-ran, bỏ âm "t" cuối.
+154|Quán kiểu cổ điển. Quán hiện đại hay gọi カフェ.|喫 (dùng) + 茶 (trà) + 店 (tiệm). Có âm ngắt: kis-sa.
+155|Đếm bằng 匹 (hiki): 一匹 (ippiki).|犬 = 大 (to) thêm một chấm: con chó to có cái tai.
+156|Mèo kêu là にゃあ (nyaa).|Bộ 犭 (con thú) + 苗. "Ne-ko": mèo thích ngủ 寝る (neru).
+157|Chim đếm bằng 羽 (wa).|鳥 vẽ con chim, bốn chấm là móng chân.
+158|Cưỡi ngựa: 馬に乗る.|馬 vẽ bờm và bốn chân. "Uma" gần âm "mã".
+159|Sở thú là 動物園 (doubutsuen).|動 (động) + 物 (vật): đọc Hán Việt là ra.
+160|Cây lớn thân gỗ. Cỏ là 草 (kusa).|木 vẽ thân cây với cành và rễ. Hai cây 林 = rừng thưa.
+161|Ngắm hoa anh đào là 花見 (hanami).|Trùng âm với 鼻 (mũi): dùng mũi (hana) ngửi hoa (hana).
+162|Núi Phú Sĩ là 富士山 (Fujisan): sau tên núi đọc さん.|山 vẽ ba đỉnh núi.
+163|Trong tên sông thường đọc がわ: 隅田川 (Sumidagawa).|川 vẽ ba dòng nước chảy.
+164|Đi biển: 海に行く. Nước biển mặn: しょっぱい.|海 có bộ 氵 (nước). "U-mi" → sóng "ù" ngoài biển.
+165|Chỉ bầu trời. Cùng chữ này nhưng đọc から là "rỗng".|空 (không) như "không trung", "hàng không".
+166|Trời mưa: 雨が降る. Kẹo cũng đọc あめ nhưng khác giọng.|雨 vẽ đám mây với bốn giọt mưa.
+167|Tuyết rơi: 雪が降る, cùng động từ với mưa.|Có bộ 雨 ở trên. Tên con gái Yuki cũng hay viết chữ này.
+168|Cũng đọc かぜ là 風邪 (cảm cúm): bị gió là bị cảm.|Trong tên phi đội "kamikaze" 神風 = gió thần.
+169|Hỏi thời tiết: 天気はどうですか. Trời đẹp: いい天気.|天 (trời) + 気 (khí) = khí trời.
+170|Ngôi sao trên trời. Sao nổi tiếng thì dùng スター.|星 = 日 (mặt trời) + 生 (sinh): ánh sáng sinh ra.
+171|Mùa hoa anh đào và nhập học (tháng 4).|Haru – natsu – aki – fuyu. 春 có 日 (nắng) ở dưới: nắng ấm trở lại.
+172|Nghỉ hè: 夏休み.|"Na-tsu": mùa hè ăn na. Rất ẩm và nóng ở Nhật.
+173|Mùa lá đỏ 紅葉 (momiji).|秋 = 禾 (lúa) + 火 (lửa): lúa chín vàng như lửa.
+174|Mùa đông: 冬は寒い.|Hai chấm dưới 冬 như băng đọng. "Fu-yu": thở "phù" ra khói vì lạnh.
+175|Chỉ ngôi nhà (toà nhà). Mái ấm của mình hay nói うち.|家 có 宀 là mái nhà ở trên.
+176|Nhà mình, gia đình mình: うちの犬 (chó nhà mình).|Gốc 内 = "bên trong": người trong nhà. Ngược với そと.
+177|Phòng trong nhà. Phòng học là 教室.|"He-ya": gọi "hê, ya!" vọng khắp phòng.
+178|Có âm ngắt: gak-kou. Tiểu học là 小学校.|学 (học) + 校 (trường, như "hiệu trưởng").
+179|Sinh viên đại học là 大学生.|大 (đại) + 学 (học): đọc Hán Việt là ra.
+180|Đi làm: 会社に行く.|会社 đảo lại 社会 (shakai) là "xã hội".
+181|Phân biệt 美容院 (biyouin) là tiệm làm tóc.|病 (bệnh) + 院 (viện). "Byou" một nhịp, đừng đọc "bi-you".
+182|Rút tiền ở ATM: お金をおろす.|銀 (bạc) + 行: nơi giữ bạc. Hán Việt "ngân hàng".
+183|Biểu tượng bưu điện Nhật là 〒.|郵便 (thư tín) + 局 (cục): cục bưu chính.
+184|Mượn sách: 本を借りる. Trong thư viện phải 静かに.|図書 (đồ thư, sách) + 館 (quán, toà nhà).
+185|Trước ga: 駅前. Nhân viên ga: 駅員.|駅 có bộ 馬 (ngựa): xưa là trạm dừng ngựa.
+186|Hai âm "kuu-kou" đều kéo dài.|空 (trời) + 港 (cảng) = cảng trên trời.
+187|Ghép sau từ khác thì đọc てん: 喫茶店. Tiệm + 屋 (ya): 本屋.|Trùng gốc với 見せる (miseru, cho xem): nơi bày hàng cho xem.
+188|Rút gọn từ スーパーマーケット.|Từ "super(market)", kéo dài cả hai: suu-paa.
+189|Nơi nhiều tầng, bán hàng cao cấp.|Cắt ngắn "depart(ment store)": de-paa-to.
+190|Đi dạo công viên: 公園を散歩する, dùng を.|公 (công cộng) + 園 (vườn) = vườn công cộng.
+191|Xem phim: 映画を見る.|映画 (phim) + 館 (toà nhà), như 図書館, 体育館.
+192|Kiểu Nhật truyền thống là 旅館 (ryokan).|Mượn "hotel": không có âm "l" cuối nên thành "ru".
+193|Lịch sự hơn: お手洗い (otearai).|Cắt ngắn "toilet": to-i-re.
+194|Còn gọi キッチン.|台 (bệ) + 所 (chỗ): chỗ có bệ nấu.
+195|Nơi cởi giày trước khi bước lên nhà.|Hán Việt "huyền quan", từ này cũng dùng trong nhà Việt.
+196|Vườn quanh nhà. Vườn công cộng là 公園.|"Ni-wa": trùng âm với にわとり (gà), con chim ngoài vườn.
+197|Hỏi đường: 道を聞く. Lạc đường: 道に迷う.|道 (đạo) = con đường, như 柔道 (nhu đạo).
+198|Khu phố, thị trấn nhỏ hơn 市 (thành phố).|町 = 田 (ruộng) + 丁 (khu phố, như 丁目 trong địa chỉ).
+199|Hỏi quê quán: お国はどちらですか.|国 = khung biên giới bao quanh viên ngọc 玉.
+200|Cũng đọc にっぽん khi cổ vũ thể thao, trên tiền giấy.|日 (mặt trời) + 本 (gốc) = xứ mặt trời mọc.
+201|Đi nước ngoài du lịch: 外国へ旅行する.|外 (ngoài) + 国 (nước): đọc ghép là ra.
+202|Đọc đủ trường âm: tou-kyou, không phải "to-kyo".|東 (đông) + 京 (kinh) = kinh đô phía đông.
+203|Chỗ gần người nói. Lịch sự: こちら.|Bộ ko-so-a-do: ko = gần tôi, so = gần bạn, a = xa cả hai, do = hỏi.
+204|Chỗ gần người nghe. Lịch sự: そちら.|"So" → "so với bạn": ở phía bạn.
+205|Xa cả hai người. Chú ý là あそこ, không phải "ako".|"A" → "à, đằng kia kìa!" vừa nói vừa chỉ.
+206|Hỏi nơi chốn: トイレはどこですか. Lịch sự: どちら.|"Do" luôn là hỏi: doko, dore, dono, dare.
+207|Phía trên: 机の上 (trên bàn). Dùng の nối với vật.|上 có phần nhô lên trên vạch ngang.
+208|Phía dưới: 椅子の下 (dưới ghế).|下 có phần chìa xuống dưới vạch, ngược hẳn 上.
+209|Bên trong: 箱の中 (trong hộp).|中 vẽ đường xuyên qua giữa chiếc hộp.
+210|Bên ngoài: 外で遊ぶ (chơi bên ngoài). Trái với 中.|"Soto" – "uchi": ngoài và trong.
+211|Cả vị trí (駅の前) lẫn thời gian (食べる前).|"Ma-e": có 目 (me, mắt) trong gốc từ → hướng mắt nhìn.
+212|Phía sau về vị trí. "Sau" về thời gian là 後 (ato).|"Ushi-ro": tưởng tượng con bò (ushi) đi phía sau.
+213|Rẽ phải: 右に曲がる.|右 có 口 (miệng): tay phải đưa cơm vào miệng.
+214|Rẽ trái: 左に曲がる.|左 có 工 (công cụ): tay trái giữ dụng cụ.
+215|Sát bên và cùng loại: nhà cạnh nhà, người cạnh người.|Như phim "Tonari no Totoro" = Totoro hàng xóm.
+216|Bên cạnh theo chiều ngang, không cần cùng loại.|横 (hoành) = ngang, như "tung hoành". Chiều dọc là 縦 (tate).
+217|Mặt trời mọc ở phía đông. Ghép từ đọc とう: 東京.|東 = 日 (mặt trời) sau 木 (cây): mặt trời ló sau cây.
+218|Ghép từ đọc せい hoặc さい: 関西 (Kansai).|"Ni-shi": số hai (ni). Đông trước, tây sau là thứ hai.
+219|Ghép từ đọc なん: 東南アジア (Đông Nam Á).|Mi-na-mi: đọc xuôi ngược gần như nhau, có "na" như Nam.
+220|Ghép từ đọc ほく: 北海道 (Hokkaido).|"Ki-ta": 北 vẽ hai người quay lưng tránh gió bắc.
+221|Danh từ: 駅の近く (gần ga). Tính từ là 近い.|"Chika" gặp lại ở 地下鉄 (chikatetsu), nhưng ở đó là "dưới đất".
+222|Giữa hai vật: AとBの間. Cũng chỉ khoảng thời gian.|間 có 日 (nắng) lọt qua giữa cánh cửa 門.
+223|Trùng chữ với đơn vị đếm vật dài 本. Đếm sách lại dùng 冊 (satsu).|本 = 木 thêm nét ở gốc → "gốc rễ", tri thức gốc từ sách.
+224|Tra từ điển: 辞書を引く, dùng động từ "kéo".|辞 (từ ngữ) + 書 (sách) = sách về từ ngữ.
+225|Có âm ngắt: zas-shi. Đếm bằng 冊.|Hán Việt "tạp chí" → "zasshi", gần âm.
+226|Đọc báo: 新聞を読む.|新 (mới) + 聞 (nghe) = điều mới nghe.
+227|Viết thư cho bạn: 友達に手紙を書く.|手 (tay) + 紙 (giấy) = giấy viết tay. Trong tiếng Trung chữ này lại là giấy vệ sinh!
+228|Có âm ngắt: kit-te. Dán tem: 切手を貼る.|切 (cắt) + 手: tem phải cắt rời ra. Đừng nhầm 切符 (vé).
+229|Chụp ảnh: 写真を撮る.|写 (sao lại) + 真 (sự thật) = chép lại sự thật.
+230|Đếm bằng 本: 一本, 二本, 三本 (sanbon).|鉛 (chì) + 筆 (bút) = bút chì.
+231|Bút bi: ボールペン.|Mượn "pen", đọc "pen" hai nhịp: pe-n.
+232|Máy tính xách tay cũng gọi ノートパソコン.|Mượn "note(book)": noo-to = quyển vở.
+233|Cặp, túi có thể đựng đồ. Túi nhỏ của phụ nữ là バッグ.|Ka-ban: nhớ "cặp bàn" học.
+234|Che ô: 傘をさす.|傘 vẽ cái ô xoè, bên dưới có bốn người 人 trú mưa.
+235|Đi giày: 靴を履く. Một đôi là 一足 (issoku).|Bộ 革 (da thuộc): giày làm bằng da.
+236|Đi tất cũng dùng 履く như giày.|靴 (giày) + 下 (dưới) = thứ nằm dưới giày.

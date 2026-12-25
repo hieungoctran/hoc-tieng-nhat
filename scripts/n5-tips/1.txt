@@ -1,0 +1,127 @@
+1|Dùng đến khoảng 10 giờ sáng. Với bạn bè nói ngắn: おはよう.|Gốc từ 早い (hayai, sớm): "bạn dậy sớm nhỉ!" → chào buổi sáng.
+2|Chào ban ngày. Chữ は ở cuối đọc là "wa".|Nghĩa gốc: 今日は… "hôm nay thì…". Kon = "nay", nichi = "ngày".
+3|Chào khi trời đã tối. Chữ は ở cuối đọc là "wa".|Kon-ban = 今晩 "tối nay". Đổi "nichi" (ngày) thành "ban" (tối) là xong.
+4|Nói trước khi đi ngủ. Bạn bè, gia đình nói ngắn: おやすみ.|Có "yasumi" (nghỉ) bên trong: "nghỉ đi nhé".
+5|Chào khi xa nhau khá lâu. Gặp lại ngay thì nói じゃあ、また.|Nghĩa gốc "nếu đã vậy thì…" (phải chia tay thôi).
+6|Bạn bè nói ngắn: ありがとう. Cảm ơn việc đã xong: ありがとうございました.|Gốc 有り難い: "khó mà có được" → quý nên biết ơn.
+7|Đáp lại lời cảm ơn, khá trang trọng. Bạn bè hay nói いえいえ.|Nghĩa gốc: "tôi có làm gì đâu".
+8|Dùng để xin lỗi nhẹ, gọi nhân viên, nhờ đường, có khi thay lời cảm ơn.|"Su-mi-ma-sen" = "chưa xong" (済みません): còn áy náy trong lòng.
+9|Xin lỗi với người thân quen. Ngắn hơn: ごめん.|Gốc 御免 (ngự miễn): "xin miễn tội cho".
+10|Chỉ nói ở lần gặp đầu tiên, mở đầu phần tự giới thiệu.|Có "hajime" 初め = "lần đầu", cùng họ với 始まる (bắt đầu).
+11|Câu kết khi tự giới thiệu hoặc khi nhờ vả. Đầy đủ: どうぞよろしくお願いします.|Yoroshii = "tốt": "mong mọi điều tốt đẹp".
+12|Nói trước khi ăn, cả khi ăn một mình. Không phải lời mời người khác ăn.|Itadaku = "kính cẩn nhận": nhận món ăn này.
+13|Nói sau khi ăn xong, cảm ơn người nấu hoặc người đãi.|ご馳走 = "bữa thịnh soạn". 馳走 vốn là "chạy ngược xuôi" lo bữa ăn.
+14|Người ra khỏi nhà nói. Người ở lại đáp いってらっしゃい.|行って + 来ます = "đi rồi về".
+15|Người ở lại nói với người đi.|Là lời đáp của いってきます: "đi rồi về nhé".
+16|Nói khi vừa về đến nhà. Người ở nhà đáp おかえりなさい.|Gốc 只今 = "ngay lúc này" → "vừa về đây".
+17|Người ở nhà nói với người mới về. Ngắn: おかえり.|Có 帰る (kaeru, về) bên trong: o-kaeri.
+18|Còn dùng khi nghe gọi tên, đưa đồ, hoặc ra hiệu "tôi đang nghe".|Gần âm "hai" trong tiếng Việt: nhớ "hai lần gật đầu".
+19|Lịch sự. Với bạn bè nói ううん. Kéo dài chữ "i": i-i-e.|Đừng nhầm いい (ii, tốt): いいえ có thêm "e" và là "không".
+20|Dùng khi gọi món, nhờ việc: コーヒーをお願いします.|願 (Nguyện) = nguyện vọng: "tôi xin nguyện vọng này".
+21|Vừa là "không sao", vừa là cách từ chối nhẹ: "tôi không cần đâu".|Hán Việt "đại trượng phu": người vững vàng → ổn cả.
+22|Thể quá khứ lịch sự của 分かる. Với khách nói かしこまりました.|分 (phân): "phân" rõ được là đã hiểu.
+23|Cũng đọc là れい (rei). Đọc số điện thoại thường dùng ゼロ hoặc れい.|"Zero" từ tiếng Anh. 零 có bộ 雨 (mưa): giọt mưa nhỏ xíu còn số 0.
+24|Đổi âm khi ghép: 一分 (ippun), 一本 (ippon), 一つ (hitotsu).|Một nét ngang = một. Âm "ichi" → "ít chi", ít nhất là 1.
+25|二人 đọc riêng là ふたり, 二日 là ふつか.|Hai nét ngang = hai. Hán Việt "nhị" gần âm "ni".
+26|Đổi âm phía sau: 三百 (sanbyaku), 三千 (sanzen), 三本 (sanbon).|Ba nét ngang = ba. "San" gần với "tam".
+27|Còn đọc し (shi), trùng âm 死 (chết) nên người Nhật hay tránh. 四時 đọc là よじ.|四 như khung cửa sổ bốn cạnh có rèm.
+28|Đọc đều là "go", ít đổi âm nên dễ ghép nhất.|"Go" → "gô": bàn cờ gô (vây) cũng đọc là "go".
+29|Đổi âm: 六百 (roppyaku), 六分 (roppun), 六本 (roppon).|"Lục" → "roku": tiếng Nhật không có âm "l" nên thành "r".
+30|Còn đọc しち (shichi). Bảy giờ là しちじ, tháng bảy là しちがつ.|Số may mắn 7: "na-na" như câu hát.
+31|Đổi âm: 八百 (happyaku), 八分 (happun). Số may mắn ở Nhật.|Chữ 八 xoè rộng xuống dưới → ngày càng phát đạt.
+32|Chín giờ là くじ (kuji), tháng chín là くがつ. Còn đọc く.|"Cửu" → "kyuu", đọc gần như nhau.
+33|Đổi âm: 十分 (juppun), 十本 (juppon). 十日 đọc là とおか.|Chữ thập 十 = mười. "Thập" → "juu".
+34|Đổi âm: 三百 (sanbyaku), 六百 (roppyaku), 八百 (happyaku).|百 = 一 (một) + 白 (trắng). Bách = trăm, như "bách hoá".
+35|Đổi âm: 三千 (sanzen), 八千 (hassen).|Hán Việt "thiên" trong "thiên lý" (nghìn dặm). Chữ 千 là 十 thêm một nét.
+36|Tiếng Nhật đếm theo vạn: 10.000 là 一万, 100.000 là 十万.|"Vạn" → "man". Tờ tiền to nhất của Nhật là 一万円.
+37|Người Nhật đọc là "en", không phải "yên". Bốn yên là よえん.|Hán Việt "viên" = tròn: đồng xu tròn. 円 cũng là "hình tròn".
+38|Đếm đồ vật nói chung khi không nhớ đơn vị đếm riêng.|"Hito" gặp lại ở 一人 (hitori, một người).
+39|Dùng gọi món rất tiện: コーヒーをふたつ (hai cà phê).|"Futa" gặp lại ở 二人 (futari, hai người).
+40|Có âm ngắt "tt": mit-tsu.|"Mi" = ba, như 三日 (mikka, ngày mùng ba).
+41|Có âm ngắt "tt": yot-tsu.|"Yo" = bốn, như 四時 (yoji) và よん (yon).
+42|Không có âm ngắt, đọc đủ ba nhịp: i-tsu-tsu.|Có hai chữ "tsu" liền nhau: "itsu-tsu", đừng nhầm いつ (khi nào).
+43|Có âm ngắt "tt": mut-tsu.|"Mu" = sáu, như 六日 (muika, ngày mùng sáu).
+44|Đọc thẳng từ なな (bảy) thêm "tsu".|Dễ nhất trong dãy: nana + tsu.
+45|Có âm ngắt "tt": yat-tsu.|"Ya" = tám, như 八百屋 (yaoya, tiệm rau).
+46|Dài nhất dãy: ko-ko-no-tsu.|"Koko" (ở đây) + "no-tsu": "chín cái ở đây này".
+47|Số cuối của dãy đếm này và không có "tsu". Từ 11 trở đi dùng じゅういち…|"Too" kéo dài: đếm đến mười là "to" rồi!
+48|Đọc なん trước です và đơn vị đếm (何時, 何人), đọc なに trước を, が.|Hán Việt "hà": "hà cớ gì" = cớ gì.
+49|Cách đọc riêng, không nói "ichinin". Cũng nghĩa là "một mình": 一人で.|Hito (người) + ri: hitori = một người.
+50|Cách đọc riêng. Từ ba người trở lên mới dùng "nin": 三人 (sannin).|"Futa" (hai) + ri = futari.
+51|Một nửa của cái gì đó: ケーキの半分 (nửa cái bánh).|半 (bán, nửa) + 分 (phân, phần) = phần nửa.
+52|Có thể đứng đầu câu: 今、何時ですか.|Hán Việt "kim": "kim cổ" = xưa nay.
+53|Cách đọc đặc biệt của cả cụm. Đọc こんにち thì trang trọng hơn, nghĩa là "ngày nay".|今 (nay) + 日 (ngày). Âm "kyou" có mặt trong Tokyo: Tou-kyou.
+54|Động từ đi kèm phải ở quá khứ: 昨日、行きました.|Đủ 3 nhịp ki-no-u. Nhớ "cũ" → kinou.
+55|Cũng đọc là あす (trang trọng hơn).|明 (minh, sáng) + 日 (ngày): trời sáng lại là ngày mai.
+56|Không cần trợ từ に: 毎日、勉強します.|毎 (mỗi) + 日 (ngày). Gặp lại 毎 ở 毎朝, 毎週.
+57|Buổi sáng nói chung. "Sáng nay" là 今朝 (kesa).|"A! sáng" → asa. Chữ 朝 có mặt trời (日) và mặt trăng (月) giao nhau.
+58|Khoảng giữa trưa, cũng chỉ ban ngày. Bữa trưa là 昼ご飯.|Hiru – yoru: cặp ngày và đêm, đều kết thúc bằng "ru".
+59|Buổi tối và đêm. 晩 (ban) cũng là tối nhưng thiên về đầu tối.|"Yoru" → "giờ ru" ngủ là buổi tối.
+60|Cách đọc đặc biệt, không đọc "ima asa".|今 + 朝 rút gọn: ke-sa, còn giữ "sa" của asa.
+61|"Tối nay". Còn gọi 今夜 (kon'ya).|Có ngay trong lời chào こんばんは.
+62|Đứng trước số giờ: 午前八時 (8 giờ sáng).|午 (Ngọ, giữa trưa) + 前 (trước) = trước trưa.
+63|Đứng trước số giờ: 午後三時 (3 giờ chiều).|午 (Ngọ) + 後 (sau) = sau trưa. "Go-go" lặp hai lần.
+64|Chỉ giờ trên đồng hồ. Chú ý 四時 (yoji), 七時 (shichiji), 九時 (kuji).|時 có 日 (mặt trời): xem mặt trời để biết giờ.
+65|Đổi giữa ふん và ぷん: 二分 (nifun), 三分 (sanpun), 十分 (juppun).|分 (phân) = chia nhỏ: giờ chia nhỏ thành phút.
+66|Đứng sau giờ: 三時半 = 3 giờ rưỡi.|半 trông như vật bị một nét dọc chẻ đôi → một nửa.
+67|Vừa là "thời gian", vừa đếm số tiếng: 二時間 = 2 tiếng.|時 + 間 (khoảng) = khoảng giờ. Khác 時 chỉ thời điểm.
+68|"Vào thứ Hai" thêm に: 月曜日に.|月 = mặt trăng. Monday cũng từ "Moon day".
+69|Nói ngắn 火曜 (kayou).|火 = lửa, sao Hoả. "Ka" → "cá nướng lửa" thứ Ba.
+70|Nói ngắn 水曜 (suiyou).|水 = nước, sao Thuỷ. "Thuỷ" → "sui".
+71|Nói ngắn 木曜 (mokuyou).|木 = cây, sao Mộc. "Mộc" → "moku".
+72|Nói ngắn 金曜 (kin'you).|金 = vàng, tiền, sao Kim: cuối tuần tiêu tiền.
+73|Nói ngắn 土曜 (doyou).|土 = đất, sao Thổ. "Thổ" → "do": thứ Bảy ra vườn làm đất.
+74|Ngày nghỉ. 日 xuất hiện hai lần và đọc hai cách: nichi và bi.|日 = mặt trời. Sunday cũng là "Sun day".
+75|今 đứng trước để nói "này": 今週, 今月, 今年.|Bộ ba tuần: 先週 (trước) – 今週 (này) – 来週 (sau).
+76|来 đứng trước để nói "tới": 来週, 来月, 来年.|来 (lai) = đến, như "tương lai": tuần sắp đến.
+77|先 đứng trước để nói "trước": 先週, 先月. Riêng năm ngoái là 去年.|先 (tiên) = trước, như "tổ tiên".
+78|月 ở đây đọc げつ. Khi nói tên tháng thì đọc がつ: 四月 (shigatsu).|今 (nay) + 月 (tháng).
+79|Đọc らいげつ, không đọc "raigatsu".|来 (lai, sắp đến) + 月 (tháng).
+80|Động từ đi kèm ở quá khứ. Tháng trước nữa là 先々月.|先 (tiên, trước) + 月 (tháng).
+81|Cách đọc đặc biệt, không đọc "konnen".|"Ko" (này, như kono) + "toshi" (năm) = kotoshi.
+82|Năm sau nữa là 再来年 (sarainen).|来 (lai, sắp đến) + 年 (niên, năm).
+83|Dùng 去, không dùng 先 như tuần và tháng.|去 (khứ) = đã qua, như "quá khứ".
+84|Không cần trợ từ に: 毎朝、走ります.|毎 (mỗi) + 朝 (sáng). Mỗi tối là 毎晩.
+85|Chúc mừng: お誕生日おめでとう.|誕生 (đản sinh) + 日: "Phật đản" cũng là chữ này.
+86|Danh từ của 休む. 夏休み = nghỉ hè, 昼休み = nghỉ trưa.|休 = 人 (người) dựa vào 木 (cây) để nghỉ.
+87|Câu hỏi về thời gian, không thêm に: いつ来ますか.|"It-su" → "ít khi": khi nào?
+88|Cách nói trung tính. Trang trọng hơn thì đọc わたくし. Hay được lược bỏ khi đã rõ.|私 (tư) = riêng tư: chuyện của riêng tôi.
+89|Người Nhật ít dùng, thường gọi tên + さん. Vợ cũng gọi chồng là あなた.|A-na-ta: cả ba nhịp đều kết thúc bằng "a".
+90|Chỉ người thứ ba là nam. Cũng nghĩa là "bạn trai", rõ hơn là 彼氏.|Âm "ka-re" như món cà ri (karee) nhưng ngắn hơn.
+91|Vừa là "cô ấy", vừa là "bạn gái". Nhờ ngữ cảnh mà hiểu.|彼 (kia) + 女 (nữ) = người nữ kia.
+92|Nhà có mấy người: 何人家族ですか.|家 (gia, nhà) + 族 (tộc) = gia tộc.
+93|Bố và mẹ của mình. Của người khác: ご両親.|両 (lưỡng) = hai, 親 (thân) = cha mẹ: hai đấng thân sinh.
+94|Nói về bố mình với người ngoài. Gọi trực tiếp thì dùng お父さん.|"Chi-chi" cho bố, "ha-ha" cho mẹ: cả hai đều lặp âm.
+95|Nói về mẹ mình với người ngoài. Gọi trực tiếp thì dùng お母さん.|"Ha-ha": nhớ mẹ hay cười "ha ha".
+96|Bố của người khác, hoặc gọi bố mình. Kéo dài "tou".|O-tou-san: "tou" của bố, "kaa" của mẹ. Có お và さん là kính trọng.
+97|Mẹ của người khác, hoặc gọi mẹ mình. Kéo dài "kaa".|母 vẽ người mẹ với hai chấm là bầu sữa.
+98|Nói về anh mình với người ngoài. Anh của người khác: お兄さん.|"A-ni" → "anh": cùng bắt đầu bằng "a", đuôi "i" là trai.
+99|Nói về chị mình với người ngoài. Chị của người khác: お姉さん.|Cặp ani – ane: đuôi "i" là anh, đuôi "e" là chị. 姉 có bộ 女 (nữ).
+100|Em trai của người khác: 弟さん.|Cặp otouto – imouto. "Oto" gợi 男 (otoko, con trai).
+101|Em gái của người khác: 妹さん.|妹 có bộ 女 (nữ). Đuôi "mouto" đi với "i".
+102|Anh của người khác, hoặc gọi anh mình. Cũng gọi thanh niên lạ.|"Nii" = anh, "nee" = chị. Kéo dài nguyên âm.
+103|Chị của người khác, hoặc gọi chị mình. Cũng gọi cô gái trẻ lạ.|"Nee" như tiếng "nè chị ơi".
+104|Chỉ anh chị em nói chung, gồm cả chị và em gái.|兄 (anh) + 弟 (em trai) = huynh đệ.
+105|Nói về ông mình với người ngoài. Gọi trực tiếp: おじいさん.|Cặp sofu – sobo: "fu" là phụ (ông), "bo" là mẫu (bà).
+106|Nói về bà mình với người ngoài. Gọi trực tiếp: おばあさん.|"Bo" có cùng gốc với "mẫu" 母, và gần âm "bà".
+107|Vừa là "trẻ con", vừa là "con của mình". Con người khác: お子さん.|子 (ko) = con, gặp lại ở 男の子, 女の子.
+108|Nói 男の人 thì lịch sự hơn 男 không.|男 = 田 (ruộng) + 力 (sức): người dùng sức ngoài đồng.
+109|Nói 女の人 thì lịch sự hơn 女 không.|Đừng nhầm おとこ và おんな: "onna" có "nn", nữ cũng có "n".
+110|Bé trai, cũng dùng cho thanh niên trẻ.|男 (nam) + の + 子 (con) = đứa con trai.
+111|Bé gái, cũng dùng cho cô gái trẻ.|女 (nữ) + の + 子 (con) = đứa con gái.
+112|Một người bạn cũng nói 友達, không cần số ít số nhiều.|友 (hữu) = "bằng hữu". "Tomo" cũng là bạn.
+113|Đọc にん khi đếm (三人), じん khi nói quốc tịch (日本人).|人 vẽ hai chân người đang bước.
+114|Gọi giáo viên, bác sĩ, luật sư. Không dùng để tự xưng nghề mình, khi đó nói 教師.|先 (trước) + 生 (sinh) = người sinh trước, đi trước.
+115|Thường chỉ sinh viên. Học sinh cấp 2, cấp 3 là 生徒 (seito).|Hán Việt "học sinh". 学 (gaku) + 生 (sei).
+116|Đi du học là 留学する.|留 (lưu, ở lại) + học sinh = lưu học sinh.
+117|Nói chung nhân viên. Kèm tên công ty thì dùng 社員.|会社 (công ty) + 員 (viên) = nhân viên. 員 gặp lại ở 店員.
+118|Gọi trực tiếp thì nói 先生, hoặc お医者さん.|医 (y) + 者 (giả, người) = người làm nghề y.
+119|Thân mật gọi お巡りさん (omawarisan).|警察 = "cảnh sát", 官 = quan. Đọc Hán Việt là ra ngay.
+120|Gọi nhân viên thì nói すみません, không gọi 店員.|店 (tiệm) + 員 (viên). 店 đọc riêng là みせ.
+121|Lịch sự hơn: 外国の方 (gaikoku no kata).|外国 (nước ngoài) + 人 (jin, người).
+122|Tên nước + 人 (じん) = người nước đó.|日本 (Nhật Bản) + 人 (nhân).
+123|Tên nước viết katakana + 人 (じん).|Be-to-na-mu: chữ "t" và "m" phải thêm nguyên âm.
+124|Vừa là "cơm", vừa là "bữa ăn". Lúa gạo chưa nấu là 米 (kome).|飯 (phạn): "phạn" là cơm. 飯 có bộ 食 (ăn).
+125|Nói ngắn 朝食 (choushoku) trong khách sạn.|朝 (sáng) + ご飯 (cơm): ghép thẳng.
+126|Từ mượn ランチ (lunch) cũng rất hay dùng.|昼 (trưa) + ご飯 (cơm).
+127|Còn gọi 夕ご飯 (yuugohan).|晩 (tối) + ご飯. "Ban" gặp lại ở 今晩, こんばんは.

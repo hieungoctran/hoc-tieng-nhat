@@ -129,6 +129,7 @@ export default function Keyboard() {
       if (e.key === '/') { const input = first(root, '.lookup-form input'); if (input) { take(); input.focus(); } return; }
       const k = e.key.toLowerCase();
       if (k === 's') return press(first(root, SOUND) ?? [...root.querySelectorAll<HTMLElement>('.talk-row.npc .talk-bubble')].at(-1));
+      if (k === 't') return press(first(root, '.word-tip > button'));
       if (k === 'b') return press(first(root, '.save-kanji button:not(.on)') ?? first(root, '.save-kanji button'));
     };
     const onFocus = (e: FocusEvent) => { if (e.target instanceof Element) last = { rect: e.target.getBoundingClientRect(), hash: location.hash }; };
@@ -173,6 +174,7 @@ const KEYS: [string[], string][] = [
   [['Space', '←', '→'], 'Thẻ từ: lật, chưa nhớ, đã nhớ'],
   [['⌫'], 'Xếp câu: bỏ mảnh cuối'],
   [['S'], 'Nghe lại'],
+  [['T'], 'Giải thích và mẹo nhớ ở đáp án'],
   [['B'], 'Lưu kanji ở đáp án'],
   [['/'], 'Tra câu ở Trang chủ'],
   [['?'], 'Mở bảng này'],

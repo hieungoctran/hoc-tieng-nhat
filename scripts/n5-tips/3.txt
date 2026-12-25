@@ -1,0 +1,116 @@
+237|Quần áo nói chung. Mặc áo: 着る, mặc quần: 履く.|Hán Việt "phục" → "fuku": y phục.
+238|Áo phông là Tシャツ. Áo sơ mi trắng đi làm: ワイシャツ.|Mượn "shirt". ワイシャツ từ "white shirt" đọc nhanh.
+239|Đội mũ dùng かぶる: 帽子をかぶる.|"Bou-shi" gần âm "mạo tử": 帽 (mũ) + 子.
+240|Đeo kính dùng かける: 眼鏡をかける.|眼 (mắt) + 鏡 (gương) = gương cho mắt. "Me" = mắt.
+241|Đeo đồng hồ tay: 時計をする. Đồng hồ tay: 腕時計.|時 (giờ) + 計 (đo) = máy đo giờ.
+242|Quên ví: 財布を忘れる.|財 (tài, tiền của) + 布 (vải) = túi vải đựng tiền.
+243|Khoá cửa: 鍵をかける.|Có bộ 金 (kim loại): chìa khoá bằng kim loại.
+244|お là cách nói lịch sự, gần như luôn đi kèm.|金 = vàng, kim loại. Đọc "kane" là tiền, "kin" là vàng.
+245|Có âm ngắt: kip-pu. Vé xem phim, hoà nhạc là チケット.|切 (cắt) + 符 (phiếu): vé bị bấm lỗ khi qua cửa.
+246|Gọi điện: 電話をかける. Di động: 携帯電話 hoặc スマホ.|電 (điện) + 話 (thoại): đọc Hán Việt là ra.
+247|Bật tivi: テレビをつける.|Cắt ngắn "televi(sion)": te-re-bi, "v" thành "b".
+248|Chụp bằng máy ảnh: カメラで撮る.|Mượn "camera", ba nhịp ngắn: ka-me-ra.
+249|Máy tính để bàn hoặc xách tay.|Cắt ghép: パーソナル + コンピューター → paso + kon.
+250|Bỏ vào tủ lạnh: 冷蔵庫に入れる.|冷 (lạnh) + 蔵 (cất) + 庫 (kho) = kho cất lạnh.
+251|Bàn học, bàn làm việc. Bàn ăn, bàn trà là テーブル.|机 có bộ 木 (gỗ): bàn bằng gỗ.
+252|Ngồi ghế: 椅子に座る. Đếm bằng 脚 (kyaku).|Hán Việt "ỷ tử": "ỷ" là dựa → ghế để dựa.
+253|Cửa kiểu Âu mở bản lề. Mở cửa: ドアを開ける.|Mượn "door": do-a.
+254|Mở cửa sổ: 窓を開ける. Bên cửa sổ: 窓側 (madogawa).|Gốc cổ "me-to" (mắt + cửa): cửa để nhìn ra.
+255|Đặt chỗ, ăn uống trên bàn này.|Mượn "table": tee-bu-ru, "l" thành "ru".
+256|Ngủ giường: ベッドで寝る. Nệm trải sàn là 布団 (futon).|Mượn "bed", có âm ngắt: bed-do.
+257|Hằng ngày hay chỉ "đèn điện": 電気を消す (tắt đèn).|電 (điện) + 気 (khí). 電 có bộ 雨 (mưa): sấm sét.
+258|Uống thuốc dùng 飲む: 薬を飲む, không dùng 食べる.|薬 = 艹 (cỏ) + 楽 (thoải mái): cỏ làm dễ chịu.
+259|Vật cụ thể, cầm được. Việc trừu tượng là こと.|Có trong 食べ物, 飲み物, 果物, 動物.
+260|Vật gần người nói, đứng một mình. Có danh từ theo sau thì dùng この.|Ko = gần tôi: kore, kono, koko.
+261|Vật gần người nghe. Có danh từ theo sau thì dùng その.|So = phía bạn: sore, sono, soko.
+262|Vật xa cả hai người. Có danh từ theo sau thì dùng あの.|A = đằng xa: are, ano, asoko.
+263|Hỏi chọn một trong từ ba thứ trở lên. Hai thứ thì dùng どちら.|Do = hỏi: dore, dono, doko.
+264|Đi bằng ô tô: 車で行く.|車 vẽ chiếc xe nhìn từ trên: trục giữa và hai bánh.
+265|Đi xe đạp: 自転車に乗る.|自 (tự) + 転 (quay) + 車 (xe) = xe tự mình quay.
+266|Lên tàu: 電車に乗る. Đi bằng tàu: 電車で行く.|電 (điện) + 車 (xe) = xe chạy điện.
+267|Cũng gọi メトロ ở Tokyo.|地下 (dưới đất) + 鉄 (sắt) = đường sắt dưới đất.
+268|Trạm xe buýt: バス停 (basutei).|Mượn "bus": ba-su. Đừng nhầm phòng tắm "bath" cũng là バス.
+269|Cửa sau taxi Nhật tự mở, khách không cần kéo.|Mượn "taxi": ta-ku-shii, "xi" thành "ku-shii".
+270|Lên máy bay: 飛行機に乗る.|飛 (bay) + 行 (đi) + 機 (máy) = máy bay đi.
+271|Chỉ tàu, thuyền trên nước. Tàu hoả là 電車 hoặc 汽車.|船 bên trái có 舟 (chiếc thuyền).
+272|Ga riêng cho tàu này có khi thêm 新: 新大阪.|新 (mới) + 幹線 (tuyến chính) = tuyến chính mới.
+273|Tắm rửa, giữ gìn cơ thể: 体にいい (tốt cho sức khoẻ).|体 = 人 (người) + 本 (gốc): gốc của con người.
+274|Đau đầu: 頭が痛い. Thông minh: 頭がいい.|Hán Việt "đầu". Bốn nhịp toàn nguyên âm "a": a-ta-ma.
+275|Rửa mặt: 顔を洗う.|"Ka-o": như mặt "cáu" thì ai cũng thấy.
+276|Mắt đẹp: 目がきれい. Thính, tinh mắt: 目がいい.|目 vẽ con mắt dựng đứng.
+277|Thính tai: 耳がいい.|耳 vẽ vành tai. "Mi-mi": hai âm giống nhau cho hai tai.
+278|Sổ mũi: 鼻水が出る.|Trùng âm với 花 (hoa): mũi (hana) ngửi hoa (hana).
+279|Há miệng: 口を開ける.|口 vẽ cái miệng mở. Ghép từ thành "guchi": 入口.
+280|Đánh răng: 歯を磨く. Nha sĩ: 歯医者.|"Ha": há miệng ra mới thấy răng.
+281|Rửa tay: 手を洗う.|手 vẽ bàn tay với các ngón.
+282|Chỉ cả chân lẫn bàn chân. Đôi giày đếm bằng 足 (soku).|足 dùng cho cả 遠足 (dã ngoại): đi bộ xa.
+283|Đói bụng: お腹が空いた (onaka ga suita).|"Naka" = bên trong: phần bên trong cơ thể.
+284|Tiếng người, con vật. Tiếng đồ vật là 音 (oto).|"Ko-e" → "có ê": ai đó lên tiếng.
+285|Đích đến dùng に hoặc へ: 学校に行く. Thể て: 行って.|行 vẽ ngã tư đường: nơi để đi.
+286|Động từ bất quy tắc: 来ます (kimasu), 来ない (konai).|Kuru – kimasu – konai: ku, ki, ko.
+287|Về nơi thuộc về mình: nhà, quê, đất nước. Chia nhóm 1 dù đuôi "eru".|"Kaeru" cũng là con ếch 蛙: bùa ếch cầu "bình an trở về".
+288|Nhóm 2: 食べます, 食べない. Vật ăn đi với を.|食 có phần trên như mái nhà, dưới là bát cơm.
+289|Dùng cho nước, rượu và cả thuốc: 薬を飲む.|"No-mu" → no nước. 飲 có 食 (ăn) bên trái.
+290|Xem phim, tivi, nhìn đều dùng: 映画を見る.|見 = 目 (mắt) có hai chân chạy đi nhìn.
+291|Nghe: 音楽を聞く. Hỏi: 先生に聞く.|聞 = 耳 (tai) áp vào 門 (cửa) để nghe.
+292|Đọc sách, báo: 本を読む. Thể て: 読んで.|読 có bộ 言 (lời): đọc thành lời.
+293|Viết chữ. Vẽ tranh cũng là かく nhưng viết 描く.|書 = cây bút cầm tay trên trang giấy. Trong 図書館, 辞書.
+294|Nói chuyện với ai: 友達と話す.|話 = 言 (lời) + 舌 (lưỡi): dùng lưỡi nói.
+295|Nói ra một câu cụ thể: 「はい」と言う. Đọc là "yuu".|言 vẽ miệng 口 và các vạch lời nói bay lên.
+296|Thể て: 買って. Mua ở đâu dùng で: 店で買う.|買 có 貝 (vỏ sò): xưa vỏ sò là tiền.
+297|Trái nghĩa của 買う. Bán hết: 売り切れ.|"Kau" mua – "uru" bán. Biển 売り切れ = hết hàng.
+298|Gặp ai dùng に: 友達に会う, không dùng を.|"A-u": gặp nhau "a, ủa!" ngạc nhiên.
+299|Đợi ai dùng を: 友達を待つ. Xin chờ: 待ってください.|待 có 寺 (chùa): chờ nhau trước cổng chùa.
+300|Cầm trong tay hoặc sở hữu. Trạng thái: 持っています.|持 có bộ 手 (tay) bên trái: cầm bằng tay.
+301|Lấy đồ, lấy điểm: 塩を取ってください (lấy hộ lọ muối).|取 = 耳 (tai) + 又 (tay): đưa tay lấy.
+302|Dùng đồ vật: パソコンを使う. Thể て: 使って.|Hán Việt "sử" = sử dụng. Có 人 (người) bên trái.
+303|Nấu món, làm đồ: 料理を作る.|作 (tác) như "tác phẩm": làm ra.
+304|Dạy ai: người học đi với に. Cũng là "chỉ đường, cho biết".|教 (giáo) như "giáo viên": người dạy.
+305|Học có người dạy: 先生に習う. Tự học thì dùng 勉強する.|習 = 羽 (lông cánh): chim non tập bay.
+306|Danh từ 勉強 + する.|Hán Việt "miễn cưỡng": học bài đôi khi phải cố ép mình!
+307|Đi với が: 日本語が分かる, không dùng を.|分 (phân): phân ra từng phần là hiểu.
+308|"Tôi biết" nói 知っています. "Tôi không biết" nói 知りません.|知 (tri) như "tri thức".
+309|Nêu ý kiến: ～と思います.|思 = 田 (ruộng) + 心 (tim): lòng nghĩ về ruộng.
+310|Mấy giờ dậy: 六時に起きる. Nhóm 2.|起 có 走 (chạy): dậy là chạy đi ngay.
+311|Đi ngủ, nằm. Nhóm 2: 寝ます.|"Neru" gần âm "nệm": lên nệm là ngủ.
+312|Nơi làm việc dùng で: 会社で働く.|働 = 人 (người) + 動 (động): người vận động là làm việc.
+313|Nghỉ học, nghỉ làm: 学校を休む.|休 = 人 (người) tựa 木 (cây).
+314|Tự bắt đầu: 授業が始まる, dùng が. Ai đó bắt đầu việc gì: 始める.|Đuôi "aru" thường là tự xảy ra. Cùng họ với はじめまして.
+315|Tự kết thúc: 仕事が終わる. Làm cho xong: 終える.|"O-wa-ru" → "ồ, oà" hết rồi. 終 (chung) như "chung kết".
+316|Mở cái gì đó, dùng を: 窓を開ける. Tự mở: 開く (aku).|"A" mở miệng, "akeru" là mở. 開 có 門 (cửa).
+317|Đóng cái gì đó: ドアを閉める. Tự đóng: 閉まる.|"Shi" miệng khép lại: shimeru là đóng.
+318|Bật đèn, máy: 電気をつける. Trái nghĩa: 消す.|Tsukeru nghĩa gốc là "gắn vào": gắn điện vào máy.
+319|Tắt đèn, máy, và xoá chữ. Trái nghĩa: つける.|Cục tẩy là 消しゴム (keshigomu): "cao su để xoá".
+320|Vào đâu dùng に: 部屋に入る. Vào bồn tắm: お風呂に入る. Chia nhóm 1.|入 ngược chiều với 人: hai nét như lối đi vào.
+321|Ra khỏi đâu dùng を: 家を出る. Lối ra: 出口.|出 như mầm cây đâm ra khỏi đất.
+322|Ra khỏi nhà để đi đâu đó có việc: 買い物に出かける.|出る (ra) + かける: ra rồi đi luôn.
+323|Lên xe, tàu dùng に: 電車に乗る.|"No-ru" → "nào, ru" lên xe. Chỗ lên xe: 乗り場.
+324|Xuống xe dùng を: バスを降りる.|降 cũng là chữ trong 雨が降る: đều là đi xuống.
+325|Đứng dậy, đứng: 立ってください.|立 vẽ người đứng dang chân trên mặt đất.
+326|Ngồi vào đâu dùng に: 椅子に座る.|座 có hai 人 (người) ngồi trên 土 (đất) dưới mái nhà.
+327|Đi bộ đến: 歩いて行く.|歩 = 止 (dừng) + 少 (ít): ít khi dừng, cứ bước tiếp.
+328|Chạy. Chia nhóm 1 dù đuôi "iru": 走ります.|走 vẽ người vung tay, bước dài.
+329|Bơi ở đâu dùng で: 海で泳ぐ. Thể て: 泳いで.|泳 = 氵 (nước) + 永 (mãi): ở mãi trong nước.
+330|Chơi, đi chơi. Chơi thể thao dùng する, chơi nhạc cụ dùng 弾く.|遊 (du) như "du ngoạn".
+331|Hát bài hát: 歌を歌う. Danh từ 歌 (uta) = bài hát.|歌 (ca) như "ca hát". Uta → utau.
+332|Sống ở đâu dùng に và thể ています: 東京に住んでいます.|住 = 人 (người) + 主 (chủ): người làm chủ chỗ ở.
+333|Mặc đồ phần thân trên hoặc cả người: シャツを着る. Nhóm 2: 着ます.|着物 (kimono) = đồ để mặc.
+334|Cởi quần áo, giày, mũ: 靴を脱ぐ.|"Nu-gu": gần âm "nude".
+335|Đồ mặc từ thắt lưng xuống: quần, giày, tất.|Áo dùng 着る, mũ dùng かぶる, kính dùng かける.
+336|Rất nhiều nghĩa: 電話をかける (gọi điện), 眼鏡をかける (đeo kính), 鍵をかける (khoá).|Nghĩa gốc "treo, móc lên": kính móc lên tai, điện thoại xưa treo tường.
+337|Rửa tay, rửa bát. Giặt đồ: 洗濯する.|洗 = 氵 (nước) + 先 (trước): dùng nước trước đã.
+338|Mượn từ ai dùng に: 友達に本を借りる. Nhóm 2.|Cặp kariru – kasu: "kariru" tôi mượn vào, "kasu" tôi cho ra.
+339|Cho ai mượn dùng に: 友達に本を貸す.|貸 có 貝 (tiền): đưa tiền, đồ cho người khác mượn.
+340|Tôi cho người khác. Người khác cho tôi thì là くれる.|Gốc 上げる "đưa lên": dâng lên cho người ta.
+341|Nhận từ ai dùng に hoặc から: 父にもらう.|Mo-ra-u: mở (mo) quà ra (ra) khi nhận.
+342|Cùng âm với 取る (lấy). Chụp ảnh viết 撮る.|撮 có bộ 手 (tay): lấy hình bằng tay cầm máy.
+343|Hút thuốc: たばこを吸う. Hít vào: 息を吸う.|"Suu": tiếng hút "xuu" qua ống hút.
+344|Chia nhóm 1: 切ります. Khác 着る (mặc) là nhóm 2: 着ます.|切 có 刀 (dao) bên phải: dùng dao cắt.
+345|Dán tem, dán giấy: 切手を貼る.|Cùng âm với 春 (mùa xuân): Tết dán câu đối.
+346|Đồ vật, cây cối, sự kiện: 本がある. Phủ định là ない.|Aru: vật không tự đi. Iru: có sự sống, tự đi được.
+347|Người, động vật: 猫がいる. Nhóm 2: います, いない.|"I" như trong 犬 (inu): con chó thì dùng いる.
+348|Bất quy tắc: します, しない, して. Ghép danh từ: 勉強する.|Chỉ có hai động từ bất quy tắc: する và 来る.
+349|Tốn thời gian, tiền: 一時間かかる, 千円かかる.|"Kakaru" kéo dài lê thê như thời gian bị mắc lại.
+350|Đi với が: お金が要る. Chia nhóm 1: 要ります. Khác いる (có).|要 (yếu) như "cần yếu, thiết yếu".
+351|Nói "mệt quá" dùng 疲れた. Lời chào sau giờ làm: お疲れさま.|"Tsu-ka-re": 疲 có bộ 疒 (bệnh): mệt như ốm.
+352|Mưa, tuyết rơi: 雨が降る. Đồ vật rơi là 落ちる.|降 cũng đọc おりる (xuống xe): mưa từ trời "xuống".
