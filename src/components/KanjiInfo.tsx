@@ -24,7 +24,7 @@ export function KanjiReadings({ k }: { k: Kanji }) {
   return <div className="kj-box"><Readings label="Âm on" list={k.on} /><Readings label="Âm kun" list={k.kun} /></div>;
 }
 
-// The parts a kanji is built from, and the trick that ties them together. Kanji outside the lessons have neither.
+// The parts a kanji is built from, and the trick that ties them together.
 export function KanjiParts({ k }: { k: Kanji }) {
   if (!k.parts) return null;
   const parts = kanjiParts(k);

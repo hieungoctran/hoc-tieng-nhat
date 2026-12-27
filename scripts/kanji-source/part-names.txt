@@ -87,7 +87,7 @@
 帚|TRỬU|cây chổi
 羊|DƯƠNG|con cừu
 癶|BÁT|hai bàn chân
-罒|VÕNG|cái lưới
+罒|VÕNG|cái lưới; con mắt nằm ngang
 糸|MỊCH|sợi tơ, chỉ
 勿|VẬT|đừng
 斗|ĐẨU|cái đấu đong
@@ -113,3 +113,123 @@
 門|MÔN|cánh cửa
 干|CAN|phơi khô
 ⻌|SƯỚC|bước đi
+丁|ĐINH|cái đinh; ngã ba đường
+爫|TRẢO|bàn tay úp xuống
+乚|ẤT|nét cong
+氐|ĐỂ|cái đáy
+列|LIỆT|xếp hàng
+共|CỘNG|cùng nhau
+更|CANH|thay đổi
+憂|ƯU|lo buồn
+令|LỆNH|ra lệnh
+衤|Y|quần áo
+衣|Y|quần áo
+害|HẠI|gây hại
+且|THẢ|chồng lên
+矛|MÂU|cây thương
+戈|QUA|cây giáo
+尃|PHU|trải rộng
+厂|HÁN|vách đá
+敢|CẢM|dám
+彡|SAM|lông, tóc
+及|CẬP|chạm tới
+亥|HỢI|giờ Hợi
+侯|HẦU|hầu tước
+豆|ĐẬU|hạt đậu
+契|KHẾ|giao ước
+袁|VIÊN|áo dài
+曽|TẰNG|chồng nhiều lớp
+亦|DIỆC|lại, cũng
+昏|HÔN|chạng vạng
+兼|KIÊM|kiêm nhiệm
+寸|THỐN|tấc; bàn tay
+疋|SƠ|bàn chân
+各|CÁC|mỗi, từng
+叔|THÚC|chú
+丬|TƯỜNG|cái giường
+巾|CÂN|cái khăn
+冒|MẠO|trùm lên
+廷|ĐÌNH|triều đình
+隶|ĐÃI|bắt kịp
+廾|CỦNG|hai tay nâng
+殳|THÙ|tay cầm gậy
+皮|BÌ|da
+忄|TÂM|trái tim, tấm lòng
+奴|NÔ|nô lệ
+曼|MẠN|kéo dài
+貫|QUÁN|xuyên suốt
+虍|HÔ|con hổ
+戸|HỘ|cánh cửa
+甲|GIÁP|vỏ cứng
+旨|CHỈ|ngon; ý chính
+圭|KHUÊ|ngọc quý
+奐|HOÁN|rực rỡ
+啇|ĐÍCH|cái gốc
+叚|GIẢ|mượn
+爰|VIÊN|kéo tới
+雲|VÂN|đám mây
+奇|KỲ|kỳ lạ
+喬|KIỀU|cao
+幾|KỶ|bao nhiêu
+禽|CẦM|chim chóc
+谷|CỐC|thung lũng
+亏|KHUY|thiếu hụt
+夬|QUÁI|dứt khoát
+永|VĨNH|mãi mãi
+肖|TIÊU|nhỏ dần
+斉|TỀ|đều, đủ
+咸|HÀM|tất cả
+巷|HẠNG|ngõ phố
+能|NĂNG|tài năng
+犭|KHUYỂN|con thú
+苗|MIÊU|mạ non
+求|CẦU|tìm kiếm
+釆|BIỆN|phân loại
+叟|TẨU|ông lão
+成|THÀNH|làm thành
+民|DÂN|người dân
+宛|UYỂN|uốn cong
+申|THÂN|thưa, trình
+示|THỊ|bàn thờ
+夭|YÊU|nghiêng mình
+付|PHÓ|gắn vào
+即|TỨC|ngay lập tức
+唐|ĐƯỜNG|nhà Đường
+勺|CHƯỚC|cái muôi
+此|THỬ|này
+召|TRIỆU|gọi đến
+吉|CÁT|may mắn
+泉|TUYỀN|dòng suối
+勹|BAO|bao bọc
+凶|HUNG|hiểm, dữ
+兌|ĐOÁI|đổi
+舛|SUYỄN|hai bàn chân
+舟|CHU|chiếc thuyền
+采|THẢI|hái
+洛|LẠC|sông Lạc
+臣|THẦN|bề tôi
+朮|TRUẬT|cây thuốc
+保|BẢO|giữ gìn
+志|CHÍ|chí hướng
+延|DIÊN|kéo dài
+秀|TÚ|giỏi, xuất sắc
+射|XẠ|bắn
+敬|KÍNH|kính cẩn
+義|NGHĨA|việc nghĩa
+才|TÀI|tài năng
+辰|THẦN|giờ Thìn
+侖|LUÂN|thứ tự
+卬|NGANG|ngẩng lên
+牙|NHA|răng nanh
+⻏|ẤP|làng xóm
+垂|THÙY|thả xuống
+酉|DẬU|bình rượu
+夋|THOAN|đi thong thả
+竟|CÁNH|cuối cùng
+皆|GIAI|tất cả
+争|TRANH|tranh giành
+革|CÁCH|da thuộc
+彦|NGẠN|chàng trai đẹp
+原|NGUYÊN|đồng cỏ; gốc
+麻|MA|cây gai
+鬼|QUỶ|ma quỷ

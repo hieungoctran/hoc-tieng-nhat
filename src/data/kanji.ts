@@ -27,7 +27,7 @@ const byChar = new Map(KANJI_LESSONS.flatMap((l) => l.chars).map((k) => [k.c, k]
 
 // Kanji of the app's vocabulary that no lesson teaches (scripts/kanji-source/extra.mjs). They can be saved from an
 // answer and practised; their example words are the app's own words.
-const extra = EXTRA as unknown as Record<string, [hv: string, vi: string]>;
+const extra = EXTRA as unknown as Record<string, [hv: string, vi: string, tip: string, parts: string[]]>;
 export const isExtraKanji = (c: string) => c in extra;
 function extraKanji(c: string): Kanji | undefined {
   if (!isExtraKanji(c)) return undefined;
@@ -36,7 +36,7 @@ function extraKanji(c: string): Kanji | undefined {
     const jp = w.kanji ?? w.jp;
     if (jp.includes(c) && !words.has(jp)) words.set(jp, { jp, kana: w.kana, vi: w.vi, audio: w.id });
   }
-  const k = { c, hv: extra[c][0], vi: extra[c][1], on: [], kun: [], tip: '', words: [...words.values()].slice(0, 3) };
+  const k = { c, hv: extra[c][0], vi: extra[c][1], on: [], kun: [], tip: extra[c][2], parts: extra[c][3], words: [...words.values()].slice(0, 3) };
   byChar.set(c, k);
   return k;
 }

@@ -1,4 +1,4 @@
-// kanji.txt + parts.txt (字|its parts, * = also hints at the sound; empty = learnt whole) -> src/data/kanji.json,
+// kanji.txt + parts.txt and extra-parts.txt for the kanji of extra.mjs (字|its parts, * = also hints at the sound; empty = learnt whole) -> src/data/kanji.json,
 // part-names.txt (part|ÂM|nghĩa) -> src/data/kanjiParts.json, and checks it against the stroke data and kuromoji's readings.
 import fs from 'node:fs';
 import kuromoji from 'kuromoji';
@@ -27,7 +27,10 @@ for (const c of Object.keys(strokes)) if (!seen.has(c)) throw new Error('missing
 for (const c of seen) if (!strokes[c]) throw new Error('no strokes ' + c);
 // every part has a name (its own, or the one it has as a kanji) and appears in the memory trick
 const extra = JSON.parse(fs.readFileSync('src/data/kanjiExtra.json', 'utf8')), names = {}, bad = [];
-for (const k of all) {
+const outside = new Map(rows('extra-parts.txt').map(([c, p, tip]) => [c, { c, tip, parts: p ? p.split(' ') : [] }]));   // see extra.mjs
+for (const c of Object.keys(extra)) if (!outside.has(c)) bad.push(`${c}: no line in extra-parts.txt`);
+for (const c of outside.keys()) if (!extra[c]) bad.push(`${c}: not an extra kanji`);
+for (const k of [...all, ...outside.values()]) {
   if (!k.parts) { bad.push(`${k.c}: no line in parts.txt`); continue; }
   for (const p of k.parts.map((x) => x.replace('*', ''))) {
     const kj = all.find((x) => x.c === p), n = named.get(p) ?? (kj ? [kj.hv, kj.vi] : extra[p]);
