@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { blip } from '../lib/audio';
-import { BOX, grade, lengthOf, pathPoints, type Pt, type Verdict } from '../lib/strokes';
+import { BOX, closest, grade, lengthOf, pathPoints, slipsAllowed, type Pt, type Verdict } from '../lib/strokes';
 
 const HINTS: Record<Exclude<Verdict, 'ok'>, string> = {
   order: 'Sai thứ tự nét',
@@ -20,9 +20,11 @@ function numberSpots(strokes: string[]): Pt[] {
 }
 
 // Square writing area. mode "trace": the whole kanji is shown with every stroke numbered, and the next stroke is marked with its start and direction.
-// mode "memory": empty square; writing out of order, or missing the same stroke 3 times, fails the kanji and shows that stroke.
-export function WritingPad({ strokes, mode, onDone }: { strokes: string[]; mode: 'trace' | 'memory'; onDone: (clean: boolean) => void }) {
-  const [next, setNext] = useState(0);
+// mode "memory": empty square. Up to slipsAllowed strokes may be wrong: they are taken without a word and the kanji still passes.
+// After that, writing out of order, or missing the same stroke 3 times, fails the kanji and shows that stroke.
+export function WritingPad({ strokes, mode, onDone }: { strokes: string[]; mode: 'trace' | 'memory'; onDone: (pass: boolean, slips: number) => void }) {
+  const [written, setWritten] = useState<number[]>([]);   // strokes on the pad; a swapped one can come before its turn
+  const [slips, setSlips] = useState(0);
   const [line, setLine] = useState<Pt[]>([]);
   const [misses, setMisses] = useState(0);
   const [failed, setFailed] = useState(false);
@@ -30,7 +32,9 @@ export function WritingPad({ strokes, mode, onDone }: { strokes: string[]; mode:
   const [note, setNote] = useState<{ text: string; bad: boolean; id: number } | null>(null);
   const svg = useRef<SVGSVGElement>(null);
   const pen = useRef<{ id: number; pts: Pt[] } | null>(null);
-  const done = next >= strokes.length;
+  const left = strokes.map((_, i) => i).filter((i) => !written.includes(i));
+  const next = left[0] ?? strokes.length;
+  const done = !left.length;
   const guide = mode === 'trace' || reveal;
 
   const at = (e: { clientX: number; clientY: number }): Pt => {
@@ -56,11 +60,16 @@ export function WritingPad({ strokes, mode, onDone }: { strokes: string[]; mode:
     const pts = pen.current.pts;
     cancel();
     if (lengthOf(pts) < 3) return;   // an accidental tap
-    const v = grade(pts, strokes, next, mode === 'memory');
-    if (v === 'ok') {
+    const shapes = left.map((i) => strokes[i]);
+    const v = grade(pts, shapes, 0, mode === 'memory');
+    const slip = v !== 'ok' && mode === 'memory' && !failed && slips < slipsAllowed(strokes.length);
+    if (v === 'ok' || slip) {
       navigator.vibrate?.(12);
-      setNote(null); setMisses(0); setReveal(false); setNext(next + 1);
-      if (next + 1 === strokes.length) { blip(failed ? 'bad' : 'good'); onDone(!failed); }
+      const total = slips + (slip ? 1 : 0);
+      setSlips(total);
+      setNote(null); setMisses(0); setReveal(false);
+      setWritten([...written, v === 'order' ? left[closest(pts, shapes, true)] : next]);
+      if (left.length === 1) { blip(failed ? 'bad' : 'good'); onDone(!failed, total); }
       return;
     }
     const m = misses + 1;
@@ -78,7 +87,7 @@ export function WritingPad({ strokes, mode, onDone }: { strokes: string[]; mode:
         onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={cancel}>
         <path className="kj-cross" d={`M${BOX / 2} 0V${BOX}M0 ${BOX / 2}H${BOX}`} />
         {mode === 'trace' && strokes.map((d, i) => <path key={i} className="kj-ghost" d={d} />)}
-        {strokes.slice(0, next).map((d, i) => <path key={i} className="kj-ink" d={d} />)}
+        {written.map((i) => <path key={i} className="kj-ink" d={strokes[i]} />)}
         {mode === 'trace' && strokes.map((_, i) => {
           if (i <= next) return null;
           const [x, y] = spots[i];
@@ -96,8 +105,8 @@ export function WritingPad({ strokes, mode, onDone }: { strokes: string[]; mode:
       </svg>
       <div className="kj-pad-foot">
         {note ? <span key={note.id} className="kj-note bad">{note.text}</span>
-          : <span className="kj-note">{done ? (failed ? 'Chữ này cần ôn thêm' : 'Đủ nét, đúng thứ tự 🎉') : mode === 'trace' ? 'Bắt đầu từ chấm đỏ, viết theo nét chạy' : 'Viết từng nét theo đúng thứ tự'}</span>}
-        {(mode === 'trace' || done) && <span className="kj-count">Nét {Math.min(next, strokes.length)}/{strokes.length}</span>}
+          : <span className="kj-note">{done ? (failed ? 'Chữ này cần ôn thêm' : slips ? 'Đạt rồi 🎉' : 'Đủ nét, đúng thứ tự 🎉') : mode === 'trace' ? 'Bắt đầu từ chấm đỏ, viết theo nét chạy' : 'Viết từng nét theo đúng thứ tự'}</span>}
+        {(mode === 'trace' || done) && <span className="kj-count">Nét {written.length}/{strokes.length}</span>}
       </div>
     </div>
   );

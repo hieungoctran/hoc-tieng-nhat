@@ -18,12 +18,13 @@ const savedNow = () => {
 };
 
 // Write kanji from memory: a lesson, one kanji, the bookmarked ones, or (with none of these) today's reviews.
-// Right order and every stroke = pass. A missed kanji comes back at the end of the round until it is written cleanly.
+// More than 80% of the strokes right = pass. A missed kanji comes back at the end of the round until it is written cleanly.
 export default function KanjiTest({ lesson, single, saved }: { lesson?: KanjiLesson; single?: Kanji; saved?: boolean }) {
   const [list, setList] = useState<Kanji[]>(() => single ? [single] : lesson ? shuffle(lesson.chars) : saved ? savedNow() : dueNow());
   const [queue, setQueue] = useState(list);
   const [missed, setMissed] = useState<string[]>([]);
   const [result, setResult] = useState<null | boolean>(null);
+  const [slips, setSlips] = useState(0);
   const [turn, setTurn] = useState(0);
   const { data, error, retry } = useStrokes(list.some((k) => isExtraKanji(k.c)));
   const home = lesson ?? (single && lessonOf(single.c));
@@ -54,8 +55,8 @@ export default function KanjiTest({ lesson, single, saved }: { lesson?: KanjiLes
   const k = queue[0];
   const strokes = data?.[k.c];
   const retrying = missed.includes(k.c);
-  const onDone = (clean: boolean) => {
-    setResult(clean);
+  const onDone = (clean: boolean, wrong: number) => {
+    setResult(clean); setSlips(wrong);
     actions.logActivity();
     actions.kanjiTested(k.c, clean);
     if (clean) { actions.claim('quiz', `kanji-write:${k.c}`); actions.quest('kanji'); }
@@ -84,7 +85,7 @@ export default function KanjiTest({ lesson, single, saved }: { lesson?: KanjiLes
       {result === null ? (isExtraKanji(k.c) ? <div className="kj-box kj-hint"><span className="jp">{k.words[0].kana}</span><small>{k.words[0].vi}</small></div> : <KanjiReadings k={k} />)
         : <div className={`gp-feedback ${result ? 'ok' : 'no'}`}>
             <b>{result ? '✓ Đạt!' : 'Chưa đạt'}</b>
-            <span>{result ? (retrying ? 'Lần này đúng rồi. Mai sẽ ôn lại chữ này.' : 'Đủ nét và đúng thứ tự.') : 'Xem lại thứ tự nét ở trên, lát nữa chữ này sẽ quay lại.'}</span>
+            <span>{result ? (retrying ? 'Lần này đúng rồi. Mai sẽ ôn lại chữ này.' : slips ? 'Bạn viết đúng hơn 80% số nét.' : 'Đủ nét và đúng thứ tự.') : 'Xem lại thứ tự nét ở trên, lát nữa chữ này sẽ quay lại.'}</span>
             {k.tip && <span>💡 {k.tip}</span>}
           </div>}
       <div className="kj-actions">

@@ -80,6 +80,15 @@ function distance(drawn: Pt[], ref: Pt[], loose: boolean): number {
   );
 }
 
+// Writing from memory passes with more than 80% of the strokes right: how many of n may be wrong.
+export const slipsAllowed = (n: number) => Math.floor((n - 1) / 5);
+
+// Which of the strokes the drawn line looks most like.
+export function closest(drawn: Pt[], strokes: string[], loose: boolean): number {
+  const far = strokes.map((d) => distance(drawn, pathPoints(d), loose));
+  return far.indexOf(Math.min(...far));
+}
+
 export type Verdict = 'ok' | 'order' | 'reverse' | 'shape';
 
 // Grades one drawn line against stroke number `next` (0-based) of the kanji.

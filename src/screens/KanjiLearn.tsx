@@ -27,7 +27,7 @@ export default function KanjiLearn({ lesson, single }: { lesson?: KanjiLesson; s
           <div className="kj-end-emoji">✍️</div>
           <h1>Đã viết xong {list.length} chữ theo mẫu!</h1>
           <p className="kj-end-chars jp">{list.map((k) => k.c).join(' ')}</p>
-          <p className="muted">Giờ thử tự viết lại, không có mẫu. Đúng thứ tự và đủ nét thì chữ được đánh dấu là đã thuộc.</p>
+          <p className="muted">Giờ thử tự viết lại, không có mẫu. Viết đúng hơn 80% số nét thì chữ được đánh dấu là đã thuộc.</p>
           <div className="stack">
             <button className="btn big primary" onClick={() => go(`/kanji/test/${home?.id ?? 'saved'}`)}>🧠 Kiểm tra ngay</button>
             <button className="btn big ghost" onClick={back}>Để sau</button>
