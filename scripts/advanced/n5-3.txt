@@ -1,0 +1,91 @@
+371|f|Gió giật, bạn không mở nổi ô.|今日は風が{強い}です。|Hôm nay gió mạnh.
+372|f|Đội bạn thua trận nào cũng thua.|このチームは{弱い}ですから、いつも負けます。|Đội này yếu nên luôn thua.
+373|f|Công viên đủ chỗ cho mọi người chạy nhảy.|この公園は{広い}ですね。|Công viên này rộng nhỉ.
+374|f|Phòng chỉ 6 mét vuông.|私の部屋は{狭い}ですから、ベッドがありません。|Phòng tôi hẹp nên không có giường.
+375|f|Mùa hè 38 độ.|今日は{暑い}ですから、エアコンをつけましょう。|Hôm nay nóng, bật điều hòa đi.
+376|f|Mùa đông âm 5 độ.|外は{寒い}ですから、コートを着ます。|Ngoài trời lạnh nên tôi mặc áo khoác.
+377|f|Trà vừa rót, còn bốc khói.|お茶が{熱い}ですから、気をつけてください。|Trà nóng, cẩn thận nhé.
+378|f|Bạn vừa lấy nước từ tủ lạnh ra.|{冷たい}水をください。|Cho tôi nước lạnh.
+379|f|Tháng tư, nắng nhẹ dễ chịu, không còn lạnh.|春は{暖かい}です。|Mùa xuân ấm áp.
+380|f|Hết hè, gió thu dễ chịu, không còn nóng.|秋は{涼しい}です。|Mùa thu mát mẻ.
+381|f|Phòng có cửa sổ to, nhiều nắng.|この部屋は窓が大きくて、{明るい}です。|Phòng này cửa sổ to và sáng sủa.
+382|f|Mất điện, không thấy gì.|部屋が{暗い}ですから、電気をつけてください。|Phòng tối, bật đèn lên đi.
+383|a|Bạn ăn thử món mẹ Yuki nấu, thấy rất ngon.|味はどうですか？|Vị thế nào?|とても{おいしい}です。|umai desu
+384|f|Món này dở quá, bạn không ăn nổi.|このスープは{まずい}ですから、飲みません。|Canh này dở nên tôi không uống.
+385|f|Bánh có nhiều đường.|このケーキはとても{甘い}です。|Bánh này rất ngọt.
+386|f|Bạn ăn cà ri cho nhiều ớt, phải uống nước.|このカレーは{辛い}ですから、水をください。|Cà ri này cay, cho tôi nước.
+387|f|Quyển truyện hay đến mức bạn đọc một mạch.|この本は{面白い}ですから、読んでください。|Quyển sách này thú vị, hãy đọc đi.
+388|f|Bạn mình rủ xem một phim ai cũng chê dở.|この映画は{つまらない}ですから、見ません。|Phim này chán nên tôi không xem.
+# n5-l26
+389|f|Bạn chơi với bạn bè cả ngày, cười suốt.|友達と遊ぶのは{楽しい}です。|Chơi với bạn bè rất vui.
+390|a|Bạn có ba cuộc họp, không rảnh.|今日、時間がありますか？|Hôm nay bạn có thời gian không?|いいえ、{忙しい}です。|isogashii desu; sumimasen, isogashii desu
+391|f|Đề thi khiến cả lớp trượt.|テストは{難しい}ですから、たくさん勉強します。|Bài kiểm tra khó nên tôi học nhiều.|muzukashii
+392|f|Bài này em lớp một cũng làm được.|この問題は{易しい}ですから、すぐわかります。|Bài này dễ nên hiểu ngay.|kantan
+393|f|Bà không bao giờ mắng, luôn cho kẹo.|おばあさんはいつも{優しい}です。|Bà lúc nào cũng hiền.
+394|f|Bạn thấy chú cún con tròn xoe mắt.|この犬は小さくて{可愛い}ですね。|Con chó này nhỏ và dễ thương nhỉ.
+395|f|Hàng xóm mở nhạc ầm ầm lúc nửa đêm.|隣の部屋が{うるさい}ですから、寝られません。|Phòng bên ồn nên tôi không ngủ được.
+396|f|Thầy giáo mới chỉ 24 tuổi.|新しい先生は二十四歳で、{若い}です。|Thầy giáo mới hai mươi tư tuổi, còn trẻ.
+397|f|Thân cây to, ba người ôm không xuể.|この木は{太い}ですね。|Cái cây này to nhỉ.
+398|f|Cô người mẫu gầy, ngón tay thon.|モデルの足は{細い}です。|Chân người mẫu thon.
+399|f|Quả bóng, mặt trăng rằm có hình này.|ボールは{丸い}です。|Quả bóng tròn.
+400|f|Màu của tuyết.|雪は{白い}です。|Tuyết trắng.
+401|f|Màu của quạ, của mực.|このカラスは{黒い}です。|Con quạ này đen.
+402|f|Màu của quả cà chua chín.|トマトは{赤い}です。|Cà chua đỏ.
+403|f|Màu của biển ngày nắng.|海が{青い}ですね。|Biển xanh nhỉ.
+404|f|Màu của hoa hướng dương.|{黄色い}花が咲きました。|Hoa màu vàng đã nở.
+405|f|Màu của sô-cô-la.|チョコレートは{茶色}です。|Sô-cô-la màu nâu.
+# n5-l27
+406|a|Bạn mê xem anime.|アニメはどうですか？|Bạn thấy anime thế nào?|とても{好き}です。|(hai) daisuki desu
+407|f|Em bạn không chịu ăn rau.|弟は野菜が{嫌い}ですから、食べません。|Em tôi ghét rau nên không ăn.
+408|f|Yuki hát hay như ca sĩ.|ゆきさんは歌が{上手}ですね。|Yuki hát giỏi quá.
+409|f|Bạn vẽ con mèo mà ai cũng tưởng con lợn.|私は絵が{下手}です。|Tôi vẽ kém.
+410|f|Căn phòng vừa dọn, không một hạt bụi.|掃除しましたから、部屋が{きれい}です。|Tôi đã dọn nên phòng sạch.
+411|f|Trong thư viện không ai nói chuyện.|図書館は{静か}です。|Thư viện yên tĩnh.
+412|f|Shibuya đầy người, nhạc và đèn.|渋谷は人が多くて{賑やか}です。|Shibuya đông người và náo nhiệt.
+413|a|Bạn khỏe mạnh. Thầy cũ hỏi thăm.|お久しぶりです。お変わりありませんか？|Lâu rồi không gặp. Em vẫn thế chứ?|はい、{元気}です。
+414|f|Ai trên thế giới cũng biết núi Phú Sĩ.|富士山は世界で{有名}です。|Núi Phú Sĩ nổi tiếng thế giới.
+415|f|Người lạ dẫn bạn đến tận ga.|あの人はとても{親切}でした。|Người kia rất tử tế.
+416|f|Nhà gần ga, gần siêu thị.|駅が近いですから、{便利}です。|Gần ga nên tiện lợi.
+417|a|Chủ nhật bạn không có việc gì làm.|日曜日は忙しいですか？|Chủ nhật bạn bận không?|いいえ、{暇}です。
+418|f|Bạn vừa đi làm vừa nuôi ba con nhỏ.|子供が三人《さんにん》いますから、毎日{大変}です。|Có ba con nên ngày nào cũng vất vả.
+419|f|Bức ảnh duy nhất của ông.|これは祖父の写真ですから、とても{大切}です。|Đây là ảnh của ông nên rất quan trọng.|daiji
+420|f|Chiếc cặp dùng 10 năm chưa hỏng.|このかばんは{丈夫}ですから、十年使っています。|Cặp này bền nên tôi dùng mười năm rồi.
+421|f|Bạn và Yuki mặc hai áo y hệt nhau.|私とゆきさんのシャツは{同じ}です。|Áo của tôi và Yuki giống nhau.
+422|f|Quán có 50 món.|この店には{いろいろ}な料理があります。|Quán này có nhiều món khác nhau.|iroiro
+# n5-l28
+423|f|Bạn nhấn mạnh bộ phim cực hay.|この映画は{とても}面白いです。|Bộ phim này rất thú vị.|totemo; sugoku
+424|f|Bạn thấy món này không ngon lắm.|これは{あまり}おいしくないです。|Món này không ngon lắm.|anmari
+425|f|Thầy nói tiếng Pháp, bạn không hiểu một chữ.|フランス語は{全然}わかりません。|Tôi hoàn toàn không hiểu tiếng Pháp.|mattaku
+426|f|Bạn mời khách ăn nhiều vào.|どうぞ、{たくさん}食べてください。|Mời anh ăn thật nhiều.|ippai
+427|f|Bạn mới học tiếng Nhật ba tháng.|日本語が{少し}わかります。|Tôi hiểu tiếng Nhật một chút.|chotto
+428|f|Bạn nhờ bạn mình chờ một lát, nói thân mật.|{ちょっと}待ってください。|Chờ một chút nhé.|sukoshi
+429|f|Mẹ hỏi, bạn đã làm xong bài tập.|宿題は{もう}終わりました。|Bài tập đã xong rồi.
+430|a|Mẹ hỏi, nhưng bạn vẫn chưa làm xong bài tập.|宿題は終わりましたか？|Bài tập xong chưa?|いいえ、{まだ}です。
+431|f|Bạn chia tay, hẹn lần khác lại đến.|とても楽しかったです。{また}来ます。|Vui lắm. Tôi sẽ lại đến.
+432|f|Bạn nói quá nhỏ, thầy yêu cầu to hơn nữa.|{もっと}大きい声で言ってください。|Hãy nói to hơn nữa.
+433|f|Yuki ngày nào cũng ngồi đúng một chỗ.|ゆきさんは{いつも}ここに座ります。|Yuki luôn luôn ngồi ở đây.
+434|f|Bạn thường xuyên đến quán này, tuần vài lần.|この店に{よく}来ます。|Tôi thường đến quán này.
+435|f|Bạn chủ yếu tự nấu, đôi khi ăn ngoài.|{時々}、レストランで食べます。|Thỉnh thoảng tôi ăn nhà hàng.|tamani
+436|f|Người Nhật nói quá nhanh, bạn nhờ nói chậm.|すみません、{ゆっくり}話してください。|Xin lỗi, hãy nói chậm rãi.
+437|f|Có người ngất, cần gọi cấp cứu lập tức.|{すぐ}救急車を呼んでください。|Hãy gọi xe cấp cứu ngay.|suguni
+438|f|Bạn rủ bạn mình cùng đi ăn.|{一緒に}昼ご飯を食べましょう。|Mình cùng nhau ăn trưa nhé.|issho ni
+439|f|Trong các mùa, bạn thích mùa xuân hơn hết.|春が{一番}好きです。|Tôi thích mùa xuân nhất.
+440|f|Bạn ăn sạch đĩa, không chừa gì.|料理を{全部}食べました。|Tôi đã ăn toàn bộ món ăn.
+# n5-l29
+441|f|Cả lớp cùng chụp ảnh.|{みんな}で写真を撮りましょう。|Mọi người cùng chụp ảnh nào.|minna; minasan
+442|f|Ví bạn chỉ còn 100 yên.|財布に百円{だけ}あります。|Trong ví chỉ có một trăm yên.
+443|f|Nhà hàng này ngon, có điều đắt. Nói chuyện thân mật.|この店はおいしいです。{でも}、高いです。|Quán này ngon. Nhưng đắt.|demo; shikashi; kedo; keredomo
+444|f|Bạn kể hai việc nối nhau.|朝ご飯を食べました。{そして}、学校へ行きました。|Tôi ăn sáng. Và rồi tôi đến trường.|sorekara
+445|f|Bạn kể thứ tự buổi tối: tắm, sau đó ngủ.|お風呂に入ります。{それから}、寝ます。|Tôi tắm. Sau đó tôi ngủ.|soshite; sonoato
+446|f|Bạn viết bài báo cáo, dùng từ trang trọng để nêu ý trái ngược.|薬を飲みました。{しかし}、熱が下がりません。|Tôi đã uống thuốc. Tuy nhiên sốt không giảm.|demo
+447|f|Bạn giải thích lý do ở nhà.|雨です。{だから}、出かけません。|Trời mưa. Vì vậy tôi không ra ngoài.|desukara
+448|f|Thầy mở đầu tiết học, lịch sự.|{では}、授業を始めましょう。|Vậy thì, chúng ta bắt đầu giờ học.|dewa; ja; jaa; soredewa
+449|f|Bạn hỏi lý do bạn mình học tiếng Nhật.|{どうして}日本語を勉強していますか？|Tại sao bạn học tiếng Nhật?|naze; nande
+450|f|Bạn hỏi cảm nhận về món ăn.|この料理は{どう}ですか？|Món này thế nào?|ikaga
+451|f|Bạn hỏi giá đôi giày.|この靴は{いくら}ですか？|Đôi giày này bao nhiêu tiền?
+452|f|Có tiếng gõ cửa, bạn hỏi người bên ngoài.|そこにいる人は{だれ}ですか？|Người ở đó là ai?|donata
+453|f|Bạn hỏi bữa tối muốn ăn món gì.|晩ご飯は{なに}を食べたいですか？|Bữa tối bạn muốn ăn cái gì?
+454|f|Trong bãi có nhiều xe, bạn hỏi xe nào của Yuki.|ゆきさんの車は{どの}車ですか？|Xe của Yuki là xe nào?
+455|f|Bạn chỉ quyển sách trên tay mình.|{この}本は私のです。|Quyển sách này là của tôi.
+456|f|Bạn khen chiếc áo người đối diện đang mặc.|{その}シャツは素敵ですね。|Cái áo đó đẹp nhỉ.
+457|f|Bạn chỉ ngọn núi ở tít xa.|{あの}山は何《なん》という山ですか？|Ngọn núi kia tên là gì?

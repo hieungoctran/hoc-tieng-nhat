@@ -30,3 +30,10 @@ export function checkRomaji(input: string, answer: string): RomajiResult {
   if (shortVowels(a) === shortVowels(b)) return 'long-vowel';
   return 'wrong';
 }
+
+// A typed answer against every answer that counts. Punctuation is ignored and を may be typed "wo".
+export function checkAnswers(typed: string, accepted: string[]): RomajiResult {
+  const input = typed.replace(/[,.!?。、？！]/g, ' ').replace(/\bwo\b/gi, 'o');
+  const results = accepted.map((a) => checkRomaji(input, a));
+  return results.includes('correct') ? 'correct' : results.includes('long-vowel') ? 'long-vowel' : 'wrong';
+}

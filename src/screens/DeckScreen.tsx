@@ -1,4 +1,5 @@
 import type { Deck } from '../data/decks';
+import AdvancedEntry from '../components/AdvancedEntry';
 import { speak } from '../lib/audio';
 import { deckProgress, go, useStore } from '../lib/store';
 
@@ -25,6 +26,7 @@ export default function DeckScreen({ deck }: { deck: Deck }) {
         </div>
       </section>
 
+      <AdvancedEntry deck={deck} />
 
       <h2 className="section-title">Danh sách từ</h2>
       <ul className="word-list">

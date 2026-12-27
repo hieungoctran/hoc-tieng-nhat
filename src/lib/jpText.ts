@@ -23,7 +23,7 @@ function localMeaning(...keys: string[]): string | undefined {
   return undefined;
 }
 
-type Token = {
+export type Token = {
   surface_form: string;
   pos: string;
   pos_detail_1: string;
@@ -69,7 +69,7 @@ const POS_VI: Record<string, string> = {
 // Particles read differently from their kana.
 const PARTICLE_ROMAJI: Record<string, string> = { は: 'wa', へ: 'e', を: 'o' };
 
-function tokenRomaji(t: Token): string {
+export function tokenRomaji(t: Token): string {
   if (t.pos === '助詞' && PARTICLE_ROMAJI[t.surface_form]) return PARTICLE_ROMAJI[t.surface_form];
   // Greetings that end in the old particle は: konnichiwa, konbanwa.
   if (/^(こんにちは|こんばんは)$/.test(t.surface_form)) return kanaToRomaji(t.surface_form.slice(0, -1)) + 'wa';
@@ -78,7 +78,7 @@ function tokenRomaji(t: Token): string {
 }
 
 // Should this token be written joined to the one before it (tabe+masu, ki+te, nomi+tai)?
-function joinsPrevious(t: Token): boolean {
+export function joinsPrevious(t: Token): boolean {
   if (t.pos === '記号') return true;
   // です/だ stay separate ("suki desu"); ます, た, ない, たい join the verb ("tabemashita").
   if (t.pos === '助動詞') return !['です', 'だ'].includes(t.basic_form);

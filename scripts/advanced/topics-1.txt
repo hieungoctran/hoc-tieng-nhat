@@ -1,0 +1,91 @@
+# family
+kazoku|f|Bạn tự giới thiệu trong lớp tiếng Nhật.|私の{家族}は四人《よにん》です。|Gia đình tôi có bốn người.
+otousan|f|Bạn gọi điện về nhà, người nghe máy là bố.|もしもし、{お父さん}？今から帰ります。|A lô, bố à? Con về bây giờ đây.
+okaasan|a|Tối nay mẹ bạn nấu cơm. Bạn cùng phòng hỏi.|だれが晩ご飯を作りましたか？|Ai đã nấu bữa tối vậy?|{お母さん}が作りました。|haha ga tsukurimashita; haha (desu)
+oniisan|a|Bạn chơi với bạn cùng lớp thì có một thanh niên đến đón bạn ấy: anh trai bạn ấy. Người bên cạnh hỏi bạn.|あの男の人はだれですか？|Người đàn ông kia là ai?|友達の{お兄さん}です。
+oneesan|f|Bạn khen chị gái của Yuki.|ゆきさんの{お姉さん}はとてもきれいですね。|Chị gái của Yuki đẹp thật đấy.
+otouto|a|Em trai bạn 10 tuổi. Có người nhìn ảnh rồi hỏi.|この男の子はだれですか？|Cậu bé này là ai?|私の{弟}です。
+imouto|f|Bạn kể về em gái mình.|{妹}は五歳です。まだ小さいです。|Em gái tôi năm tuổi. Em còn nhỏ.
+ojiisan|a|Trong ảnh là bố của mẹ bạn. Đồng nghiệp hỏi.|この人はだれですか？|Người này là ai?|私の{おじいさん}です。|(watashi no) sofu (desu)
+obaasan|f|Cuối tuần bạn về quê thăm bà.|週末、{おばあさん}に会いに行きます。|Cuối tuần tôi đi thăm bà.|sobo
+akachan|f|Trên tàu có em bé đang ngủ, bạn nhắc bạn mình nói nhỏ.|静かに。{赤ちゃん}が寝ています。|Khẽ thôi. Em bé đang ngủ.
+otto|f|Chị Tanaka nói về chồng mình.|{夫}は会社で働いています。|Chồng tôi làm việc ở công ty.|shujin
+tsuma|f|Anh Minh giới thiệu vợ với sếp.|こちらは{妻}のランです。|Đây là Lan, vợ tôi.|kanai
+# animals
+inu|f|Sáng nào bạn cũng dắt chó đi dạo.|毎朝、{犬}と散歩します。|Mỗi sáng tôi đi dạo với chó.
+neko|a|Trên ghế có một con vật đang kêu "nya". Bạn nhỏ hỏi.|椅子の上に何がいますか？|Trên ghế có con gì vậy?|{猫}がいます。
+tori|f|Bạn ngồi ở công viên, nhìn lên trời.|空を{鳥}が飛んでいます。|Chim đang bay trên trời.
+sakana|f|Bố bạn đi câu về, khoe với cả nhà.|川で大きい{魚}をつりました。|Bố câu được con cá to ở sông.
+uma|a|Bạn đến nông trại và được cưỡi một con vật chạy rất nhanh, có bờm.|何に乗りましたか？|Bạn đã cưỡi con gì?|{馬}に乗りました。
+ushi|f|Cô giáo giải thích sữa ở đâu ra.|牛乳は{牛}のミルクです。|Gyuunyuu là sữa của con bò.
+buta|f|Bạn dắt em đi nông trại, thấy con vật màu hồng, mũi to.|見て、ピンクの{豚}がいますよ。|Nhìn kìa, có con lợn màu hồng.
+usagi|a|Bạn nuôi một con vật tai dài, thích ăn cà rốt.|どんな動物を飼っていますか？|Bạn nuôi con gì?|{うさぎ}を飼っています。
+saru|f|Ở sở thú, con vật leo cây đang ăn chuối.|{猿}がバナナを食べています。|Con khỉ đang ăn chuối.
+zou|a|Ở sở thú, bạn thích nhất con vật có cái vòi dài.|どの動物が一番好きですか？|Bạn thích con vật nào nhất?|{象}が一番好きです。
+kuma|f|Bạn sắp leo núi ở Hokkaido, người dân nhắc bạn.|山に{熊}がいますから、気をつけてください。|Trên núi có gấu, hãy cẩn thận.
+raion|a|Thầy hỏi về "vua của muôn loài", con vật có bờm vàng.|動物の王様は何ですか？|Vua của các loài vật là con gì?|{ライオン}です。
+# street
+michi|f|Bạn bị lạc và hỏi người đi đường.|すみません、{道}がわかりません。|Xin lỗi, tôi không biết đường.
+kuruma|a|Nhà bạn có xe bốn bánh nên bạn tự lái đi làm.|何で会社へ行きますか？|Bạn đến công ty bằng gì?|{車}で行きます。
+densha|f|Buổi sáng ở Tokyo, bạn than với bạn bè.|朝の{電車}は人が多いです。|Tàu điện buổi sáng đông người.
+eki|a|Bạn hẹn bạn bè ở nơi tàu dừng. Bạn ấy gọi hỏi.|今、どこにいますか？|Bây giờ bạn đang ở đâu?|{駅}にいます。
+shingou|f|Bạn dắt em qua đường.|{信号}が赤です。待ちましょう。|Đèn đang đỏ. Mình đợi nhé.
+hashi|f|Bạn chỉ đường qua sông cho khách.|この{橋}を渡ってください。|Hãy đi qua cây cầu này.
+jitensha|a|Trường gần nhà, bạn đi bằng xe hai bánh phải đạp.|学校まで何で行きますか？|Bạn đến trường bằng gì?|{自転車}で行きます。
+basu|f|Bạn đứng ở trạm chờ xe buýt và hỏi người bên cạnh.|この{バス}は病院へ行きますか？|Xe buýt này có đến bệnh viện không?
+takushii|f|Đã nửa đêm, không còn tàu.|電車がありませんから、{タクシー}で帰ります。|Không còn tàu nên tôi về bằng taxi.
+hikouki|a|Bạn sang Nhật bằng đường hàng không.|日本まで何で来ましたか？|Bạn đến Nhật bằng gì?|{飛行機}で来ました。
+fune|f|Bạn ra đảo chơi, phải đi đường biển.|島まで{船}で行きます。|Tôi đi ra đảo bằng tàu thủy.
+chizu|f|Bạn bị lạc nên mở điện thoại xem bản đồ.|{地図}を見ましょう。ここはどこですか？|Mình xem bản đồ đi. Đây là đâu nhỉ?
+# food
+gohan|f|Bạn ăn hết bát cơm và muốn xin thêm.|すみません、{ご飯}をもう一杯ください。|Cho tôi thêm một bát cơm.
+pan|a|Bữa sáng bạn ăn thứ mua ở tiệm bánh, phết bơ lên.|朝、何を食べましたか？|Buổi sáng bạn đã ăn gì?|{パン}を食べました。
+tamago|f|Bạn dặn em mua đồ làm món trứng rán.|スーパーで{卵}を十個買ってください。|Mua mười quả trứng ở siêu thị nhé.
+niku|f|Bạn ăn chay, phải nói trước với quán.|私は{肉}を食べません。|Tôi không ăn thịt.
+sushi|a|Bạn thèm món cơm nắm với cá sống. Bạn bè rủ đi ăn.|今日、何を食べたいですか？|Hôm nay bạn muốn ăn gì?|{寿司}を食べたいです。|(o)sushi ga tabetai desu; osushi (desu)
+raamen|f|Trời lạnh, bạn rủ bạn bè đi ăn món mì nước.|寒いですね。{ラーメン}を食べに行きませんか？|Lạnh nhỉ. Đi ăn ramen không?
+ringo|f|Bạn mua quả màu đỏ ở chợ.|この赤い{りんご}を三つください。|Cho tôi ba quả táo đỏ này.
+mizu|a|Bạn vào quán, không muốn gọi đồ có mùi vị, chỉ cần nước lọc.|お飲み物は何にしますか？|Quý khách uống gì ạ?|{水}をお願いします。|(o)mizu o kudasai; omizu (desu); (o)mizu ni shimasu; omizu o onegaishimasu
+ocha|f|Khách đến nhà, bạn mời đồ uống màu xanh truyền thống của Nhật.|熱い{お茶}をどうぞ。|Mời anh dùng trà nóng.
+gyuunyuu|f|Sáng nào em bạn cũng uống thứ màu trắng này để cao lên.|弟は毎朝、{牛乳}を飲みます。|Em trai tôi sáng nào cũng uống sữa.|miruku
+yasai|f|Bác sĩ khuyên bạn ăn uống lành mạnh.|もっと{野菜}を食べてください。|Hãy ăn nhiều rau hơn.
+keeki|a|Sinh nhật Yuki, bạn mua một món ngọt có cắm nến.|誕生日に何を買いましたか？|Bạn mua gì cho sinh nhật vậy?|{ケーキ}を買いました。
+# colors
+aka|a|Đèn giao thông báo dừng lại. Bạn nhỏ đi cùng hỏi.|信号は今、何色ですか？|Đèn giờ màu gì?|{赤}です。|akairo (desu)
+ao|f|Bạn ngắm bầu trời quang mây.|今日の空はきれいな{青}ですね。|Bầu trời hôm nay xanh đẹp nhỉ.|aoiro
+kiiro|a|Bạn tả quả chuối chín cho bạn nhỏ.|バナナは何色ですか？|Quả chuối màu gì?|{黄色}です。
+midori|f|Bạn vào công viên mùa xuân, cây lá um tùm.|この公園は{緑}が多いですね。|Công viên này nhiều cây xanh nhỉ.
+shiro|a|Bạn chọn áo sơ mi màu của tuyết. Nhân viên hỏi.|何色のシャツがいいですか？|Quý khách muốn áo màu gì?|{白}がいいです。|shiroi shatsu ga ii desu; shiroiro (desu)
+kuro|f|Ở Nhật, bạn đi phỏng vấn cần đi giày màu tối.|面接ですから、{黒}の靴を履きます。|Vì đi phỏng vấn nên tôi đi giày đen.
+chairo|f|Bạn tả con chó bị lạc với cảnh sát: lông màu như đất.|私の犬は{茶色}です。|Chó của tôi màu nâu.
+murasaki|a|Bạn tả quả nho chín.|ぶどうは何色ですか？|Quả nho màu gì?|{紫}です。|murasakiiro (desu)
+pinku|f|Mùa xuân, cả con đường đầy hoa anh đào.|桜の花は{ピンク}です。|Hoa anh đào màu hồng.|pinkuiro
+orenji|a|Bạn chọn bút màu của quả cam.|何色のペンを買いますか？|Bạn mua bút màu gì?|{オレンジ}を買います。|orenjiiro (desu); orenji no pen o kaimasu
+haiiro|f|Trời sắp mưa, mây u ám.|空が{灰色}です。雨が降りますよ。|Trời xám xịt. Sắp mưa đấy.
+kiniro|f|Bạn xem Olympic, vận động viên Nhật về nhất.|一番の人のメダルは{金色}です。|Huy chương của người về nhất màu vàng kim.
+# body
+kao|f|Sáng dậy, mẹ giục bạn đi rửa mặt.|早く{顔}を洗ってください。|Mau rửa mặt đi.
+me|a|Bạn nhìn màn hình cả ngày nên mỏi chỗ dùng để nhìn. Bác sĩ hỏi.|どこが痛いですか？|Bạn đau ở đâu?|{目}が痛いです。
+mimi|f|Bà bạn nghe không rõ.|おばあさんは{耳}が悪いですから、大きい声で話します。|Bà tai kém nên tôi nói to.
+hana|f|Cô giáo tả con voi cho các bé.|象は{鼻}が長いです。|Voi có cái mũi dài.
+kuchi|f|Nha sĩ bảo bạn há miệng.|{口}を大きく開けてください。|Hãy há miệng to ra.
+ha|a|Bạn ăn nhiều kẹo nên phải đi nha sĩ.|どこが痛いですか？|Bạn đau ở đâu?|{歯}が痛いです。
+shita|f|Bác sĩ khám họng, bảo bạn thè lưỡi.|{舌}を出してください。|Hãy thè lưỡi ra.
+te|f|Bạn vừa về nhà, mẹ nhắc giữ vệ sinh trước khi ăn.|ご飯の前に{手}を洗いましょう。|Rửa tay trước khi ăn nào.
+ude|f|Y tá sắp tiêm cho bạn.|{腕}を出してください。注射をします。|Hãy đưa cánh tay ra. Tôi sẽ tiêm.
+ashi|a|Bạn đi bộ cả ngày nên đau chỗ dùng để đi.|どこが痛いですか？|Bạn đau ở đâu?|{足}が痛いです。
+kami|f|Bạn vào tiệm làm tóc.|{髪}を短く切ってください。|Cắt tóc ngắn giúp tôi.|kaminoke
+shinzou|f|Bạn vừa chạy lên cầu thang, tim đập thình thịch.|走りましたから、{心臓}がどきどきしています。|Vì vừa chạy nên tim tôi đập thình thịch.
+# numbers
+rei|f|Bạn xem nhiệt độ mùa đông, nước sắp đóng băng.|今日の気温は{零}度です。|Nhiệt độ hôm nay là không độ.|zero
+ichi|f|Tháng đầu tiên của năm, trời rất lạnh.|{一}月《がつ》はとても寒いです。|Tháng một rất lạnh.
+ni|a|Em bạn bắt đầu học toán.|一足す一は？|Một cộng một bằng?|{二}です。
+san|f|Lớp chuẩn bị chụp ảnh, bạn đếm.|一、二、{三}！はい、チーズ！|Một, hai, ba! Cười nào!
+yon|a|Em bạn hỏi tiếp một phép cộng.|二足す二は？|Hai cộng hai bằng?|{四}です。|shi (desu)
+go|a|Bạn dạy em làm toán.|二足す三は？|Hai cộng ba bằng?|{五}です。
+roku|f|Bạn dậy sớm tập thể dục.|毎朝、{六}時に起きます。|Mỗi sáng tôi dậy lúc sáu giờ.
+nana|a|Em bạn hỏi phép cộng.|五足す二は？|Năm cộng hai bằng?|{七}です。|shichi (desu)
+hachi|f|Cửa hàng tiện lợi mở cửa buổi sáng.|店は朝{八}時に開きます。|Cửa hàng mở lúc tám giờ sáng.
+kyuu|a|Em bạn hỏi phép trừ.|十引く一は？|Mười trừ một bằng?|{九}です。|ku (desu)
+juu|f|Bạn chơi trốn tìm.|{十}まで数えてください。|Hãy đếm đến mười.
+hyaku|f|Bạn khoe điểm tuyệt đối bài kiểm tra.|テストは{百}点でした。|Bài kiểm tra tôi được một trăm điểm.

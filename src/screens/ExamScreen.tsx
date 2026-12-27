@@ -4,7 +4,7 @@ import { grammarFor, grammarKey, SITUATIONS, type GrammarPoint } from '../data/g
 import { kanjiLessons } from '../data/kanji';
 import KanjiList from './KanjiList';
 import { QuickCard } from '../components/QuickTest';
-import { deckProgress, dueKanji, examPath, go, lastExamLevel, rememberExamLevel, useStore, type ExamMode, type State } from '../lib/store';
+import { advancedUnlocked, deckProgress, dueKanji, examPath, go, lastExamLevel, rememberExamLevel, useStore, type ExamMode, type State } from '../lib/store';
 
 const GROUP_KEY = 'nihongo-grammar-group';
 
@@ -114,7 +114,7 @@ function VocabList({ s, level }: { s: State; level: ExamLevel }) {
                 <span className="lesson-main">
                   <b>{d.emoji} {d.title}</b>
                   <span className="bar"><i style={{ width: `${(p.known.length / d.words.length) * 100}%` }} /></span>
-                  <small>{p.known.length}/{d.words.length} từ{p.bestQuiz !== undefined && ` · ⭐ ${p.bestQuiz}%`}</small>
+                  <small>{p.known.length}/{d.words.length} từ{p.bestQuiz !== undefined && ` · ⭐ ${p.bestQuiz}%`}{advancedUnlocked(s, d) && ' · 🚀 Nâng cao'}</small>
                 </span>
                 <span className="chev-r">›</span>
               </button>

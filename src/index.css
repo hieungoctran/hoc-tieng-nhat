@@ -988,3 +988,19 @@ button:focus-visible, a:focus-visible, input[type=checkbox]:focus-visible { outl
 .keys-card dd { margin: 0; font-size: 14px; line-height: 1.35; }
 .keys-card kbd { min-width: 26px; padding: 3px 6px; text-align: center; font: 700 13px system-ui, sans-serif; border-radius: 7px; background: var(--bg); border: 1px solid var(--line); border-bottom-width: 2px; }
 .keys-card p { font-size: 13px; color: var(--muted); }
+
+/* ---------- advanced: words in context ---------- */
+.adv-entry { display: flex; align-items: center; gap: 12px; width: 100%; margin: 14px 0 18px; padding: 14px 16px; border-radius: var(--radius); text-align: left; color: var(--ink); background: color-mix(in srgb, var(--c, var(--red)) 14%, var(--surface)); box-shadow: var(--shadow); }
+.adv-entry.locked { background: var(--surface); }
+.adv-icon { font-size: 28px; }
+.adv-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.adv-main b { font-size: 17px; }
+.adv-main small { font-size: 13px; line-height: 1.4; color: var(--muted); }
+.adv-main .bar { height: 6px; margin-top: 4px; }
+.adv-rules { list-style: none; margin: 0 0 20px; padding: 6px 16px; border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+.adv-rules li { display: flex; gap: 12px; padding: 10px 0; font-size: 15px; line-height: 1.4; }
+.adv-sit { margin: 0 0 8px; font-size: 16px; line-height: 1.45; text-align: center; text-wrap: balance; }
+.adv-blank { display: inline-block; min-width: 3em; height: 1.15em; vertical-align: text-bottom; border-bottom: 3px solid var(--c); }
+.adv-blank.filled { display: inline; min-width: 0; color: var(--c); border: 0; }
+.adv-form { padding: 4px 12px; border-radius: 99px; font-size: 14px; background: color-mix(in srgb, var(--c) 14%, var(--surface)); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

@@ -1,4 +1,6 @@
 import { useEffect, useState, useSyncExternalStore } from 'react';
+import { advancedKey, advancedReward, hasAdvanced } from '../data/advanced';
+import { deckById, type Deck } from '../data/decks';
 import { questFor, questLevel, questPack, type TaskKind } from '../data/quests';
 import { noStickers, ownedStickers, pieces, RARITY, rollSticker, isGold, stickerById, type StickerState } from '../data/stickers';
 
@@ -155,6 +157,13 @@ export function sameProgress(a: State, b: State): boolean {
 export const emptyProgress: DeckProgress = { known: [], studied: false };
 export const deckProgress = (s: State, id: string) => s.decks[id] ?? emptyProgress;
 
+// ---------- advanced part of a deck ----------
+export const allKnown = (s: State, deck: Deck) => deckProgress(s, deck.id).known.length >= deck.words.length;
+// Opens when every word is known, and stays open when a word is forgotten later.
+export const advancedUnlocked = (s: State, deck: Deck) =>
+  hasAdvanced(deck) && (deckProgress(s, advancedKey(deck.id)).studied || allKnown(s, deck));
+export const advancedDone = (s: State, deck: Deck) => deck.words.filter((w) => s.rewards.quiz.includes(advancedReward(w.id))).length;
+
 function patchDeck(id: string, fn: (p: DeckProgress) => DeckProgress) {
   set({ ...state, decks: { ...state.decks, [id]: fn(deckProgress(state, id)) } });
 }
@@ -249,6 +258,12 @@ export const actions = {
       ...p,
       known: known ? [...new Set([...p.known, wordId])] : p.known.filter((x) => x !== wordId),
     }));
+    if (known) actions.keepAdvanced(deckId);
+  },
+  // Every word is known: remember that the advanced part is open.
+  keepAdvanced(deckId: string) {
+    const deck = deckById(deckId);
+    if (deck && hasAdvanced(deck) && allKnown(state, deck) && !deckProgress(state, advancedKey(deckId)).studied) actions.finishStudy(advancedKey(deckId));
   },
   finishStudy(deckId: string) { patchDeck(deckId, (p) => ({ ...p, studied: true })); },
   saveQuiz(deckId: string, score: number) {

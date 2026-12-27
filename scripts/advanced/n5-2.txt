@@ -1,0 +1,208 @@
+175|f|Bạn chỉ vào tòa nhà có mái đỏ, nơi gia đình Yuki sống.|ゆきさんの{家}は駅から近いです。|Nhà của Yuki gần ga.|uchi
+176|f|Bạn mời bạn thân ghé nhà mình, nói thân mật.|今晩、{うち}へ来ませんか？|Tối nay đến nhà mình chơi không?|ie
+177|f|Khách sạn đưa chìa khóa phòng 301.|お客様の{部屋}は三階です。|Phòng của quý khách ở tầng ba.
+178|f|Trẻ em đeo cặp đi học mỗi sáng.|子供は八時に{学校}へ行きます。|Trẻ em đến trường lúc tám giờ.
+179|f|Tốt nghiệp cấp ba xong, bạn học tiếp lên cao.|{大学}で経済を勉強しています。|Tôi học kinh tế ở đại học.
+180|a|Bố bạn là nhân viên văn phòng, sáng thứ hai ra khỏi nhà.|お父さんはどこへ行きますか？|Bố bạn đi đâu?|{会社}へ行きます。
+181|a|Bạn bị sốt cao, cần gặp bác sĩ.|どこへ行きますか？|Bạn đi đâu?|{病院}へ行きます。
+182|f|Bạn cần rút tiền.|{銀行}でお金を下ろします。|Tôi rút tiền ở ngân hàng.
+183|f|Bạn gửi bưu phẩm về Việt Nam.|{郵便局}で荷物を送ります。|Tôi gửi đồ ở bưu điện.
+184|a|Bạn cần một nơi yên tĩnh có nhiều sách để học thi.|どこで勉強しますか？|Bạn học ở đâu?|{図書館}で勉強します。
+185|f|Bạn hỏi đường đến nơi đi tàu.|すみません、{駅}はどこですか？|Xin lỗi, ga tàu ở đâu?
+186|f|Bạn sắp bay về nước.|三時間前に{空港}に着きました。|Tôi đến sân bay trước ba tiếng.
+187|f|Bạn đi dọc phố mua sắm, thấy nơi bán áo dễ thương.|この{店}の服は安いです。|Quần áo của cửa hàng này rẻ.
+188|f|Bạn mua rau, thịt, sữa cùng một nơi, tự lấy hàng vào giỏ.|{スーパー}で野菜と肉を買います。|Tôi mua rau và thịt ở siêu thị.
+189|f|Bạn mua quà sang trọng ở tòa nhà nhiều tầng tại Ginza.|銀座の{デパート}でプレゼントを買いました。|Tôi mua quà ở trung tâm thương mại Ginza.|depaato
+190|a|Bọn trẻ chơi cầu trượt, xích đu.|子供はどこで遊んでいますか？|Bọn trẻ chơi ở đâu?|{公園}で遊んでいます。|kouen de asobimasu
+# n5-l13
+191|f|Bạn mua bỏng ngô và xem phim màn ảnh rộng.|{映画館}で新しい映画を見ました。|Tôi xem phim mới ở rạp.
+192|a|Bạn đi du lịch Osaka, thuê phòng có lễ tân.|大阪でどこに泊まりますか？|Ở Osaka bạn nghỉ ở đâu?|{ホテル}に泊まります。
+193|f|Bạn đang ở ga và cần đi vệ sinh.|すみません、{トイレ}に行きたいです。|Xin lỗi, tôi muốn đi vệ sinh.|otearai
+194|f|Bố đang nấu mì trong nơi có bếp ga.|父は{台所}で料理をしています。|Bố đang nấu ăn trong bếp.|kicchin
+195|f|Khách đến nhà Nhật, cởi giày ở chỗ này.|{玄関}で靴を脱ぎます。|Cởi giày ở cửa chính.
+196|f|Bà trồng hoa ở khoảng đất cạnh nhà.|祖母は{庭}で花を育てています。|Bà trồng hoa trong vườn.
+197|f|Bạn chỉ đường cho khách du lịch.|この{道}をまっすぐ行ってください。|Hãy đi thẳng con đường này.
+198|f|Bạn kể về nơi mình lớn lên, nhỏ và yên tĩnh.|私の{町}は小さいですが、きれいです。|Thị trấn của tôi nhỏ nhưng đẹp.
+199|f|Bạn mới hỏi quê hương của bạn.|お{国}はどちらですか？|Bạn đến từ nước nào?
+200|a|Bạn sống ở Osaka. Người quen ở Việt Nam hỏi.|今、どこの国に住んでいますか？|Bạn đang sống ở nước nào?|{日本}に住んでいます。|nippon ni sunde imasu
+201|f|Bạn chưa bao giờ ra khỏi Việt Nam.|いつか{外国}に住みたいです。|Một ngày nào đó tôi muốn sống ở nước ngoài.|kaigai
+202|a|Bạn nhỏ hỏi thủ đô của Nhật.|日本の首都はどこですか？|Thủ đô của Nhật là đâu?|{東京}です。
+203|f|Bạn vỗ vào ghế ngay cạnh mình, mời bạn ngồi.|どうぞ、{ここ}に座ってください。|Mời bạn ngồi ở đây.
+204|f|Bạn mình đang đứng cạnh cái bàn. Bạn nhờ để đồ xuống chỗ bạn ấy.|{そこ}に荷物を置いてください。|Hãy để đồ ở đó.
+205|f|Bạn chỉ tòa nhà phía xa, cách cả hai người.|見てください。{あそこ}に富士山が見えます。|Nhìn kìa. Thấy núi Phú Sĩ ở đằng kia.
+206|f|Bạn tìm nhà ga trong khu lạ.|駅は{どこ}ですか？|Nhà ga ở đâu?
+# n5-l14
+207|a|Quyển sách nằm trên mặt bàn.|本はどこですか？|Quyển sách ở đâu?|机の{上}です。|tsukue no ue ni arimasu
+208|a|Con mèo trốn dưới gầm giường.|猫はどこですか？|Con mèo ở đâu?|ベッドの{下}です。|beddo no shita ni imasu
+209|a|Chìa khóa nằm trong túi xách.|鍵はどこですか？|Chìa khóa ở đâu?|かばんの{中}です。|kaban no naka ni arimasu
+210|f|Trong nhà ấm, nhưng bên kia cửa sổ tuyết đang rơi.|{外}は寒いですよ。|Bên ngoài lạnh đấy.
+211|f|Bạn hẹn bạn ở ngay phía trước ga.|駅の{前}で会いましょう。|Gặp nhau trước ga nhé.
+212|f|Con mèo đang rình sau lưng bạn mình, bạn ấy không biết.|あなたの{後ろ}に猫がいます。|Có con mèo ở phía sau bạn.
+213|f|Tài xế taxi hỏi, bạn chỉ rẽ về phía tay cầm đũa (tay phải).|次の信号を{右}に曲がってください。|Rẽ phải ở đèn giao thông tới.
+214|f|Ở Nhật, xe chạy bên này đường.|日本の車は{左}を走ります。|Xe ở Nhật chạy bên trái.
+215|f|Nhà bạn sát vách nhà anh Yamada.|山田さんは{隣}の家に住んでいます。|Anh Yamada sống ở nhà bên cạnh.
+216|f|Bạn chỉ chỗ đặt máy bán nước: sát bên cửa.|ドアの{横}に自動販売機があります。|Có máy bán hàng bên cạnh cửa.|tonari; soba
+217|f|Mặt trời mọc ở phía này.|朝、太陽は{東}から出ます。|Buổi sáng mặt trời mọc từ phía đông.
+218|f|Mặt trời lặn ở phía này.|夕方、太陽は{西}に沈みます。|Chiều tối mặt trời lặn ở phía tây.
+219|f|Okinawa ấm áp vì ở phía này nước Nhật.|沖縄は日本の{南}にあります。|Okinawa ở phía nam Nhật Bản.
+220|f|Hokkaido lạnh vì ở phía này nước Nhật.|北海道は日本の{北}にあります。|Hokkaido ở phía bắc Nhật Bản.
+221|f|Bạn mới đến khu này, muốn mua đồ ăn.|この{近く}にスーパーがありますか？|Gần đây có siêu thị không?
+222|f|Bưu điện nằm giữa hai tòa nhà.|郵便局は銀行と駅の{間}にあります。|Bưu điện nằm giữa ngân hàng và ga.
+# n5-l15
+223|f|Bạn mượn thư viện ba cuốn.|図書館で{本}を三冊借りました。|Tôi đã mượn ba quyển sách ở thư viện.
+224|f|Bạn gặp từ khó khi đọc.|この言葉を{辞書}で調べます。|Tôi tra từ này bằng từ điển.
+225|f|Ở tiệm cắt tóc, bạn lật xem ấn phẩm thời trang ra hằng tháng.|美容院でファッション{雑誌}を読みました。|Tôi đọc tạp chí thời trang ở tiệm tóc.
+226|f|Ông đọc tin tức in trên giấy mỗi sáng.|祖父は毎朝、{新聞}を読みます。|Ông tôi đọc báo mỗi sáng.
+227|f|Bạn viết tay gửi mẹ ở quê, cho vào phong bì.|母に{手紙}を書きました。|Tôi đã viết thư cho mẹ.
+228|f|Bạn dán thứ này lên phong bì.|封筒に{切手}を貼ります。|Tôi dán tem lên phong bì.
+229|f|Bạn nhờ người qua đường chụp giúp.|すみません、{写真}を撮ってください。|Xin lỗi, chụp ảnh giúp tôi.
+230|f|Bạn viết sai nên muốn tẩy được.|{鉛筆}で書いて、消しゴムで消します。|Tôi viết bằng bút chì rồi xóa bằng tẩy.
+231|f|Bạn điền hồ sơ bằng mực đen.|黒い{ペン}で名前を書いてください。|Hãy viết tên bằng bút mực đen.
+232|f|Bạn chép từ mới vào tập giấy có dòng kẻ.|新しい言葉を{ノート}に書きます。|Tôi viết từ mới vào vở.
+233|f|Bạn cho sách và ví vào thứ đeo vai.|{かばん}の中に財布があります。|Trong túi xách có ví.|baggu
+234|f|Bạn để quên thứ che mưa trên tàu.|電車に{傘}を忘れました。|Tôi để quên ô trên tàu.
+235|f|Bạn mua đôi mới để chạy bộ.|走りますから、新しい{靴}を買いました。|Vì chạy bộ nên tôi mua giày mới.
+236|f|Ngón chân bạn thò ra ngoài lỗ thủng.|この{靴下}には穴があります。|Đôi tất này có lỗ thủng.
+# n5-l16
+237|f|Bạn chọn đồ mặc đi dự tiệc.|パーティーにどんな{服}を着ますか？|Bạn mặc quần áo thế nào đi tiệc?
+238|f|Bố là áo có cổ để mặc với cà vạt.|父は白い{シャツ}を着て、会社へ行きます。|Bố mặc áo sơ mi trắng đi làm.|waishatsu
+239|f|Nắng gắt, bạn đội thứ che đầu cho em.|暑いですから、{帽子}をかぶってください。|Trời nóng, đội mũ vào nhé.
+240|f|Bạn không đọc được chữ nhỏ nếu thiếu thứ này trên mắt.|本を読む時、{眼鏡}をかけます。|Khi đọc sách tôi đeo kính.
+241|f|Bạn xem giờ trên cổ tay.|この{時計}は五分遅れています。|Đồng hồ này chậm năm phút.
+242|f|Bạn định trả tiền thì không thấy thứ đựng tiền đâu.|{財布}を家に忘れました。|Tôi để quên ví ở nhà.
+243|f|Bạn ra khỏi nhà, nhớ khóa cửa.|ドアの{鍵}を閉めましたか？|Bạn khóa cửa chưa?
+244|f|Bạn muốn mua xe nhưng ví rỗng.|{お金}がありませんから、車を買いません。|Không có tiền nên tôi không mua ô tô.|kane
+245|f|Trước khi lên tàu, bạn mua thứ này ở máy.|駅で電車の{切符}を買います。|Tôi mua vé tàu ở ga.|chiketto
+246|f|Bạn gọi cho mẹ mỗi tối.|毎晩、母に{電話}をかけます。|Tối nào tôi cũng gọi điện cho mẹ.
+247|f|Cả nhà ngồi xem chương trình hài.|夜、家族と{テレビ}を見ます。|Buổi tối tôi xem tivi với gia đình.
+248|f|Bạn chuẩn bị chụp hình chuyến đi.|旅行に{カメラ}を持って行きます。|Tôi mang máy ảnh đi du lịch.
+249|f|Bạn làm báo cáo, gõ phím cả ngày.|会社で{パソコン}を使います。|Tôi dùng máy tính ở công ty.|konpyuutaa
+250|a|Bia phải để ở nơi giữ lạnh trong bếp.|ビールはどこですか？|Bia ở đâu?|{冷蔵庫}の中です。|reizouko no naka ni arimasu; reizouko ni arimasu
+# n5-l17
+251|f|Bạn làm bài tập ở chỗ học trong phòng.|{机}の上に本とノートがあります。|Trên bàn học có sách và vở.
+252|f|Bạn mỏi chân, tìm chỗ ngồi.|この{椅子}に座ってもいいですか？|Tôi ngồi ghế này được không?
+253|f|Phòng điều hòa, bạn nhắc người ra sau cùng.|{ドア}を閉めてください。|Hãy đóng cửa ra vào lại.
+254|f|Bạn ngồi trên tàu, nhìn cảnh qua ô kính.|電車の{窓}から山が見えます。|Nhìn thấy núi từ cửa sổ tàu.
+255|f|Cả nhà quây quanh thứ này để ăn tối.|{テーブル}の上に料理を並べます。|Tôi bày món ăn lên bàn.
+256|f|Bạn mệt quá, về là nằm xuống.|{ベッド}で寝ます。|Tôi ngủ trên giường.
+257|f|Ra khỏi phòng, bạn nhắc em tắt bóng đèn.|部屋の{電気}を消してください。|Tắt đèn phòng đi.|raito
+258|f|Bạn bị cảm, bác sĩ kê đơn uống sau bữa ăn.|ご飯の後で、この{薬}を飲んでください。|Uống thuốc này sau bữa ăn.
+259|f|Phòng bạn bừa bộn.|部屋に{物}がたくさんあります。|Trong phòng có nhiều đồ vật.
+260|f|Bạn cầm một món trên tay mình, hỏi giá.|{これ}はいくらですか？|Cái này bao nhiêu tiền?
+261|f|Bạn hỏi món đồ người đối diện đang cầm.|{それ}は何《なん》ですか？|Cái đó là gì?
+262|f|Bạn chỉ tòa tháp đằng xa, cả hai cùng nhìn.|{あれ}は東京タワーです。|Cái kia là Tháp Tokyo.
+263|f|Trước mặt có năm chiếc ô, bạn hỏi ô nào của bạn mình.|あなたの傘は{どれ}ですか？|Ô của bạn là cái nào?
+# n5-l18
+264|f|Bố bạn cầm lái đưa cả nhà đi biển.|父の{車}で海へ行きました。|Cả nhà đi biển bằng ô tô của bố.
+265|f|Xe hai bánh bị xịt lốp nên bạn đi bộ.|{自転車}が壊れましたから、歩きます。|Xe đạp hỏng nên tôi đi bộ.
+266|f|Bạn đứng ở sân ga chờ chuyến 7:15.|次の{電車}は七時十五分です。|Chuyến tàu tới là bảy giờ mười lăm.
+267|f|Tàu này chạy dưới lòng đất Tokyo.|東京の{地下鉄}は速くて便利です。|Tàu điện ngầm Tokyo nhanh và tiện.|metoro
+268|f|Bạn lên xe chung to, trả tiền khi xuống.|駅の前から{バス}に乗ります。|Tôi lên xe buýt từ trước ga.
+269|f|Bạn mang vali nặng nên vẫy một xe có tài xế.|荷物が重いですから、{タクシー}を呼びましょう。|Đồ nặng nên gọi taxi đi.
+270|f|Bạn thích ngồi cạnh cửa sổ ngắm mây.|{飛行機}から雲が見えます。|Từ máy bay nhìn thấy mây.
+271|f|Bạn bị say sóng.|海で{船}に乗りました。|Tôi đã đi tàu thủy trên biển.
+272|f|Bạn đi tàu nhanh nhất Nhật Bản, 300 km/h.|東京から大阪まで{新幹線}で行きます。|Tôi đi tàu cao tốc từ Tokyo đến Osaka.
+# n5-l19
+273|f|Bạn khuyên bạn mình bỏ thuốc.|たばこは{体}に悪いです。|Thuốc lá có hại cho cơ thể.
+274|a|Bạn thức khuya, thái dương nhức.|どこが痛いですか？|Bạn đau ở đâu?|{頭}が痛いです。
+275|f|Bạn soi gương sau khi ngủ dậy.|朝、{顔}を洗います。|Buổi sáng tôi rửa mặt.
+276|f|Bạn chơi trò trốn tìm, bảo em nhắm lại.|{目}を閉じてください。|Hãy nhắm mắt lại.
+277|f|Bạn khen con thỏ.|うさぎは{耳}が長いです。|Con thỏ có tai dài.
+278|f|Bạn bị cảm, sụt sịt cả ngày.|風邪で{鼻}が赤いです。|Bị cảm nên mũi đỏ.
+279|f|Em bé vừa ăn sô-cô-la xong.|赤ちゃんの{口}にチョコレートがついています。|Có sô-cô-la dính trên miệng em bé.
+280|f|Trước khi ngủ, mẹ nhắc việc vệ sinh với bàn chải.|寝る前に{歯}を磨いてください。|Đánh răng trước khi ngủ nhé.
+281|f|Bạn biết câu trả lời và giơ lên.|わかる人は{手}を上げてください。|Ai biết thì giơ tay lên.
+282|f|Người mẫu cao, dáng đẹp.|あの人は{足}が長いですね。|Người kia chân dài nhỉ.
+283|f|Đã một giờ chiều mà bạn chưa ăn gì.|{お腹}がすきました。|Tôi đói bụng rồi.
+284|f|Trong lớp, thầy không nghe rõ bạn nói.|もっと大きい{声}で話してください。|Hãy nói giọng to hơn.
+# n5-l20
+285|f|Cuối tuần, bạn sẽ đến Kyoto chơi.|日曜日、京都へ{行きます}。|Chủ nhật tôi sẽ đi Kyoto.
+286|f|Bạn mình sắp đến nhà bạn.|三時に友達がうちへ{来ます}。|Ba giờ bạn tôi đến nhà tôi.
+287|f|Hết giờ làm, bạn về nhà.|毎日、六時に家へ{帰ります}。|Hằng ngày tôi về nhà lúc sáu giờ.
+288|f|Bạn trả lời nha sĩ bữa sáng nay đã ăn gì.|朝、パンを{食べました}。|Buổi sáng tôi đã ăn bánh mì.
+289|f|Bạn không uống cà phê buổi tối.|夜はコーヒーを{飲みません}。|Buổi tối tôi không uống cà phê.
+290|f|Bạn rủ bạn mình ra rạp.|一緒に映画を{見ませんか}？|Đi xem phim cùng mình không?
+291|f|Trên tàu, bạn đeo tai nghe.|電車で音楽を{聞きます}。|Tôi nghe nhạc trên tàu điện.
+292|f|Bạn đã xong một cuốn tiểu thuyết tuần trước.|先週、この本を{読みました}。|Tuần trước tôi đã đọc quyển sách này.
+293|f|Nhân viên ngân hàng nhờ bạn ghi tên.|ここに名前を{書いて}ください。|Hãy viết tên vào đây.
+294|f|Bạn nói thạo tiếng Nhật với đồng nghiệp.|会社で日本語を{話します}。|Ở công ty tôi nói tiếng Nhật.
+295|f|Bạn không nghe kịp, nhờ thầy nhắc lại.|すみません、もう一度{言って}ください。|Xin lỗi, thầy nói lại lần nữa ạ.
+296|f|Bạn khoe đôi giày mới.|デパートで靴を{買いました}。|Tôi đã mua giày ở trung tâm thương mại.
+297|f|Cửa hàng này có bán cả hoa.|あの店は花を{売って}います。|Cửa hàng kia bán hoa.
+298|f|Bạn hẹn gặp bạn cũ.|明日《あした》、駅で友達に{会います}。|Ngày mai tôi gặp bạn ở ga.
+299|f|Bạn sắp xong việc, nhờ bạn mình đợi.|すみません、ここで{待って}ください。|Xin lỗi, hãy đợi ở đây.
+300|f|Bạn thấy bà cụ xách nặng, đề nghị cầm giúp.|おばあさん、荷物を{持ちましょう}か？|Bà ơi, cháu cầm đồ giúp nhé?
+301|f|Đang ăn, lọ muối ở xa tầm tay bạn.|すみません、塩を{取って}ください。|Xin lỗi, lấy giúp tôi lọ muối.
+# n5-l21
+302|f|Bạn xin dùng nhờ máy tính.|このパソコンを{使って}もいいですか？|Tôi dùng máy tính này được không?
+303|f|Sinh nhật mẹ, bạn tự tay làm bánh.|母のためにケーキを{作りました}。|Tôi đã làm bánh cho mẹ.
+304|f|Bạn hỏi đường người đi bộ.|駅までの道を{教えて}ください。|Hãy chỉ cho tôi đường ra ga.
+305|f|Mỗi tuần bạn đến lớp piano của cô giáo.|先生にピアノを{習って}います。|Tôi học piano từ cô giáo.
+306|f|Tối nào bạn cũng ngồi vào bàn ôn bài.|毎晩、二時間{勉強します}。|Tối nào tôi cũng học bài hai tiếng.
+307|f|Thầy giảng nhanh quá, bạn không hiểu.|すみません、{分かりません}。|Xin lỗi, em không hiểu.
+308|f|Bạn hỏi bạn mình có biết ca sĩ này không.|あの歌手を{知って}いますか？|Bạn có biết ca sĩ kia không?
+309|f|Bạn đưa ra ý kiến về trời ngày mai.|明日《あした》は雨が降ると{思います}。|Tôi nghĩ ngày mai trời mưa.
+310|f|Chuông reo, bạn ra khỏi giường.|毎朝、七時に{起きます}。|Mỗi sáng tôi thức dậy lúc bảy giờ.
+311|f|Bạn lên giường tắt đèn.|毎晩、十一時に{寝ます}。|Mỗi tối tôi ngủ lúc mười một giờ.
+312|f|Anh bạn làm việc tại nhà máy.|兄は工場で{働いて}います。|Anh tôi làm việc ở nhà máy.
+313|f|Bạn sốt nên không đi học.|熱がありますから、学校を{休みます}。|Tôi bị sốt nên nghỉ học.
+314|f|Bạn nhắc bạn mình vào lớp cho kịp.|授業は九時に{始まります}。|Giờ học bắt đầu lúc chín giờ.
+315|f|Năm giờ là hết giờ làm.|仕事は五時に{終わります}。|Công việc kết thúc lúc năm giờ.
+316|f|Phòng nóng, bạn nhờ bạn cùng phòng.|暑いですから、窓を{開けて}ください。|Nóng quá, mở cửa sổ giúp tôi.
+317|f|Gió lạnh lùa vào, bạn nhờ bạn cùng phòng.|寒いですから、ドアを{閉めて}ください。|Lạnh quá, đóng cửa giúp tôi.
+318|f|Phòng tối, bạn nhờ người đứng gần công tắc.|暗いですから、電気を{つけて}ください。|Tối quá, bật đèn giúp tôi.
+# n5-l22
+319|f|Trước khi ngủ, bạn tắt tivi.|寝る前にテレビを{消します}。|Tôi tắt tivi trước khi ngủ.
+320|f|Mưa rồi, bạn bảo mọi người vào trong.|雨ですから、部屋に{入って}ください。|Mưa rồi, hãy vào phòng đi.
+321|f|Bạn ra khỏi nhà lúc tám giờ để đi làm.|毎朝、八時に家を{出ます}。|Mỗi sáng tôi ra khỏi nhà lúc tám giờ.
+322|f|Mẹ không có nhà, đã đi ra ngoài mua đồ.|母は買い物に{出かけました}。|Mẹ tôi đã ra ngoài mua sắm.
+323|f|Bạn chỉ khách lên xe buýt số 5.|五番のバスに{乗って}ください。|Hãy lên xe buýt số năm.
+324|f|Đến ga Shinjuku, bạn rời tàu.|新宿で電車を{降ります}。|Tôi xuống tàu ở Shinjuku.
+325|f|Thầy gọi, học sinh đứng dậy.|名前を呼びますから、{立って}ください。|Tôi gọi tên thì hãy đứng lên.
+326|f|Bạn mời khách ngồi ghế.|どうぞ、椅子に{座って}ください。|Mời anh ngồi xuống ghế.
+327|f|Không có xe buýt, bạn đi bằng chân ra ga.|駅まで十分{歩きます}。|Tôi đi bộ mười phút ra ga.
+328|f|Bạn sắp muộn tàu nên chạy.|遅れますから、駅まで{走りましょう}。|Muộn mất, mình chạy ra ga đi.
+329|f|Bạn ở hồ bơi mỗi thứ bảy.|土曜日はプールで{泳ぎます}。|Thứ bảy tôi bơi ở hồ bơi.
+330|f|Bọn trẻ đang đùa trong công viên.|子供が公園で{遊んで}います。|Trẻ con đang chơi ở công viên.
+331|f|Đi karaoke, bạn rủ hát chung.|カラオケで一緒に{歌いましょう}。|Mình cùng hát karaoke nhé.
+332|f|Có người hỏi nơi ở, bạn trả lời Osaka.|私は大阪に{住んで}います。|Tôi sống ở Osaka.
+333|f|Đi tiệc, bạn mặc kimono.|パーティーで着物を{着ました}。|Tôi đã mặc kimono ở bữa tiệc.
+334|f|Chủ nhà nhắc bạn trước khi bước lên sàn.|ここで靴を{脱いで}ください。|Hãy cởi giày ở đây.
+335|f|Hôm nay bạn đi giày mới.|今日は新しい靴を{履いて}います。|Hôm nay tôi đi giày mới.
+# n5-l23
+336|f|Bạn cận, đọc sách phải đeo kính.|本を読む時、眼鏡を{かけます}。|Khi đọc sách tôi đeo kính.
+337|f|Trước bữa ăn, mẹ nhắc vệ sinh.|ご飯の前に手を{洗って}ください。|Rửa tay trước khi ăn nhé.
+338|f|Bạn quên ô, mượn của bạn mình.|友達に傘を{借りました}。|Tôi đã mượn ô của bạn.
+339|f|Bạn quên bút, nhờ bạn bên cạnh.|すみません、ペンを{貸して}ください。|Xin lỗi, cho tôi mượn bút.
+340|f|Bạn tặng hoa cho mẹ.|母の日に、母に花を{あげました}。|Ngày của mẹ, tôi đã tặng hoa cho mẹ.
+341|f|Sinh nhật bạn, bố tặng đồng hồ cho bạn.|誕生日に父から時計を{もらいました}。|Sinh nhật, tôi được bố tặng đồng hồ.
+342|f|Bạn chụp ảnh núi Phú Sĩ.|富士山の写真を{撮りました}。|Tôi đã chụp ảnh núi Phú Sĩ.
+343|f|Biển báo cấm thuốc lá.|ここでたばこを{吸わないで}ください。|Xin đừng hút thuốc ở đây.
+344|f|Bạn nhờ thợ cắt tóc.|髪を短く{切って}ください。|Cắt tóc ngắn giúp tôi.
+345|f|Bạn dán tem trước khi gửi thư.|手紙に切手を{貼ります}。|Tôi dán tem lên thư.
+346|f|Trên bàn có một quyển từ điển.|机の上に辞書が{あります}。|Trên bàn có từ điển.
+347|f|Trong vườn có một con mèo.|庭に猫が{います}。|Trong vườn có con mèo.
+348|f|Bạn chơi quần vợt mỗi chủ nhật.|毎週日曜日にテニスを{します}。|Chủ nhật hằng tuần tôi chơi quần vợt.
+349|f|Từ nhà đến trường mất một tiếng.|学校まで一時間{かかります}。|Đến trường mất một tiếng.
+350|f|Đi nước ngoài phải có hộ chiếu.|外国へ行く時、パスポートが{要ります}。|Đi nước ngoài cần hộ chiếu.|hitsuyou desu
+351|f|Bạn vừa đi bộ 20 km.|たくさん歩きましたから、{疲れました}。|Đi bộ nhiều nên tôi mệt.
+352|f|Bạn nhìn ra cửa sổ, người ta đang che ô.|今、雨が{降って}います。|Trời đang mưa.
+# n5-l24
+353|f|Con voi so với con chó.|象はとても{大きい}です。|Voi rất to.
+354|f|Áo chật quá, bạn cần cỡ khác.|このシャツは{小さい}ですから、着《き》られません。|Áo này nhỏ nên tôi không mặc được.
+355|f|Túi hiệu giá 500.000 yên.|このかばんは{高い}ですから、買いません。|Túi này đắt nên tôi không mua.
+356|f|Đồ ở tiệm đồng giá chỉ 100 yên.|百円ですか？とても{安い}ですね。|Một trăm yên à? Rẻ quá nhỉ.
+357|f|Trần nhà thấp làm bạn bị cụng đầu.|ドアが{低い}ですから、気をつけてください。|Cửa thấp, cẩn thận nhé.
+358|f|Hươu cao cổ có cái cổ rất dài.|キリンは首が{長い}です。|Hươu cao cổ có cổ dài.
+359|f|Yuki mới cắt tóc ngang tai.|ゆきさんの髪は{短い}です。|Tóc của Yuki ngắn.
+360|f|Điện thoại vừa mua hôm qua.|昨日《きのう》買いました。これは{新しい}電話です。|Hôm qua tôi mua. Đây là điện thoại mới.
+361|f|Ngôi chùa có từ 1000 năm trước.|このお寺は{古い}です。千年前に建てました。|Ngôi chùa này cũ. Xây từ nghìn năm trước.
+362|f|Trời nắng nhẹ, bạn khen thời tiết.|今日は天気が{いい}ですね。|Hôm nay trời đẹp nhỉ.|yoi
+363|f|Mưa bão suốt ngày, không ra ngoài được.|今日は天気が{悪い}ですね。|Hôm nay thời tiết xấu nhỉ.
+364|f|Tokyo đông người.|東京は人が{多い}です。|Tokyo nhiều người.
+365|f|Ở làng quê vắng vẻ.|この村は子供が{少ない}です。|Làng này ít trẻ em.
+366|f|Năm giờ sáng bạn đã dậy, bạn cùng phòng ngạc nhiên.|五時に起きますか？{早い}ですね。|Bạn dậy lúc năm giờ à? Sớm thế.
+367|f|Shinkansen chạy 300 km/h.|新幹線はとても{速い}です。|Shinkansen rất nhanh.
+368|f|Đã hai giờ sáng.|もう{遅い}ですから、寝ましょう。|Muộn rồi, đi ngủ thôi.
+369|f|Vali 30 kg, bạn không nhấc nổi.|この荷物は{重い}です。手伝ってください。|Hành lý này nặng. Giúp tôi với.
+370|f|Chiếc ô nhỏ gọn, chỉ 100 gam.|この傘は{軽い}ですから、便利です。|Ô này nhẹ nên tiện.

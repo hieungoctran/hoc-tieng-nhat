@@ -58,6 +58,10 @@ def words():
     for rid, jp, ans in re.findall(r"^  q\('([^']+)', '[^']*', '([^']+)', '[^']*', '[^']*', '[^']*', '([^']+)'", src, re.M):
         yield f"rf-{rid}", say(jp)
         yield f"rf-{rid}-a", say(ans), "ja-JP-KeitaNeural"
+    # words in context: a-<word id>.mp3 for the question or the full sentence, a-<word id>-a.mp3 for the model answer
+    # (written by scripts/build_advanced.mjs)
+    for aid, text in json.loads((ROOT / "scripts" / "advanced-audio.json").read_text(encoding="utf-8")).items():
+        yield (aid, text, "ja-JP-KeitaNeural") if aid.endswith("-a") else (aid, text)
     # dialogue scenes: d-<scene>-<turn>.mp3 for each character line and correct reply,
     # d-<scene>-<turn>r<option>.mp3 for the character's reaction to a wrong reply.
     # The character speaks with the scene's voice, the learner's reply with the other one.
@@ -79,8 +83,18 @@ async def one(wid, text, sem, voice=VOICE):
     if out.exists() and "--force" not in sys.argv:
         return
     async with sem:
-        await edge_tts.Communicate(text, voice, rate=RATE).save(str(out))
-        print("ok", wid, text)
+        # the service drops a connection now and then: try again, and never leave half a file behind
+        for left in (3, 2, 1, 0):
+            try:
+                await edge_tts.Communicate(text, voice, rate=RATE).save(str(out))
+                print("ok", wid, text)
+                return
+            except Exception as e:
+                out.unlink(missing_ok=True)
+                if not left:
+                    print("FAILED", wid, repr(e))
+                    return
+                await asyncio.sleep(5)
 
 async def main():
     OUT.mkdir(parents=True, exist_ok=True)

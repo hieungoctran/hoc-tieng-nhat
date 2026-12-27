@@ -2,15 +2,15 @@ import { useEffect, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import { DECKS, examDecks, type Word } from '../data/decks';
 import { acceptedAnswers, canHint, halfHint, modelAnswer, reflexAudioId, REFLEX_COUNT, reflexKey, REFLEX_MODES, REFLEX_QUESTIONS, REFLEX_SPEEDS, type ReflexMode, type ReflexSpeed } from '../data/reflex';
+import { HintButton, HintPurse } from '../components/Hints';
 import { SaveKanji } from '../components/SaveKanji';
 import WordTip from '../components/WordTip';
 import { blip, speakClip } from '../lib/audio';
-import { checkRomaji } from '../lib/romaji';
-import { actions, deckProgress, go, HINT_MAX, HINT_REFILL, hintInfo, shuffle, useStore } from '../lib/store';
+import { checkAnswers } from '../lib/romaji';
+import { actions, deckProgress, go, shuffle, useStore } from '../lib/store';
 
 const SPEED_KEY = 'nihongo-reflex-speed';
 const COLOR = '#e8703a';
-const clean = (s: string) => s.replace(/[,.!?。、？！]/g, ' ').replace(/\bwo\b/gi, 'o');
 
 // One prompt of a round, the same shape for words and questions.
 interface Item {
@@ -57,50 +57,10 @@ function buildRound(mode: ReflexMode): Item[] {
   return shuffle([...questionItems(MIX_QUESTIONS), ...picked.map((w) => wordItem(w, pool))]);
 }
 
-const check = (typed: string, item: Item) => {
-  const results = item.accepted.map((a) => checkRomaji(clean(typed), a));
-  return results.includes('correct') ? 'correct' : results.includes('long-vowel') ? 'long-vowel' : 'wrong';
-};
-
 function useSpeed() {
   const [id, setId] = useState<ReflexSpeed>(() => (localStorage.getItem(SPEED_KEY) as ReflexSpeed) || 'normal');
   const speed = REFLEX_SPEEDS.find((x) => x.id === id) ?? REFLEX_SPEEDS[1];
   return [speed, (next: ReflexSpeed) => { setId(next); localStorage.setItem(SPEED_KEY, next); }] as const;
-}
-
-// Hints left, ticking every second while the purse refills.
-function useHints() {
-  const s = useStore();
-  const [, tick] = useState(0);
-  const { left, nextIn } = hintInfo(s);
-  const full = left === HINT_MAX;
-  useEffect(() => {
-    if (full) return;
-    const timer = window.setInterval(() => tick((n) => n + 1), 1000);
-    return () => window.clearInterval(timer);
-  }, [full]);
-  const secs = Math.ceil(nextIn / 1000);
-  return { left, full, clock: `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}` };
-}
-
-function HintButton({ usable, onHint }: { usable: boolean; onHint: () => void }) {
-  const { left, clock } = useHints();
-  return (
-    <button type="button" className="reflex-hint-btn" disabled={!usable || !left} onPointerDown={(e) => e.preventDefault()} onClick={onHint}>
-      💡 {left ? <>Gợi ý nửa đáp án <b>{left}/{HINT_MAX}</b></> : <>Hết gợi ý · có lại sau <b>{clock}</b></>}
-    </button>
-  );
-}
-
-function HintPurse() {
-  const { left, full, clock } = useHints();
-  return (
-    <div className="reflex-purse">
-      <span className="reflex-bulbs" role="img" aria-label={`Còn ${left} trên ${HINT_MAX} gợi ý`}>{Array.from({ length: HINT_MAX }, (_, k) => <i key={k} className={k < left ? 'on' : ''}>💡</i>)}</span>
-      <small>{full ? 'Gợi ý đã đầy' : `Thêm 1 gợi ý sau ${clock}`}</small>
-      <p>Mỗi gợi ý cho xem nửa đầu đáp án. Dùng rồi thì cứ {HINT_REFILL / 60000} phút hồi lại 1.</p>
-    </div>
-  );
 }
 
 // Mode list, then the round itself. Both live on one screen, so the tap that starts a round
@@ -267,7 +227,7 @@ function Round({ mode, items, speed, onAgain, onExit }: { mode: ReflexMode; item
       {!outcome && <HintButton usable={!hinted && canHint(item.romaji)} onHint={() => { if (actions.spendHint()) setHinted(true); input.current?.focus(); }} />}
       <form className="type-box" onSubmit={(e) => {
         e.preventDefault();
-        if (outcome) next(); else if (typed.trim()) settle(check(typed, item));
+        if (outcome) next(); else if (typed.trim()) settle(checkAnswers(typed, item.accepted));
       }}>
         <input
           ref={input} className={outcome ? (good ? 'right' : 'wrong') : ''} value={typed} onChange={(e) => { if (!outcome) setTyped(e.target.value); }}

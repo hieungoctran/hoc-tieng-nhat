@@ -1,0 +1,104 @@
+# time
+tokei|f|Bạn muốn biết giờ nên nhìn lên tường.|壁の{時計}は三時です。|Đồng hồ trên tường chỉ ba giờ.
+jikan|f|Sáng dậy muộn, bạn không kịp ăn sáng.|{時間}がありません。早く行きましょう。|Không có thời gian. Mau đi thôi.
+asa|a|Bạn luôn chạy bộ lúc mặt trời mới mọc.|いつ走りますか？|Bạn chạy bộ khi nào?|{朝}走ります。|asa ni hashirimasu
+hiru|f|Bạn rủ đồng nghiệp ăn trưa.|{昼}、一緒に食べませんか？|Buổi trưa mình ăn cùng nhau nhé?
+yoru|f|Bạn không ngủ được vì uống cà phê.|{夜}、コーヒーを飲まないでください。|Buổi tối đừng uống cà phê.
+kinou|a|Hôm nay là thứ ba, bạn đã xem phim hôm thứ hai.|いつ映画を見ましたか？|Bạn xem phim khi nào?|{昨日}《きのう》見ました。
+kyou|f|Bạn chúc mừng sinh nhật bạn mình đúng ngày.|{今日}《きょう》は友達の誕生日です。|Hôm nay là sinh nhật bạn tôi.
+ashita|a|Hôm nay chủ nhật, bài kiểm tra vào thứ hai.|テストはいつですか？|Bài kiểm tra khi nào?|{明日}《あした》です。
+haru|a|Bạn muốn ngắm hoa anh đào nở.|いつ日本へ行きたいですか？|Bạn muốn đi Nhật khi nào?|{春}に行きたいです。
+natsu|f|Trường cho nghỉ dài, cả nhà đi biển vì trời nóng.|{夏}は暑いですから、海へ行きます。|Mùa hè nóng nên tôi đi biển.
+aki|a|Bạn thích mùa lá đỏ, trước mùa đông.|どの季節が好きですか？|Bạn thích mùa nào?|{秋}が好きです。
+fuyu|f|Ở Hokkaido, tuyết rơi rất nhiều.|{冬}は雪がたくさん降ります。|Mùa đông tuyết rơi nhiều.
+# clothes
+fuku|f|Tủ của bạn chật kín quần áo.|新しい{服}を買いたいです。|Tôi muốn mua quần áo mới.
+shatsu|a|Nhân viên cửa hàng hỏi. Bạn tìm áo có cổ, cài khuy, để mặc đi làm.|何をお探しですか？|Quý khách tìm gì ạ?|{シャツ}を探しています。
+zubon|f|Bạn thử quần, thấy hơi dài.|この{ズボン}は少し長いです。|Cái quần này hơi dài.
+wanpiisu|f|Bạn khen váy liền của Yuki.|ゆきさんの{ワンピース}はかわいいですね。|Váy liền của Yuki dễ thương quá.
+kooto|f|Trời lạnh, mẹ nhắc bạn mặc áo khoác.|外は寒いですから、{コート}を着てください。|Ngoài trời lạnh, mặc áo khoác vào.
+kimono|a|Đi lễ hội, bạn muốn mặc trang phục truyền thống của Nhật.|お祭りで何を着たいですか？|Bạn muốn mặc gì ở lễ hội?|{着物}を着たいです。|kimono ga kitai desu; kimono desu
+kutsu|f|Bạn vào nhà người Nhật, chủ nhà nhắc.|ここで{靴}を脱いでください。|Hãy cởi giày ở đây.
+kutsushita|f|Chân bạn lạnh khi đi ngủ.|足が寒いですから、{靴下}を履きます。|Chân lạnh nên tôi đi tất.
+boushi|a|Nắng to, bạn đội một thứ lên đầu khi ra ngoài.|頭に何をかぶりますか？|Bạn đội gì lên đầu?|{帽子}をかぶります。
+megane|f|Bạn bị cận.|{眼鏡}がありませんから、字が見えません。|Không có kính nên tôi không nhìn thấy chữ.
+tebukuro|f|Trời tuyết, tay bạn lạnh cóng.|手が冷たいです。{手袋}が欲しいです。|Tay lạnh quá. Tôi muốn có găng tay.
+mafuraa|a|Mùa đông, bạn đan tặng bạn mình thứ quàng quanh cổ.|プレゼントは何ですか？|Quà là gì vậy?|{マフラー}です。
+# school
+gakkou|a|Sáng thứ hai, bạn đeo cặp đi học. Hàng xóm hỏi.|どこへ行きますか？|Cháu đi đâu đấy?|{学校}へ行きます。|gakkou ni ikimasu
+sensei|f|Bạn không hiểu bài nên giơ tay.|{先生}、質問があります。|Thầy ơi, em có câu hỏi.
+gakusei|a|Bạn đang học đại học, chưa đi làm.|お仕事は何ですか？|Bạn làm nghề gì?|{学生}です。|daigakusei desu
+hon|f|Bạn đọc trước khi đi ngủ.|寝る前に{本}を読みます。|Tôi đọc sách trước khi ngủ.
+nooto|f|Thầy dặn cả lớp ghi bài.|{ノート}に書いてください。|Hãy viết vào vở.
+enpitsu|f|Đi thi, chỉ được dùng loại bút tẩy được.|ペンではなくて、{鉛筆}で書いてください。|Hãy viết bằng bút chì, không phải bút bi.
+pen|f|Bạn cần ký tên nhưng không mang bút.|すみません、{ペン}を貸してください。|Xin lỗi, cho tôi mượn cây bút bi.
+isu|f|Bạn mời khách ngồi.|どうぞ、この{椅子}に座ってください。|Mời ngồi ghế này.
+jisho|a|Gặp từ mới, bạn tra trong cuốn sách giải nghĩa từ.|言葉の意味がわかりません。何を使いますか？|Không hiểu nghĩa từ thì bạn dùng gì?|{辞書}を使います。
+shukudai|f|Bạn chưa làm bài thầy giao về nhà nên không đi chơi được.|{宿題}がありますから、遊びません。|Có bài tập về nhà nên tôi không chơi.
+shiken|f|Bạn lo lắng vì tháng sau thi JLPT.|来月、日本語の{試験}があります。|Tháng sau có kỳ thi tiếng Nhật.|tesuto
+toshokan|a|Bạn mượn sách ở nơi có hàng nghìn cuốn, phải giữ yên lặng.|この本はどこで借りましたか？|Bạn mượn quyển này ở đâu?|{図書館}で借りました。
+# jobs
+shigoto|f|Bạn bận, từ chối lời mời đi chơi.|すみません、今日は{仕事}があります。|Xin lỗi, hôm nay tôi có việc phải làm.
+isha|a|Chị bạn khám bệnh cho mọi người ở bệnh viện.|お姉さんのお仕事は何ですか？|Chị bạn làm nghề gì?|姉は{医者}です。|oishasan desu
+kangoshi|f|Ở bệnh viện, một người chăm sóc bệnh nhân rất tận tình, không phải bác sĩ.|{看護師}さんはとても親切でした。|Cô y tá rất tử tế.
+keisatsukan|f|Bạn bị lạc, hỏi người mặc cảnh phục ở đồn gần đó.|{警察官}に道を聞きました。|Tôi đã hỏi đường anh cảnh sát.|omawarisan
+shouboushi|a|Em bạn mơ được lái xe đỏ đi chữa cháy.|将来、何になりたいですか？|Sau này em muốn làm gì?|{消防士}になりたいです。
+ryourinin|f|Bạn khen người nấu ở nhà hàng.|この店の{料理人}は有名です。|Đầu bếp của quán này nổi tiếng.
+kashu|a|Người trên tivi đang hát, bán được rất nhiều đĩa.|あの人は誰ですか？|Người kia là ai?|有名な{歌手}です。
+nouka|f|Ông bà bạn trồng lúa ở quê.|祖父は{農家}です。お米を作っています。|Ông tôi là nông dân. Ông trồng lúa.
+kaishain|a|Bố bạn mặc vest, sáng nào cũng đến công ty.|お父さんのお仕事は何ですか？|Bố bạn làm nghề gì?|父は{会社員}です。
+pairotto|f|Anh bạn lái máy bay.|兄は{パイロット}です。毎日、空を飛びます。|Anh tôi là phi công. Ngày nào anh cũng bay.
+gaka|f|Ở bảo tàng, bạn đứng trước bức tranh của Van Gogh.|ゴッホは有名な{画家}です。|Van Gogh là họa sĩ nổi tiếng.
+enjinia|a|Bạn viết phần mềm cho công ty IT.|お仕事は何ですか？|Bạn làm nghề gì?|{エンジニア}です。
+# weather
+tenki|f|Bạn chuẩn bị đi dã ngoại.|明日《あした》の{天気}はどうですか？|Thời tiết ngày mai thế nào?
+hare|a|Bạn nhìn ra cửa sổ, nắng rực rỡ.|今日の天気はどうですか？|Thời tiết hôm nay thế nào?|{晴れ}です。|harete imasu
+kumori|a|Không mưa cũng không nắng, trời toàn mây.|東京の天気はどうですか？|Thời tiết Tokyo thế nào?|{曇り}です。|kumotte imasu
+ame|f|Bạn quên mang ô.|外は{雨}です。傘がありません。|Ngoài trời mưa. Tôi không có ô.
+yuki|f|Sáng ra, sân trường trắng xóa.|見て！{雪}が降っています。|Nhìn kìa! Tuyết đang rơi.
+kaze|f|Mũ của bạn bị thổi bay.|今日は{風}が強いですね。|Hôm nay gió mạnh nhỉ.
+kaminari|a|Em bạn sợ tiếng ầm ầm và tia chớp lúc mưa to.|何が怖いですか？|Em sợ cái gì?|{雷}が怖いです。
+taifuu|f|Tivi báo có bão, trường cho nghỉ.|{台風}が来ますから、学校は休みです。|Bão sắp đến nên trường nghỉ.
+niji|f|Mưa vừa tạnh, trên trời có dải bảy màu.|雨の後《あと》、きれいな{虹}が出ました。|Sau mưa, một cầu vồng đẹp hiện ra.
+kasa|f|Trời mưa, mẹ nhắc bạn trước khi đi học.|雨ですから、{傘}を持って行ってください。|Trời mưa, nhớ mang ô đi.
+atsui|a|Tháng tám, 38 độ. Bạn vừa đi ngoài đường về.|外はどうですか？|Ngoài trời thế nào?|とても{暑い}です。
+samui|f|Phòng mở máy lạnh quá mạnh.|{寒い}ですから、窓を閉めてください。|Lạnh quá, đóng cửa sổ giúp tôi.
+# house
+ie|f|Bạn mời đồng nghiệp đến chơi.|今度、私の{家}《いえ》に来てください。|Lần tới hãy đến nhà tôi chơi.|uchi
+heya|f|Mẹ bảo bạn dọn chỗ ngủ và học.|自分の{部屋}を掃除してください。|Hãy dọn phòng của con đi.
+daidokoro|a|Mẹ đang nấu ăn. Bố hỏi bạn.|お母さんはどこにいますか？|Mẹ đang ở đâu?|{台所}にいます。|kicchin ni imasu; kicchin (desu)
+ofuro|f|Cuối ngày, bạn ngâm mình trong nước nóng.|寝る前に{お風呂}に入ります。|Tôi tắm bồn trước khi ngủ.
+toire|f|Bạn cần đi vệ sinh ở nhà hàng.|すみません、{トイレ}はどこですか？|Xin lỗi, nhà vệ sinh ở đâu?|otearai
+beddo|a|Con mèo của bạn ngủ ở nơi bạn nằm ngủ mỗi đêm.|猫はどこで寝ていますか？|Con mèo ngủ ở đâu?|{ベッド}で寝ています。|beddo no ue de nete imasu
+mado|f|Phòng nóng, bạn muốn có gió.|暑いですね。{窓}を開けてもいいですか？|Nóng nhỉ. Tôi mở cửa sổ được không?
+doa|f|Có tiếng gõ, bạn nhờ em ra mở cửa.|誰か来ました。{ドア}を開けてください。|Có ai đến. Mở cửa ra vào giúp tôi.
+terebi|a|Buổi tối, bạn ngồi xem tin tức trên màn hình lớn ở phòng khách.|夜、何を見ますか？|Buổi tối bạn xem gì?|{テレビ}を見ます。
+reizouko|f|Bạn mua sữa về và cất cho lạnh.|牛乳を{冷蔵庫}に入れてください。|Cho sữa vào tủ lạnh nhé.
+kagi|f|Bạn đứng trước nhà, lục mãi không thấy thứ để mở khóa.|{鍵}がありません。家に入れません。|Không thấy chìa khóa. Tôi không vào nhà được.
+niwa|a|Bố đang trồng hoa ở khoảng đất trước nhà.|お父さんはどこにいますか？|Bố đang ở đâu?|{庭}にいます。
+# sports
+supootsu|f|Bạn làm quen với người mới.|どんな{スポーツ}が好きですか？|Bạn thích môn thể thao nào?
+sakkaa|a|Bạn mê World Cup, môn đá bóng 11 người.|何のスポーツが好きですか？|Bạn thích môn gì?|{サッカー}が好きです。
+yakyuu|f|Môn dùng gậy đánh bóng, rất được yêu thích ở Nhật.|日本人は{野球}をよく見ます。|Người Nhật hay xem bóng chày.
+tenisu|f|Bạn rủ bạn ra sân, mang theo vợt.|日曜日に{テニス}をしませんか？|Chủ nhật chơi quần vợt không?
+suiei|a|Bạn tập ở hồ bơi mỗi tuần.|趣味は何ですか？|Sở thích của bạn là gì?|{水泳}です。|oyogu koto desu
+basukettobooru|f|Anh bạn cao 1m90, chơi môn ném bóng vào rổ.|兄は背が高いですから、{バスケットボール}が上手です。|Anh tôi cao nên chơi bóng rổ giỏi.|basuke; basuketto
+bareebooru|f|Cả lớp ra bãi biển, căng lưới chuyền bóng bằng tay.|海で{バレーボール}をしましょう。|Mình chơi bóng chuyền ở biển đi.|baree
+takkyuu|a|Ở nhà nghỉ suối nước nóng có bàn, lưới nhỏ và quả bóng nhỏ xíu.|ホテルで何をしましたか？|Ở khách sạn các bạn đã làm gì?|{卓球}をしました。|pinpon o shimashita; pinpon (desu)
+juudou|f|Môn võ của Nhật, mặc võ phục trắng, quật ngã đối thủ.|弟は{柔道}を習っています。|Em trai tôi đang học judo.
+sumou|a|Bạn đến Tokyo xem hai người to lớn đấu vật trên sàn đất.|東京で何を見ましたか？|Bạn đã xem gì ở Tokyo?|{相撲}を見ました。
+sukii|f|Mùa đông, bạn lên núi tuyết Nagano.|冬は山で{スキー}をします。|Mùa đông tôi trượt tuyết trên núi.
+marason|f|Bạn tập để chạy hơn 42 km.|来年、東京{マラソン}で走りたいです。|Năm sau tôi muốn chạy ở Tokyo Marathon.
+# emotions
+ureshii|f|Bạn nhận được quà bất ngờ.|プレゼントをもらって、{嬉しい}です。|Được nhận quà, tôi vui lắm.
+tanoshii|a|Bạn đang chơi ở công viên giải trí, cực kỳ vui.|遊園地はどうですか？|Công viên giải trí thế nào?|とても{楽しい}です。
+kanashii|f|Con mèo của Yuki chết, cô ấy khóc.|猫が死にました。とても{悲しい}です。|Con mèo mất rồi. Tôi buồn lắm.
+ikari|f|Anh Nam bị lừa tiền, anh ấy đang rất giận.|彼は{怒り}を感じました。|Anh ấy cảm thấy cơn giận.
+kowai|a|Bạn vừa xem phim ma.|映画はどうでしたか？|Bộ phim thế nào?|とても{怖かった}です。|kowakatta desu; kowai desu
+odoroki|f|Bạn đọc tin về một phát hiện không ai ngờ tới.|そのニュースは大きな{驚き}でした。|Tin đó là một sự ngạc nhiên lớn.
+hazukashii|f|Bạn hát sai trước cả lớp.|みんなの前で歌を間違えて、{恥ずかしい}です。|Hát sai trước mọi người, xấu hổ quá.
+sabishii|f|Bạn sống một mình xa nhà.|一人《ひとり》で住んでいますから、時々{寂しい}です。|Sống một mình nên đôi khi tôi cô đơn.|samishii
+tsukareta|f|Bạn làm việc 12 tiếng, vừa về đến nhà.|ああ、{疲れた}。早く寝たいです。|Ôi, mệt quá. Tôi muốn ngủ sớm.|tsukaremashita
+nemui|a|Đêm qua bạn chỉ ngủ ba tiếng, ngáp liên tục.|どうしましたか？|Bạn sao thế?|{眠い}です。
+suki|a|Yuki mời bạn ăn sushi, món bạn rất thích.|お寿司はどうですか？|Bạn thấy sushi thế nào?|とても{好き}です。|(hai) daisuki desu
+kirai|f|Bạn không chịu nổi món cà tím.|なすは{嫌い}ですから、食べません。|Tôi ghét cà tím nên không ăn.

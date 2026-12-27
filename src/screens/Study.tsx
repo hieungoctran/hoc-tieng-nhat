@@ -2,12 +2,13 @@ import { useEffect, useRef, useState } from 'react';
 import type { Deck, Word } from '../data/decks';
 import { speak } from '../lib/audio';
 import { TipText, tipFor } from '../components/WordTip';
-import { actions, go, hashParam, useStore, XP } from '../lib/store';
+import { actions, advancedUnlocked, go, hashParam, useStore, XP } from '../lib/store';
 
 export default function Study({ deck }: { deck: Deck }) {
   const s = useStore();
   const [review] = useState(() => hashParam('review')?.split(',') ?? null);
   const [words] = useState(() => (review ? deck.words.filter((w) => review.includes(w.id)) : deck.words));
+  const [wasOpen] = useState(() => advancedUnlocked(s, deck));   // the advanced part, before this pass
   const [queue, setQueue] = useState<Word[]>(words);
   const [flipped, setFlipped] = useState(false);
   const [doneCount, setDoneCount] = useState(0);
@@ -83,6 +84,13 @@ export default function Study({ deck }: { deck: Deck }) {
             : !review ? <div className="reward-note">Bộ này đã nhận thưởng {XP.study} XP rồi</div>
             : <div className="reward-note">Học hết cả bộ để nhận {XP.study} XP</div>}
         </div>
+        {advancedUnlocked(s, deck) && !wasOpen && (
+          <button className="adv-entry" onClick={() => go(`/advanced/${deck.id}`)}>
+            <span className="adv-icon">🚀</span>
+            <span className="adv-main"><b>Đã mở khóa Nâng cao!</b><small>Bạn nhớ hết {deck.words.length} từ rồi. Thử dùng chúng trong tình huống thật nhé</small></span>
+            <span className="chev-r">›</span>
+          </button>
+        )}
         <div className="stack">
           <button className="btn primary big" onClick={() => go(`/quiz/${deck.id}`)}>🎯 Làm Quiz</button>
           <button className="btn ghost" onClick={() => { setQueue(words); setDoneCount(0); setStudyXp(null); }}>Học lại từ đầu</button>

@@ -1,5 +1,5 @@
 import type { Deck } from '../data/decks';
-import { deckProgress, go, useStore } from '../lib/store';
+import { advancedUnlocked, deckProgress, go, useStore } from '../lib/store';
 
 // Topic tile used on Home and on the "all topics" page.
 export default function DeckCard({ deck }: { deck: Deck }) {
@@ -14,6 +14,7 @@ export default function DeckCard({ deck }: { deck: Deck }) {
       <span className="bar"><i style={{ width: `${pct * 100}%` }} /></span>
       <span className="deck-meta">
         {p.known.length}/{deck.words.length} từ
+        {advancedUnlocked(s, deck) && <span title="Đã mở khóa Nâng cao" aria-label="đã mở khóa Nâng cao">🚀</span>}
         {p.bestQuiz !== undefined && <em>⭐ {p.bestQuiz}%</em>}
       </span>
     </button>

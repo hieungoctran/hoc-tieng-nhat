@@ -1,0 +1,183 @@
+001|f|Bảy giờ sáng, bạn gặp thầy ở cổng trường.|先生、{おはようございます}。|Em chào thầy buổi sáng ạ.|ohayou
+002|f|Hai giờ chiều, bạn gặp bác hàng xóm.|{こんにちは}。いい天気ですね。|Cháu chào bác. Trời đẹp bác nhỉ.
+003|f|Tám giờ tối, bạn đến nhà hàng gặp bạn bè.|{こんばんは}。遅くなりました。|Chào buổi tối. Mình đến muộn.
+004|f|Mười một giờ đêm, bạn về phòng ngủ.|もう寝ます。{おやすみなさい}。|Con đi ngủ đây. Chúc cả nhà ngủ ngon.|oyasumi
+005|f|Bạn về nước, chia tay thầy giáo, chưa biết khi nào gặp lại.|先生、お元気で。{さようなら}。|Thầy giữ sức khỏe nhé. Tạm biệt thầy.|sayonara
+006|f|Người lạ nhặt giúp bạn chiếc ví.|これは私の財布です。{ありがとうございます}。|Đây là ví của tôi. Cảm ơn anh.|arigatou; doumo arigatou gozaimasu; arigatou gozaimashita
+007|a|Bạn vừa giúp một người, họ cảm ơn bạn. Bạn đáp lại lịch sự.|ありがとうございました。|Cảm ơn bạn đã giúp.|{どういたしまして}。
+008|f|Bạn gọi nhân viên quán để xin thực đơn.|{すみません}、メニューをください。|Xin lỗi, cho tôi xin thực đơn.|suimasen
+009|f|Bạn làm vỡ cốc của mẹ và nhận lỗi.|お母さん、{ごめんなさい}。コップを壊しました。|Mẹ ơi, con xin lỗi. Con làm vỡ cốc rồi.|gomen
+010|f|Bạn gặp đồng nghiệp mới lần đầu tiên.|{はじめまして}。ミンです。|Rất vui được gặp anh. Tôi là Minh.
+011|f|Bạn kết thúc phần tự giới thiệu ở lớp mới.|ランです。{どうぞよろしく}お願いします。|Tôi là Lan. Rất mong được mọi người giúp đỡ.|yoroshiku
+012|f|Cơm đã dọn ra, bạn nói câu quen thuộc trước khi ăn.|わあ、おいしそう！{いただきます}。|Ôi, trông ngon quá! Con mời cả nhà.
+013|f|Bạn ăn xong ở nhà bạn và cảm ơn bữa ăn.|おいしかったです。{ごちそうさまでした}。|Ngon lắm ạ. Cảm ơn vì bữa ăn.|gochisousama
+014|f|Bạn xỏ giày, chuẩn bị đi học và nói với mẹ.|学校へ{いってきます}。|Con đi học đây ạ.|ittekimasu; itte kimasu
+015|a|Bố chuẩn bị ra khỏi nhà. Bạn đáp lại bố.|いってきます。|Bố đi đây.|{いってらっしゃい}。|itterasshai; itte rasshai
+016|f|Bạn đi làm về, mở cửa vào nhà.|{ただいま}。今日は疲れました。|Con về rồi. Hôm nay mệt quá.
+017|a|Em bạn vừa đi học về. Bạn đáp lại.|ただいま。|Em về rồi.|{おかえりなさい}。|okaeri
+018|a|Nhân viên hỏi, và đúng là bạn đến từ Việt Nam.|ベトナム人ですか？|Bạn là người Việt Nam à?|{はい}、ベトナム人です。|hai, sou desu; ee; ee, sou desu
+019|a|Có người hỏi, nhưng bạn không phải là giáo viên.|先生ですか？|Bạn là giáo viên à?|{いいえ}、違います。|iie, sensei dewa arimasen; iie, sensei ja arimasen
+020|f|Bạn gọi món ở quán ăn.|ラーメンを一つ、{お願いします}。|Cho tôi một bát ramen.
+021|a|Bạn trượt chân nhưng không đau gì cả. Người đi đường lo lắng hỏi.|怪我はありませんか？|Bạn có bị thương không?|{大丈夫}です。|hai, daijoubu desu; iie, daijoubu desu
+022|a|Sếp dặn việc, bạn đã hiểu.|明日《あした》、八時に来てください。|Ngày mai hãy đến lúc tám giờ.|はい、{分かりました}。|wakarimashita
+# n5-l03
+023|f|Đội bạn thua, không ghi được bàn nào. Đọc theo kiểu mượn từ tiếng Anh.|今日のサッカーは三対{零}でした。|Trận bóng hôm nay tỉ số ba không.|rei
+024|f|Cô giáo bảo cả lớp mở trang đầu tiên.|教科書の{一}ページを見てください。|Hãy xem trang một của sách.
+025|f|Thang máy dừng ngay trên tầng một.|教室は{二}階です。|Phòng học ở tầng hai.
+026|f|Bạn hẹn uống trà chiều.|午後{三}時に会いましょう。|Mình gặp nhau lúc ba giờ chiều nhé.
+027|f|Bạn nói số phòng khách sạn: 104.|部屋は一、零《ぜろ》、{四}です。|Phòng là một, không, bốn.|shi
+028|f|Bạn gọi bố dậy cho kịp chuyến bay.|明日《あした》の朝、{五}時に起きます。|Sáng mai tôi dậy lúc năm giờ.
+029|a|Em bạn hỏi phép cộng.|三足す三は？|Ba cộng ba bằng?|{六}です。
+030|a|Em bạn hỏi phép cộng.|六足す一は？|Sáu cộng một bằng?|{七}です。|shichi (desu)
+031|a|Em bạn hỏi phép cộng.|四足す四は？|Bốn cộng bốn bằng?|{八}です。
+032|a|Em bạn hỏi phép cộng.|八足す一は？|Tám cộng một bằng?|{九}です。|ku (desu)
+033|a|Em bạn hỏi phép cộng.|五足す五は？|Năm cộng năm bằng?|{十}です。
+034|a|Bạn mua đồ ở tiệm đồng giá, món này giá 100 yên.|これはいくらですか？|Cái này bao nhiêu tiền?|{百}円です。
+035|a|Bữa trưa hôm nay hết 1000 yên.|昼ご飯はいくらでしたか？|Bữa trưa hết bao nhiêu?|{千}円でした。
+036|f|Bạn mua đôi giày giá 10.000 yên.|この靴は一{万}円です。|Đôi giày này giá một vạn yên.
+037|f|Bạn ở Nhật, trả tiền tách cà phê.|コーヒーは三百{円}です。|Cà phê ba trăm yên.
+# n5-l04
+038|f|Bạn mua đúng một quả táo.|りんごを{ひとつ}ください。|Cho tôi một quả táo.
+039|f|Bạn gọi cà phê cho mình và một người bạn.|コーヒーを{ふたつ}お願いします。|Cho hai cà phê.
+040|f|Ba người, mỗi người một cái bánh.|ケーキを{みっつ}買いました。|Tôi đã mua ba cái bánh ngọt.
+041|f|Bàn ăn cho gia đình bốn người.|椅子が{よっつ}あります。|Có bốn cái ghế.
+042|f|Em bạn khoe tuổi, xòe cả bàn tay.|弟は今年、{いつつ}になりました。|Năm nay em trai tôi tròn năm tuổi.
+043|f|Bạn đếm trứng trong hộp: có nửa tá.|卵を{むっつ}ください。|Cho tôi sáu quả trứng.
+044|f|Bạn đếm quýt: nhiều hơn sáu một quả.|みかんを{ななつ}もらいました。|Tôi được cho bảy quả quýt.
+045|f|Bánh takoyaki một khay tám viên.|たこ焼きを{やっつ}食べました。|Tôi đã ăn tám viên takoyaki.
+046|f|Còn thiếu một cái nữa là đủ mười.|箱が{ここのつ}あります。|Có chín cái hộp.
+047|f|Đếm lại lần cuối: thêm một hộp vào chín hộp.|箱が全部で{とお}あります。|Có tất cả mười cái hộp.
+048|f|Bạn thấy món đồ lạ và hỏi chủ quán.|すみません、これは{何}ですか？|Xin lỗi, đây là cái gì?
+049|a|Bạn đi ăn một mình. Nhân viên hỏi.|何名様《なんめいさま》ですか？|Quý khách đi mấy người?|{一人}《ひとり》です。
+050|a|Bạn đi ăn cùng một người bạn. Nhân viên hỏi.|何名様《なんめいさま》ですか？|Quý khách đi mấy người?|{二人}《ふたり》です。
+051|f|Bạn chia đôi cái bánh với em.|このパンを{半分}食べませんか？|Bạn ăn một nửa cái bánh này không?
+# n5-l05
+052|f|Bạn gọi điện hỏi bạn mình đang ở đâu.|{今}、どこにいますか？|Bây giờ bạn đang ở đâu?
+053|f|Bạn nhìn lịch: đúng ngày sinh của mẹ.|{今日}は母の誕生日です。|Hôm nay là sinh nhật mẹ tôi.
+054|f|Bạn giải thích vì sao vắng mặt ngày trước đó.|{昨日}は病気でした。|Hôm qua tôi bị ốm.
+055|f|Tan làm, bạn hẹn đồng nghiệp ngày tiếp theo.|では、また{明日}。|Vậy hẹn gặp lại ngày mai.
+056|f|Bạn chăm học, không bỏ ngày nào.|{毎日}、日本語を勉強します。|Mỗi ngày tôi đều học tiếng Nhật.
+057|f|Bạn kể bữa ăn đầu ngày.|{朝}、パンを食べます。|Buổi sáng tôi ăn bánh mì.
+058|f|Mười hai giờ, cả công ty nghỉ ăn cơm.|{昼}は会社の近くで食べます。|Buổi trưa tôi ăn gần công ty.
+059|f|Trời tối, bạn nhìn thấy sao.|{夜}、星が見えます。|Buổi tối nhìn thấy sao.
+060|f|Bạn kể với đồng nghiệp chuyện xảy ra lúc sáng nay.|{今朝}、六時に起きました。|Sáng nay tôi dậy lúc sáu giờ.
+061|f|Bạn rủ đồng nghiệp đi ăn sau giờ làm hôm nay.|{今晩}、一緒に食べに行きませんか？|Tối nay đi ăn cùng nhau không?|konya
+062|f|Lớp học bắt đầu lúc 9 giờ sáng (AM).|クラスは{午前}九時からです。|Lớp học bắt đầu từ chín giờ sáng.
+063|f|Bạn hẹn nha sĩ lúc 3 giờ chiều (PM).|予約は{午後}三時です。|Lịch hẹn là ba giờ chiều.
+064|f|Bạn không mang đồng hồ, hỏi người bên cạnh.|今、何《なん》{時}ですか？|Bây giờ là mấy giờ?
+065|f|Tàu chạy lúc 7:05.|電車は七時五{分}に来ます。|Tàu đến lúc bảy giờ năm phút.
+066|f|Đồng hồ chỉ 8:30.|今、八時{半}です。|Bây giờ là tám rưỡi.
+067|f|Bạn kể mình bay từ Hà Nội đến Tokyo.|飛行機で五{時間}かかります。|Đi máy bay mất năm tiếng.
+068|a|Hôm qua là Chủ nhật.|今日は何曜日ですか？|Hôm nay là thứ mấy?|{月曜日}です。
+069|a|Hôm nay là thứ hai.|明日《あした》は何曜日ですか？|Ngày mai là thứ mấy?|{火曜日}です。
+# n5-l06
+070|a|Hôm qua là thứ ba.|今日は何曜日ですか？|Hôm nay là thứ mấy?|{水曜日}です。
+071|a|Hôm nay là thứ tư.|明日《あした》は何曜日ですか？|Ngày mai là thứ mấy?|{木曜日}です。
+072|f|Ngày làm việc cuối tuần, ngay trước thứ bảy.|{金曜日}の夜、友達と飲みに行きます。|Tối thứ sáu tôi đi uống với bạn.
+073|f|Ngày đầu của cuối tuần, trước chủ nhật.|{土曜日}と日曜日は休みです。|Thứ bảy và chủ nhật là ngày nghỉ.
+074|a|Công viên đông nhất vào ngày sau thứ bảy. Bạn chọn ngày đó.|いつ公園へ行きますか？|Khi nào bạn đi công viên?|{日曜日}に行きます。
+075|f|Bạn từ chối hẹn vì mấy ngày này bận.|{今週}は忙しいですから、来週会いましょう。|Tuần này tôi bận nên tuần sau gặp nhé.
+076|a|Bài kiểm tra vào tuần tiếp theo.|テストはいつですか？|Bài kiểm tra khi nào?|{来週}です。
+077|f|Bạn kể chuyến đi của tuần vừa rồi.|{先週}、京都へ行きました。|Tuần trước tôi đã đi Kyoto.
+078|f|Sắp cuối tháng mà bạn hết tiền.|{今月}はお金がありません。|Tháng này tôi hết tiền.
+079|f|Bây giờ là tháng 3, bạn sẽ chuyển nhà vào tháng 4.|{来月}、新しい家に住みます。|Tháng sau tôi sẽ ở nhà mới.
+080|f|Bây giờ là tháng 3, bạn đến Nhật vào tháng 2.|{先月}、日本に来ました。|Tháng trước tôi đã đến Nhật.
+081|f|Đêm giao thừa, bạn đặt mục tiêu cho năm mới đang bắt đầu.|{今年}は日本語を頑張ります。|Năm nay tôi sẽ cố gắng học tiếng Nhật.
+082|a|Bạn định đi du học vào năm tiếp theo.|いつ日本へ行きますか？|Khi nào bạn đi Nhật?|{来年}行きます。
+083|f|Bạn kể chuyện của năm vừa qua.|{去年}、大学を出ました。|Năm ngoái tôi tốt nghiệp đại học.
+084|f|Sáng nào bạn cũng uống cà phê.|{毎朝}、コーヒーを飲みます。|Mỗi sáng tôi uống cà phê.
+085|f|Bạn cầm bánh có nến đến chúc bạn mình.|お{誕生日}おめでとうございます。|Chúc mừng sinh nhật.
+086|a|Hôm nay bạn không đi làm.|今日、仕事ですか？|Hôm nay bạn đi làm à?|いいえ、{休み}です。|yasumi desu; kyou wa yasumi desu
+087|f|Bạn muốn biết ngày bạn mình về nước.|{いつ}国へ帰りますか？|Khi nào bạn về nước?
+# n5-l07
+088|f|Bạn tự giới thiệu.|{私}はベトナムから来ました。|Tôi đến từ Việt Nam.|boku; watakushi
+089|f|Cô giáo dạy mẫu câu hỏi tên người đối diện.|{あなた}の名前は何《なん》ですか？|Tên của bạn là gì?
+090|f|Bạn kể về anh Tanaka, đồng nghiệp nam.|田中さんは男の人です。{彼}は親切です。|Tanaka là đàn ông. Anh ấy tử tế.
+091|f|Bạn kể về chị Suzuki, đồng nghiệp nữ.|鈴木さんは女の人です。{彼女}は優しいです。|Suzuki là phụ nữ. Cô ấy hiền.
+092|f|Bạn sống xa nhà và nhớ mọi người.|来月、{家族}に会いに行きます。|Tháng sau tôi về thăm gia đình.
+093|f|Cả bố và mẹ bạn đều sống ở Huế.|{両親}はフエに住んでいます。|Bố mẹ tôi sống ở Huế.
+094|f|Bạn nói với người ngoài về bố mình.|{父}は毎朝、新聞を読みます。|Bố tôi mỗi sáng đọc báo.|otousan
+095|f|Bạn nói với người ngoài về mẹ mình.|{母}の料理はおいしいです。|Món mẹ tôi nấu rất ngon.|okaasan
+096|f|Bạn hỏi thăm bố của Yuki.|ゆきさんの{お父さん}は先生ですか？|Bố của Yuki là giáo viên à?
+097|f|Bạn hỏi thăm mẹ của Yuki.|ゆきさんの{お母さん}はお元気ですか？|Mẹ của Yuki có khỏe không?
+098|f|Bạn nói với người ngoài về anh trai mình.|{兄}は私より背が高いです。|Anh tôi cao hơn tôi.|oniisan
+099|f|Bạn nói với người ngoài về chị gái mình.|{姉}は銀行で働いています。|Chị tôi làm ở ngân hàng.|oneesan
+100|f|Bạn khoe cậu em út thích bóng đá.|{弟}は小学生の男の子です。|Em trai tôi là học sinh tiểu học.
+101|f|Bạn chọn búp bê làm quà cho em gái.|{妹}に人形をあげました。|Tôi tặng búp bê cho em gái.
+102|f|Bạn hỏi về anh trai của Yuki.|ゆきさんの{お兄さん}は何歳ですか？|Anh trai của Yuki bao nhiêu tuổi?
+103|f|Bạn hỏi về chị gái của Yuki.|ゆきさんの{お姉さん}は結婚していますか？|Chị gái của Yuki lập gia đình chưa?
+104|f|Bạn hỏi bạn mới có anh chị em không.|{兄弟}がいますか？|Bạn có anh chị em không?|kyoudai; gokyoudai
+105|f|Bạn nói với người ngoài về ông mình.|{祖父}は八十歳の男の人です。|Ông tôi tám mươi tuổi.|ojiisan
+# n5-l08
+106|f|Bạn nói với người ngoài về bà mình.|{祖母}は八十歳の女の人です。|Bà tôi tám mươi tuổi.|obaasan
+107|f|Công viên đầy trẻ em.|公園で{子供}が遊んでいます。|Trẻ em đang chơi ở công viên.|kodomotachi
+108|f|Bạn đọc biển nhà tắm công cộng: bên này dành cho nam.|こちらは{男}の人のお風呂です。|Đây là nhà tắm của đàn ông.
+109|f|Bạn đọc biển nhà vệ sinh dành cho nữ.|ここは{女}の人のトイレです。|Đây là nhà vệ sinh của phụ nữ.
+110|f|Chị bạn vừa sinh con trai.|赤ちゃんは{男の子}です。|Em bé là bé trai.
+111|f|Bạn thấy một bé gái mặc váy đi lạc.|あの{女の子}は一人《ひとり》で泣いています。|Bé gái kia đang khóc một mình.
+112|a|Cuối tuần bạn đi xem phim với bạn thân.|誰と映画を見ましたか？|Bạn xem phim với ai?|{友達}と見ました。|tomodachi to eiga o mimashita
+113|f|Lễ hội rất đông.|お祭りに{人}がたくさんいます。|Ở lễ hội có nhiều người.
+114|a|Người đứng trên bục giảng là người dạy lớp bạn.|あの人は誰ですか？|Người kia là ai?|私の{先生}です。
+115|f|Bạn đi học đại học, được mua vé giảm giá.|私は大学の{学生}です。|Tôi là sinh viên đại học.
+116|a|Bạn từ Việt Nam sang Nhật để học. Có người hỏi.|日本で働いていますか？|Bạn đang làm việc ở Nhật à?|いいえ、{留学生}です。|ryuugakusei desu
+117|a|Bạn làm văn phòng ở một công ty.|お仕事は何《なん》ですか？|Bạn làm nghề gì?|{会社員}です。
+118|f|Bạn bị sốt, đến bệnh viện khám.|病院で{医者}に会いました。|Tôi đã gặp bác sĩ ở bệnh viện.|oishasan
+119|f|Bạn bị mất xe đạp, đi báo với người mặc cảnh phục.|{警察官}に話しました。|Tôi đã nói chuyện với cảnh sát.|omawarisan
+120|f|Bạn hỏi giá người bán trong cửa hàng.|{店員}さん、これはいくらですか？|Bạn nhân viên ơi, cái này bao nhiêu?
+121|f|Ở Kyoto có nhiều khách từ các nước khác đến.|京都には{外国人}がたくさん来ます。|Nhiều người nước ngoài đến Kyoto.|gaijin
+122|a|Bạn cùng phòng của bạn sinh ra ở Osaka.|友達はどこの国の人ですか？|Bạn của bạn là người nước nào?|{日本人}です。
+123|a|Bạn sinh ra ở Hà Nội.|どこの国の人ですか？|Bạn là người nước nào?|{ベトナム人}《べとなむじん》です。
+# n5-l09
+124|f|Bạn dùng bát và đũa ăn thứ nấu từ gạo.|茶碗で{ご飯}を食べます。|Tôi ăn cơm bằng bát.
+125|f|Bảy giờ sáng, bạn ăn bữa đầu tiên trong ngày.|七時に{朝ご飯}を食べます。|Tôi ăn sáng lúc bảy giờ.
+126|f|Mười hai giờ trưa, bạn ăn cùng đồng nghiệp.|十二時に{昼ご飯}を食べます。|Tôi ăn trưa lúc mười hai giờ.
+127|f|Bảy giờ tối, cả nhà ngồi ăn cùng nhau.|夜七時に{晩ご飯}を食べます。|Bảy giờ tối tôi ăn tối.|yuuhan
+128|f|Mẹ mua đồ ăn sáng ở tiệm bánh.|朝は{パン}とコーヒーです。|Buổi sáng tôi ăn bánh mì và uống cà phê.
+129|f|Gà đẻ ra, bạn đem luộc.|鶏の{卵}を料理します。|Tôi nấu món trứng gà.
+130|f|Bạn chọn món nướng, không thích cá.|魚より{肉}が好きです。|Tôi thích thịt hơn cá.
+131|f|Bạn mua thịt của con bò để làm bít tết.|ステーキの{牛肉}を買いました。|Tôi mua thịt bò làm bít tết.|gyuuniku; biifu
+132|f|Tonkatsu làm từ thịt của con lợn.|とんかつは{豚肉}の料理です。|Tonkatsu là món từ thịt lợn.
+133|f|Bạn làm món gà rán.|から揚げは{鶏肉}で作ります。|Karaage làm từ thịt gà.|toriniku; keiniku
+134|f|Sushi và sashimi dùng thứ bắt từ biển.|日本人は{魚}をよく食べます。|Người Nhật hay ăn cá.
+135|f|Mẹ mắng em vì chỉ ăn thịt, bỏ rau.|肉だけじゃなくて、{野菜}も食べてください。|Đừng chỉ ăn thịt, ăn cả rau nữa.
+136|f|Bạn thích táo, chuối, quýt.|りんごやバナナなどの{果物}が好きです。|Tôi thích trái cây như táo, chuối.|furuutsu
+137|f|Quả đỏ, giòn, nổi tiếng ở Aomori.|青森の{りんご}は赤くて甘いです。|Táo Aomori đỏ và ngọt.
+138|f|Mùa đông, người Nhật ngồi kotatsu bóc quả màu cam nhỏ.|冬は{みかん}をよく食べます。|Mùa đông tôi hay ăn quýt.
+139|a|Con khỉ đang ăn quả dài màu vàng.|猿は何を食べていますか？|Con khỉ đang ăn gì?|{バナナ}を食べています。
+# n5-l10
+140|f|Nhân viên hỏi bạn muốn uống gì.|お{飲み物}は何にしますか？|Quý khách dùng đồ uống gì?
+141|f|Bạn hỏi món ăn ưa thích của bạn mình.|好きな{食べ物}は何《なん》ですか？|Món ăn bạn thích là gì?
+142|f|Bạn chạy bộ xong, khát nước.|冷たい{水}が飲みたいです。|Tôi muốn uống nước lạnh.
+143|f|Bạn vào quán sushi, được rót thứ màu xanh nóng.|日本の{お茶}は緑色です。|Trà Nhật có màu xanh.|ocha; cha
+144|f|Em bé uống thứ lấy từ con bò.|子供は{牛乳}をたくさん飲みます。|Trẻ em uống nhiều sữa bò.|miruku
+145|a|Bạn buồn ngủ, chọn thứ màu đen đắng để tỉnh táo.|何を飲みますか？|Bạn uống gì?|{コーヒー}を飲みます。
+146|f|Ở Anh, người ta uống loại trà màu nâu đỏ lúc chiều.|イギリス人は{紅茶}をよく飲みます。|Người Anh hay uống trà đen.
+147|f|Bạn chưa đủ 20 tuổi ở Nhật.|まだ十八歳ですから、{お酒}を飲みません。|Mới mười tám tuổi nên tôi không uống rượu.|osake; sake
+148|f|Bạn ép cam lấy nước.|オレンジ{ジュース}をください。|Cho tôi nước cam.
+149|f|Mẹ bạn nấu ăn rất giỏi.|母は{料理}が上手です。|Mẹ tôi nấu ăn giỏi.
+150|f|Bạn uống cà phê đắng, muốn cho ngọt hơn.|コーヒーに{砂糖}を入れますか？|Bạn có cho đường vào cà phê không?
+151|f|Món canh nhạt quá, cần thêm vị mặn.|スープに{塩}を少し入れてください。|Cho thêm chút muối vào canh.
+152|f|Trẻ con thích kẹo, sô-cô-la.|子供は{お菓子}が大好きです。|Trẻ em rất thích bánh kẹo.
+153|a|Kỷ niệm ngày cưới, hai người đi ăn món Ý ở nơi có phục vụ bàn.|どこで食べましたか？|Hai bạn ăn ở đâu?|{レストラン}で食べました。
+154|f|Bạn hẹn bạn ở nơi bán cà phê, có ghế ngồi.|{喫茶店}でコーヒーを飲みましょう。|Mình uống cà phê ở quán nhé.|kafe
+# n5-l11
+155|f|Con vật giữ nhà của bạn sủa khi có khách.|うちの{犬}は大きい声で鳴きます。|Con chó nhà tôi kêu to.
+156|f|Con vật kêu "meo", bắt chuột, nằm sưởi nắng cả ngày.|うちの{猫}はいつも寝ています。|Con mèo nhà tôi lúc nào cũng ngủ.
+157|f|Sáng sớm, bạn nghe tiếng hót trên cây.|朝、{鳥}の声が聞こえます。|Buổi sáng nghe tiếng chim.
+158|f|Ở trường đua, các con vật chạy rất nhanh.|あの{馬}は走るのが速いです。|Con ngựa kia chạy nhanh.
+159|f|Nhà bạn đông vui: có cả chó và mèo.|{動物}が好きですから、犬と猫を飼っています。|Tôi thích động vật nên nuôi chó và mèo.
+160|f|Trước nhà có một cây to.|庭に大きい{木}があります。|Trong vườn có cái cây to.
+161|f|Bạn mua quà ngày của mẹ, thứ có hương thơm.|母に赤い{花}をあげました。|Tôi tặng mẹ bông hoa đỏ.
+162|a|Em bạn thấy hình ngọn núi cao 3776 m.|富士山は何《なん》ですか？|Phú Sĩ là gì?|日本で一番高い{山}です。
+163|f|Bạn bơi ở dòng nước chảy ra biển.|この{川}は海まで流れています。|Con sông này chảy ra tận biển.
+164|a|Nghỉ hè bạn muốn tắm nước mặn, nằm trên cát.|夏休みにどこへ行きたいですか？|Nghỉ hè bạn muốn đi đâu?|{海}へ行きたいです。
+165|f|Bạn nhìn lên, không một gợn mây.|今日は{空}が青いです。|Hôm nay bầu trời xanh.
+166|f|Mùa tháng sáu ở Nhật, trời ướt suốt.|六月は{雨}がよく降ります。|Tháng sáu mưa nhiều.
+167|f|Mùa đông, cả thành phố trắng xóa.|北海道は{雪}が多いです。|Hokkaido nhiều tuyết.
+168|f|Cửa sổ mở, giấy bay khắp phòng.|窓から{風}が入ります。|Gió thổi vào từ cửa sổ.
+169|a|Bạn thấy trời nắng đẹp, bạn rủ đi dạo.|どうして散歩しますか？|Sao bạn đi dạo?|{天気}がいいですから。|tenki ga ii desu; ii tenki desukara
+170|f|Đêm ở quê, trời lấp lánh.|夜の空に{星}がたくさんあります。|Trên trời đêm có nhiều sao.
+171|f|Hoa anh đào nở.|{春}に桜が咲きます。|Hoa anh đào nở vào mùa xuân.
+172|f|Mùa nóng nhất, ve kêu, ăn đá bào.|日本の{夏}はとても暑いです。|Mùa hè Nhật rất nóng.
+173|f|Lá phong chuyển đỏ.|{秋}は紅葉《こうよう》がきれいです。|Mùa thu lá đỏ đẹp.
+174|f|Mùa lạnh nhất, bạn trượt tuyết.|{冬}は寒いですから、嫌いです。|Mùa đông lạnh nên tôi không thích.

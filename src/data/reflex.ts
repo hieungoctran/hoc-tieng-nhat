@@ -43,7 +43,7 @@ export const REFLEX_QUESTIONS: ReflexQ[] = [
 ];
 
 // '(hai) genki desu' -> 'hai genki desu', 'genki desu'
-function expand(a: string): string[] {
+export function expand(a: string): string[] {
   const m = /\(([^)]*)\)/.exec(a);
   if (!m) return [a];
   const [before, after] = [a.slice(0, m.index), a.slice(m.index + m[0].length)];
