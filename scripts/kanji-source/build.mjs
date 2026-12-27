@@ -1,7 +1,11 @@
-// kanji.txt -> src/data/kanji.json, and checks it against the stroke data and kuromoji's readings.
+// kanji.txt + parts.txt (字|its parts, * = also hints at the sound; empty = learnt whole) -> src/data/kanji.json,
+// part-names.txt (part|ÂM|nghĩa) -> src/data/kanjiParts.json, and checks it against the stroke data and kuromoji's readings.
 import fs from 'node:fs';
 import kuromoji from 'kuromoji';
 const strokes = JSON.parse(fs.readFileSync('src/data/kanjiStrokes.json', 'utf8'));
+const rows = (f) => fs.readFileSync(`scripts/kanji-source/${f}`, 'utf8').split(/\r?\n/).filter(Boolean).map((l) => l.split('|'));
+const partsOf = new Map(rows('parts.txt').map(([c, p]) => [c, p ? p.split(' ') : []]));
+const named = new Map(rows('part-names.txt').map(([c, hv, vi]) => [c, [hv, vi]]));
 const lessons = [];
 for (const line of fs.readFileSync('scripts/kanji-source/kanji.txt', 'utf8').split(/\r?\n/).filter(Boolean)) {
   const h = line.match(/^# (n[45]) (\d+) (\S+) (.+)$/);
@@ -10,7 +14,7 @@ for (const line of fs.readFileSync('scripts/kanji-source/kanji.txt', 'utf8').spl
   if (f.length !== 8) throw new Error('bad line: ' + line);
   const list = (t) => (t === '—' ? [] : t.split('、'));
   const [c, hv, vi, on, kun, tip, ...ex] = f;
-  lessons.at(-1).chars.push({ c, hv, vi, on: list(on), kun: list(kun), tip, words: ex.map((e) => {
+  lessons.at(-1).chars.push({ c, hv, vi, on: list(on), kun: list(kun), tip, parts: partsOf.get(c), words: ex.map((e) => {
     const [jp, kana, ...m] = e.split(',');
     if (!m.length || !jp.includes(c)) throw new Error('bad word: ' + e);
     return { jp, kana, vi: m.join(',').trim() };
@@ -21,6 +25,20 @@ const seen = new Set(all.map((k) => k.c));
 if (seen.size !== all.length) throw new Error('duplicates');
 for (const c of Object.keys(strokes)) if (!seen.has(c)) throw new Error('missing ' + c);
 for (const c of seen) if (!strokes[c]) throw new Error('no strokes ' + c);
+// every part has a name (its own, or the one it has as a kanji) and appears in the memory trick
+const extra = JSON.parse(fs.readFileSync('src/data/kanjiExtra.json', 'utf8')), names = {}, bad = [];
+for (const k of all) {
+  if (!k.parts) { bad.push(`${k.c}: no line in parts.txt`); continue; }
+  for (const p of k.parts.map((x) => x.replace('*', ''))) {
+    const kj = all.find((x) => x.c === p), n = named.get(p) ?? (kj ? [kj.hv, kj.vi] : extra[p]);
+    if (n) names[p] = n; else bad.push(`${k.c}: ${p} has no name`);
+    if (!k.tip.includes(p)) bad.push(`${k.c}: the trick does not use ${p}`);
+  }
+}
+for (const p of named.keys()) if (!names[p]) bad.push(`${p}: name not used`);
+if (bad.length) throw new Error('\n' + bad.join('\n'));
+fs.writeFileSync('src/data/kanjiParts.json', JSON.stringify(names) + '\n');
+console.log(Object.keys(names).length, 'parts');
 fs.writeFileSync('src/data/kanji.json', JSON.stringify(lessons, null, 1) + '\n');
 console.log(lessons.length, 'lessons', all.length, 'kanji');
 

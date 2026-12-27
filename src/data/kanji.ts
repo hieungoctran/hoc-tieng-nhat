@@ -3,14 +3,25 @@
 import { DECKS, EXAM_DECKS, type ExamLevel } from './decks';
 import DATA from './kanji.json';
 import EXTRA from './kanjiExtra.json';
+import PARTS from './kanjiParts.json';
 
 export interface KanjiWord { jp: string; kana: string; vi: string; audio?: string }
-export interface Kanji { c: string; hv: string; vi: string; on: string[]; kun: string[]; tip: string; words: KanjiWord[] }
+export interface Kanji { c: string; hv: string; vi: string; on: string[]; kun: string[]; tip: string; words: KanjiWord[]; parts?: string[] }
 export interface KanjiLesson { id: string; level: ExamLevel; emoji: string; title: string; chars: Kanji[] }
 
 export const KANJI_LESSONS = DATA as KanjiLesson[];
 export const kanjiLessons = (level: ExamLevel) => KANJI_LESSONS.filter((l) => l.level === level);
 export const kanjiLessonById = (id: string) => KANJI_LESSONS.find((l) => l.id === id);
+
+// What a kanji is built from. `sound`: the part also hints at how the kanji is read. `n`: how many times it appears.
+export interface KanjiPart { c: string; hv: string; vi: string; sound: boolean; n: number }
+export function kanjiParts(k: Kanji): KanjiPart[] {
+  const names = PARTS as unknown as Record<string, [hv: string, vi: string]>;
+  return [...new Set(k.parts)].map((p) => {
+    const c = p.replace('*', '');
+    return { c, hv: names[c][0], vi: names[c][1], sound: p !== c, n: k.parts!.filter((x) => x === p).length };
+  });
+}
 
 const byChar = new Map(KANJI_LESSONS.flatMap((l) => l.chars).map((k) => [k.c, k]));
 

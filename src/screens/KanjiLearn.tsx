@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { KanjiReadings, KanjiWords } from '../components/KanjiInfo';
+import { KanjiParts, KanjiReadings, KanjiWords } from '../components/KanjiInfo';
 import { StrokePlayer, WritingPad } from '../components/KanjiPad';
 import { hexOf, isExtraKanji, kanjiAudioId, kanjiByChar, lessonOf, type Kanji, type KanjiLesson } from '../data/kanji';
 import { speakClip } from '../lib/audio';
@@ -66,7 +66,7 @@ export default function KanjiLearn({ lesson, single }: { lesson?: KanjiLesson; s
 
       {step === 'look' ? (
         <>
-          {k.tip && <div className="kj-tip">💡 {k.tip}</div>}
+          <KanjiParts k={k} />
           <KanjiReadings k={k} />
           <KanjiWords k={k} />
           <div className="kj-actions"><button className="btn big primary" disabled={!strokes} onClick={() => setStep('write')}>✍️ Viết theo mẫu</button></div>

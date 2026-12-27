@@ -17,6 +17,7 @@
      "ひと(つ)"
     ],
     "tip": "Một nét ngang là số một.",
+    "parts": [],
     "words": [
      {
       "jp": "一つ",
@@ -41,6 +42,7 @@
      "ふた(つ)"
     ],
     "tip": "Hai nét ngang: nét trên ngắn, nét dưới dài.",
+    "parts": [],
     "words": [
      {
       "jp": "二つ",
@@ -66,6 +68,7 @@
      "みっ(つ)"
     ],
     "tip": "Ba nét ngang xếp chồng, nét giữa ngắn nhất.",
+    "parts": [],
     "words": [
      {
       "jp": "三つ",
@@ -90,7 +93,11 @@
      "よん",
      "よっ(つ)"
     ],
-    "tip": "Khung cửa sổ bốn cạnh, bên trong có rèm kéo sang hai bên.",
+    "tip": "Căn phòng 囗 có rèm 儿 vén sang hai bên: đủ bốn góc phòng.",
+    "parts": [
+     "囗",
+     "儿"
+    ],
     "words": [
      {
       "jp": "四つ",
@@ -115,6 +122,7 @@
      "いつ(つ)"
     ],
     "tip": "Nhìn giống số 5 viết vuông vức.",
+    "parts": [],
     "words": [
      {
       "jp": "五つ",
@@ -138,7 +146,11 @@
     "kun": [
      "むっ(つ)"
     ],
-    "tip": "Mái nhà nhỏ ở trên, hai chân dang ra ở dưới.",
+    "tip": "Mái nhà 亠 ở trên, hai chân 八 dang ra ở dưới.",
+    "parts": [
+     "亠",
+     "八"
+    ],
     "words": [
      {
       "jp": "六つ",
@@ -164,6 +176,7 @@
      "なな(つ)"
     ],
     "tip": "Giống số 7 lật ngược, có gạch ngang ở giữa.",
+    "parts": [],
     "words": [
      {
       "jp": "七つ",
@@ -188,6 +201,7 @@
      "やっ(つ)"
     ],
     "tip": "Hai nét tách ra hai bên, như chia đôi một vật.",
+    "parts": [],
     "words": [
      {
       "jp": "八つ",
@@ -221,6 +235,7 @@
      "ここの(つ)"
     ],
     "tip": "Gần giống chữ lực 力, nhưng nét móc vểnh ra ngoài.",
+    "parts": [],
     "words": [
      {
       "jp": "九つ",
@@ -245,6 +260,7 @@
      "とお"
     ],
     "tip": "Dấu cộng: đủ mười ngón tay.",
+    "parts": [],
     "words": [
      {
       "jp": "十",
@@ -267,6 +283,10 @@
     ],
     "kun": [],
     "tip": "Nét ngang 一 nằm trên chữ trắng 白.",
+    "parts": [
+     "一",
+     "白"
+    ],
     "words": [
      {
       "jp": "百円",
@@ -290,7 +310,11 @@
     "kun": [
      "ち"
     ],
-    "tip": "Chữ mười 十 đội thêm một nét phẩy ở trên.",
+    "tip": "Chữ mười 十 đội thêm một nét phẩy 丿 ở trên.",
+    "parts": [
+     "丿",
+     "十"
+    ],
     "words": [
      {
       "jp": "千円",
@@ -314,6 +338,7 @@
     ],
     "kun": [],
     "tip": "Tiếng Nhật đếm theo vạn: 一万 = 10.000.",
+    "parts": [],
     "words": [
      {
       "jp": "一万円",
@@ -337,7 +362,10 @@
     "kun": [
      "まる(い)"
     ],
-    "tip": "Khung quầy thu ngân, nơi trả tiền yên.",
+    "tip": "Khung quầy thu ngân 冂, nơi trả tiền yên.",
+    "parts": [
+     "冂"
+    ],
     "words": [
      {
       "jp": "十円",
@@ -364,6 +392,7 @@
      "か"
     ],
     "tip": "Mặt trời vẽ vuông lại, vạch giữa là ánh sáng.",
+    "parts": [],
     "words": [
      {
       "jp": "日曜日",
@@ -389,6 +418,7 @@
      "つき"
     ],
     "tip": "Trăng lưỡi liềm có hai vệt mây ngang.",
+    "parts": [],
     "words": [
      {
       "jp": "月曜日",
@@ -421,6 +451,7 @@
      "ひ"
     ],
     "tip": "Đống lửa: ngọn ở giữa, tia lửa bắn hai bên.",
+    "parts": [],
     "words": [
      {
       "jp": "火曜日",
@@ -445,6 +476,7 @@
      "みず"
     ],
     "tip": "Dòng nước ở giữa, nước bắn ra hai bên.",
+    "parts": [],
     "words": [
      {
       "jp": "水曜日",
@@ -470,6 +502,7 @@
      "き"
     ],
     "tip": "Thân cây, cành ngang và rễ xòe ra.",
+    "parts": [],
     "words": [
      {
       "jp": "木曜日",
@@ -493,7 +526,11 @@
     "kun": [
      "かね"
     ],
-    "tip": "Dưới mái nhà có đất, trong đất lấp lánh hạt vàng.",
+    "tip": "Dưới mái 人 có đất 土, hai chấm là hạt vàng lấp lánh trong đất.",
+    "parts": [
+     "人",
+     "土"
+    ],
     "words": [
      {
       "jp": "金曜日",
@@ -519,6 +556,7 @@
      "つち"
     ],
     "tip": "Mầm cây 十 mọc lên từ mặt đất 一.",
+    "parts": [],
     "words": [
      {
       "jp": "土曜日",
@@ -543,6 +581,7 @@
      "とし"
     ],
     "tip": "Mỗi năm một mùa gặt, chữ này vốn vẽ người gánh lúa.",
+    "parts": [],
     "words": [
      {
       "jp": "今年",
@@ -567,6 +606,10 @@
      "とき"
     ],
     "tip": "Mặt trời 日 bên ngôi chùa 寺: chùa đánh chuông báo giờ.",
+    "parts": [
+     "日",
+     "寺*"
+    ],
     "words": [
      {
       "jp": "三時",
@@ -593,6 +636,10 @@
      "わ(かる)"
     ],
     "tip": "Con dao 刀 chẻ vật làm đôi 八: phân chia.",
+    "parts": [
+     "八",
+     "刀"
+    ],
     "words": [
      {
       "jp": "五分",
@@ -623,6 +670,7 @@
     ],
     "kun": [],
     "tip": "Giống con bò 牛 nhưng không ló đầu.",
+    "parts": [],
     "words": [
      {
       "jp": "午前",
@@ -647,6 +695,10 @@
      "まえ"
     ],
     "tip": "Đứng trước cửa: trên có hai chấm, dưới có trăng 月 và dao 刂.",
+    "parts": [
+     "月",
+     "刂"
+    ],
     "words": [
      {
       "jp": "名前",
@@ -672,7 +724,12 @@
      "うし(ろ)",
      "あと"
     ],
-    "tip": "Chân đi 彳 bị sợi chỉ 幺 vướng nên tụt lại phía sau.",
+    "tip": "Đi 彳 mà chân 夂 vướng sợi chỉ 幺 nên tụt lại phía sau.",
+    "parts": [
+     "彳",
+     "幺",
+     "夂"
+    ],
     "words": [
      {
       "jp": "後ろ",
@@ -696,7 +753,10 @@
     "kun": [
      "いま"
     ],
-    "tip": "Mọi thứ tụ dưới một mái nhà ngay lúc này.",
+    "tip": "Mái nhà 人 che mọi thứ đang có ngay lúc này.",
+    "parts": [
+     "人"
+    ],
     "words": [
      {
       "jp": "今",
@@ -721,6 +781,7 @@
      "なか(ば)"
     ],
     "tip": "Nét dọc chẻ đôi hai nét ngang thành hai nửa.",
+    "parts": [],
     "words": [
      {
       "jp": "半分",
@@ -746,6 +807,10 @@
      "ま"
     ],
     "tip": "Ánh mặt trời 日 lọt qua khe cửa 門.",
+    "parts": [
+     "門",
+     "日"
+    ],
     "words": [
      {
       "jp": "時間",
@@ -768,6 +833,9 @@
     ],
     "kun": [],
     "tip": "Người đội nón nhớ mẹ 母 mỗi ngày.",
+    "parts": [
+     "母"
+    ],
     "words": [
      {
       "jp": "毎日",
@@ -792,7 +860,11 @@
      "なに",
      "なん"
     ],
-    "tip": "Người 亻 mở miệng 口 hỏi: cái gì?",
+    "tip": "Người 亻 hỏi: “Cái gì thì có thể 可?”",
+    "parts": [
+     "亻",
+     "可*"
+    ],
     "words": [
      {
       "jp": "何",
@@ -826,6 +898,7 @@
      "ひと"
     ],
     "tip": "Một người đang đứng dang hai chân.",
+    "parts": [],
     "words": [
      {
       "jp": "人",
@@ -850,6 +923,7 @@
      "おんな"
     ],
     "tip": "Người phụ nữ ngồi bắt chéo chân.",
+    "parts": [],
     "words": [
      {
       "jp": "女の人",
@@ -875,6 +949,10 @@
      "おとこ"
     ],
     "tip": "Người dùng sức 力 làm ruộng 田.",
+    "parts": [
+     "田",
+     "力"
+    ],
     "words": [
      {
       "jp": "男の人",
@@ -899,6 +977,7 @@
      "こ"
     ],
     "tip": "Em bé quấn tã, hai tay dang ra.",
+    "parts": [],
     "words": [
      {
       "jp": "子ども",
@@ -922,7 +1001,11 @@
     "kun": [
      "ちち"
     ],
-    "tip": "Hai hàng lông mày và bộ râu bắt chéo của bố.",
+    "tip": "Hai hàng lông mày 八 và bộ râu bắt chéo 乂 của bố.",
+    "parts": [
+     "八",
+     "乂"
+    ],
     "words": [
      {
       "jp": "父",
@@ -947,6 +1030,7 @@
      "はは"
     ],
     "tip": "Hai chấm bên trong là bầu sữa mẹ.",
+    "parts": [],
     "words": [
      {
       "jp": "母",
@@ -970,7 +1054,11 @@
     "kun": [
      "とも"
     ],
-    "tip": "Hai bàn tay nắm lấy nhau.",
+    "tip": "Tay này ナ nắm lấy tay kia 又: bạn bè.",
+    "parts": [
+     "ナ",
+     "又"
+    ],
     "words": [
      {
       "jp": "友達",
@@ -995,6 +1083,9 @@
      "さき"
     ],
     "tip": "Đôi chân 儿 bước lên trước mọi người.",
+    "parts": [
+     "儿"
+    ],
     "words": [
      {
       "jp": "先生",
@@ -1028,6 +1119,7 @@
      "おお(きい)"
     ],
     "tip": "Người 人 dang rộng tay: to thế này!",
+    "parts": [],
     "words": [
      {
       "jp": "大きい",
@@ -1053,6 +1145,7 @@
      "こ"
     ],
     "tip": "Nét giữa đứng khép nép, hai chấm nhỏ hai bên.",
+    "parts": [],
     "words": [
      {
       "jp": "小さい",
@@ -1076,7 +1169,13 @@
     "kun": [
      "たか(い)"
     ],
-    "tip": "Tòa lầu nhiều tầng, có mái ở trên.",
+    "tip": "Tòa lầu có mái 亠, cửa sổ 口, bên dưới là cổng 冂 có lối vào 口: rất cao.",
+    "parts": [
+     "亠",
+     "口",
+     "冂",
+     "口"
+    ],
     "words": [
      {
       "jp": "高い",
@@ -1101,6 +1200,7 @@
      "なが(い)"
     ],
     "tip": "Cụ già có mái tóc dài bay trong gió.",
+    "parts": [],
     "words": [
      {
       "jp": "長い",
@@ -1125,6 +1225,9 @@
      "しろ(い)"
     ],
     "tip": "Mặt trời 日 thêm một tia sáng nên trắng lóa.",
+    "parts": [
+     "日"
+    ],
     "words": [
      {
       "jp": "白い",
@@ -1148,7 +1251,11 @@
     "kun": [
      "なか"
     ],
-    "tip": "Nét dọc xuyên qua chính giữa cái hộp.",
+    "tip": "Nét dọc 丨 xuyên qua chính giữa cái hộp 口.",
+    "parts": [
+     "口",
+     "丨"
+    ],
     "words": [
      {
       "jp": "中",
@@ -1174,6 +1281,10 @@
      "ほか"
     ],
     "tip": "Chiều tối 夕 ra ngoài xem bói 卜.",
+    "parts": [
+     "夕",
+     "卜"
+    ],
     "words": [
      {
       "jp": "外",
@@ -1198,7 +1309,11 @@
      "うえ",
      "あ(がる)"
     ],
-    "tip": "Vật nằm phía trên đường kẻ.",
+    "tip": "Cái que 卜 dựng phía trên mặt đất 一.",
+    "parts": [
+     "卜",
+     "一"
+    ],
     "words": [
      {
       "jp": "上",
@@ -1232,7 +1347,11 @@
      "した",
      "さ(がる)"
     ],
-    "tip": "Vật nằm phía dưới đường kẻ.",
+    "tip": "Cái que 卜 cắm xuống phía dưới mặt đất 一.",
+    "parts": [
+     "一",
+     "卜"
+    ],
     "words": [
      {
       "jp": "下",
@@ -1256,7 +1375,11 @@
     "kun": [
      "ひだり"
     ],
-    "tip": "Tay trái cầm thước thợ 工.",
+    "tip": "Bàn tay trái ナ cầm thước thợ 工.",
+    "parts": [
+     "ナ",
+     "工"
+    ],
     "words": [
      {
       "jp": "左",
@@ -1281,7 +1404,11 @@
     "kun": [
      "みぎ"
     ],
-    "tip": "Tay phải đưa đồ ăn lên miệng 口.",
+    "tip": "Bàn tay phải ナ đưa đồ ăn lên miệng 口.",
+    "parts": [
+     "ナ",
+     "口"
+    ],
     "words": [
      {
       "jp": "右",
@@ -1306,6 +1433,10 @@
      "ひがし"
     ],
     "tip": "Mặt trời 日 mọc sau thân cây 木 ở phía đông.",
+    "parts": [
+     "木",
+     "日"
+    ],
     "words": [
      {
       "jp": "東",
@@ -1331,6 +1462,7 @@
      "にし"
     ],
     "tip": "Chim về tổ khi mặt trời lặn ở phía tây.",
+    "parts": [],
     "words": [
      {
       "jp": "西",
@@ -1354,7 +1486,12 @@
     "kun": [
      "みなみ"
     ],
-    "tip": "Khu vườn ấm có hàng rào, cây mọc tốt ở phía nam.",
+    "tip": "Cây 十 mọc trong vườn rào 冂, phơi khô 干 dưới nắng ấm phía nam.",
+    "parts": [
+     "十",
+     "冂",
+     "干"
+    ],
     "words": [
      {
       "jp": "南",
@@ -1378,7 +1515,10 @@
     "kun": [
      "きた"
     ],
-    "tip": "Hai người quay lưng vào nhau tránh gió bắc lạnh.",
+    "tip": "Hai người quay lưng vào nhau tránh gió bắc lạnh, người bên phải là 匕.",
+    "parts": [
+     "匕"
+    ],
     "words": [
      {
       "jp": "北",
@@ -1402,7 +1542,11 @@
     "kun": [
      "もと"
     ],
-    "tip": "Cây 木 có vạch đánh dấu ở gốc rễ.",
+    "tip": "Cây 木 có vạch 一 đánh dấu ở gốc rễ.",
+    "parts": [
+     "木",
+     "一"
+    ],
     "words": [
      {
       "jp": "本",
@@ -1435,6 +1579,7 @@
      "やま"
     ],
     "tip": "Ba đỉnh núi, đỉnh giữa cao nhất.",
+    "parts": [],
     "words": [
      {
       "jp": "山",
@@ -1459,6 +1604,7 @@
      "かわ"
     ],
     "tip": "Ba dòng nước chảy xuôi.",
+    "parts": [],
     "words": [
      {
       "jp": "川",
@@ -1483,6 +1629,10 @@
      "あま"
     ],
     "tip": "Khoảng trời 一 nằm trên đầu người dang tay 大.",
+    "parts": [
+     "一",
+     "大"
+    ],
     "words": [
      {
       "jp": "天気",
@@ -1507,6 +1657,7 @@
      "あめ"
     ],
     "tip": "Nhìn qua cửa sổ thấy bốn giọt mưa rơi.",
+    "parts": [],
     "words": [
      {
       "jp": "雨",
@@ -1529,7 +1680,11 @@
      "ケ"
     ],
     "kun": [],
-    "tip": "Hơi nước bay lên từ nồi cơm.",
+    "tip": "Hơi nước 气 bay lên từ nồi cơm, 乂 là gạo đang nấu.",
+    "parts": [
+     "气",
+     "乂"
+    ],
     "words": [
      {
       "jp": "元気",
@@ -1551,7 +1706,11 @@
      "デン"
     ],
     "kun": [],
-    "tip": "Mưa 雨 kéo theo tia sét đánh xuống ruộng.",
+    "tip": "Mưa 雨 kéo theo tia sét đánh xuống ruộng 田.",
+    "parts": [
+     "雨",
+     "田"
+    ],
     "words": [
      {
       "jp": "電話",
@@ -1576,6 +1735,7 @@
      "くるま"
     ],
     "tip": "Chiếc xe nhìn từ trên xuống: thân xe, trục và hai bánh.",
+    "parts": [],
     "words": [
      {
       "jp": "車",
@@ -1600,6 +1760,10 @@
      "くに"
     ],
     "tip": "Viên ngọc 玉 được giữ trong bờ cõi 囗.",
+    "parts": [
+     "囗",
+     "玉"
+    ],
     "words": [
      {
       "jp": "国",
@@ -1631,7 +1795,12 @@
     "kun": [
      "まな(ぶ)"
     ],
-    "tip": "Đứa trẻ 子 dưới mái trường.",
+    "tip": "Đứa trẻ 子 ngồi dưới mái trường 冖, chữ nghĩa ツ bay trên đầu.",
+    "parts": [
+     "ツ",
+     "冖",
+     "子"
+    ],
     "words": [
      {
       "jp": "学生",
@@ -1654,6 +1823,10 @@
     ],
     "kun": [],
     "tip": "Trường làm bằng gỗ 木, nơi mọi người giao 交 lưu.",
+    "parts": [
+     "木",
+     "交*"
+    ],
     "words": [
      {
       "jp": "学校",
@@ -1680,6 +1853,7 @@
      "う(まれる)"
     ],
     "tip": "Mầm cây nhú lên khỏi mặt đất 土.",
+    "parts": [],
     "words": [
      {
       "jp": "学生",
@@ -1705,6 +1879,10 @@
      "な"
     ],
     "tip": "Chiều tối 夕 không thấy mặt, phải dùng miệng 口 gọi tên.",
+    "parts": [
+     "夕",
+     "口"
+    ],
     "words": [
      {
       "jp": "名前",
@@ -1729,6 +1907,10 @@
      "かた(る)"
     ],
     "tip": "Lời nói 言 của tôi 吾.",
+    "parts": [
+     "言",
+     "吾*"
+    ],
     "words": [
      {
       "jp": "日本語",
@@ -1754,6 +1936,10 @@
      "はなし"
     ],
     "tip": "Lời 言 phát ra từ cái lưỡi 舌.",
+    "parts": [
+     "言",
+     "舌"
+    ],
     "words": [
      {
       "jp": "話す",
@@ -1778,6 +1964,10 @@
      "よ(む)"
     ],
     "tip": "Người bán 売 rao lời 言, như đang đọc to.",
+    "parts": [
+     "言",
+     "売"
+    ],
     "words": [
      {
       "jp": "読む",
@@ -1801,7 +1991,11 @@
     "kun": [
      "か(く)"
     ],
-    "tip": "Bàn tay cầm bút lông viết lên giấy.",
+    "tip": "Tay cầm bút 聿 viết suốt cả ngày 日.",
+    "parts": [
+     "聿",
+     "日"
+    ],
     "words": [
      {
       "jp": "書く",
@@ -1834,6 +2028,10 @@
      "み(る)"
     ],
     "tip": "Con mắt 目 mọc thêm chân 儿 để đi xem.",
+    "parts": [
+     "目",
+     "儿"
+    ],
     "words": [
      {
       "jp": "見る",
@@ -1858,6 +2056,10 @@
      "き(く)"
     ],
     "tip": "Ghé tai 耳 vào cửa 門 để nghe.",
+    "parts": [
+     "門*",
+     "耳"
+    ],
     "words": [
      {
       "jp": "聞く",
@@ -1881,7 +2083,11 @@
     "kun": [
      "た(べる)"
     ],
-    "tip": "Món ngon 良 đậy dưới nắp vung.",
+    "tip": "Món ngon 良 đậy dưới nắp 人.",
+    "parts": [
+     "人",
+     "良"
+    ],
     "words": [
      {
       "jp": "食べる",
@@ -1906,7 +2112,10 @@
     "kun": [
      "い(く)"
     ],
-    "tip": "Hình ngã tư đường: đi thôi.",
+    "tip": "Nửa trái 彳 là bước chân, cả chữ là hình ngã tư đường: đi thôi.",
+    "parts": [
+     "彳"
+    ],
     "words": [
      {
       "jp": "行く",
@@ -1930,7 +2139,11 @@
     "kun": [
      "く(る)"
     ],
-    "tip": "Hạt gạo 米 đội thêm nét ngang: mùa lúa đang đến.",
+    "tip": "Hạt gạo 米 đội thêm nét ngang 一: mùa lúa đang đến.",
+    "parts": [
+     "一",
+     "米"
+    ],
     "words": [
      {
       "jp": "来る",
@@ -1955,7 +2168,11 @@
      "で(る)",
      "だ(す)"
     ],
-    "tip": "Mầm cây đâm ra khỏi hố đất.",
+    "tip": "Ngọn núi 山 nhô ra khỏi cái hố 凵: đi ra ngoài.",
+    "parts": [
+     "山",
+     "凵"
+    ],
     "words": [
      {
       "jp": "出る",
@@ -1981,6 +2198,7 @@
      "い(れる)"
     ],
     "tip": "Giống chữ nhân 人 nhưng nét phải dài hơn, như cúi đầu bước vào.",
+    "parts": [],
     "words": [
      {
       "jp": "入る",
@@ -2005,6 +2223,10 @@
      "やす(む)"
     ],
     "tip": "Người 亻 tựa vào gốc cây 木 để nghỉ.",
+    "parts": [
+     "亻",
+     "木"
+    ],
     "words": [
      {
       "jp": "休む",
@@ -2038,6 +2260,10 @@
      "あに"
     ],
     "tip": "Cái miệng 口 có chân 儿: anh cả hay sai bảo.",
+    "parts": [
+     "口",
+     "儿"
+    ],
     "words": [
      {
       "jp": "兄",
@@ -2063,6 +2289,9 @@
      "おとうと"
     ],
     "tip": "Em trai buộc tóc hai chỏm, tay cầm cung 弓 chơi.",
+    "parts": [
+     "弓"
+    ],
     "words": [
      {
       "jp": "弟",
@@ -2087,6 +2316,10 @@
      "あね"
     ],
     "tip": "Người nữ 女 đi chợ 市 giúp mẹ là chị gái.",
+    "parts": [
+     "女",
+     "市*"
+    ],
     "words": [
      {
       "jp": "姉",
@@ -2111,6 +2344,10 @@
      "いもうと"
     ],
     "tip": "Người nữ 女 chưa 未 lớn là em gái.",
+    "parts": [
+     "女",
+     "未"
+    ],
     "words": [
      {
       "jp": "妹",
@@ -2136,6 +2373,11 @@
      "した(しい)"
     ],
     "tip": "Đứng 立 trên cây 木 nhìn 見 con: đó là bố mẹ.",
+    "parts": [
+     "立",
+     "木",
+     "見"
+    ],
     "words": [
      {
       "jp": "両親",
@@ -2161,6 +2403,10 @@
      "うち"
     ],
     "tip": "Dưới mái nhà 宀 có nuôi lợn 豕.",
+    "parts": [
+     "宀",
+     "豕"
+    ],
     "words": [
      {
       "jp": "家",
@@ -2182,7 +2428,11 @@
      "ゾク"
     ],
     "kun": [],
-    "tip": "Cả nhà đứng chung dưới lá cờ, cầm mũi tên 矢.",
+    "tip": "Cả họ đứng về một hướng 方, cùng cầm mũi tên 矢.",
+    "parts": [
+     "方",
+     "矢"
+    ],
     "words": [
      {
       "jp": "家族",
@@ -2207,7 +2457,11 @@
      "おも(な)",
      "ぬし"
     ],
-    "tip": "Vua 王 thêm một chấm trên đầu là người làm chủ.",
+    "tip": "Vua 王 thêm một chấm 丶 trên đầu là người làm chủ.",
+    "parts": [
+     "丶",
+     "王"
+    ],
     "words": [
      {
       "jp": "ご主人",
@@ -2240,6 +2494,10 @@
      "からだ"
     ],
     "tip": "Gốc 本 của con người 亻 là cơ thể.",
+    "parts": [
+     "亻",
+     "本"
+    ],
     "words": [
      {
       "jp": "体",
@@ -2264,6 +2522,7 @@
      "め"
     ],
     "tip": "Con mắt dựng đứng, hai vạch là con ngươi.",
+    "parts": [],
     "words": [
      {
       "jp": "目",
@@ -2288,6 +2547,7 @@
      "くち"
     ],
     "tip": "Cái miệng đang mở to.",
+    "parts": [],
     "words": [
      {
       "jp": "口",
@@ -2312,6 +2572,7 @@
      "て"
     ],
     "tip": "Bàn tay với các ngón xòe ra.",
+    "parts": [],
     "words": [
      {
       "jp": "手",
@@ -2336,7 +2597,11 @@
      "あし",
      "た(りる)"
     ],
-    "tip": "Đầu gối 口 ở trên, bàn chân bước ở dưới.",
+    "tip": "Đầu gối 口 ở trên, bàn chân 止 bước ở dưới.",
+    "parts": [
+     "口",
+     "止"
+    ],
     "words": [
      {
       "jp": "足",
@@ -2361,6 +2626,7 @@
      "こころ"
     ],
     "tip": "Trái tim với những giọt máu bắn quanh.",
+    "parts": [],
     "words": [
      {
       "jp": "心",
@@ -2386,6 +2652,7 @@
      "ちから"
     ],
     "tip": "Cánh tay gập lại khoe bắp.",
+    "parts": [],
     "words": [
      {
       "jp": "力",
@@ -2409,7 +2676,11 @@
     "kun": [
      "やまい"
     ],
-    "tip": "Bộ nạch 疒 là giường bệnh, có người nằm bên trong.",
+    "tip": "Nằm trên giường bệnh 疒. Phần 丙 đọc là “bính”, gần với “bệnh”.",
+    "parts": [
+     "疒",
+     "丙*"
+    ],
     "words": [
      {
       "jp": "病気",
@@ -2439,7 +2710,11 @@
      "イ"
     ],
     "kun": [],
-    "tip": "Mũi tên 矢 cất trong hộp: lấy tên ra, chữa vết thương.",
+    "tip": "Mũi tên 矢 cất trong hộp 匚: lấy tên ra, chữa vết thương.",
+    "parts": [
+     "匚",
+     "矢"
+    ],
     "words": [
      {
       "jp": "医者",
@@ -2462,6 +2737,10 @@
     ],
     "kun": [],
     "tip": "Tòa nhà hoàn 完 chỉnh nằm bên gò đất ⻖.",
+    "parts": [
+     "⻖",
+     "完"
+    ],
     "words": [
      {
       "jp": "病院",
@@ -2486,6 +2765,10 @@
      "し(ぬ)"
     ],
     "tip": "Bộ xương 歹 và một người gục xuống 匕.",
+    "parts": [
+     "歹",
+     "匕"
+    ],
     "words": [
      {
       "jp": "死ぬ",
@@ -2511,6 +2794,10 @@
      "もと"
     ],
     "tip": "Số hai 二 có đôi chân 儿, trở về chỗ ban đầu.",
+    "parts": [
+     "二",
+     "儿"
+    ],
     "words": [
      {
       "jp": "元気",
@@ -2534,7 +2821,12 @@
     "kun": [
      "いそ(ぐ)"
     ],
-    "tip": "Tay với theo, tim 心 đập nhanh vì vội.",
+    "tip": "Người ク với tay ヨ theo, tim 心 đập nhanh vì vội.",
+    "parts": [
+     "ク",
+     "ヨ",
+     "心"
+    ],
     "words": [
      {
       "jp": "急ぐ",
@@ -2559,6 +2851,10 @@
      "やす(い)"
     ],
     "tip": "Người phụ nữ 女 dưới mái nhà 宀: yên ổn.",
+    "parts": [
+     "宀",
+     "女"
+    ],
     "words": [
      {
       "jp": "安い",
@@ -2582,6 +2878,7 @@
     ],
     "kun": [],
     "tip": "Con chim bay chạm trần 一, không lên được nữa.",
+    "parts": [],
     "words": [
      {
       "jp": "不便",
@@ -2607,6 +2904,9 @@
      "な(い)"
     ],
     "tip": "Lửa 灬 đốt sạch bên dưới nên chẳng còn gì.",
+    "parts": [
+     "灬"
+    ],
     "words": [
      {
       "jp": "無料",
@@ -2638,7 +2938,11 @@
     "kun": [
      "あお(い)"
     ],
-    "tip": "Cây mới mọc ở trên, ánh trăng 月 xanh ở dưới.",
+    "tip": "Cây mới sinh 生 (viết gọn) xanh tươi dưới ánh trăng 月.",
+    "parts": [
+     "生*",
+     "月"
+    ],
     "words": [
      {
       "jp": "青い",
@@ -2663,6 +2967,9 @@
      "あか(い)"
     ],
     "tip": "Đất 土 trên, ngọn lửa đỏ rực dưới.",
+    "parts": [
+     "土"
+    ],
     "words": [
      {
       "jp": "赤い",
@@ -2686,7 +2993,11 @@
     "kun": [
      "くろ(い)"
     ],
-    "tip": "Lửa 灬 bốc khói làm mọi thứ ở trên đen sì.",
+    "tip": "Lửa 灬 cháy dưới làng 里, khói bốc lên đen sì.",
+    "parts": [
+     "里",
+     "灬"
+    ],
     "words": [
      {
       "jp": "黒い",
@@ -2711,7 +3022,11 @@
     "kun": [
      "いろ"
     ],
-    "tip": "Nhớ phần dưới giống 巴, uốn cong như dải màu.",
+    "tip": "Người ク cúi nhìn con rắn 巴 nhiều màu sắc.",
+    "parts": [
+     "ク",
+     "巴"
+    ],
     "words": [
      {
       "jp": "色",
@@ -2733,7 +3048,11 @@
      "ギン"
     ],
     "kun": [],
-    "tip": "Kim loại 金 xếp sau vàng là bạc.",
+    "tip": "Kim loại 金 xếp sau vàng là bạc. Phần 艮 đọc là “cấn”, gần với “ngân”.",
+    "parts": [
+     "金",
+     "艮*"
+    ],
     "words": [
      {
       "jp": "銀行",
@@ -2759,6 +3078,10 @@
      "あ(ける)"
     ],
     "tip": "Mặt trời 日 cạnh mặt trăng 月: sáng quá!",
+    "parts": [
+     "日",
+     "月"
+    ],
     "words": [
      {
       "jp": "明るい",
@@ -2783,6 +3106,10 @@
      "ふる(い)"
     ],
     "tip": "Chuyện truyền qua mười 十 cái miệng 口 là chuyện cũ.",
+    "parts": [
+     "十",
+     "口"
+    ],
     "words": [
      {
       "jp": "古い",
@@ -2806,7 +3133,12 @@
     "kun": [
      "あたら(しい)"
     ],
-    "tip": "Rìu 斤 vừa đốn cây 木, vết chặt còn mới.",
+    "tip": "Đứng 立 cầm rìu 斤 đốn cây 木, vết chặt còn mới.",
+    "parts": [
+     "立",
+     "木",
+     "斤"
+    ],
     "words": [
      {
       "jp": "新しい",
@@ -2839,6 +3171,11 @@
      "はる"
     ],
     "tip": "Ba 三 người 人 đi chơi dưới nắng 日 xuân.",
+    "parts": [
+     "三",
+     "人",
+     "日"
+    ],
     "words": [
      {
       "jp": "春",
@@ -2862,7 +3199,12 @@
     "kun": [
      "なつ"
     ],
-    "tip": "Mùa hè nóng, chân 夂 bước chậm chạp.",
+    "tip": "Trời nóng, một 一 mình tự 自 lê chân 夂 chậm chạp: mùa hè.",
+    "parts": [
+     "一",
+     "自",
+     "夂"
+    ],
     "words": [
      {
       "jp": "夏",
@@ -2887,6 +3229,10 @@
      "あき"
     ],
     "tip": "Lúa 禾 chín vàng như lửa 火 là mùa thu.",
+    "parts": [
+     "禾",
+     "火"
+    ],
     "words": [
      {
       "jp": "秋",
@@ -2910,7 +3256,11 @@
     "kun": [
      "ふゆ"
     ],
-    "tip": "Hai chấm ở dưới là băng đọng.",
+    "tip": "Chân 夂 bước chậm trên băng 冫: mùa đông.",
+    "parts": [
+     "夂",
+     "冫"
+    ],
     "words": [
      {
       "jp": "冬",
@@ -2934,7 +3284,11 @@
     "kun": [
      "かぜ"
     ],
-    "tip": "Con sâu 虫 nấp trong khung để tránh gió.",
+    "tip": "Con sâu 虫 nấp trong khung 几 để tránh gió.",
+    "parts": [
+     "几",
+     "虫"
+    ],
     "words": [
      {
       "jp": "風",
@@ -2960,6 +3314,10 @@
      "あ(く)"
     ],
     "tip": "Người thợ 工 khoét hang 穴: bên trong trống không.",
+    "parts": [
+     "穴",
+     "工*"
+    ],
     "words": [
      {
       "jp": "空",
@@ -2984,6 +3342,10 @@
      "はな"
     ],
     "tip": "Cỏ 艹 biến hóa 化 thành hoa.",
+    "parts": [
+     "艹",
+     "化*"
+    ],
     "words": [
      {
       "jp": "花",
@@ -3008,6 +3370,10 @@
      "うみ"
     ],
     "tip": "Nước 氵 mỗi 毎 ngày đều đổ về biển.",
+    "parts": [
+     "氵",
+     "毎*"
+    ],
     "words": [
      {
       "jp": "海",
@@ -3039,7 +3405,11 @@
     "kun": [
      "いぬ"
     ],
-    "tip": "Chữ to 大 thêm một chấm là cái tai chó vểnh.",
+    "tip": "Chữ to 大 thêm một chấm 丶 là cái tai chó vểnh.",
+    "parts": [
+     "大",
+     "丶"
+    ],
     "words": [
      {
       "jp": "犬",
@@ -3064,6 +3434,7 @@
      "うし"
     ],
     "tip": "Con bò có cái sừng ló lên trên.",
+    "parts": [],
     "words": [
      {
       "jp": "牛",
@@ -3088,6 +3459,7 @@
      "とり"
     ],
     "tip": "Con chim có mào, bốn chấm dưới là móng chân.",
+    "parts": [],
     "words": [
      {
       "jp": "鳥",
@@ -3111,7 +3483,12 @@
     "kun": [
      "さかな"
     ],
-    "tip": "Đầu cá ở trên, thân có vảy 田, bốn chấm là đuôi.",
+    "tip": "Đầu cá ク ở trên, thân có vảy 田, bốn chấm 灬 là đuôi.",
+    "parts": [
+     "ク",
+     "田",
+     "灬"
+    ],
     "words": [
      {
       "jp": "魚",
@@ -3133,7 +3510,11 @@
      "ニク"
     ],
     "kun": [],
-    "tip": "Tảng thịt có các vân mỡ bên trong.",
+    "tip": "Tảng thịt 冂 có các vân mỡ 人 bên trong.",
+    "parts": [
+     "冂",
+     "人"
+    ],
     "words": [
      {
       "jp": "肉",
@@ -3157,6 +3538,11 @@
     ],
     "kun": [],
     "tip": "Người 人 đứng giữa cỏ 艹 và cây 木 để hái trà.",
+    "parts": [
+     "艹",
+     "人",
+     "木"
+    ],
     "words": [
      {
       "jp": "お茶",
@@ -3181,6 +3567,10 @@
      "めし"
     ],
     "tip": "Bộ thực 飠 cho biết đây là đồ ăn, âm ハン lấy từ 反.",
+    "parts": [
+     "飠",
+     "反*"
+    ],
     "words": [
      {
       "jp": "ご飯",
@@ -3205,6 +3595,10 @@
      "あじ"
     ],
     "tip": "Miệng 口 nếm thử món chưa 未 biết vị.",
+    "parts": [
+     "口",
+     "未*"
+    ],
     "words": [
      {
       "jp": "味",
@@ -3236,7 +3630,12 @@
     "kun": [
      "あさ"
     ],
-    "tip": "Mặt trời 日 lên giữa đám cỏ, trăng 月 còn chưa lặn.",
+    "tip": "Còn sớm 早: mặt trời vừa lên khỏi đám cỏ 十, trăng 月 chưa lặn.",
+    "parts": [
+     "十",
+     "早",
+     "月"
+    ],
     "words": [
      {
       "jp": "朝",
@@ -3260,7 +3659,12 @@
     "kun": [
      "ひる"
     ],
-    "tip": "Mặt trời 日 đã lên khỏi đường chân trời 一.",
+    "tip": "Lấy thước 尺 đo mặt trời 日 đã lên cao khỏi đường chân trời 一: buổi trưa.",
+    "parts": [
+     "尺",
+     "日",
+     "一"
+    ],
     "words": [
      {
       "jp": "昼",
@@ -3285,7 +3689,12 @@
      "よる",
      "よ"
     ],
-    "tip": "Dưới mái nhà có người 亻 ngắm trăng ban đêm.",
+    "tip": "Dưới mái nhà 亠 có người 亻 ngắm trăng đêm 夕.",
+    "parts": [
+     "亠",
+     "亻",
+     "夕"
+    ],
     "words": [
      {
       "jp": "夜",
@@ -3310,6 +3719,7 @@
      "ゆう"
     ],
     "tip": "Mặt trăng 月 mới ló nên thiếu một nét.",
+    "parts": [],
     "words": [
      {
       "jp": "夕方",
@@ -3332,6 +3742,11 @@
     ],
     "kun": [],
     "tip": "Mặt trời 日, đôi cánh 羽 và con chim 隹: ngày tháng bay đi.",
+    "parts": [
+     "日",
+     "羽",
+     "隹"
+    ],
     "words": [
      {
       "jp": "曜日",
@@ -3354,6 +3769,10 @@
     ],
     "kun": [],
     "tip": "Đi ⻌ hết một vòng 周 là một tuần.",
+    "parts": [
+     "周*",
+     "⻌"
+    ],
     "words": [
      {
       "jp": "今週",
@@ -3378,6 +3797,10 @@
      "はや(い)"
     ],
     "tip": "Mặt trời 日 vừa nhô lên trên ngọn cỏ 十: còn sớm.",
+    "parts": [
+     "日",
+     "十"
+    ],
     "words": [
      {
       "jp": "早い",
@@ -3401,7 +3824,12 @@
     "kun": [
      "たび"
     ],
-    "tip": "Dưới mái 广, bàn tay 又 đo từng chút một.",
+    "tip": "Dưới mái 广, bàn tay 又 đo hai mươi 廿 lần, mỗi lần một độ.",
+    "parts": [
+     "广",
+     "廿",
+     "又"
+    ],
     "words": [
      {
       "jp": "今度",
@@ -3434,6 +3862,10 @@
      "まち"
     ],
     "tip": "Bên ruộng 田 có ngã ba đường 丁, thành khu phố.",
+    "parts": [
+     "田",
+     "丁*"
+    ],
     "words": [
      {
       "jp": "町",
@@ -3456,7 +3888,12 @@
      "ケイ"
     ],
     "kun": [],
-    "tip": "Cổng thành có mái, đứng trên nền cao: kinh đô.",
+    "tip": "Cổng thành có mái 亠, cửa 口, hàng cột nhỏ 小 ở dưới: kinh đô.",
+    "parts": [
+     "亠",
+     "口",
+     "小"
+    ],
     "words": [
      {
       "jp": "東京",
@@ -3479,7 +3916,11 @@
      "ジ"
     ],
     "kun": [],
-    "tip": "Bộ thổ 土 đứng bên trái nên nghĩa là đất.",
+    "tip": "Đất 土 đứng bên trái nên nghĩa là đất. Phần 也 đọc là “dã”, gần với “địa”.",
+    "parts": [
+     "土",
+     "也*"
+    ],
     "words": [
      {
       "jp": "地図",
@@ -3503,7 +3944,11 @@
     "kun": [
      "ば"
     ],
-    "tip": "Bãi đất 土 có nắng 日 chiếu, mọi người tụ lại.",
+    "tip": "Bãi đất 土 có nắng 昜 chiếu, mọi người tụ lại.",
+    "parts": [
+     "土",
+     "昜*"
+    ],
     "words": [
      {
       "jp": "場所",
@@ -3528,6 +3973,10 @@
      "みち"
     ],
     "tip": "Cái đầu 首 dẫn bước chân ⻌ đi trên đường.",
+    "parts": [
+     "首",
+     "⻌"
+    ],
     "words": [
      {
       "jp": "道",
@@ -3549,7 +3998,11 @@
      "エキ"
     ],
     "kun": [],
-    "tip": "Ngày xưa ga là trạm thay ngựa 馬.",
+    "tip": "Ngày xưa ga là trạm thay ngựa 馬, đường giữa hai trạm được đo bằng thước 尺.",
+    "parts": [
+     "馬",
+     "尺"
+    ],
     "words": [
      {
       "jp": "駅",
@@ -3574,6 +4027,10 @@
      "みせ"
     ],
     "tip": "Dưới mái 广 chiếm 占 một chỗ để bán hàng.",
+    "parts": [
+     "广",
+     "占*"
+    ],
     "words": [
      {
       "jp": "店",
@@ -3598,6 +4055,10 @@
      "や"
     ],
     "tip": "Đi đến 至 dưới mái 尸 là tới cửa hàng.",
+    "parts": [
+     "尸",
+     "至"
+    ],
     "words": [
      {
       "jp": "部屋",
@@ -3628,6 +4089,10 @@
     ],
     "kun": [],
     "tip": "Tòa nhà của quan 官 có phục vụ ăn uống 飠.",
+    "parts": [
+     "飠",
+     "官*"
+    ],
     "words": [
      {
       "jp": "映画館",
@@ -3650,6 +4115,10 @@
     ],
     "kun": [],
     "tip": "Dưới mái nhà 宀, đi đến 至 tận trong là căn phòng.",
+    "parts": [
+     "宀",
+     "至*"
+    ],
     "words": [
      {
       "jp": "教室",
@@ -3671,7 +4140,11 @@
      "ドウ"
     ],
     "kun": [],
-    "tip": "Ngôi nhà lớn có mái, xây cao trên nền đất 土.",
+    "tip": "Ngôi nhà cao quý 尚 xây trên nền đất 土.",
+    "parts": [
+     "尚*",
+     "土"
+    ],
     "words": [
      {
       "jp": "食堂",
@@ -3695,6 +4168,10 @@
     ],
     "kun": [],
     "tip": "Khối ム đặt trên cái bệ 口.",
+    "parts": [
+     "ム",
+     "口"
+    ],
     "words": [
      {
       "jp": "台所",
@@ -3718,7 +4195,11 @@
     "kun": [
      "た(てる)"
     ],
-    "tip": "Bàn tay cầm bút 聿 vẽ thiết kế rồi mới xây.",
+    "tip": "Tay cầm bút 聿 vẽ thiết kế, rồi bước 廴 đi xây.",
+    "parts": [
+     "聿",
+     "廴"
+    ],
     "words": [
      {
       "jp": "建てる",
@@ -3743,7 +4224,12 @@
     "kun": [
      "はか(る)"
     ],
-    "tip": "Tờ bản đồ có khung, bên trong đánh dấu các điểm.",
+    "tip": "Tờ bản đồ có khung 囗, bên trong là các chấm ツ và dấu chéo 乂 chỉ đường.",
+    "parts": [
+     "囗",
+     "ツ",
+     "乂"
+    ],
     "words": [
      {
       "jp": "地図",
@@ -3768,6 +4254,10 @@
      "おおやけ"
     ],
     "tip": "Chia 八 phần riêng ム ra cho mọi người: công cộng.",
+    "parts": [
+     "八",
+     "ム"
+    ],
     "words": [
      {
       "jp": "公園",
@@ -3791,6 +4281,7 @@
     ],
     "kun": [],
     "tip": "Cây thước của người thợ.",
+    "parts": [],
     "words": [
      {
       "jp": "工場",
@@ -3822,7 +4313,11 @@
     "kun": [
      "あ(う)"
     ],
-    "tip": "Mọi người 人 tụ dưới một mái để gặp nhau.",
+    "tip": "Mọi người 人 gặp nhau và nói 云 chuyện.",
+    "parts": [
+     "人",
+     "云"
+    ],
     "words": [
      {
       "jp": "会う",
@@ -3846,7 +4341,11 @@
     "kun": [
      "やしろ"
     ],
-    "tip": "Bàn thờ thần đất 土, nơi mọi người tụ họp.",
+    "tip": "Bàn thờ 礻 thần đất 土, nơi mọi người tụ họp.",
+    "parts": [
+     "礻",
+     "土"
+    ],
     "words": [
      {
       "jp": "会社",
@@ -3869,6 +4368,10 @@
     ],
     "kun": [],
     "tip": "Cái miệng 口 trên đồng tiền 貝: người làm được trả lương.",
+    "parts": [
+     "口",
+     "貝"
+    ],
     "words": [
      {
       "jp": "会社員",
@@ -3893,6 +4396,10 @@
      "つか(える)"
     ],
     "tip": "Người 亻 làm kẻ sĩ 士 để phục vụ.",
+    "parts": [
+     "亻",
+     "士*"
+    ],
     "words": [
      {
       "jp": "仕事",
@@ -3916,7 +4423,12 @@
     "kun": [
      "こと"
     ],
-    "tip": "Bàn tay cầm bút ghi lại mọi việc.",
+    "tip": "Miệng 口 nói, tay ヨ cầm bút 亅 ghi lại mọi việc.",
+    "parts": [
+     "口",
+     "ヨ",
+     "亅"
+    ],
     "words": [
      {
       "jp": "仕事",
@@ -3940,7 +4452,11 @@
     "kun": [
      "わざ"
     ],
-    "tip": "Công việc chất đống như giá treo ở trên cây.",
+    "tip": "Công việc chất đống như đồ trên giá 业 ở ngọn cây 木.",
+    "parts": [
+     "业",
+     "木"
+    ],
     "words": [
      {
       "jp": "授業",
@@ -3965,6 +4481,10 @@
      "もの"
     ],
     "tip": "Cụ già 耂 ngồi dưới nắng 日.",
+    "parts": [
+     "耂",
+     "日"
+    ],
     "words": [
      {
       "jp": "医者",
@@ -3989,6 +4509,10 @@
      "わたし"
     ],
     "tip": "Ôm bó lúa 禾 về phần riêng ム của mình: của tôi!",
+    "parts": [
+     "禾",
+     "ム*"
+    ],
     "words": [
      {
       "jp": "私",
@@ -4018,7 +4542,11 @@
      "ベン"
     ],
     "kun": [],
-    "tip": "Bộ lực 力: phải dùng sức mới học được.",
+    "tip": "Phải dùng sức 力, không được miễn 免: cố gắng lên.",
+    "parts": [
+     "免*",
+     "力"
+    ],
     "words": [
      {
       "jp": "勉強",
@@ -4042,7 +4570,12 @@
     "kun": [
      "つよ(い)"
     ],
-    "tip": "Cung 弓 cứng và con bọ 虫 có vỏ: rất khỏe.",
+    "tip": "Cung 弓 cứng, con bọ 虫 có vỏ và bắp tay ム: rất khỏe.",
+    "parts": [
+     "弓",
+     "ム",
+     "虫"
+    ],
     "words": [
      {
       "jp": "強い",
@@ -4066,7 +4599,12 @@
     "kun": [
      "おし(える)"
     ],
-    "tip": "Người lớn 耂 dạy đứa trẻ 子.",
+    "tip": "Người lớn 耂 cầm roi 攵 dạy đứa trẻ 子.",
+    "parts": [
+     "耂",
+     "子",
+     "攵"
+    ],
     "words": [
      {
       "jp": "教える",
@@ -4090,7 +4628,11 @@
     "kun": [
      "なら(う)"
     ],
-    "tip": "Chim non vỗ cánh 羽 tập bay.",
+    "tip": "Chim non lông trắng 白 vỗ cánh 羽 tập bay.",
+    "parts": [
+     "羽",
+     "白"
+    ],
     "words": [
      {
       "jp": "習う",
@@ -4114,7 +4656,11 @@
     "kun": [
      "と(ぐ)"
     ],
-    "tip": "Mài đá 石 cho phẳng, như mài giũa kiến thức.",
+    "tip": "Mài đá 石 cho bằng như hai cột đứng đều 开, như mài giũa kiến thức.",
+    "parts": [
+     "石",
+     "开"
+    ],
     "words": [
      {
       "jp": "研究",
@@ -4137,6 +4683,10 @@
     ],
     "kun": [],
     "tip": "Chui vào hang 穴 tìm đến tận cùng, số lớn nhất 九.",
+    "parts": [
+     "穴",
+     "九*"
+    ],
     "words": [
      {
       "jp": "研究",
@@ -4158,7 +4708,11 @@
      "ダイ"
     ],
     "kun": [],
-    "tip": "Phần 頁 bên phải là cái đầu trang, nơi ghi đề bài.",
+    "tip": "Trang giấy 頁 ghi điều đúng 是 cần bàn: đề bài.",
+    "parts": [
+     "是",
+     "頁"
+    ],
     "words": [
      {
       "jp": "問題",
@@ -4183,6 +4737,10 @@
      "と(う)"
     ],
     "tip": "Cái miệng 口 đứng ở cửa 門 để hỏi.",
+    "parts": [
+     "門*",
+     "口"
+    ],
     "words": [
      {
       "jp": "問題",
@@ -4215,6 +4773,10 @@
      "こた(える)"
     ],
     "tip": "Viết câu trả lời hợp 合 lý lên thẻ tre 竹.",
+    "parts": [
+     "竹",
+     "合"
+    ],
     "words": [
      {
       "jp": "答える",
@@ -4239,6 +4801,10 @@
      "ため(す)"
     ],
     "tip": "Dùng lời 言 hỏi theo khuôn mẫu 式 để kiểm tra.",
+    "parts": [
+     "言",
+     "式*"
+    ],
     "words": [
      {
       "jp": "試験",
@@ -4260,7 +4826,11 @@
      "ケン"
     ],
     "kun": [],
-    "tip": "Cưỡi thử con ngựa 馬 mới biết ngựa hay.",
+    "tip": "Mọi người 僉 cùng xem thử con ngựa 馬 có hay không: kiểm nghiệm.",
+    "parts": [
+     "馬",
+     "僉*"
+    ],
     "words": [
      {
       "jp": "試験",
@@ -4283,6 +4853,10 @@
     ],
     "kun": [],
     "tip": "Đứa trẻ 子 ngồi dưới mái nhà 宀 tập viết chữ.",
+    "parts": [
+     "宀",
+     "子*"
+    ],
     "words": [
      {
       "jp": "漢字",
@@ -4305,7 +4879,11 @@
      "モン"
     ],
     "kun": [],
-    "tip": "Các nét bắt chéo như hoa văn.",
+    "tip": "Nét chéo 乂 dưới nét mái 亠, đan nhau như hoa văn.",
+    "parts": [
+     "亠",
+     "乂"
+    ],
     "words": [
      {
       "jp": "文化",
@@ -4327,7 +4905,13 @@
      "カン"
     ],
     "kun": [],
-    "tip": "Bộ nước 氵: tên gọi từ sông Hán.",
+    "tip": "Bên sông Hán 氵 đầy cỏ 艹, người đàn ông 夫 mở miệng 口 nói tiếng Hán.",
+    "parts": [
+     "氵",
+     "艹",
+     "口",
+     "夫"
+    ],
     "words": [
      {
       "jp": "漢字",
@@ -4350,6 +4934,10 @@
     ],
     "kun": [],
     "tip": "Bông hoa 艹 nở ở chính giữa 央, nổi bật nhất.",
+    "parts": [
+     "艹",
+     "央*"
+    ],
     "words": [
      {
       "jp": "英語",
@@ -4372,6 +4960,11 @@
     ],
     "kun": [],
     "tip": "Hai cái rìu 斤 đổi lấy tiền 貝, phải xem chất lượng.",
+    "parts": [
+     "斤",
+     "斤",
+     "貝"
+    ],
     "words": [
      {
       "jp": "質問",
@@ -4404,6 +4997,10 @@
      "うご(く)"
     ],
     "tip": "Vật nặng 重 phải dùng sức 力 mới chuyển động.",
+    "parts": [
+     "重*",
+     "力"
+    ],
     "words": [
      {
       "jp": "動く",
@@ -4427,7 +5024,11 @@
     "kun": [
      "はこ(ぶ)"
     ],
-    "tip": "Xe 車 có mui đi ⻌ chở đồ.",
+    "tip": "Quân đội 軍 đi ⻌ chở đồ tiếp tế.",
+    "parts": [
+     "軍*",
+     "⻌"
+    ],
     "words": [
      {
       "jp": "運ぶ",
@@ -4451,7 +5052,11 @@
     "kun": [
      "ころ(ぶ)"
     ],
-    "tip": "Bánh xe 車 lăn tròn.",
+    "tip": "Bánh xe 車 lăn tròn như đám mây 云 cuộn.",
+    "parts": [
+     "車",
+     "云"
+    ],
     "words": [
      {
       "jp": "自転車",
@@ -4476,7 +5081,11 @@
      "とお(る)",
      "かよ(う)"
     ],
-    "tip": "Bước chân ⻌ đi xuyên qua lối đi.",
+    "tip": "Bước chân ⻌ đi xuyên qua lối đi 甬.",
+    "parts": [
+     "甬*",
+     "⻌"
+    ],
     "words": [
      {
       "jp": "通る",
@@ -4500,7 +5109,11 @@
     "kun": [
      "はし(る)"
     ],
-    "tip": "Chân bước dài trên đất 土: đang chạy.",
+    "tip": "Bàn chân 止 bước dài trên đất 土: đang chạy.",
+    "parts": [
+     "土",
+     "止"
+    ],
     "words": [
      {
       "jp": "走る",
@@ -4525,6 +5138,10 @@
      "ある(く)"
     ],
     "tip": "Dừng 止 một chút 少 rồi lại bước: đi bộ.",
+    "parts": [
+     "止",
+     "少"
+    ],
     "words": [
      {
       "jp": "歩く",
@@ -4549,6 +5166,10 @@
      "お(きる)"
     ],
     "tip": "Tự mình 己 nhấc chân chạy 走: dậy thôi!",
+    "parts": [
+     "走",
+     "己*"
+    ],
     "words": [
      {
       "jp": "起きる",
@@ -4574,6 +5195,7 @@
      "や(める)"
     ],
     "tip": "Hình bàn chân đứng yên một chỗ.",
+    "parts": [],
     "words": [
      {
       "jp": "止まる",
@@ -4605,7 +5227,11 @@
     "kun": [
      "おく(る)"
     ],
-    "tip": "Bước chân ⻌ đi theo để tiễn.",
+    "tip": "Bước chân ⻌ đi theo đến cửa ải 关 để tiễn.",
+    "parts": [
+     "关",
+     "⻌"
+    ],
     "words": [
      {
       "jp": "送る",
@@ -4631,6 +5257,10 @@
      "さ(る)"
     ],
     "tip": "Rời mảnh đất 土, mang theo phần riêng ム.",
+    "parts": [
+     "土",
+     "ム"
+    ],
     "words": [
      {
       "jp": "去年",
@@ -4654,7 +5284,11 @@
     "kun": [
      "かえ(る)"
     ],
-    "tip": "Cầm cây chổi 帚 về nhà quét dọn.",
+    "tip": "Cất dao 刂, cầm cây chổi 帚: về nhà quét dọn.",
+    "parts": [
+     "刂",
+     "帚"
+    ],
     "words": [
      {
       "jp": "帰る",
@@ -4680,6 +5314,10 @@
      "つ(く)"
     ],
     "tip": "Mắt 目 nhìn bộ áo lông cừu 羊 rồi mặc vào.",
+    "parts": [
+     "羊",
+     "目"
+    ],
     "words": [
      {
       "jp": "着る",
@@ -4701,7 +5339,12 @@
      "ハツ"
     ],
     "kun": [],
-    "tip": "Phần trên là hai bàn chân bắt đầu bước đi.",
+    "tip": "Hai bàn chân 癶 dang ra, đôi 二 chân 儿 bật lên: xuất phát.",
+    "parts": [
+     "癶",
+     "二",
+     "儿"
+    ],
     "words": [
      {
       "jp": "出発",
@@ -4726,6 +5369,10 @@
      "ちか(い)"
     ],
     "tip": "Cầm rìu 斤 đi ⻌ một quãng gần để đốn củi.",
+    "parts": [
+     "斤*",
+     "⻌"
+    ],
     "words": [
      {
       "jp": "近い",
@@ -4749,7 +5396,11 @@
     "kun": [
      "はじ(まる)"
     ],
-    "tip": "Người mẹ 女 là nơi bắt đầu của mọi người.",
+    "tip": "Người phụ nữ 女 bước lên bục 台: buổi lễ bắt đầu.",
+    "parts": [
+     "女",
+     "台"
+    ],
     "words": [
      {
       "jp": "始まる",
@@ -4774,6 +5425,10 @@
      "お(わる)"
     ],
     "tip": "Cuối cuộn chỉ 糸, và mùa đông 冬 là cuối năm.",
+    "parts": [
+     "糸",
+     "冬"
+    ],
     "words": [
      {
       "jp": "終わる",
@@ -4806,6 +5461,10 @@
      "か(う)"
     ],
     "tip": "Cái lưới 罒 đựng đầy tiền 貝 để đi mua.",
+    "parts": [
+     "罒",
+     "貝"
+    ],
     "words": [
      {
       "jp": "買う",
@@ -4829,7 +5488,12 @@
     "kun": [
      "う(る)"
     ],
-    "tip": "Người đứng rao trước quầy có mái.",
+    "tip": "Anh 士 đứng rao dưới mái quầy 冖, mỏi cả chân 儿: bán hàng.",
+    "parts": [
+     "士",
+     "冖",
+     "儿"
+    ],
     "words": [
      {
       "jp": "売る",
@@ -4854,6 +5518,10 @@
      "か(りる)"
     ],
     "tip": "Người 亻 mượn đồ từ ngày xưa 昔 đến giờ chưa trả.",
+    "parts": [
+     "亻",
+     "昔*"
+    ],
     "words": [
      {
       "jp": "借りる",
@@ -4878,6 +5546,10 @@
      "か(す)"
     ],
     "tip": "Đưa tiền 貝 cho người dùng thay 代.",
+    "parts": [
+     "代*",
+     "貝"
+    ],
     "words": [
      {
       "jp": "貸す",
@@ -4902,7 +5574,11 @@
     "kun": [
      "もの"
     ],
-    "tip": "Con bò 牛 là vật quý của nhà nông.",
+    "tip": "Con bò 牛 là vật quý của nhà nông. Phần 勿 cũng đọc là “vật”.",
+    "parts": [
+     "牛",
+     "勿*"
+    ],
     "words": [
      {
       "jp": "食べ物",
@@ -4927,6 +5603,11 @@
      "しな"
     ],
     "tip": "Ba cái hộp 口 xếp chồng: hàng hóa.",
+    "parts": [
+     "口",
+     "口",
+     "口"
+    ],
     "words": [
      {
       "jp": "品物",
@@ -4949,6 +5630,10 @@
     ],
     "kun": [],
     "tip": "Lấy đấu 斗 đong gạo 米.",
+    "parts": [
+     "米",
+     "斗"
+    ],
     "words": [
      {
       "jp": "料理",
@@ -4972,7 +5657,11 @@
     "kun": [
      "あ(る)"
     ],
-    "tip": "Bàn tay cầm miếng thịt: có đồ ăn.",
+    "tip": "Bàn tay ナ cầm miếng thịt 月: có đồ ăn.",
+    "parts": [
+     "ナ",
+     "月"
+    ],
     "words": [
      {
       "jp": "有名",
@@ -5005,7 +5694,11 @@
     "kun": [
      "つく(る)"
     ],
-    "tip": "Người 亻 đang chế tạo đồ.",
+    "tip": "Người 亻 bỗng 乍 nảy ra ý hay và bắt tay làm.",
+    "parts": [
+     "亻",
+     "乍*"
+    ],
     "words": [
      {
       "jp": "作る",
@@ -5030,6 +5723,10 @@
      "つか(う)"
     ],
     "tip": "Người 亻 làm quan 吏 thì sai khiến, sử dụng.",
+    "parts": [
+     "亻",
+     "吏"
+    ],
     "words": [
      {
       "jp": "使う",
@@ -5054,6 +5751,7 @@
      "もち(いる)"
     ],
     "tip": "Tấm lưới chia ô, thứ hữu dụng.",
+    "parts": [],
     "words": [
      {
       "jp": "用事",
@@ -5078,6 +5776,10 @@
      "も(つ)"
     ],
     "tip": "Bàn tay 扌 cầm đồ vào chùa 寺.",
+    "parts": [
+     "扌",
+     "寺*"
+    ],
     "words": [
      {
       "jp": "持つ",
@@ -5102,6 +5804,10 @@
      "ま(つ)"
     ],
     "tip": "Đứng bên đường 彳 trước chùa 寺 để chờ.",
+    "parts": [
+     "彳",
+     "寺"
+    ],
     "words": [
      {
       "jp": "待つ",
@@ -5126,6 +5832,10 @@
      "き(る)"
     ],
     "tip": "Con dao 刀 chém bảy 七 nhát.",
+    "parts": [
+     "七*",
+     "刀"
+    ],
     "words": [
      {
       "jp": "切る",
@@ -5150,6 +5860,10 @@
      "あつ(まる)"
     ],
     "tip": "Chim 隹 đậu kín trên cây 木.",
+    "parts": [
+     "隹",
+     "木"
+    ],
     "words": [
      {
       "jp": "集まる",
@@ -5174,7 +5888,11 @@
      "あ(ける)",
      "ひら(く)"
     ],
-    "tip": "Hai tay kéo then để mở cửa 門.",
+    "tip": "Cửa 門 có hai cột 开 được kéo sang hai bên: mở.",
+    "parts": [
+     "門",
+     "开"
+    ],
     "words": [
      {
       "jp": "開ける",
@@ -5207,6 +5925,10 @@
      "おも(う)"
     ],
     "tip": "Trái tim 心 nghĩ về thửa ruộng 田 ở quê.",
+    "parts": [
+     "田",
+     "心"
+    ],
     "words": [
      {
       "jp": "思う",
@@ -5230,7 +5952,11 @@
     "kun": [
      "かんが(える)"
     ],
-    "tip": "Cụ già 耂 chống gậy, ngẫm nghĩ.",
+    "tip": "Cụ già 耂 chống gậy 丂, ngẫm nghĩ.",
+    "parts": [
+     "耂",
+     "丂*"
+    ],
     "words": [
      {
       "jp": "考える",
@@ -5255,6 +5981,10 @@
      "し(る)"
     ],
     "tip": "Miệng 口 nói nhanh như tên 矢 bắn vì đã biết.",
+    "parts": [
+     "矢",
+     "口"
+    ],
     "words": [
      {
       "jp": "知る",
@@ -5277,6 +6007,10 @@
     ],
     "kun": [],
     "tip": "Âm thanh 音 phát ra từ trái tim 心 là ý nghĩ.",
+    "parts": [
+     "音",
+     "心"
+    ],
     "words": [
      {
       "jp": "意味",
@@ -5303,6 +6037,9 @@
      "こと"
     ],
     "tip": "Từ miệng 口 bay lên những dòng chữ.",
+    "parts": [
+     "口"
+    ],
     "words": [
      {
       "jp": "言う",
@@ -5327,6 +6064,10 @@
      "はか(る)"
     ],
     "tip": "Miệng 言 đếm đến mười 十.",
+    "parts": [
+     "言",
+     "十"
+    ],
     "words": [
      {
       "jp": "時計",
@@ -5352,6 +6093,10 @@
      "たの(しい)"
     ],
     "tip": "Cái trống trắng 白 đặt trên giá gỗ 木.",
+    "parts": [
+     "白",
+     "木"
+    ],
     "words": [
      {
       "jp": "楽しい",
@@ -5375,7 +6120,11 @@
     "kun": [
      "わる(い)"
     ],
-    "tip": "Trái tim 心 bị đè nén nên hóa xấu.",
+    "tip": "Tấm lòng 心 kém 亜 đi thì hóa xấu.",
+    "parts": [
+     "亜*",
+     "心"
+    ],
     "words": [
      {
       "jp": "悪い",
@@ -5408,6 +6157,10 @@
      "おと"
     ],
     "tip": "Đứng 立 hát dưới nắng 日.",
+    "parts": [
+     "立",
+     "日"
+    ],
     "words": [
      {
       "jp": "音",
@@ -5432,7 +6185,11 @@
      "うた",
      "うた(う)"
     ],
-    "tip": "Bên phải 欠 là người há miệng hát.",
+    "tip": "Há miệng 欠 hát vang. Phần 哥 cũng đọc là “ca”.",
+    "parts": [
+     "哥*",
+     "欠"
+    ],
     "words": [
      {
       "jp": "歌",
@@ -5457,6 +6214,10 @@
      "うつ(る)"
     ],
     "tip": "Ánh sáng 日 rọi vào chính giữa 央 màn hình.",
+    "parts": [
+     "日",
+     "央*"
+    ],
     "words": [
      {
       "jp": "映画",
@@ -5479,7 +6240,12 @@
      "カク"
     ],
     "kun": [],
-    "tip": "Bức tranh thửa ruộng 田 đặt trong khung.",
+    "tip": "Bức tranh thửa ruộng 田 đặt trong khung 凵, nét 一 là viền trên.",
+    "parts": [
+     "一",
+     "田",
+     "凵"
+    ],
     "words": [
      {
       "jp": "映画",
@@ -5503,7 +6269,11 @@
     "kun": [
      "うつ(す)"
     ],
-    "tip": "Dưới mái che, ngồi chép lại từng nét.",
+    "tip": "Ngồi dưới mái che 冖 chép lại bài rồi trao 与 cho bạn.",
+    "parts": [
+     "冖",
+     "与"
+    ],
     "words": [
      {
       "jp": "写真",
@@ -5527,7 +6297,11 @@
     "kun": [
      "ま"
     ],
-    "tip": "Mười 十 con mắt 目 nhìn vào thì phải là thật.",
+    "tip": "Mười 十 dụng cụ 具 đo ra như nhau thì đúng là thật.",
+    "parts": [
+     "十",
+     "具"
+    ],
     "words": [
      {
       "jp": "写真",
@@ -5551,7 +6325,11 @@
     "kun": [
      "かみ"
     ],
-    "tip": "Giấy làm từ sợi 糸.",
+    "tip": "Giấy làm từ sợi 糸. Phần 氏 đọc là “thị”, gần với “chỉ”.",
+    "parts": [
+     "糸",
+     "氏*"
+    ],
     "words": [
      {
       "jp": "紙",
@@ -5573,7 +6351,12 @@
      "フク"
     ],
     "kun": [],
-    "tip": "Bàn tay 又 khoác áo lên thân mình.",
+    "tip": "Người quỳ 卩 xuống, bàn tay 又 khoác áo lên thân mình 月.",
+    "parts": [
+     "月",
+     "卩",
+     "又"
+    ],
     "words": [
      {
       "jp": "服",
@@ -5606,6 +6389,10 @@
      "おお(い)"
     ],
     "tip": "Hai buổi tối 夕夕: nhiều đêm.",
+    "parts": [
+     "夕",
+     "夕"
+    ],
     "words": [
      {
       "jp": "多い",
@@ -5630,7 +6417,11 @@
      "すく(ない)",
      "すこ(し)"
     ],
-    "tip": "Đã nhỏ 小 lại còn bị phẩy bớt đi: còn ít.",
+    "tip": "Đã nhỏ 小 lại còn bị phẩy 丿 bớt đi: còn ít.",
+    "parts": [
+     "小",
+     "丿"
+    ],
     "words": [
      {
       "jp": "少ない",
@@ -5654,7 +6445,11 @@
     "kun": [
      "おも(い)"
     ],
-    "tip": "Xe chở nhiều tầng hàng nên nặng.",
+    "tip": "Đi nghìn 千 dặm 里 thì hành lý nào cũng thấy nặng.",
+    "parts": [
+     "千",
+     "里"
+    ],
     "words": [
      {
       "jp": "重い",
@@ -5679,6 +6474,10 @@
      "ひろ(い)"
     ],
     "tip": "Dưới mái 广 chỉ có khối nhỏ ム nên rất rộng.",
+    "parts": [
+     "广",
+     "ム"
+    ],
     "words": [
      {
       "jp": "広い",
@@ -5701,6 +6500,10 @@
     ],
     "kun": [],
     "tip": "Con bò 牛 ở chùa 寺: bò đặc biệt.",
+    "parts": [
+     "牛",
+     "寺"
+    ],
     "words": [
      {
       "jp": "特別",
@@ -5724,7 +6527,12 @@
     "kun": [
      "わか(れる)"
     ],
-    "tip": "Con dao 刂 tách làm hai phần khác nhau.",
+    "tip": "Dùng sức 力 và con dao 刂 tách cái hộp 口 làm hai phần khác nhau.",
+    "parts": [
+     "口",
+     "力",
+     "刂"
+    ],
     "words": [
      {
       "jp": "別れる",
@@ -5750,6 +6558,10 @@
      "ただ(しい)"
     ],
     "tip": "Dừng 止 đúng ở vạch 一.",
+    "parts": [
+     "一",
+     "止"
+    ],
     "words": [
      {
       "jp": "正しい",
@@ -5773,7 +6585,12 @@
     "kun": [
      "おな(じ)"
     ],
-    "tip": "Trong cùng một khung, mọi người nói một 一 lời 口.",
+    "tip": "Trong cùng một khung 冂, mọi người nói một 一 lời 口.",
+    "parts": [
+     "冂",
+     "一",
+     "口"
+    ],
     "words": [
      {
       "jp": "同じ",
@@ -5804,6 +6621,10 @@
     ],
     "kun": [],
     "tip": "Sóng nước 氵 trắng như bầy cừu 羊.",
+    "parts": [
+     "氵",
+     "羊*"
+    ],
     "words": [
      {
       "jp": "洋服",
@@ -5827,7 +6648,11 @@
     "kun": [
      "たび"
     ],
-    "tip": "Đoàn người đi theo lá cờ của hướng dẫn viên.",
+    "tip": "Đoàn người 亻 cùng đi về một hướng 方: du lịch.",
+    "parts": [
+     "方",
+     "亻"
+    ],
     "words": [
      {
       "jp": "旅行",
@@ -5852,7 +6677,10 @@
     "kun": [
      "よ"
     ],
-    "tip": "Gốc là ba chữ 十 ghép lại: 30 năm là một đời.",
+    "tip": "Hai mươi 廿 năm thêm mười năm nữa là 30 năm: một đời.",
+    "parts": [
+     "廿"
+    ],
     "words": [
      {
       "jp": "世界",
@@ -5875,6 +6703,10 @@
     ],
     "kun": [],
     "tip": "Ruộng 田 có đường ranh giới 介.",
+    "parts": [
+     "田",
+     "介*"
+    ],
     "words": [
      {
       "jp": "世界",
@@ -5899,6 +6731,7 @@
      "た"
     ],
     "tip": "Thửa ruộng chia bốn ô.",
+    "parts": [],
     "words": [
      {
       "jp": "田んぼ",
@@ -5922,7 +6755,11 @@
     "kun": [
      "の"
     ],
-    "tip": "Làng 里 nằm giữa cánh đồng.",
+    "tip": "Làng 里 nằm giữa cánh đồng. Phần 予 đọc là ヨ, gần với ヤ.",
+    "parts": [
+     "里",
+     "予*"
+    ],
     "words": [
      {
       "jp": "野菜",
@@ -5947,6 +6784,10 @@
      "す(む)"
     ],
     "tip": "Người 亻 làm chủ 主 nơi mình ở.",
+    "parts": [
+     "亻",
+     "主*"
+    ],
     "words": [
      {
       "jp": "住む",
@@ -5971,6 +6812,7 @@
      "た(つ)"
     ],
     "tip": "Người đứng thẳng trên mặt đất.",
+    "parts": [],
     "words": [
      {
       "jp": "立つ",
@@ -6004,6 +6846,7 @@
      "みずか(ら)"
     ],
     "tip": "Hình cái mũi: người Nhật chỉ vào mũi để nói về mình.",
+    "parts": [],
     "words": [
      {
       "jp": "自分",
@@ -6027,7 +6870,11 @@
     "kun": [
      "か(わる)"
     ],
-    "tip": "Người 亻 này thay cho người khác.",
+    "tip": "Người 亻 này ra giữ cọc 弋 thay cho người khác.",
+    "parts": [
+     "亻",
+     "弋"
+    ],
     "words": [
      {
       "jp": "時代",
@@ -6050,6 +6897,9 @@
     ],
     "kun": [],
     "tip": "Có người 人 đứng bên phải làm mốc để so.",
+    "parts": [
+     "人"
+    ],
     "words": [
      {
       "jp": "以上",
@@ -6071,7 +6921,11 @@
      "リ"
     ],
     "kun": [],
-    "tip": "Mài ngọc 王 theo đúng thớ: có lý.",
+    "tip": "Mài ngọc 王 theo đúng thớ: có lý. Phần 里 cũng đọc là “lý”.",
+    "parts": [
+     "王",
+     "里*"
+    ],
     "words": [
      {
       "jp": "料理",
@@ -6096,6 +6950,7 @@
      "かた"
     ],
     "tip": "Con thuyền rẽ về một hướng.",
+    "parts": [],
     "words": [
      {
       "jp": "方法",
@@ -6120,6 +6975,10 @@
      "の(む)"
     ],
     "tip": "Há miệng 欠 bên đồ ăn 飠 để uống.",
+    "parts": [
+     "飠",
+     "欠"
+    ],
     "words": [
      {
       "jp": "飲む",
@@ -6144,6 +7003,10 @@
      "そそ(ぐ)"
     ],
     "tip": "Nước 氵 rót ra, người chủ 主 phải chú ý.",
+    "parts": [
+     "氵",
+     "主*"
+    ],
     "words": [
      {
       "jp": "注意",
