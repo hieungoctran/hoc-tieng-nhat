@@ -394,6 +394,7 @@ h1, h2, h3, p { margin: 0; }
 .cell.l2 { background: #ffa75e; }
 .cell.l3 { background: #f77a1f; }
 .cell.l4 { background: #d9480f; }
+.cell.frozen { background: #7cc4f5; }
 .cell.future { background: transparent; }
 .cell.today { outline: 1.5px solid var(--ink); outline-offset: 0; }
 

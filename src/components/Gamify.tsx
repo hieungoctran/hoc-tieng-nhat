@@ -81,7 +81,7 @@ const level = (n: number) => (n === 0 ? 0 : n < 10 ? 1 : n < 25 ? 2 : n < 50 ? 3
 // Compact GitHub-style grid of the last WEEKS weeks: one column per week (Mon..Sun), darker = more practice.
 export function StreakGrid() {
   const { activity } = useStore();
-  const { current, best, today } = streakInfo(activity);
+  const { current, best, today, frozen, atRisk } = streakInfo(activity);
   const now = new Date();
   const monday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - ((now.getDay() + 6) % 7));
   const start = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() - (WEEKS - 1) * 7);
@@ -93,15 +93,15 @@ export function StreakGrid() {
       <span className={`flame ${current ? 'lit' : ''}`}>🔥</span>
       <div className="streak-text">
         <b>{current} ngày</b>
-        <small>{today ? `Hôm nay ${today} lượt` : current ? 'Học để giữ chuỗi' : 'Bắt đầu chuỗi'} · Kỷ lục {best}</small>
+        <small>{today ? `Hôm nay ${today} lượt` : atRisk ? '🧊 Đã bù hôm qua' : current ? 'Học để giữ chuỗi' : 'Bắt đầu chuỗi'} · Kỷ lục {best}</small>
       </div>
       <div className="streak-grid">
         {days.map((d) => {
           const k = dayKey(d);
           const n = activity[k] ?? 0;
           const future = d > now && k !== todayKey;
-          return <i key={k} title={`${d.getDate()}/${d.getMonth() + 1}: ${n} lượt`}
-            className={`cell l${level(n)} ${future ? 'future' : ''} ${k === todayKey ? 'today' : ''}`} />;
+          return <i key={k} title={`${d.getDate()}/${d.getMonth() + 1}: ${frozen.has(k) ? 'được bù' : `${n} lượt`}`}
+            className={`cell l${level(n)} ${frozen.has(k) ? 'frozen' : ''} ${future ? 'future' : ''} ${k === todayKey ? 'today' : ''}`} />;
         })}
       </div>
     </section>

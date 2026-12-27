@@ -40,18 +40,28 @@ export const dayKey = (d: Date) =>
   `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 const addDays = (d: Date, n: number) => { const r = new Date(d); r.setDate(r.getDate() + n); return r; };
 
-// Current streak counts back from today; if today has no activity yet, from yesterday (the streak is still alive).
-export function streakInfo(activity: Record<string, number>, today = new Date()) {
-  let d = activity[dayKey(today)] ? today : addDays(today, -1);
-  let current = 0;
-  while (activity[dayKey(d)]) { current++; d = addDays(d, -1); }
-  const days = Object.keys(activity).filter((k) => activity[k] > 0).sort();
-  let best = 0, run = 0, prev: string | null = null;
-  for (const k of days) {
-    run = prev && dayKey(addDays(new Date(prev + 'T12:00'), 1)) === k ? run + 1 : 1;
-    best = Math.max(best, run); prev = k;
+// A single missed day is covered automatically, at most once every FREEZE_EVERY days: it keeps the streak alive but adds
+// nothing to it. Two missed days in a row end the streak. Worked out from `activity` alone, so every device agrees.
+// Today never counts as missed: the streak is still alive until the day is over.
+const FREEZE_EVERY = 7;
+export function streakInfo(activity: Record<string, number>, now = new Date()) {
+  const today = dayKey(now);
+  const first = Object.keys(activity).filter((k) => activity[k] > 0).sort()[0];
+  const frozen = new Set<string>();
+  let run = 0, best = 0, since = FREEZE_EVERY;   // since: days since the last covered day
+  let pending = '';                              // covered day not yet followed by a day of practice
+  if (first) for (let d = new Date(first + 'T12:00'); dayKey(d) <= today; d = addDays(d, 1)) {
+    const k = dayKey(d);
+    since++;
+    if (activity[k] > 0) { run++; best = Math.max(best, run); pending = ''; }
+    else if (k === today) break;
+    else if (run && !pending && since >= FREEZE_EVERY) { frozen.add(k); pending = k; since = 0; }
+    else {
+      if (pending) { frozen.delete(pending); pending = ''; }   // it did not save the streak, so it is not spent
+      run = 0; since = FREEZE_EVERY;
+    }
   }
-  return { current, best, today: activity[dayKey(today)] ?? 0 };
+  return { current: run, best, today: activity[today] ?? 0, frozen, atRisk: !!pending };
 }
 
 // Level 1 -> 2 needs 100 XP, and every level after needs 50 more than the one before (100, 150, 200, ...).
